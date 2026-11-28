@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -73221,7 +73223,7 @@
       "price_text": "Бесплатно",
       "registration": null,
       "categories": [],
-      "description": "Комикс-мастерская 16+ 28 ноября 2026 (суббота) 16:00 Мастерская Вход свободный 2026-11-28 16:00 2026-11-28 16:00 Europe/Moscow Комикс-мастерская Встречи комиксистов РГБМ, Мастерская РГБМ info@rgub.ru Встречи комиксистов Это не школа и не курс по созданию комиксов. Это клуб по интересам, где собираются свои — те, кто уже рисует, пишет или только вынашивает идею. Здесь вы не получите оценок, но получите живые советы: как докрутить сюжет, сделать композицию сильнее, найти издателя или подготовить работу к печати. На каждой встрече вас ждут: новые знакомства и обсуждение творческих итогов прошедшего месяца; мини-лекции от самих участников: от искусствоведческих разборов референсной базы до подбора идеального шрифта; питчинги и презентации своих проектов, где вы тренируетесь увлекать слушателей и говорить просто о сложных вещах. Ведущая: Юлия Канунникова (SalemaRu), автор комиксов и сотрудник Центра рисованных историй РГБМ",
+      "description": "Комикс-мастерская 16+ 28 ноября 2026 (суббота) 16:00 Мастерская Вход свободный Встречи комиксистов Это не школа и не курс по созданию комиксов. Это клуб по интересам, где собираются свои — те, кто уже рисует, пишет или только вынашивает идею. Здесь вы не получите оценок, но получите живые советы: как докрутить сюжет, сделать композицию сильнее, найти издателя или подготовить работу к печати. На каждой встрече вас ждут: новые знакомства и обсуждение творческих итогов прошедшего месяца; мини-лекции от самих участников: от искусствоведческих разборов референсной базы до подбора идеального шрифта; питчинги и презентации своих проектов, где вы тренируетесь увлекать слушателей и говорить просто о сложных вещах. Ведущая: Юлия Канунникова (SalemaRu), автор комиксов и сотрудник Центра рисованных историй РГБМ",
       "url": "https://rgub.ru/schedule/item.php?new_id=49836",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -73234,6 +73236,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-11-28-e4bb8cd375",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "Медиация по выставке «Личное приглашение»",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [],
+      "description": "Куратор галереи Никита Добров проведет медиацию по персональной выставке Сергея Тихонова «Личное приглашение». Тема: «Анатомия тревоги: Когда холст обретает плоть» Это будет разговор о визуальном языке Сергея Тихонова, о его экспрессивных цветах, гипертрофированных глазах персонажей и внедрении меха в пространство картин.",
+      "url": "https://p-10.ru/events/mediaciya-po-vystavke-lichnoe-priglashenie/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-11-28",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-11-28-9b3b0bc4c4",
@@ -73318,6 +73346,32 @@
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-11-28-d7d0cbd78f",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "Представление историко-практического курса «Основы ленинградского нонконформизма»",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [],
+      "description": "Представление историко-практического курса «Основы ленинградского нонконформизма», посвящённого истории искусства в Ленинграде/Петербурге после 1945 года. Особенность курса в том, что участники получат возможность вживую и вблизи познакомиться с ключевыми работами важнейших художников.",
+      "url": "https://p-10.ru/events/predstavlenie-istoriko-prakticheskogo-kursa-osnovy-leningradskogo-nonkonformizma/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -73408,82 +73462,6 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-10-25-c40e7952b7",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-11-28",
-      "time": "10:00",
-      "title": "Воркшопы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/workshops/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
-    },
-    {
-      "id": "moscow-2026-10-25-fefbfbd35d",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-11-28",
-      "time": "10:00",
-      "title": "Курсы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/course/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
     },
     {
       "id": "moscow-2026-11-28-675d262640",
@@ -75030,6 +75008,82 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-10-25-c40e7952b7",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-11-29",
+      "time": "10:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "moscow-2026-10-25-fefbfbd35d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-11-29",
+      "time": "10:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
       "id": "moscow-2026-11-29-91c3c05e64",
       "status": "rejected",
       "kind": "event",
@@ -75441,6 +75495,34 @@
       "reviewed_at": "2026-11-26"
     },
     {
+      "id": "moscow-2026-11-29-25c58f40d6",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-11-29",
+      "time": "15:00",
+      "title": "Чтение книги «Человек становится собой. И находит первые суперсилы» и мастер-класс с педагогом Аней Поповой",
+      "venue": "Музей «Гараж»",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "И находит первые суперсилы» — это первая часть книжного сериала, который знакомит детей с историей человечества. Вместе с педагогом Аней Поповой участники встречи прочитают первую главу книги и узнают, с какими трудностями сталкивались первые люди на Земле и какие изобретения помогали им справляться.",
+      "url": "https://garagemca.org/event/reading-a-person-becomes-himself-and-finds-the-first-superpowers-and-a-workshop-with-pedagogue-anya-popova",
+      "source": "Музей современного искусства «Гараж»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-11-29-d49178cd77",
       "status": "rejected",
       "kind": "event",
@@ -75490,6 +75572,34 @@
       "checked_at": "",
       "review_reason": "excluded_tour_mediation",
       "discovered_at": "2026-11-27",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-11-29-55bc452c09",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-11-29",
+      "time": "16:00",
+      "title": "Кинопоказ «Патерсон»",
+      "venue": "Музей «Гараж»",
+      "address": "",
+      "price": 500,
+      "price_text": "500 ₽",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "Водитель автобуса Патерсон (Адам Драйвер) живет в одноименном американском городке, названном в честь известного поэта, и в свободное время тоже пишет стихи, вдохновляясь повседневностью. Один из поздних фильмов Джима Джармуша — тихое размышление о природе искусства и жизни.",
+      "url": "https://garagemca.org/event/film-screening-paterson-0dbc60d9-6c8a-41bc-a459-a23031d8fe1b",
+      "source": "Музей современного искусства «Гараж»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
@@ -75557,7 +75667,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-11-29-b22145a3e6",
@@ -77004,6 +77116,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-01-d840639c9f",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-01",
+      "time": "19:00",
+      "title": "Шахматный клуб в «Сообществе»",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": true,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "В рамках шахматного клуба проводятся лекции, мастер-классы, и, конечно, открытые турниры в разных форматах. Встречи проходят совместно со Школой Сергея Мкртычанца. Встречи проходят в пространстве «Сообщество» .",
+      "url": "https://www.newhollandsp.ru/events/education/chess-club-2026/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "international-2026-12-02-0a38d7b06c",
       "status": "rejected",
       "kind": "open_call",
@@ -77314,6 +77454,34 @@
       "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-02-fa1a2e09a8",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-02",
+      "time": "14:00",
+      "title": "Бесплатная лекция-экскурсия «Б.Ю.Поплавский: “Дионис” русского зарубежья»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "26 ноября 2026 года в 14 часов приглашаем на бесплатную лекцию-экскурсию «Б.Ю.Поплавский: “Дионис” русского зарубежья». Лекция-экскурсия посвящена жизни и творчеству одного из самых талантливых поэтов российской эмиграции.",
+      "url": "https://www.domrz.ru/event/70663_lektsiya_ekskursiya_b_yu_poplavskiy_dionis_russkogo_zarubezhya/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-11-22",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-11-28"
     },
     {
       "id": "moscow-2026-12-02-df59eca924",
@@ -77727,6 +77895,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "moscow-2026-12-03-ef35829944",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-03",
+      "time": "",
+      "title": "Тематические экскурсии «Исход 1920-1922. Истории и судьбы»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": true,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "С 3 по 30 декабря 2026 года приглашаем на тематическую экскурсию «Исход 1920-1922. Истории и судьбы» по основной экспозиции Музея русского зарубежья. Прошло 100-лет со времени массовой эвакуации с Юга России.",
+      "url": "https://www.domrz.ru/event/71468_tematicheskie_ekskursii_iskhod_1920_1922_istorii_i_sudby/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-11-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-11-28"
+    },
+    {
       "id": "moscow-2026-12-03-b485ac3446",
       "status": "approved",
       "kind": "event",
@@ -77820,7 +78016,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-03-f7e466876f",
@@ -78212,7 +78410,7 @@
       "kind": "event",
       "city": "spb",
       "date": "2026-12-04",
-      "time": "",
+      "time": "05:12",
       "title": "События и выставки",
       "venue": "РОСФОТО",
       "address": "",
@@ -78304,7 +78502,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-04-fb95a2d56e",
@@ -78483,6 +78683,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-10-25"
+    },
+    {
+      "id": "moscow-2026-12-05-58309d269c",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-05",
+      "time": "",
+      "title": "Волчек",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "новинки проката"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/volchek/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-05-90c6942ded",
@@ -78722,6 +78950,34 @@
       "reviewed_at": "2026-11-05"
     },
     {
+      "id": "moscow-2026-12-05-5624f6fdaa",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-05",
+      "time": "14:00",
+      "title": "Мастер-класс «Чем пахнут ремесла?»",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/masterskaya-vdohnovlyayas-hudozhnikami/master-klass-chem-pahnut-remesla/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-05-f68e69526f",
       "status": "rejected",
       "kind": "event",
@@ -78863,6 +79119,116 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": "2026-11-06"
+    },
+    {
+      "id": "moscow-2026-12-05-bbc0228477",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "title": "Специальный показ. Волчек",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "спецпоказ"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/speczialnyj-pokaz-volchek/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-05-d5b8be5bc0",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-05",
+      "time": "18:30",
+      "title": "Внеклассные чтения с Марией Трындяйкиной и Евгением Рыбовым",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "программа"
+      ],
+      "description": "Легендарные закадровые голоса MTV Россия — Мария Трындяйкина и Евгений Рыбов — прочтут «Новогоднюю Сказку» Сергея Козлова, стихи Корнея Чуковского и Самуила Маршака. Если вам кажется, что этот голос вы уже где‑то слышали, вам не кажется.",
+      "url": "https://www.jewish-museum.ru/events/vneklassnye-chteniya-s-mariey-tryndyaykinoy-i-evgeniem-rybovym/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-05-0af4a60a4a",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "title": "Литература как инструмент развития инклюзии: говорим с детьми через книги",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [],
+      "description": "Как с помощью детской литературы говорить с детьми о разнообразии, принятии и особенностях других людей? Почему книги могут стать отправной точкой для разговора об инклюзии и как выбирать произведения, которые помогают развивать эмпатию и лучше понимать окружающих?",
+      "url": "https://www.jewish-museum.ru/events/literatura-kak-instrument-razvitiya-inklyuzii-govorim-s-detmi-cherez-knigi/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-05-416058debe",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "title": "Песни джиннов: кинопоказ",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 350,
+      "price_text": "350 ₽",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Смотрим третий международный проект Романа Михайлова, снятый в Индии.",
+      "url": "https://www.jewish-museum.ru/events/pesni-dzhinnov-kinopokaz/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-06-48abbe0a76",
@@ -79821,6 +80187,32 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-10-e4cb45c21d",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "title": "Разговорный клуб на русском жестовом языке в «Сообществе»",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": null,
+      "categories": [],
+      "description": "В «Сообществе» начинаются регулярные встречи разговорного клуба на русском жестовом языке. На них участники будут оттачивать навык общения на РЖЯ, ближе знакомиться с культурой глухих и, конечно, узнавать новые жесты. Общение проходит в полной тишине — единственным звуком будет только ваш смех во время игр!",
+      "url": "https://www.newhollandsp.ru/events/education/rsl-speaking-club/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -81060,7 +81452,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-15-f95cc06d12",
@@ -81297,7 +81691,7 @@
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-11-25",
-      "audience_text": "› Своды › Мастер-классы Дата: с 27 июл 2022 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 3 часа Стоимость: 4000 руб. Сложность: 3/10 Количество участников: до 2 человек * В стоимость мастер-класса включены краски, бумага и другие расходные материалы. Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. T Вы познакомитесь с основами технологии ручной трафаретной печати и вместе с мастером Артемием Кулеминым с нуля создадите шелкографический плакат-коллаж формата А3. Можно выбрать несколько из предложенных нами изображений, геометрических узоров и надписей. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Фото: Аня Тодич {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"},\"smooth_scroll\":false} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a-c@v - ",
+      "audience_text": "› Своды › Мастер-классы Дата: с 27 июл 2022 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 3 часа Стоимость: 4000 руб. Сложность: 3/10 Количество участников: до 2 человек * В стоимость мастер-класса включены краски, бумага и другие расходные материалы. Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. T Вы познакомитесь с основами технологии ручной трафаретной печати и вместе с мастером Артемием Кулеминым с нуля создадите шелкографический плакат-коллаж формата А3. Можно выбрать несколько из предложенных нами изображений, геометрических узоров и надписей. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Фото: Аня Тодич {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"},\"smooth_scroll\":false} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a - c@v ",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
@@ -81518,7 +81912,7 @@
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-11-25",
-      "audience_text": "› Своды › Мастер-классы Дата: с дек 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 5000 руб. * Сложность: 6/10 Количество участников: 2 * За одного участника. Расходные материалы включены в стоимость. Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. T Панама из экомеха нейтральных пастельных тонов отлично смотрится в сочетании с любой зимней верхней одеждой. Мастер «Сводов» поможет вам раскроить и сшить ее. В процессе вы научитесь пользоваться раскройным оборудованием и прямострочной швейной машиной, а также познакомитесь с особенностями создания изделий из экомеха. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Анна Завозяева {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true false {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a-c@v - a-c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtube  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtube Пользовательское соглашение Политика обработки персональных данных Правила посещен",
+      "audience_text": "› Своды › Мастер-классы Дата: с дек 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 5000 руб. * Сложность: 6/10 Количество участников: 2 * За одного участника. Расходные материалы включены в стоимость. Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. T Панама из экомеха нейтральных пастельных тонов отлично смотрится в сочетании с любой зимней верхней одеждой. Мастер «Сводов» поможет вам раскроить и сшить ее. В процессе вы научитесь пользоваться раскройным оборудованием и прямострочной швейной машиной, а также познакомитесь с особенностями создания изделий из экомеха. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Анна Завозяева {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true false {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a - c@v - a - c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtube  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtube Пользовательское соглашение Политика обработки персональных данных Правила пос",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
@@ -82680,7 +83074,7 @@
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-11-25",
-      "audience_text": "› Своды › Мастер-классы Дата: с 24 ноя 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 4000 руб. * Сложность: 1/10 Количество участников: 2 * За одного участника. В стоимость мастер-класса включены фотобумага и необходимые реактивы. T Заведующий фотолабораторией Андрей Шагин расскажет об основных принципах и приемах классической аналоговой печати и поможет самостоятельно напечатать снимок (размер готового фото не более 24×30,5 см). Вы можете выбрать один из наших негативов с видами « ГЭС-2 » и «Сводов» или принести собственный. Принимая решение об участии, пожалуйста, учтите, что вам придется четыре часа находиться в темном помещении с красным неоновым освещением. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Аня Тодич {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true true {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a-c@v - a-c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtube ",
+      "audience_text": "› Своды › Мастер-классы Дата: с 24 ноя 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 4000 руб. * Сложность: 1/10 Количество участников: 2 * За одного участника. В стоимость мастер-класса включены фотобумага и необходимые реактивы. T Заведующий фотолабораторией Андрей Шагин расскажет об основных принципах и приемах классической аналоговой печати и поможет самостоятельно напечатать снимок (размер готового фото не более 24×30,5 см). Вы можете выбрать один из наших негативов с видами « ГЭС-2 » и «Сводов» или принести собственный. Принимая решение об участии, пожалуйста, учтите, что вам придется четыре часа находиться в темном помещении с красным неоновым освещением. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Аня Тодич {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true true {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a - c@v - a - c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtu",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
@@ -82843,7 +83237,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-23-9dfc8f92b3",
@@ -82867,7 +83263,7 @@
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-11-25",
-      "audience_text": "› Своды › Мастер-классы Дата: с 27 июл 2022 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 3 часа Стоимость: 4000 руб. Сложность: 3/10 Количество участников: до 2 человек * В стоимость мастер-класса включены краски, бумага и другие расходные материалы. Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. T Вы познакомитесь с основами технологии ручной трафаретной печати и вместе с мастером Артемием Кулеминым с нуля создадите шелкографический плакат-коллаж формата А3. Можно выбрать несколько из предложенных нами изображений, геометрических узоров и надписей. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Фото: Аня Тодич {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"},\"smooth_scroll\":false} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a-c@v - ",
+      "audience_text": "› Своды › Мастер-классы Дата: с 27 июл 2022 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 3 часа Стоимость: 4000 руб. Сложность: 3/10 Количество участников: до 2 человек * В стоимость мастер-класса включены краски, бумага и другие расходные материалы. Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. T Вы познакомитесь с основами технологии ручной трафаретной печати и вместе с мастером Артемием Кулеминым с нуля создадите шелкографический плакат-коллаж формата А3. Можно выбрать несколько из предложенных нами изображений, геометрических узоров и надписей. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Фото: Аня Тодич {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"},\"smooth_scroll\":false} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a - c@v ",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
@@ -83563,7 +83959,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-eebb063dbc",
@@ -83587,7 +83985,7 @@
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-11-28",
-      "audience_text": "› Своды › Мастер-классы Дата: с 24 ноя 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 4000 руб. * Сложность: 1/10 Количество участников: 2 * За одного участника. В стоимость мастер-класса включены фотобумага и необходимые реактивы. T Заведующий фотолабораторией Андрей Шагин расскажет об основных принципах и приемах классической аналоговой печати и поможет самостоятельно напечатать снимок (размер готового фото не более 24×30,5 см). Вы можете выбрать один из наших негативов с видами « ГЭС-2 » и «Сводов» или принести собственный. Принимая решение об участии, пожалуйста, учтите, что вам придется четыре часа находиться в темном помещении с красным неоновым освещением. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Аня Тодич {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true true {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a-c@v - a-c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtube ",
+      "audience_text": "› Своды › Мастер-классы Дата: с 24 ноя 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 4000 руб. * Сложность: 1/10 Количество участников: 2 * За одного участника. В стоимость мастер-класса включены фотобумага и необходимые реактивы. T Заведующий фотолабораторией Андрей Шагин расскажет об основных принципах и приемах классической аналоговой печати и поможет самостоятельно напечатать снимок (размер готового фото не более 24×30,5 см). Вы можете выбрать один из наших негативов с видами « ГЭС-2 » и «Сводов» или принести собственный. Принимая решение об участии, пожалуйста, учтите, что вам придется четыре часа находиться в темном помещении с красным неоновым освещением. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Аня Тодич {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true true {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a - c@v - a - c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtu",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
@@ -83599,7 +83997,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-422be2d050",

@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -75872,32 +75874,6 @@
       "reviewed_at": "2026-11-23"
     },
     {
-      "id": "moscow-2026-11-30-95ad3dd965",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-11-30",
-      "time": "10:00",
-      "title": "Форум лидеров фуд-индустрии «Новый дивный мир»",
-      "venue": "конгресс-центр Connect, 5-й Донской проезд, 17",
-      "address": "",
-      "price": 1350,
-      "price_text": "2000 ₽",
-      "registration": null,
-      "categories": [],
-      "description": "30 ноября в Москве пройдет девятый Форум лидеров фуд-индустрии. Главная тема этого года - «Новый дивный мир» : организаторы предлагают обсудить, как ресторанный бизнес меняется под влиянием ИИ, новых моделей потребления, смены поколений и трансформации гастрономических привычек.",
-      "url": "https://design-mate.ru/go/events/forum-liderov-fud-industrii-novyy-divnyy-mir",
-      "source": "Design Mate — календарь",
-      "checked_at": "",
-      "review_reason": "discovery_source_needs_primary_verification",
-      "discovered_at": "2026-11-29",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "moscow-2026-11-30-91c3c05e64",
       "status": "rejected",
       "kind": "event",
@@ -76886,6 +76862,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-02-e67cd97edb",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-02",
+      "time": "",
+      "title": "Кино и театр",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://www.newhollandsp.ru/events/cinema-and-theatre/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-02-9f5b2ad70b",
       "status": "new",
       "kind": "event",
@@ -77667,7 +77669,7 @@
       "city": "spb",
       "date": "2026-12-03",
       "time": "19:00",
-      "title": "ÐÑÐ¾Ð²ÐµÑÐºÐ° Ð±ÑÐ°ÑÐ·ÐµÑÐ° Ð¿ÐµÑÐµÐ´ Ð¿ÐµÑÐµÑ Ð¾Ð´Ð¾Ð¼ Ð½Ð° tsentralnaya-events.timepad.ru",
+      "title": "Адаптивность и эмпатия: почему полезно узнать, как люди с инвалидностью занимаются спортом / События на TimePad.ru",
       "venue": "Библиотека Маяковского",
       "address": "",
       "price": null,
@@ -79681,6 +79683,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-08-10d55b9402",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-08",
+      "time": "18:30",
+      "title": "Французский разговорный клуб. Тема «Ги де Мопассан \"Драгоценности\"» / События на TimePad.ru",
+      "venue": "Открытая гостиная",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "В этом месяце мы обратимся к рассказу Ги де Мопассана «Драгоценности». Обогатим наш словарный запас, расширим кругозор, а главное — почувствуем себя творцами и поможем Ги де Мопассану переписать его историю. P.S.: читать рассказ перед встречей НЕ рекомендуется Мероприятие проводится полностью на французском языке и подходит для тех, у кого уровень от В1. Ведущая клуба — Лариса Шакунова, преподавательница французского языка, выпускница Восточного факультета Санкт-Петербургского государственного университета (DALF C1), авторка",
+      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4327909/",
+      "source": "Открытая гостиная — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-11-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-08-ea789b4ba4",

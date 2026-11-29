@@ -51674,16 +51674,14 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [
-        "выставка"
-      ],
+      "categories": [],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "free",
+      "price_type": "paid",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55189,7 +55187,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57103,7 +57101,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -74203,7 +74201,7 @@
       "address": "",
       "price": 1200,
       "price_text": "1200 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "«Как важно быть серьёзным» — одна из самых остроумных, легких искрометных комедий Оскара Уайльда – гения парадоксов и виртуозного мастера слова. Два друга, два настоящих джентльмена влюблены и немного легкомысленны.",
       "url": "https://p-10.ru/events/kak-vazhno-byt-serjoznym-po-motivam-pesy-o-uajlda-12/",
@@ -74215,7 +74213,14 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-11-29-1d29a7d17b",
@@ -74493,7 +74498,7 @@
       "address": "",
       "price": 1200,
       "price_text": "1200 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "Дениска, Машка и их друзья загораются идеей улететь в космос. И если настоящей ракеты у них нет — значит, её нужно построить! За дело берутся решительно: в ход идут старая бочка, самовар, жестянки, верёвки и, конечно, безграничная фантазия.",
       "url": "https://p-10.ru/events/raketa-vastok-2-po-motivam-proizvedeniya-viktora-dragunskogo-deniskiny-rasskazy/",
@@ -74505,7 +74510,14 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2026-11-29-118cd7344b",
@@ -74519,7 +74531,7 @@
       "address": "",
       "price": 137600,
       "price_text": "137600 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "137-я сессия Санкт-Петербургского импровизационного оркестра — первого в России коллектива дирижируемой импровизации.",
       "url": "https://p-10.ru/events/sankt-peterburgskij-improvizacionnyj-orkestr-137/",
@@ -74531,7 +74543,14 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2026-11-29-afd90e0387",
@@ -76358,7 +76377,13 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "international-2026-12-01-fab7f6dc13",
@@ -78820,7 +78845,13 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-11-29"
+      "availability_checked_at": "2026-11-29",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-05-84c379d167",
@@ -79337,7 +79368,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "новинки проката"
       ],
@@ -79351,7 +79382,14 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-06-a2db252c4e",
@@ -79421,7 +79459,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "спецпоказ"
       ],
@@ -79435,7 +79473,14 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-06-beef62faa1",

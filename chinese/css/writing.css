@@ -9,10 +9,10 @@
 .writing-lessons,.writing-choices{display:flex;gap:8px;flex-wrap:wrap}
 .writing-choices+.writing-choices{margin-top:12px}
 .writing-choice{border:1px solid var(--ink,#111);padding:11px 15px;background:transparent;font-size:13px;font-weight:800;min-height:44px}
-.writing-choice.is-on{background:var(--acid,#d7ff29);box-shadow:inset 0 0 0 1px var(--ink,#111)}
-.writing-choice:hover{border-color:#7d920d}
+.writing-choice.is-on{background:var(--accent-soft,#edf0ff);box-shadow:inset 0 0 0 1px var(--ink,#111)}
+.writing-choice:hover{border-color:var(--zine-blue)}
 .writing-primary,.writing-secondary,.writing-minor{border:2px solid var(--ink,#111);padding:13px 18px;min-height:48px;font-size:13px;font-weight:900;letter-spacing:.025em;cursor:pointer}
-.writing-primary{background:var(--acid,#d7ff29);color:var(--ink,#111)}
+.writing-primary{background:var(--accent-soft,#edf0ff);color:var(--ink,#111)}
 .writing-secondary{background:#fff;color:var(--ink,#111)}
 .writing-minor{border:0;background:transparent;color:var(--ink,#111);text-decoration:underline}
 .writing-primary:disabled{opacity:.35;cursor:not-allowed}
@@ -20,7 +20,7 @@
 .writing-note{color:var(--muted,#626660);font-size:12px;line-height:1.5;margin:12px 0 0}
 .writing-progress-head{display:flex;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:.05em}
 .writing-progress-track{height:6px;background:var(--soft,#efefe8);margin:12px 0 22px;overflow:hidden}
-.writing-progress-track span{display:block;height:100%;background:#97b900;transition:width .2s}
+.writing-progress-track span{display:block;height:100%;background:var(--zine-blue);transition:width .2s}
 .writing-prompt{text-align:center;margin:6px auto 20px}
 .writing-meaning{font-size:clamp(20px,3.5vw,29px);font-weight:800;line-height:1.3}
 .writing-pronunciation{font-size:14px;margin:10px 0;color:#444}
@@ -34,7 +34,7 @@
 .writing-canvas>span{font-family:var(--han,'Noto Sans SC',sans-serif);font-size:190px;line-height:1}
 .writing-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
 .writing-actions button{max-width:100%}
-.writing-feedback{border:2px solid #9bbd20;background:#f3f8dd;text-align:center;font-size:12px;font-weight:900;letter-spacing:.04em;padding:13px}
+.writing-feedback{border:2px solid var(--zine-blue);background:#edf0ff;text-align:center;font-size:12px;font-weight:900;letter-spacing:.04em;padding:13px}
 .writing-stop{display:block;margin:26px auto 0;padding:9px 12px;border:0;background:transparent;text-decoration:underline;color:var(--muted,#626660);font-size:12px}
 @media(max-width:540px){.writing-root .panel-head{flex-direction:column}.writing-choice{flex:1 1 auto}.writing-choices .writing-choice{flex:1 1 29%}.writing-actions button{flex:1 1 100%}.writing-grid{width:min(100%,286px)}.writing-canvas>span{font-size:165px}}
 
@@ -53,7 +53,7 @@
 .writing-component{background:#fff;border:1px solid var(--line,#c7c9c2);display:flex;align-items:center;flex-direction:column;min-width:70px;max-width:128px;padding:8px 12px;gap:6px;text-align:center}
 .writing-component b{font:32px var(--han,'Noto Sans SC',sans-serif)}
 .writing-component small{font-size:10px;color:var(--muted,#626660);line-height:1.2}
-.writing-memory{border-left:4px solid #a9cf00;padding:10px 12px!important;background:#fff}
+.writing-memory{border-left:4px solid var(--zine-blue);padding:10px 12px!important;background:#fff}
 .writing-guide-note,.writing-guide-foot{font-size:12px!important;color:var(--muted,#626660)}
 .writing-source{font-size:12px;border-top:1px solid var(--line,#c7c9c2);padding-top:12px;margin-top:15px}
 .writing-source summary{cursor:pointer;font-weight:700}
@@ -77,7 +77,7 @@
 .writing-prefill-input{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .writing-prefill-input .writing-choice{font-size:11px;padding:10px;min-height:38px}
 .writing-prefill-input label{font-size:11px;font-weight:900}
-.writing-prefill-input input{min-width:110px;flex:1;accent-color:#91ae00}
+.writing-prefill-input input{min-width:110px;flex:1;accent-color:var(--zine-blue)}
 .writing-prefill-input output{min-width:25px;text-align:right;font-variant-numeric:tabular-nums;font-weight:900;font-size:14px}
 .writing-sound-row{margin-top:14px}
 .writing-root>.writing-primary{display:block;width:100%;margin-top:24px}
@@ -110,7 +110,7 @@
 .writing-ru-key{font-size:12px!important;color:var(--muted,#626660);margin:12px 0 0!important}
 .writing-ru-key b{font-family:var(--han,'Noto Sans SC',sans-serif);font-size:18px;color:var(--ink,#101110)}
 .writing-ru-guide>p{font-size:13px;line-height:1.6}
-.writing-ru-memory{background:#fff;border-left:4px solid #9dca00;padding:13px 15px;font-weight:600}
+.writing-ru-memory{background:#fff;border-left:4px solid var(--zine-blue);padding:13px 15px;font-weight:600}
 .writing-ru-examples{display:grid;gap:0;margin:12px 0 4px;border-top:1px solid var(--line,#c7c9c2)}
 .writing-ru-example{display:grid;grid-template-columns:minmax(70px,1fr) minmax(90px,1.1fr) minmax(110px,2fr);gap:10px;align-items:center;border-bottom:1px solid var(--line,#c7c9c2);padding:10px 0;font-size:12px}
 .writing-ru-example b{font:500 24px/1.2 var(--han,'Noto Sans SC',sans-serif)}
@@ -135,7 +135,7 @@
 
 
 /* Meaning-first educational explanations. Writing controls and canvas unchanged. */
-.writing-ru-sense{background:#fff;padding:15px 16px;border-left:4px solid #9dca00;font-size:14px;line-height:1.65;font-weight:550}
+.writing-ru-sense{background:#fff;padding:15px 16px;border-left:4px solid var(--zine-blue);font-size:14px;line-height:1.65;font-weight:550}
 .writing-ru-role{display:block;font-size:10px;font-weight:700;letter-spacing:0;color:#4d5e0d;margin-top:auto;padding-top:9px;line-height:1.35}
 .writing-ru-guide .writing-ru-memory{background:transparent;border-left:0;padding:0;font-weight:500}
 .writing-ru-history{border-top:1px solid var(--line,#c7c9c2);border-bottom:1px solid var(--line,#c7c9c2);padding:13px 0;margin:15px 0;font-size:12px;line-height:1.6}

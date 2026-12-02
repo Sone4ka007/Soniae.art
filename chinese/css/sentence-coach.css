@@ -5,7 +5,7 @@
 .sentence-solution strong{display:block;font-size:12px;letter-spacing:.05em;margin-bottom:12px}
 .sentence-solution .sentence-correct{font:600 clamp(22px,3vw,30px)/1.6 var(--han);margin:4px 0}
 .sentence-solution p{color:var(--muted);font-size:12px}
-.sentence-controls button:focus-visible{outline:3px solid var(--acid-dark)}
+.sentence-controls button:focus-visible{outline:3px solid var(--accent-hover)}
 @media(max-width:640px){.sentence-controls .action-btn{font-size:11px;min-height:43px;padding:10px 12px}.sentence-controls .sentence-skip{margin-left:0}.sentence-solution{padding:13px}}
 
 .sentence-candidate{background:var(--paper);border:1px solid var(--line);padding:13px 16px;margin:13px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}

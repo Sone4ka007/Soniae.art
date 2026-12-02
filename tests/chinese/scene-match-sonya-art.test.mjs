@@ -104,7 +104,7 @@ test('illustrations have a larger pannable surface, zoom, and preserve game prog
  assert.equal(game.zoom,false);
  const css=read('chinese/css/scene-match.css');
  assert(css.includes('scene-match-canvas'));
- assert(css.includes('580px')&&css.includes('880px'));
+ assert(css.includes('width:max(100%,640px)'));
  const html=read('chinese/index.html');
  assert(html.includes("picture.addEventListener('scroll'"));
  assert(html.includes("case 'scene-zoom'"));
@@ -112,9 +112,9 @@ test('illustrations have a larger pannable surface, zoom, and preserve game prog
 test('site entry and cache include the new artwork while other lesson data stays intact',()=>{
  const html=read('chinese/index.html'),sw=read('chinese/sw.js');
  assert(html.includes('scene-next'));
- assert(html.includes('./js/scene-match.js?v=20261112-1'));
+ assert(html.includes('./js/scene-match.js?v=20261202-3'));
  assert(sw.includes('sonya-lesson1-documents.svg'));
  assert(sw.includes('sonya-lesson1-campus.svg'));
- assert(sw.includes('scene-match.js?v=20261112-1'));
+ assert(sw.includes('scene-match.js?v=20261202-3'));
  assert(!lesson.words.some(w=>w.hanzi==='护照'||w.hanzi==='课程表'));
 });

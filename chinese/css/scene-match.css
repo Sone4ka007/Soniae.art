@@ -5,7 +5,8 @@
 .scene-match-spot{position:absolute;z-index:3;border:1px solid transparent;border-radius:10px;background:transparent;cursor:crosshair;display:grid;place-items:center;padding:0;transition:background .16s,border-color .16s}
 .scene-match-spot:focus-visible,.scene-match-spot:hover,.scene-match-spot.is-selected{background:rgba(32,53,212,.16);border-color:#1f1f1f;outline:2px solid var(--zine-blue);outline-offset:0}
 .scene-match-target{display:grid;place-items:center;width:24px;height:24px;border:1px solid #1f1f1f;border-radius:50%;background:#fff;font-size:15px;line-height:1;font-family:Arial,sans-serif;color:#222}
-.scene-match-spot.is-selected .scene-match-target,.scene-match-spot.is-matched .scene-match-target{background:#edf0ff}
+.scene-match-spot.is-selected .scene-match-target,.scene-match-spot.is-matched .scene-match-target{background:var(--zine-blue);color:#fff;border-color:var(--zine-blue)}
+.scene-match-word.is-matched .scene-match-speaker{display:grid;place-items:center;min-width:24px;height:24px;background:var(--zine-blue);color:#fff;font-weight:700}
 .scene-match-spot.is-matched{opacity:.85;cursor:default}
 .scene-match-words{min-width:0;display:flex;flex-direction:column;gap:9px}
 .scene-match-caption{font-size:11px;letter-spacing:.08em;font-weight:700;margin:0 0 5px}
@@ -36,7 +37,7 @@
 /* Larger author illustrations: give the drawing the full game width.
  * On narrow screens, pan the magnified canvas without shifting hotspots. */
 .scene-match-board{display:block}
-.scene-match-picture{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:auto;scrollbar-color:#718a00 #f1f1ea;-webkit-overflow-scrolling:touch}
+.scene-match-picture{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:auto;scrollbar-color:var(--zine-blue) #f1f1ea;-webkit-overflow-scrolling:touch}
 .scene-match-canvas{position:relative;width:100%;aspect-ratio:1080/620;min-width:0}
 .scene-match-canvas img{width:100%;height:100%;display:block;object-fit:fill;aspect-ratio:auto}
 .scene-match-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
@@ -51,11 +52,12 @@
  .scene-match-board.is-zoomed .scene-match-canvas{width:140%}
 }
 @media (max-width:700px){
- .scene-match-canvas{width:max(100%,580px)}
- .scene-match-board.is-zoomed .scene-match-canvas{width:max(100%,880px)}
+ .scene-match-board.is-zoomed .scene-match-canvas{width:max(100%,640px)}
  .scene-match-words{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
  .scene-match-word{min-height:62px;padding:10px 12px}
  .scene-match-word span[lang]{font-size:27px}
  .scene-match-target{width:28px;height:28px;font-size:17px}
- .scene-match-pan-hint{flex:1;min-width:150px;text-align:right}
+ .scene-match-wires{display:none}
+ .scene-match-pan-hint{display:none}
+ .scene-match-toolbar:has([aria-pressed="true"]) .scene-match-pan-hint{display:block;flex:1;min-width:140px;text-align:right}
 }

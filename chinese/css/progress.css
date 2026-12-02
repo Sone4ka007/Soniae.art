@@ -10,15 +10,15 @@
 .progress-part-summary {margin:0 0 14px;font-size:12px;color:var(--muted)}
 .progress-lessons {display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:9px}
 .progress-lesson {background:var(--paper);border:1px solid var(--line);padding:12px;display:grid;gap:7px;text-align:left;min-width:0}
-button.progress-lesson:hover {border-color:var(--ink);background:var(--acid)}
+button.progress-lesson:hover {border-color:var(--ink);background:var(--accent-soft)}
 .progress-lesson strong {font-size:13px}
 .progress-lesson span {font-size:11px;color:var(--muted)}
 .progress-lesson-meter {height:6px;background:#deded7;overflow:hidden}
-.progress-lesson-meter i {display:block;height:100%;background:#93ba00}
+.progress-lesson-meter i {display:block;height:100%;background:var(--zine-blue)}
 .progress-backup {padding:18px;border:2px solid var(--ink);background:var(--paper)}
 .progress-backup h4 {margin:0 0 12px}
 .progress-backup-actions {display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 12px}
-.progress-backup-actions button {border:2px solid var(--ink);background:var(--acid);font-weight:800;padding:12px 16px;font-size:12px}
+.progress-backup-actions button {border:2px solid var(--ink);background:var(--accent-soft);font-weight:800;padding:12px 16px;font-size:12px}
 .progress-backup-actions button:last-of-type {background:var(--white)}
 .progress-backup-note {font-size:12px;line-height:1.6;color:var(--muted)}
 .progress-coming {background:var(--paper);border:1px dashed var(--line);padding:12px;font-size:12px;color:var(--muted)}

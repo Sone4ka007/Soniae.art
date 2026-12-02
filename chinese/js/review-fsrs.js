@@ -144,7 +144,7 @@
       </div>
       <div class="review-lesson-options" role="group" aria-label="Можно выбрать несколько уроков">
         ${state.lessons.map(l => controlButton('review-lesson-toggle', String(l.id),
-          `УРОК ${String(l.id).padStart(2, '0')}`, s.kind === 'lessons' && s.lessonIds.includes(l.id))).join('')}
+          `УРОК ${lessonNumber(l)}`, s.kind === 'lessons' && s.lessonIds.includes(l.id))).join('')}
       </div>
       <p class="review-config-note">Нажми на несколько уроков подряд, чтобы объединить их слова. Повторяющиеся слова появятся только один раз.</p>
       <h4>СКОЛЬКО ПОВТОРЯТЬ?</h4>

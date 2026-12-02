@@ -34,7 +34,7 @@
 .review-lesson-options button { flex: 1 1 calc(20% - 8px); min-width: 95px; }
 .review-option-buttons button.is-active,
 .review-lesson-options button.is-active {
-  background: var(--acid);
+  background: var(--accent-soft);
   box-shadow: inset 0 0 0 1px var(--ink);
 }
 .review-option-buttons button:focus-visible,
@@ -68,7 +68,7 @@
   padding: 8px 10px;
   font: 900 11px var(--font);
 }
-.review-live-bar button:hover { background: var(--acid); }
+.review-live-bar button:hover { background: var(--accent-soft); }
 @media(max-width:600px) {
   .review-session-settings { padding: 14px 12px; }
   .review-option-buttons button { min-width: 100px; padding: 10px 8px; }

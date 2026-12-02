@@ -1,5 +1,5 @@
 /* HSK4 Chinese lab — scoped offline support. Network-first keeps course data fresh. */
-const CACHE_NAME = 'hsk4-chinese-lab-pwa-v33';
+const CACHE_NAME = 'hsk4-chinese-lab-pwa-v34';
 const CORE_URLS = [
   "/chinese/",
   "/chinese/index.html",
@@ -7,13 +7,15 @@ const CORE_URLS = [
   "/chinese/icons/duck.svg",
   "/chinese/icons/icon-192.png",
   "/chinese/icons/icon-512.png",
-  "/chinese/css/review-session.css?v=20261110-1",
-  "/chinese/js/review-fsrs.js?v=20261110-1",
-  "/chinese/css/writing.css?v=20261111-8",
-  "/chinese/css/scene-match.css?v=20261111-2",
-  "/chinese/css/learning-path.css?v=20261112-1",
-  "/chinese/css/sentence-coach.css?v=20261112-2",
-  "/chinese/css/substitution-cards.css?v=20261112-1",
+  "/chinese/css/progress.css?v=20261202-2",
+  "/chinese/css/google-auth.css?v=20261202-2",
+  "/chinese/css/review-session.css?v=20261202-2",
+  "/chinese/js/review-fsrs.js?v=20261202-2",
+  "/chinese/css/writing.css?v=20261202-2",
+  "/chinese/css/scene-match.css?v=20261202-2",
+  "/chinese/css/learning-path.css?v=20261202-2",
+  "/chinese/css/sentence-coach.css?v=20261202-2",
+  "/chinese/css/substitution-cards.css?v=20261202-2",
   "/chinese/js/writing-guide-ru.js?v=20261111-4",
   "/chinese/js/writing.js?v=20261111-5",
   "/chinese/js/scene-match.js?v=20261112-1",

@@ -648,6 +648,111 @@
 <link rel="stylesheet" href="./css/learning-path.css?v=20261112-1">
 <link rel="stylesheet" href="./css/sentence-coach.css?v=20261112-2">
 <link rel="stylesheet" href="./css/substitution-cards.css?v=20261112-1">
+<style>
+/* Lesson covers use warm paper and ink. Exercises use a white grid. */
+:root {
+  --zine-paper: #f7efdf;
+  --zine-blue: #2035d4;
+  --zine-blue-dark: #16259f;
+  --zine-blue-light: #edf0ff;
+}
+.hero.hero-editorial {
+  background: var(--zine-paper);
+}
+.hero-editorial .hero-marker,
+.hero-editorial .hero-disclaimer::before {
+  background: var(--zine-blue);
+}
+.lesson-intro.zine-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: clamp(16px, 3vw, 36px);
+  margin: 22px 0 28px;
+  padding: clamp(18px, 4vw, 48px);
+  border: 2px solid var(--ink);
+  background: var(--zine-paper);
+}
+.zine-cover.has-illustration {
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 35%);
+}
+.zine-cover .lesson-cover-label {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 5px 9px;
+  background: var(--ink);
+  color: #fff;
+  font-size: .875rem;
+  font-weight: 800;
+}
+.zine-cover h2 {
+  font-size: clamp(28px, 4.5vw, 62px);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+.zine-cover p {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: var(--ink);
+}
+.zine-cover .cover-hanzi {
+  display: block;
+  font: 800 clamp(66px, 11vw, 145px)/1.07 var(--han);
+}
+.zine-cover .cover-pinyin {
+  display: block;
+  margin: 6px 0 14px;
+  font-size: clamp(18px, 3vw, 27px);
+}
+.lesson-cover-art {
+  display: block;
+  width: 100%;
+  mix-blend-mode: multiply;
+}
+.has-illustration .stat-strip {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+#game-panel:has(.quiz-layout) {
+  background: #fff;
+}
+.quiz-layout :is(.quiz-card, .sentence-question) {
+  background: #fff;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-left: 6px solid var(--zine-blue);
+  text-align: left;
+  align-items: start;
+}
+.quiz-layout .quiz-card .hanzi {
+  font-size: clamp(52px, 10vw, 114px);
+}
+.quiz-layout :is(.sentence-question .eyebrow, .quiz-card .sub) {
+  color: var(--zine-blue-dark);
+}
+.quiz-layout .progress-track > div {
+  background: var(--zine-blue);
+}
+.quiz-layout .action-btn:not(.secondary, .ghost) {
+  color: #fff;
+  background: var(--zine-blue);
+}
+.quiz-layout .action-btn:not(.secondary, .ghost, :disabled):hover {
+  background: var(--zine-blue-dark);
+}
+.quiz-layout .answer-btn:not(:disabled, .is-correct, .is-wrong):hover {
+  background: var(--zine-blue-light);
+}
+@media (max-width: 560px) {
+  .lesson-intro.zine-cover {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-cover-art {
+    width: min(58%, 190px);
+    justify-self: end;
+  }
+}
+</style>
 </head>
 <body>
   <div class="site-frame">
@@ -876,7 +981,18 @@ function renderShell() {
   $('#lesson-select').innerHTML = state.lessons.map(item => '<option value="'+item.id+'"'+(item.id===l.id?' selected':'')+'>'+lessonNumber(item)+' · '+esc(item.topic)+'</option>').join('');
   $('#lesson-tabs').innerHTML = state.lessons.map(item => `<button class="lesson-tab ${item.id===l.id?'is-active':''}" type="button" data-action="lesson" data-id="${item.id}" aria-pressed="${item.id===l.id}"><span><span class="lesson-num">${lessonNumber(item)}</span><span class="lesson-name">${esc(item.topic)}</span></span><span class="lesson-count">${item.words.length} СЛОВ ↗</span></button>`).join('');
   const completed = Number(state.progress.stories[l.id] || 0);
-  $('#lesson-intro').innerHTML = `<div><h2>${esc(l.topic)}</h2><p>${esc(l.subtitle)}</p></div><div class="stat-strip"><span class="stat-big">${completed}</span><span>ПРОЙДЕНО<br>СЮЖЕТОВ</span></div>`;
+  const intro = $('#lesson-intro');
+  const apartmentCover = Number(l.id) === 2;
+  intro.classList.add('zine-cover');
+  intro.classList.toggle('has-illustration', apartmentCover);
+  intro.innerHTML = `<div>
+    <span class="lesson-cover-label">${isReviewLesson() ? 'Повторение' : 'Урок ' + lessonNumber(l)}</span>
+    ${apartmentCover ? '<span class="cover-hanzi" lang="zh-CN">租房</span><span class="cover-pinyin">zūfáng</span>' : ''}
+    <h2>${esc(l.topic)}</h2>
+    <p>${esc(l.subtitle)}</p>
+  </div>
+  ${apartmentCover ? '<img class="lesson-cover-art" src="./assets/zine-apartment.webp" alt="" width="422" height="413">' : ''}
+  <div class="stat-strip"><span class="stat-big">${completed}</span><span>ПРОЙДЕНО<br>СЮЖЕТОВ</span></div>`;
   const reviewGames=['pairs','translate','reverse','build','sentence','review'];
   const navigation = isReviewLesson()?{stages:[['words','СЛОВАРЬ','字'],['pairs','ПРАКТИКА','↔'],['input','ИСТОРИЯ','文']].map(([id,title,icon],i)=>`<button type="button" class="learning-step${(id==='pairs'&&reviewGames.includes(state.mode)||id===state.mode)?' is-active':''}" data-action="mode" data-id="${id}"><span class="learning-step-number">0${i+1}</span><span class="learning-step-icon">${icon}</span><span class="learning-step-label">${title}</span></button>`).join(''),modes:reviewGames.includes(state.mode)?modeInfo.filter(m=>reviewGames.includes(m.id)).map(m=>`<button type="button" class="mode-btn${state.mode===m.id?' is-active':''}" data-action="mode" data-id="${m.id}">${esc(m.icon)} ${esc(m.title)}</button>`).join(''):''}:ChineseLabLearningPath.navigation(state.mode, state.progress, modeInfo, esc);
   $('#mode-nav').innerHTML = navigation.stages;

@@ -655,9 +655,14 @@
   --zine-blue: #2035d4;
   --zine-blue-dark: #16259f;
   --zine-blue-light: #edf0ff;
+  --zine-serif: Georgia, "Times New Roman", serif;
 }
 .hero.hero-editorial {
   background: var(--zine-paper);
+}
+.hero-editorial h1,
+.hero-editorial .hero-subhead {
+  font-family: var(--zine-serif);
 }
 .hero-editorial .hero-marker,
 .hero-editorial .hero-disclaimer::before {
@@ -678,14 +683,11 @@
 }
 .zine-cover .lesson-cover-label {
   display: inline-block;
-  margin-bottom: 20px;
-  padding: 5px 9px;
-  background: var(--ink);
-  color: #fff;
-  font-size: .875rem;
-  font-weight: 800;
+  margin-bottom: 14px;
+  font: 700 1rem/1.35 var(--zine-serif);
 }
 .zine-cover h2 {
+  font-family: var(--zine-serif);
   font-size: clamp(28px, 4.5vw, 62px);
   line-height: 1;
   overflow-wrap: anywhere;
@@ -697,21 +699,57 @@
 }
 .zine-cover .cover-hanzi {
   display: block;
-  font: 800 clamp(66px, 11vw, 145px)/1.07 var(--han);
+  font: 800 clamp(66px, 11vw, 145px)/1.07 "Songti SC", "Noto Serif CJK SC", SimSun, var(--han);
 }
 .zine-cover .cover-pinyin {
   display: block;
   margin: 6px 0 14px;
-  font-size: clamp(18px, 3vw, 27px);
+  font: italic clamp(18px, 3vw, 27px)/1.3 var(--zine-serif);
 }
 .lesson-cover-art {
   display: block;
   width: 100%;
   mix-blend-mode: multiply;
 }
-.has-illustration .stat-strip {
+.lesson-cover-actions {
   grid-column: 1 / -1;
-  justify-self: start;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.lesson-cover-start {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 9px 22px;
+  background: var(--zine-blue);
+  color: #fff;
+  font: 700 1.125rem/1.3 var(--zine-serif);
+  text-decoration: none;
+}
+.lesson-cover-start:hover {
+  background: var(--zine-blue-dark);
+}
+.lesson-cover-start:focus-visible {
+  outline: 2px solid var(--zine-blue);
+  outline-offset: 3px;
+}
+#workspace :is(.learning-step, .mode-btn, .lesson-tab, .today-entry).is-active {
+  background: var(--zine-blue);
+  border-color: var(--zine-blue);
+  color: #fff;
+}
+#workspace .learning-step.is-active .learning-step-number {
+  color: #fff;
+}
+#lesson-activities {
+  scroll-margin-top: 85px;
+}
+#game-panel:has(.quiz-layout) .panel-head h3 {
+  font-family: var(--zine-serif);
 }
 #game-panel:has(.quiz-layout) {
   background: #fff;
@@ -724,7 +762,12 @@
   text-align: left;
   align-items: start;
 }
+.quiz-layout .quiz-card {
+  align-items: center;
+  text-align: center;
+}
 .quiz-layout .quiz-card .hanzi {
+  font-family: "Songti SC", "Noto Serif CJK SC", SimSun, var(--han);
   font-size: clamp(52px, 10vw, 114px);
 }
 .quiz-layout :is(.sentence-question .eyebrow, .quiz-card .sub) {
@@ -748,8 +791,18 @@
     grid-template-columns: minmax(0, 1fr);
   }
   .lesson-cover-art {
-    width: min(58%, 190px);
-    justify-self: end;
+    width: min(100%, 440px);
+    justify-self: center;
+  }
+  .lesson-cover-start {
+    width: 100%;
+  }
+  .quiz-layout .answers-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .quiz-layout .answer-btn {
+    min-height: 48px;
+    font-size: 1rem;
   }
 }
 </style>
@@ -778,7 +831,7 @@
         <div class="lesson-select-wrap"><div><label for="lesson-select" class="lesson-select-label">ТЕКУЩИЙ УРОК</label><select id="lesson-select" class="lesson-select" aria-label="Выбрать урок"></select></div></div>
         <details class="lesson-chooser" id="lesson-chooser"><summary>ПОКАЗАТЬ 20 УРОКОВ И ПОВТОРЕНИЕ</summary><div class="lesson-tabs" id="lesson-tabs" role="group" aria-label="Выбрать урок"></div></details>
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
-        <div class="section-cap modes-cap learning-path-head"><div class="section-cap" style="margin-bottom:0"><span class="section-no">02</span><span>МАРШРУТ ОБУЧЕНИЯ</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">◴ СЕГОДНЯ</button></div>
+        <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span class="section-no">02</span><span>МАРШРУТ ОБУЧЕНИЯ</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">◴ СЕГОДНЯ</button></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
         <section id="game-panel" class="game-panel" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
@@ -991,8 +1044,11 @@ function renderShell() {
     <h2>${esc(l.topic)}</h2>
     <p>${esc(l.subtitle)}</p>
   </div>
-  ${apartmentCover ? '<img class="lesson-cover-art" src="./assets/zine-apartment.webp" alt="" width="422" height="413">' : ''}
-  <div class="stat-strip"><span class="stat-big">${completed}</span><span>ПРОЙДЕНО<br>СЮЖЕТОВ</span></div>`;
+  ${apartmentCover ? '<img class="lesson-cover-art" src="./assets/zine-apartment.webp" alt="" width="522" height="452">' : ''}
+  <div class="lesson-cover-actions">
+    <a class="lesson-cover-start" href="#lesson-activities">${isReviewLesson() ? 'Начать повторение' : 'Начать урок'}</a>
+    <div class="stat-strip"><span class="stat-big">${completed}</span><span>ПРОЙДЕНО<br>СЮЖЕТОВ</span></div>
+  </div>`;
   const reviewGames=['pairs','translate','reverse','build','sentence','review'];
   const navigation = isReviewLesson()?{stages:[['words','СЛОВАРЬ','字'],['pairs','ПРАКТИКА','↔'],['input','ИСТОРИЯ','文']].map(([id,title,icon],i)=>`<button type="button" class="learning-step${(id==='pairs'&&reviewGames.includes(state.mode)||id===state.mode)?' is-active':''}" data-action="mode" data-id="${id}"><span class="learning-step-number">0${i+1}</span><span class="learning-step-icon">${icon}</span><span class="learning-step-label">${title}</span></button>`).join(''),modes:reviewGames.includes(state.mode)?modeInfo.filter(m=>reviewGames.includes(m.id)).map(m=>`<button type="button" class="mode-btn${state.mode===m.id?' is-active':''}" data-action="mode" data-id="${m.id}">${esc(m.icon)} ${esc(m.title)}</button>`).join(''):''}:ChineseLabLearningPath.navigation(state.mode, state.progress, modeInfo, esc);
   $('#mode-nav').innerHTML = navigation.stages;

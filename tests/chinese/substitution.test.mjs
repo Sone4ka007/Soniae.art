@@ -60,5 +60,5 @@ test('four answer choices have distinct, visibly labeled listen and translation 
   assert.match(css,/quest-mission-tool/);
   assert(css.includes('@media(max-width:640px)'))
   assert(sw.includes('substitution-cards.css?v=20261112-1'))
-  assert.match(sw,/hsk4-chinese-lab-pwa-v32/);
+  assert.match(sw,/hsk4-chinese-lab-pwa-v33/);
 });

@@ -139,7 +139,7 @@
   function loadCharacterData() {
     if (characterData) return Promise.resolve(characterData);
     if (!dataPromise) {
-      dataPromise = fetch('./data/character-components.json')
+      dataPromise = fetch('./data/character-components.json?v=20261202-4')
         .then(response => { if (!response.ok) throw new Error('Не удалось загрузить разбор'); return response.json(); })
         .then(data => { characterData = data.characters || {}; return characterData; })
         .catch(error => {
@@ -154,7 +154,6 @@
 
   function characterGuide(u) {
     const info = characterData?.[u.char];
-    if (!characterData) return '<p class="writing-guide-note">Загружаем русский разбор иероглифа…</p>';
     if (!global.ChineseLabWritingGuideRU) return '<p class="writing-guide-note">Словарь пока недоступен. Попробуй обновить страницу.</p>';
     const currentWord = current()?.word;
     return global.ChineseLabWritingGuideRU.render(u.char, info || null, {

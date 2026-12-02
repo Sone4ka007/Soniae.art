@@ -86,7 +86,10 @@ try {
   await page.locator('.quest-rp-teacher').waitFor();
   assert.match(await page.locator('.quest-rp-teacher').innerText(),/你好/);
   assert.equal(await page.locator('.quest-rp-goal').count(),5);
-  assert.ok(await page.locator('.quest-rp-scene img').evaluate(el=>el.complete&&el.naturalWidth>0));
+  await page.waitForFunction(()=>{
+    const image=document.querySelector('.quest-rp-scene img');
+    return image?.complete && image.naturalWidth>0;
+  });
 
   await page.locator('#quest-roleplay-input').fill('请您再说一遍。');
   await page.locator('[data-action="quest-roleplay-send"]').click();

@@ -312,13 +312,13 @@
   }
   function structure(info) {
     const tree = parseIDS(info?.decomposition);
-    if (!tree?.op || tree.uncertain) return null;
+    if (!tree?.op) return null;
     const positions = POSITION[tree.op] || [];
-    const pieces = tree.children.map((n,i)=>({
+    const pieces = tree.children.map((n,i)=>n.uncertain ? null : ({
       glyph:glyph(n), position:positions[i] || 'часть ' + (i + 1),
       meaning:humanMeaning(glyph(n)), nested:!!n.op
-    }));
-    return {pieces, layout:positions.length ? positions.join(' / ') : 'составной знак'};
+    })).filter(Boolean);
+    return pieces.length ? {pieces, partial:tree.uncertain} : null;
   }
 
   // An explanatory note rather than a glossary of graph-formation terminology.
@@ -361,6 +361,31 @@
     return found;
   }
 
+  const SHAPE_CUES = Object.freeze({
+    '一':'Одна горизонтальная черта слева направо.',
+    '二':'Две горизонтальные черты: верхняя короче нижней.',
+    '中':'Вертикаль проходит через центр прямоугольника и выступает сверху и снизу.',
+    '也':'Обрати внимание на нижний крюк: он закругляется вправо. Сравни с 他 и 她.',
+    '马':'Внутри формы две линии со сгибами, а короткая горизонталь снизу идёт отдельно.',
+    '习':'Сначала напиши верхнюю черту со сгибом, затем две короткие черты внутри.',
+    '水':'Возьми центральную вертикаль за ось. Слева от неё одна ломаная черта, справа две расходящиеся.',
+    '火':'Две маленькие черты по бокам и две длинные, расходящиеся книзу.',
+    '飞':'У большой черты заметный загиб. Две короткие черты находятся справа.',
+    '北':'Слева и справа формы развёрнуты в разные стороны. У правой части снизу есть крюк.',
+    '车':'Длинная вертикаль пересекает две нижние поперечные черты. Напиши её последней.',
+    '心':'Три точки вокруг изогнутой черты с крюком. Самая левая точка стоит низко.'
+  });
+
+  function memoryHint(c, note, structure, strokeCount) {
+    if (note.memory || SHAPE_CUES[c]) return note.memory || SHAPE_CUES[c];
+    if (structure) {
+      const landmarks = structure.pieces.map(part=>part.position + ' — ' + part.glyph).join('; ');
+      return (structure.partial ? 'Зрительные ориентиры: ' : 'Запомни расположение частей: ') + landmarks + '.';
+    }
+    if (strokeCount) return 'Проследи по анимации все черты. Запомни первую и последнюю, затем напиши знак целиком без образца.';
+    return 'Сравни знак с его формой в слове ниже. Запомни, какая черта выходит дальше остальных.';
+  }
+
   function render(character, info, options) {
     const c = String(character || '');
     const note = EXPLAINED[c] || {};
@@ -370,11 +395,8 @@
     const meaning = SINGLE[c] || '';
     const origin = EXTRA_ORIGINS[c] || note.origin || '';
     const sense = MEANING_BRIDGES[c] || '';
-    const hint = note.memory || (pieces?.pieces.length === 2 ?
-      'Для письма запомни две части: ' + pieces.pieces[0].position + ' — ' +
-      pieces.pieces[0].glyph + ', ' + pieces.pieces[1].position + ' — ' +
-      pieces.pieces[1].glyph + '. Это подсказка к форме, не перевод значения.' :
-      'Посмотри на порядок черт, затем попробуй написать знак без образца.');
+    const strokeCount = Number.isInteger(info?.strokeCount) && info.strokeCount > 0 ? info.strokeCount : null;
+    const hint = memoryHint(c, note, pieces, strokeCount);
     const title = meaning
       ? '<div class="writing-guide-meaning">' + escapeHtml(meaning) + '</div>' :
       (related.length ? '<div class="writing-guide-meaning">В слове ' +
@@ -391,8 +413,8 @@
           escapeHtml(p.meaning || (p.nested ? 'составная часть знака' : 'элемент написания')) +
           '</span>' + (role ? '<small class="writing-ru-role">' + role + '</small>' : '') +
           '</div>';
-      }).join('') + '</div>' :
-      '<p class="writing-guide-note">Для этого знака нет полного проверенного разбора частей. Запоминай форму целиком и следуй анимации.</p>';
+      }).join('') + '</div>' + (pieces.partial
+        ? '<p class="writing-guide-note">Показаны части, которые выделяет словарь.</p>' : '') : '';
     const formation = origin || roleLine(info, c, related);
     const contextual = sense || (meaning ?
       'В современном китайском ' + c + ' означает «' + meaning +
@@ -406,11 +428,12 @@
       : '';
     return '<div class="writing-ru-guide">' +
       '<div class="writing-guide-heading"><span class="writing-guide-tag">ЧТО ЗНАЧИТ ИЕРОГЛИФ</span>' +
-      title + (pinyin ? '<small>' + escapeHtml(pinyin) + '</small>' : '') + '</div>' +
+      title + (pinyin ? '<small>' + escapeHtml(pinyin) + '</small>' : '') +
+      (strokeCount ? '<small>Число черт: ' + strokeCount + '</small>' : '') + '</div>' +
       '<div class="writing-ru-sense">' + escapeHtml(contextual) + '</div>' +
       '<h4>Как это запомнить</h4><p class="writing-ru-memory">' +
         escapeHtml(hint) + '</p>' +
-      '<h4>Из каких частей состоит</h4>' + graphic +
+      (graphic ? '<h4>Из каких частей состоит</h4>' + graphic : '') +
       (info?.radical ? '<p class="writing-ru-key">Словарный ключ: <b class="writing-ru-inline-glyph">' +
         glyphHtml(info.radical) + '</b> — ' +
         escapeHtml(componentName(info.radical) || 'значение не уточнено') + '.</p>' : '') +

@@ -6,7 +6,7 @@ Source: https://github.com/skishore/makemeahanzi/blob/bddc96d41bef78427ed0e034e9
 
 License: **GNU Lesser General Public License v3 or later**, see `MAKEMEAHANZI-LGPL.txt`. The derived data subset is distributed under the same license. The source's notices and data attribution are preserved. Fields are not historically verified by Chinese Lab; graphical decomposition is not necessarily the etymological origin, and simplification can obscure earlier forms.
 
-Changes: selected 473 characters occurring in course vocabulary lessons 1–10, converted JSON Lines to a JSON object keyed by character, removed fields not used by the UI, preserved decompositions, radical classification, pinyin, and source formation annotations. The original English hints remain unchanged.
+Changes: selected 777 characters occurring in course vocabulary lessons 1–20, converted JSON Lines to a JSON object keyed by character, removed fields not used by the UI, preserved decompositions, radical classification, pinyin, and source formation annotations. The original English hints remain unchanged. Stroke counts are calculated from the number of strokes in each corresponding record of [graphics.txt at the same revision](https://github.com/skishore/makemeahanzi/blob/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/graphics.txt). No outlines or stroke paths are included.
 
 See also https://github.com/skishore/makemeahanzi/blob/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING
 

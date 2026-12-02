@@ -628,8 +628,8 @@
   <link rel="apple-touch-icon" href="./icons/icon-192.png">
 <link rel="stylesheet" href="./css/review-session.css?v=20261202-2">
 <link rel="stylesheet" href="./css/writing.css?v=20261202-2">
-<link rel="stylesheet" href="./css/scene-match.css?v=20261202-2">
-<link rel="stylesheet" href="./css/learning-path.css?v=20261202-2">
+<link rel="stylesheet" href="./css/scene-match.css?v=20261202-3">
+<link rel="stylesheet" href="./css/learning-path.css?v=20261202-3">
 <link rel="stylesheet" href="./css/sentence-coach.css?v=20261202-2">
 <link rel="stylesheet" href="./css/substitution-cards.css?v=20261202-2">
 <style>
@@ -745,7 +745,8 @@
 #workspace .learning-step.is-active .learning-step-number {
   color: #fff;
 }
-#lesson-activities {
+#lesson-activities,
+#game-panel {
   scroll-margin-top: 85px;
 }
 #game-panel .panel-head h3,
@@ -854,13 +855,14 @@
         <p class="hero-book-line">По учебнику <span lang="zh-CN">新 HSK 教程 4</span> · тома 1 и 2</p>
       </section>
       <section class="workspace" id="workspace">
+        <button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение · Anki</button>
         <div class="lesson-select-wrap"><div><label for="lesson-select" class="lesson-select-label">Выбери урок</label><select id="lesson-select" class="lesson-select"></select></div></div>
         <details class="lesson-chooser" id="lesson-chooser"><summary>Все уроки</summary><div class="lesson-tabs" id="lesson-tabs" role="group" aria-label="Выбрать урок"></div></details>
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
         <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>МАРШРУТ ОБУЧЕНИЯ</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">◴ СЕГОДНЯ</button></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
-        <section id="game-panel" class="game-panel" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
+        <section id="game-panel" class="game-panel" tabindex="-1" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
       </section>
       <details class="course-notes">
         <summary>О тренажёре</summary>
@@ -892,18 +894,18 @@
 <script src="./js/quest-branches.js?v=20261110-4"></script>
 <script src="./js/writing-guide-ru.js?v=20261111-4"></script>
 <script src="./js/writing.js?v=20261111-5"></script>
-<script src="./js/scene-match.js?v=20261112-1"></script>
-<script src="./js/learning-path.js?v=20261112-2"></script>
+<script src="./js/scene-match.js?v=20261202-3"></script>
+<script src="./js/learning-path.js?v=20261202-3"></script>
 <script src="./js/hsk3-base.js?v=20261112-1"></script>
 <script src="./js/sentence-coach.js?v=20261112-2"></script>
 <script>
-const sceneURL = name => window.__offlineScenes[name] || ("assets/"+name+".svg");
+const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
 const modeInfo = [
   { id: 'today', icon: '◴', title: 'СЕГОДНЯ' },
   { id: 'words', icon: '◖', title: 'СЛОВАРЬ + ЗВУК' },
   { id: 'pairs', icon: '↔', title: 'ПАРЫ' },
-  { id: 'sceneMatch', icon: '▤', title: 'НАЙДИ И СОЕДИНИ' },
+  { id: 'sceneMatch', icon: '▤', title: 'СЛОВА И ПРЕДМЕТЫ' },
   { id: 'translate', icon: '中', title: 'ИЕРОГЛИФ → ПЕРЕВОД' },
   { id: 'reverse', icon: 'Я', title: 'ПЕРЕВОД → ИЕРОГЛИФ' },
   { id: 'build', icon: '▦', title: 'СОБЕРИ СЛОВО' },
@@ -1029,7 +1031,7 @@ function activateMode(mode, reset = false) {
   if (mode === 'build') initBuild();
   if (mode === 'sentence') initSentence();
   if (mode === 'substitute') initSubstitution();
-  if (mode === 'review') {if(isReviewLesson()){state.progress.reviewSelect={kind:'lessons',lessonIds:[1,2,3,4]};state.progress.reviewScope='custom';}initReview();}
+  if (mode === 'review') initReview();
   if (mode === 'writing') state.game = {};
   if (mode === 'input') initCI();
   if (mode === 'words' || mode === 'video' || mode === 'progress' || mode === 'today') state.game = {};
@@ -1079,11 +1081,13 @@ function renderShell() {
     <a class="lesson-cover-start" href="#lesson-activities">${isReviewLesson() ? 'Начать повторение' : 'Начать урок'}</a>
     <div class="stat-strip"><span class="stat-big">${completed}</span><span>ПРОЙДЕНО<br>СЮЖЕТОВ</span></div>
   </div>`;
-  const reviewGames=['pairs','translate','reverse','build','sentence','review'];
+  const reviewGames=['pairs','translate','reverse','build','sentence'];
   const navigation = isReviewLesson()?{stages:[['words','СЛОВАРЬ','字'],['pairs','ПРАКТИКА','↔'],['input','ИСТОРИЯ','文']].map(([id,title,icon],i)=>`<button type="button" class="learning-step${(id==='pairs'&&reviewGames.includes(state.mode)||id===state.mode)?' is-active':''}" data-action="mode" data-id="${id}"><span class="learning-step-number">0${i+1}</span><span class="learning-step-icon">${icon}</span><span class="learning-step-label">${title}</span></button>`).join(''),modes:reviewGames.includes(state.mode)?modeInfo.filter(m=>reviewGames.includes(m.id)).map(m=>`<button type="button" class="mode-btn${state.mode===m.id?' is-active':''}" data-action="mode" data-id="${m.id}">${esc(m.icon)} ${esc(m.title)}</button>`).join(''):''}:ChineseLabLearningPath.navigation(state.mode, state.progress, modeInfo, esc);
   $('#mode-nav').innerHTML = navigation.stages;
   $('#mode-subnav').innerHTML = navigation.modes;
   $('#mode-subnav').hidden = !navigation.modes;
+  $('#review-entry').classList.toggle('is-active',state.mode==='review');
+  $('#review-entry').setAttribute('aria-pressed',String(state.mode==='review'));
   $('#today-entry').classList.toggle('is-active',state.mode==='today');
   $('#today-entry').setAttribute('aria-pressed',String(state.mode==='today'));
   $('#header-xp').textContent = formatXP(state.progress.xp);
@@ -1630,6 +1634,13 @@ function renderSceneMatch(){
     picture.addEventListener('scroll',()=>ChineseLabSceneMatch.paint(state.game),{passive:true});
     const img=picture.querySelector('img');
     if(img&&!img.complete)img.addEventListener('load',()=>ChineseLabSceneMatch.paint(state.game),{once:true});
+    const imageUnavailable=()=> {
+      const status=$('.scene-match-status');
+      if(status) status.textContent='Не удалось загрузить рисунок. Открой «Пары» или попробуй обновить страницу.';
+      picture.querySelectorAll('button').forEach(button=>{button.disabled=true;});
+    };
+    if(img?.complete && !img.naturalWidth) imageUnavailable();
+    else img?.addEventListener('error',imageUnavailable,{once:true});
   }
   ChineseLabSceneMatch.paint(state.game);
 }
@@ -2355,6 +2366,13 @@ document.addEventListener('click', event => {
  case 'auth-profile':activateMode('progress');$('#workspace')?.scrollIntoView({behavior:'smooth'});break;
  case 'auth-choice':ChineseLabCloud.choose(btn.dataset.choice);break;
  case 'auth-backup':{const content=ChineseLabCloud.backupText(btn.dataset.source);if(content)downloadProgressPayload(content,btn.dataset.source+'-backup');break;}
+ case 'open-review': {
+   activateMode('review');
+   const panel=$('#game-panel');
+   panel.focus({preventScroll:true});
+   panel.scrollIntoView({block:'start'});
+   break;
+ }
  case 'mode':activateMode(btn.dataset.id);break;
   case 'stage':{const next=ChineseLabLearningPath.modeForStage(btn.dataset.id,state.progress);if(next)activateMode(next);break;}
   case 'today-continue':{const target=ChineseLabLearningPath.resumeTarget(state.progress,state.lessons);

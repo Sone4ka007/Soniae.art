@@ -14,6 +14,7 @@
 .lesson-chooser .lesson-tab .lesson-count{font-size:9px}
 .learning-path-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .today-entry{display:inline-flex;align-items:center;gap:9px;background:var(--white);color:var(--ink);border:2px solid var(--ink);padding:10px 14px;font-weight:900;font-size:12px;letter-spacing:.06em;cursor:pointer}
+.review-entry{margin-bottom:16px;min-height:44px}
 .today-entry:hover{background:var(--soft)}
 .today-entry.is-active{background:var(--accent-soft)}
 .mode-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:13px}

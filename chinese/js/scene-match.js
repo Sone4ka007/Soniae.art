@@ -177,6 +177,7 @@
     const finalScene=isSonya && game.sceneIndex===authorScenes.length-1;
     const totalArt=isSonya?authorScenes.reduce((sum,x)=>sum+x.spots.length,0):total;
     const nextScene=isSonya && !finalScene && done===total;
+    const matchNumber=pair=>String(game.pairs.indexOf(pair)+1);
     const stage=isSonya?'<p class="scene-match-stage">СЦЕНА '+(game.sceneIndex+1)+' / '+
       game.sceneCount+' · '+esc(game.sceneTitle)+'</p>':'';
     const spots=game.pairs.map((p,i)=>{
@@ -189,7 +190,7 @@
         '" aria-pressed="'+active+'" aria-label="'+
         (matched?'Уже найдено: '+esc(p.word):'Выбрать объект '+(i+1))+
         '" '+(matched?'disabled':'')+
-        '><span class="scene-match-target" aria-hidden="true">'+(matched?'✓':'+')+'</span></button>';
+        '><span class="scene-match-target" aria-hidden="true">'+matchNumber(p)+'</span></button>';
     }).join('');
     const labels=game.order.map(word=>{
       const pair=game.pairs.find(p=>p.word===word);
@@ -200,20 +201,21 @@
         (matched?' is-matched':'')+(active?' is-selected':'')+
         '" data-action="scene-word" data-scene-word="'+esc(word)+
         '" aria-pressed="'+active+'" '+(matched?'disabled':'')+
-        '><span lang="zh-CN">'+esc(word)+'</span><span class="scene-match-speaker" aria-hidden="true">◖))</span></button>';
+        '><span lang="zh-CN">'+esc(word)+'</span><span class="scene-match-speaker" aria-hidden="true">'+
+        (matched?matchNumber(pair):'◖))')+'</span></button>';
     }).join('');
     const hint=game.hintWord ? game.pairs.find(p=>p.word===game.hintWord):null;
     const finished=done===total;
     return '<div class="panel-head"><div><div class="eyebrow">'+esc(lesson.label.toUpperCase())+
-      ' / ВИЗУАЛЬНЫЙ СЛОВАРЬ</div><h3>НАЙДИ И СОЕДИНИ</h3>'+
-      '<p class="panel-desc">Найди предмет на картинке, затем выбери китайское слово. Перевод скрыт, пока не запросишь подсказку.</p></div>'+
+      ' / ВИЗУАЛЬНЫЙ СЛОВАРЬ</div><h3>СЛОВА И ПРЕДМЕТЫ</h3>'+
+      '<p class="panel-desc">Нажми на номер на рисунке, затем на китайское слово. Можно и в обратном порядке.</p></div>'+
       '<span class="chip">СОВПАДЕНИЙ '+done+' / '+total+'</span></div>'+stage+
       '<div class="exercise-resume-bar"><span>АВТОСОХРАНЕНИЕ ЗАДАНИЙ</span>'+
       '<button type="button" data-action="exercise-restart">НАЧАТЬ ЗАНОВО ↻</button></div>'+
       '<div class="progress-track"><div style="width:'+(100*done/total)+'%"></div></div>'+
       '<div class="scene-match-toolbar">'+
       '<button type="button" class="scene-match-zoom" data-action="scene-zoom" aria-pressed="'+
-      Boolean(game.zoom)+'">'+(game.zoom?'УМЕНЬШИТЬ −':'ЕЩЁ КРУПНЕЕ +')+'</button>'+
+      Boolean(game.zoom)+'">'+(game.zoom?'ВЕСЬ РИСУНОК':'УВЕЛИЧИТЬ РИСУНОК')+'</button>'+
       '<span class="scene-match-pan-hint">← ПРОКРУЧИВАЙ РИСУНОК В СТОРОНЫ →</span></div>'+
       '<div class="scene-match-board'+(game.zoom?' is-zoomed':'')+'" id="scene-match-board">'+
       '<div class="scene-match-picture" data-scene="'+esc(game.scene)+'">'+
@@ -299,9 +301,9 @@
         game.chosenSpot=null;game.chosenWord=null;game.hintWord=null;
         helpers.award(8,'ПРЕДМЕТ НАЙДЕН');
       } else {
-        game.notice='Это другой предмет. Попробуй ещё раз.';
-        game.chosenSpot=null;
+        game.notice='Эта пара не подходит. Выбери предмет и слово заново.';
         helpers.miss(game.chosenWord);
+        game.chosenSpot=null;game.chosenWord=null;game.hintWord=null;
       }
     }
     helpers.render();

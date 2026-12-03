@@ -35,6 +35,12 @@ try {
   assert.equal(await page.locator('#lesson-select').inputValue(),lastValue);
   assert((await page.locator('#lesson-intro h2').innerText()).length>0);
   await page.locator('#lesson-select').selectOption('1');
+  await page.locator('#mode-nav [data-id="words"]').click();
+  await page.locator('.word-open[data-zh="签证"]').click();
+  await page.locator('#lexicon-dialog .word-context summary').click();
+  assert.equal(await page.locator('#lexicon-dialog .word-context mark').first().innerText(),'签证');
+  assert.match(await page.locator('#lexicon-dialog .word-context a').first().getAttribute('href'),/^https:\/\/isd\.pku\.edu\.cn\//);
+  await page.locator('#lexicon-dialog .drawer-close').click();
   await page.locator('#mode-nav [data-action="stage"][data-id="games"]').click();
   assert.equal(await page.locator('#mode-subnav [data-action="mode"]').count(),7);
   await page.locator('#mode-subnav [data-id="sceneMatch"]').click();

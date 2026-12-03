@@ -662,6 +662,25 @@
   color: var(--muted);
   font-size: .875rem;
 }
+.word-context {
+  margin: 14px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--ink);
+  background: var(--zine-paper);
+}
+.word-context summary {
+  cursor: pointer;
+  font: 700 1.05rem/1.5 var(--zine-serif);
+}
+.word-context-example {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin-top: 10px;
+}
+.word-context-example p { margin: 0 0 8px; }
+.word-context-example [lang] { font: 600 1.2rem/1.6 var(--han); }
+.word-context-example mark { background: var(--accent-hover); color: var(--ink); }
+.word-context-example a { color: var(--zine-blue-dark); font-size: .875rem; }
 .course-notes summary {
   cursor: pointer;
 }
@@ -893,7 +912,8 @@
 <script src="./js/quest-lessons7-10.js?v=20261110-3"></script>
 <script src="./js/quest-branches.js?v=20261110-4"></script>
 <script src="./js/writing-guide-ru.js?v=20261202-4"></script>
-<script src="./js/writing.js?v=20261202-4"></script>
+<script src="./js/word-context.js?v=20261203-1"></script>
+<script src="./js/writing.js?v=20261203-1"></script>
 <script src="./js/scene-match.js?v=20261202-3"></script>
 <script src="./js/learning-path.js?v=20261202-3"></script>
 <script src="./js/hsk3-base.js?v=20261112-1"></script>
@@ -1986,7 +2006,7 @@ function inspectWord(zh,parent=''){
   let w=lookup(zh);
   if(!w.ru && parent){const base=lookup(parent);if(base.ru)w={...w,ru:`Часть выражения «${parent}» (${base.ru}). Значение отдельного иероглифа зависит от контекста.`,origin:'Иероглиф в составе слова'};}
   const saved=!!state.progress.saved?.[zh];
-  $('#lexicon-dialog').innerHTML=`<form method="dialog" class="lexicon-wrap"><button class="drawer-close" aria-label="Закрыть" value="cancel" type="submit">×</button><div class="eyebrow">СЛОВАРЬ / НАЖМИ И СЛУШАЙ</div><div class="drawer-hanzi"><button type="button" data-speak="${esc(zh)}">${esc(zh)} <span class="speaker-tiny">◖))</span></button></div><div class="drawer-detail">${w.pinyin?esc(w.pinyin):'Нажми на иероглиф, чтобы услышать произношение'} <span class="drawer-hidden-ru" hidden>· ${w.ru?esc(w.ru):'Нет перевода в локальном словаре'}</span></div><div class="drawer-source">${esc(w.origin||'')}</div>${[...zh].length>1?`<div class="drawer-chars"><span>ПО ИЕРОГЛИФАМ:</span>${[...zh].filter(c=>HAN_RE.test(c)).map(c=>`<button type="button" data-action="inspect" data-zh="${esc(c)}" data-parent="${esc(zh)}">${esc(c)}</button>`).join('')}</div>`:''}<button type="button" class="quest-reveal lexicon-reveal" data-action="lexicon-reveal">ПЕРЕВОД ↓</button><label for="custom-pinyin">Пиньинь (если нужно уточнить)</label><input id="custom-pinyin" autocomplete="off" value="${esc(w.pinyin||'')}" placeholder="Pinyin с тонами"><label for="custom-ru" hidden style="display:none">Перевод</label><input id="custom-ru" hidden style="display:none" autocomplete="off" value="${esc(w.ru||'')}" placeholder="Впиши значение для неизвестного слова"><button type="button" class="action-btn" data-action="add-word" data-zh="${esc(zh)}">${saved?'ОБНОВИТЬ СВОЮ КАРТОЧКУ ↗':'ДОБАВИТЬ В ПОВТОРЕНИЕ +'} </button><div class="drawer-tip">Новое слово попадёт в общую колоду интервального повторения. Неизвестные значения не переводятся автоматически: их можно заполнить самостоятельно.</div></form>`;
+  $('#lexicon-dialog').innerHTML=`<form method="dialog" class="lexicon-wrap"><button class="drawer-close" aria-label="Закрыть" value="cancel" type="submit">×</button><div class="eyebrow">СЛОВАРЬ / НАЖМИ И СЛУШАЙ</div><div class="drawer-hanzi"><button type="button" data-speak="${esc(zh)}">${esc(zh)} <span class="speaker-tiny">◖))</span></button></div><div class="drawer-detail">${w.pinyin?esc(w.pinyin):'Нажми на иероглиф, чтобы услышать произношение'} <span class="drawer-hidden-ru" hidden>· ${w.ru?esc(w.ru):'Нет перевода в локальном словаре'}</span></div><div class="drawer-source">${esc(w.origin||'')}</div>${[...zh].length>1?`<div class="drawer-chars"><span>ПО ИЕРОГЛИФАМ:</span>${[...zh].filter(c=>HAN_RE.test(c)).map(c=>`<button type="button" data-action="inspect" data-zh="${esc(c)}" data-parent="${esc(zh)}">${esc(c)}</button>`).join('')}</div>`:''}<button type="button" class="quest-reveal lexicon-reveal" data-action="lexicon-reveal">ПЕРЕВОД ↓</button>${window.ChineseLabWordContext?.render(zh,esc)||''}<label for="custom-pinyin">Пиньинь (если нужно уточнить)</label><input id="custom-pinyin" autocomplete="off" value="${esc(w.pinyin||'')}" placeholder="Pinyin с тонами"><label for="custom-ru" hidden style="display:none">Перевод</label><input id="custom-ru" hidden style="display:none" autocomplete="off" value="${esc(w.ru||'')}" placeholder="Впиши значение для неизвестного слова"><button type="button" class="action-btn" data-action="add-word" data-zh="${esc(zh)}">${saved?'ОБНОВИТЬ СВОЮ КАРТОЧКУ ↗':'ДОБАВИТЬ В ПОВТОРЕНИЕ +'} </button><div class="drawer-tip">Новое слово попадёт в общую колоду интервального повторения. Неизвестные значения не переводятся автоматически: их можно заполнить самостоятельно.</div></form>`;
   const dialog=$('#lexicon-dialog'); if(!dialog.open)dialog.showModal(); speech(zh);
 }
 function reviewRecord(zh){return state.progress.srs?.[zh]||null;}

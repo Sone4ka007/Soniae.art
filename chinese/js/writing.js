@@ -266,6 +266,7 @@
       s.rounds + ' раз.</p></div>' +
       '<div class="writing-actions"><button type="button" class="writing-secondary" data-action="writing-speak">◖)) ПРОИЗНЕСТИ</button>' +
       '<button type="button" class="writing-primary" data-action="writing-begin">НАЧАТЬ ПРОПИСЫВАТЬ →</button></div>' +
+      (global.ChineseLabWordContext?.render(w.hanzi, safe) || '') +
       '<div class="writing-breakdowns">' + chars.map((ch, i) => '<section class="writing-breakdown">' +
         '<h3 class="writing-breakdown-char" lang="zh-CN">' + safe(ch) + ' <small>' + (i + 1) +
         '/' + chars.length + '</small></h3>' + characterGuide({char: ch}) +

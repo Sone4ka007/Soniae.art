@@ -20,6 +20,15 @@ try {
   assert.equal(await page.locator('#reading-select option').count(),4);
   await page.getByRole('button',{name:'毕业生',exact:true}).tap();
   assert.equal(await page.locator('#gloss-meaning').innerText(),'выпускники');
+  for (const index of ['0','1','2','3']) {
+    await page.locator('#reading-select').selectOption(index);
+    for (const paragraph of await page.locator('.passage').allTextContents()) {
+      assert.doesNotMatch(paragraph, /\p{Script=Cyrillic}/u);
+    }
+  }
+  await page.locator('#reading-select').selectOption('1');
+  await page.getByRole('button',{name:'深圳大学',exact:true}).tap();
+  assert.equal(await page.locator('#gloss-meaning').innerText(),'Шэньчжэньский университет');
   await page.locator('#reading-select').selectOption('3');
   assert(await page.locator('#reading-gloss').isHidden());
   await page.getByRole('button',{name:'图书馆',exact:true}).first().tap();

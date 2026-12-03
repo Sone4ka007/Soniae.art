@@ -662,6 +662,7 @@
   color: var(--muted);
   font-size: .875rem;
 }
+.reading-entry { text-decoration: none; }
 .word-context {
   margin: 14px 0;
   padding: 10px 12px;
@@ -874,6 +875,7 @@
         <p class="hero-book-line">По учебнику <span lang="zh-CN">新 HSK 教程 4</span> · тома 1 и 2</p>
       </section>
       <section class="workspace" id="workspace">
+        <a class="today-entry review-entry reading-entry" href="./reading/">Чтение</a>
         <button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение · Anki</button>
         <div class="lesson-select-wrap"><div><label for="lesson-select" class="lesson-select-label">Выбери урок</label><select id="lesson-select" class="lesson-select"></select></div></div>
         <details class="lesson-chooser" id="lesson-chooser"><summary>Все уроки</summary><div class="lesson-tabs" id="lesson-tabs" role="group" aria-label="Выбрать урок"></div></details>

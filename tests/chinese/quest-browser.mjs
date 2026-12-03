@@ -16,6 +16,14 @@ try {
   const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
   const page=await context.newPage();
   page.on('pageerror',error=>errors.push(error.message));
+  await page.goto(pathToFileURL(resolve('chinese/reading/index.html')).href,{waitUntil:'domcontentloaded'});
+  assert.equal(await page.locator('#reading-select option').count(),4);
+  await page.getByRole('button',{name:'毕业生',exact:true}).tap();
+  assert.equal(await page.locator('#gloss-meaning').innerText(),'выпускники');
+  await page.locator('#reading-select').selectOption('3');
+  assert(await page.locator('#reading-gloss').isHidden());
+  await page.getByRole('button',{name:'图书馆',exact:true}).first().tap();
+  assert.equal(await page.locator('#gloss-meaning').innerText(),'библиотека');
   await page.goto(pathToFileURL(resolve('chinese/index.html')).href,{waitUntil:'domcontentloaded'});
   // Five-step navigation and the Today dashboard must work on mobile.
   await page.locator('#lesson-select').waitFor({state:'visible',timeout:20000});

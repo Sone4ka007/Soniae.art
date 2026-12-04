@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -76469,6 +76471,65 @@
       "reviewed_at": ""
     },
     {
+      "id": "discovery-01ecee6476a5c9",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-04",
+      "start_date": "2026-12-04",
+      "end_date": "",
+      "time": "",
+      "title": "Cosmoscow",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "фестиваль",
+        "ярмарка"
+      ],
+      "description": "",
+      "url": "https://cosmoscow.com/",
+      "source": "Cosmoscow — официальный сайт",
+      "checked_at": "",
+      "review_reason": "special_event_discovery",
+      "editor_note": "Обнаружено мониторингом ежегодных фестивалей/дизайн-событий; требуется редакторская проверка.",
+      "discovered_at": "2026-12-04",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
+      "id": "spb-2026-12-04-e1357b4494",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "Event calendar",
+      "venue": "РОСФОТО",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "By clicking \"Submit\" I agree to the collection and usage of my personal information in the form above This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. Правила использования материалов и изображений, размещённых на сайте РОСФОТО Tel: +7 (812) 500 7000 Fax: +7 (812) 314 6184 e-mail: office@rosphoto.org",
+      "url": "https://rosphoto.org/en/events/",
+      "source": "РОСФОТО",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-04-cf08c176b2",
       "status": "approved",
       "kind": "event",
@@ -76505,6 +76566,90 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-14"
+    },
+    {
+      "id": "spb-2026-12-04-2b8f00424e",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "В «Авроре» представят фильм о легендарной Галине Волчек",
+      "venue": "",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "лаборатория"
+      ],
+      "description": "8 декабря в кинотеатре «Аврора» состоится премьера документальной ленты «Волчек», посвященной легендарному режиссеру и художественному руководителю театра «Современник». Фильм представит и обсудит после показа режиссер Ангелина Ашман.",
+      "url": "https://spbcult.ru/news/anonsy/v-avrore-predstavyat-film-o-legendarnoy-galine-volchek-/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-04-0b5f4ba743",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "В Эрмитаже заново откроют Новую Голландию",
+      "venue": "",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "игра"
+      ],
+      "description": "В Николаевском зале Зимнего дворца открывается выставка «Новая Голландия. Прославленные и забытые художники XVII века». На ней покажут более ста картин, авторство и история которых были установлены в процессе научных изысканий и многолетней работы по изучению коллекции голландской живописи, хранящейся в Эрмитаже.",
+      "url": "https://spbcult.ru/news/anonsy/v-ermitazhe-zanovo-otkroyut-novuyu-gollandiyu/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-04-dfe333ca58",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "В библиотеке «НОТА» продемонстрируют «Комиксы несуществующих воспоминаний»",
+      "venue": "",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "диалог"
+      ],
+      "description": "Правообладатель изображений: библиотека «НОТА». Фото: Наталия Спечинская. Правообладатель изображений: библиотека «НОТА».",
+      "url": "https://spbcult.ru/news/anonsy/v-biblioteke-nota-prodemonstriruyut-komiksy-nesushchestvuyushchikh-vospominaniy/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-04-43b3e02166",
@@ -76601,6 +76746,65 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-04-f8c0c46842",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "Искусство обрамления увидим в галерее «14/45»",
+      "venue": "",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "5 декабря в галерее «14/45» открывается выставочный проект «Продолжение следует. Рамы в творчестве художников». Выставка предлагает сместить привычный фокус зрения и посмотреть на картину в контексте её рамы, феномен которой как отдельного авторского высказывания уходит корнями в античность.",
+      "url": "https://spbcult.ru/news/anonsy/iskusstvo-obramleniya-uvidim-v-galeree-14-45/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-04"
+    },
+    {
+      "id": "spb-2026-12-04-de4562bec6",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "Коллажная встреча «Новогодний Спирт. Путь героя!»",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "Знакомьтесь: Спирт — это кот, резидент Арт-центра Пушкинская 10. И у него, как у всякого кота, есть свой путь героя: из привычного мира в мир праздничной суеты, через испытания оливье и бои за мандарины. Приём «помельчим» размолотит все что мы хотим оставить с уходящем году.",
+      "url": "https://p-10.ru/events/kollazhnaya-vstrecha-novogodnij-spirt-put-geroya/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
       "availability_checked_at": ""
     },
     {
@@ -76619,7 +76823,7 @@
       "categories": [
         "лекция"
       ],
-      "description": "Лекция «Петровская Яуза — преображенное Московское царство» 12+ 4 декабря 2026 (пятница) 19:00 Особняк Носова Необходима регистрация 2026-12-4 19:00 2026-12-4 19:00 Europe/Moscow Лекция «Петровская Яуза — преображенное Московское царство» Утраченное и сохранённое: дворцы и парки московской Яузы РГБМ, Особняк Носова РГБМ info@rgub.ru Утраченное и сохранённое: дворцы и парки московской Яузы Александр Вержбицкий — исследователь Петровской эпохи и автор концепции воссоздания дворцово-паркового пространства Головинского (Лефортовского) сада, Екатерининского и Лефортовского дворцов и всего среднего течения Яузы. На лекции он покажет, как в Москве начинался Петровский путь: как Россия шла к преобразованиям, наращивала промышленный потенциал, укрепляла международный статус и собирала команду соратников — «птенцов гнезда Петрова». В Лефортово сохранилось много подлинных элементов Петровско-Екатерининских дворцово-парковых комплексов. Это даёт основания говорить о комплексном музейно-научном подходе: целостной реставрации и воссоздании утраченных частей, включая каскады фонтанов. Подобный опыт уже есть — реставрация Летнего дворца в Санкт-Петербурге, который потерял петровские фонтаны и другое барочное парковое устройство в Екатерининское время, а в XXI веке вернул их себе. На встрече будет много уникальных рисунков, чертежей, визуальных попыток реконструкций и предложений по реставрации. Речь пойдёт о большом национальном художественном и природном достоянии московской Яузы, которое требует внимания и любви. Лектор: Александр Борисович Вержбицкий, исследователь Петровской эпохи",
+      "description": "Лекция «Петровская Яуза — преображенное Московское царство» 12+ 4 декабря 2026 (пятница) 19:00 Особняк Носова Необходима регистрация Утраченное и сохранённое: дворцы и парки московской Яузы Александр Вержбицкий — исследователь Петровской эпохи и автор концепции воссоздания дворцово-паркового пространства Головинского (Лефортовского) сада, Екатерининского и Лефортовского дворцов и всего среднего течения Яузы. На лекции он покажет, как в Москве начинался Петровский путь: как Россия шла к преобразованиям, наращивала промышленный потенциал, укрепляла международный статус и собирала команду соратников — «птенцов гнезда Петрова». В Лефортово сохранилось много подлинных элементов Петровско-Екатерининских дворцово-парковых комплексов. Это даёт основания говорить о комплексном музейно-научном подходе: целостной реставрации и воссоздании утраченных частей, включая каскады фонтанов. Подобный опыт уже есть — реставрация Летнего дворца в Санкт-Петербурге, который потерял петровские фонтаны и другое барочное парковое устройство в Екатерининское время, а в XXI веке вернул их себе. На встрече будет много уникальных рисунков, чертежей, визуальных попыток реконструкций и предложений по реставрации. Речь пойдёт о большом национальном художественном и природном достоянии московской Яузы, которое требует внимания и любви. Лектор: Александр Борисович Вержбицкий, исследователь Петровской эпохи",
       "url": "https://rgub.ru/schedule/item.php?new_id=50175",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -76697,8 +76901,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-03"
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04"
     },
     {
       "id": "moscow-2026-12-04-9c31e3b3c8",
@@ -76747,7 +76951,7 @@
       "categories": [
         "встреча"
       ],
-      "description": "Разговорный клуб английского языка 18+ 4 декабря 2026 (пятница) 19:00 Конференц-зал (Вход № 2) Необходима регистрация 2026-12-4 19:00 2026-12-4 19:00 Europe/Moscow Разговорный клуб английского языка Собираемся по пятницам, чтобы практиковаться в иностранном языке РГБМ, Конференц-зал (Вход № 2) РГБМ info@rgub.ru Собираемся по пятницам, чтобы практиковаться в иностранном языке Ведущий клуба Friday Point Александр Заровный отмечает: «Мы смотрим познавательные и образовательные видео о науке, технологиях и философии. Например, TED Talks, CrashCourse или Kurzgesagt. Ещё играем в игры, но чаще всего просто разговариваем на английском. Приходите к нам!» Здесь можно подискутировать на самые разные темы, обсудить просмотренные видео, но всё это только на английском языке. В выборе видео и темы для обсуждения может поучаствовать каждый! Среди участников клуба есть как изучающие английский, так и свободно говорящие. Рекомендуемый уровень знания английского для комфортного общения — не ниже Intermediate. Информацию о ближайших встречах, ссылку на регистрацию и новости ищите на странице клуба в VK и в Telegram-канале .",
+      "description": "Разговорный клуб английского языка 18+ 4 декабря 2026 (пятница) 19:00 Конференц-зал (Вход № 2) Необходима регистрация Собираемся по пятницам, чтобы практиковаться в иностранном языке Ведущий клуба Friday Point Александр Заровный отмечает: «Мы смотрим познавательные и образовательные видео о науке, технологиях и философии. Например, TED Talks, CrashCourse или Kurzgesagt. Ещё играем в игры, но чаще всего просто разговариваем на английском. Приходите к нам!» Здесь можно подискутировать на самые разные темы, обсудить просмотренные видео, но всё это только на английском языке. В выборе видео и темы для обсуждения может поучаствовать каждый! Среди участников клуба есть как изучающие английский, так и свободно говорящие. Рекомендуемый уровень знания английского для комфортного общения — не ниже Intermediate. Информацию о ближайших встречах, ссылку на регистрацию и новости ищите на странице клуба в VK и в Telegram-канале .",
       "url": "https://rgub.ru/schedule/item.php?new_id=50174",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -76760,6 +76964,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-04-d959ad1bc1",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "Русский музей приглашает на тематическую лекцию «Ель стоит перед дворцом»",
+      "venue": "Лекторий Русского музея",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Онлайн-встреча Русского музея со своими региональными площадками прошла 25 ноября.",
+      "url": "https://rusmuseum.ru/news/",
+      "source": "Русский музей — лекторий",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-04-3497c8964e",
@@ -76799,6 +77031,35 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-04-3e9615edc0",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "Студенты покажут своё видение Билибина",
+      "venue": "",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "9 декабря в Государственном литературном музее ХХ века откроется выставка «Художественный мир Ивана Билибина: от орнамента до иллюстрации». Экспозиция представит работы студентов художественного училища имени Рериха и объединит несколько творческих направлений, вдохновлённых наследием мастера.",
+      "url": "https://spbcult.ru/news/anonsy/studenty-pokazhu-svoye-videnie-bilibina-/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-04"
+    },
+    {
       "id": "moscow-2026-12-04-80bd85acd4",
       "status": "new",
       "kind": "event",
@@ -76814,7 +77075,7 @@
       "categories": [
         "мастер-класс"
       ],
-      "description": "Чудеса сказочных историй: «Письма рождественского деда» (по Дж.Толкину) 6+ 4 декабря 2026 (пятница) 17:00 Кабинет художника Стоимость: 350 руб. 2026-12-4 17:00 2026-12-4 17:00 Europe/Moscow Чудеса сказочных историй: «Письма рождественского деда» (по Дж.Толкину) Театрализованный мастер-класс для детей от 6 до 8 лет РГБМ, Кабинет художника РГБМ info@rgub.ru Театрализованный мастер-класс для детей от 6 до 8 лет В декабре готовимся к Новому году вместе с Джоном Р. Р. Толкином и читаем его книгу «Письма Рождественского Деда». Сказки-письма, которые вошли в сборник, Толкин писал своим детям с 1920 по 1943 год. На занятии выясним, кто помогает Николосу Рождественскому (Деду Морозу), а кто мешает ему работать и замышляет разрушить дом доброго волшебника! Познакомимся с эльфами, гномами, снеговиками, волосатыми гоблинами, Белым медведем и его пещерными племянниками. А ещё расшифруем алфавит гоблинов и сыграем этюды в образах героев книги. Занятие построено на социо-игровом подходе: никаких парт и монологов. Дети слушают, играют, показывают и мастерят — познают через движение и общение. 45 минут. Стоимость — 350 ₽. После занятия можно остаться поиграть в Детской комнате вместе с родителями. Билеты проданы",
+      "description": "Чудеса сказочных историй: «Письма рождественского деда» (по Дж.Толкину) 6+ 4 декабря 2026 (пятница) 17:00 Кабинет художника Стоимость: 350 руб. Театрализованный мастер-класс для детей от 6 до 8 лет В декабре готовимся к Новому году вместе с Джоном Р. Р. Толкином и читаем его книгу «Письма Рождественского Деда». Сказки-письма, которые вошли в сборник, Толкин писал своим детям с 1920 по 1943 год. На занятии выясним, кто помогает Николосу Рождественскому (Деду Морозу), а кто мешает ему работать и замышляет разрушить дом доброго волшебника! Познакомимся с эльфами, гномами, снеговиками, волосатыми гоблинами, Белым медведем и его пещерными племянниками. А ещё расшифруем алфавит гоблинов и сыграем этюды в образах героев книги. Занятие построено на социо-игровом подходе: никаких парт и монологов. Дети слушают, играют, показывают и мастерят — познают через движение и общение. 45 минут. Стоимость — 350 ₽. После занятия можно остаться поиграть в Детской комнате вместе с родителями. Билеты проданы",
       "url": "https://rgub.ru/schedule/item.php?new_id=50262",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -77244,6 +77505,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-04-921cabb3c3",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "title": "На Новый год в Центре им. Сергея Курёхина покажут фильмы",
+      "venue": "",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [],
+      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
+      "url": "https://spbcult.ru/news/anonsy/na-novyy-god-v-tsentre-im-sergeya-kuryekhina-pokazhut-filmy/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-04-da81792ce4",
       "status": "approved",
       "kind": "event",
@@ -77305,7 +77592,7 @@
       "discovered_at": "2026-12-01",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -77505,8 +77792,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-03",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "status": "approved",
         "registration": false,
@@ -77516,6 +77803,34 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": "2026-11-05"
+    },
+    {
+      "id": "spb-2026-12-05-94108f9818",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-05",
+      "time": "",
+      "title": "Обзорная экскурсия по РОСФОТО",
+      "venue": "РОСФОТО",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Экскурсия включает знакомство со зданием, в котором находится РОСФОТО, и постоянной экспозицией «Внутри старинного фотоаппарата». Здание, в котором расположен музей, представляет собой яркий образец архитектуры северного модерна. В оформлении использованы майоликовые композиции по рисункам Николая Рериха.",
+      "url": "https://rosphoto.org/events/obzornaya-ekskursiya-po-rosfoto/",
+      "source": "РОСФОТО",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-05-b5d37c796a",
@@ -77861,8 +78176,8 @@
       "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-03"
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04"
     },
     {
       "id": "spb-2026-12-05-b09f3e5a19",
@@ -77900,6 +78215,36 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": "2026-11-05"
+    },
+    {
+      "id": "moscow-2026-12-05-49beb28c63",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-05",
+      "time": "14:00",
+      "title": "Книжный экспресс",
+      "venue": "Музей Транспорта Москвы",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "",
+      "url": "https://mtmuseum.ru/affiche/lektoriy/",
+      "source": "Музей транспорта Москвы — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-03",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-05-5624f6fdaa",
@@ -78160,9 +78505,9 @@
       "discovered_at": "2026-11-29",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "telegram_include": false,
         "instagram_include": false
@@ -78358,9 +78703,9 @@
       "discovered_at": "2026-11-29",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -78423,36 +78768,6 @@
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-11-28",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-05-49beb28c63",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "title": "Книжный экспресс",
-      "venue": "Музей Транспорта Москвы",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "кинопоказ"
-      ],
-      "description": "",
-      "url": "https://mtmuseum.ru/affiche/lektoriy/",
-      "source": "Музей транспорта Москвы — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-03",
       "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
@@ -78673,9 +78988,9 @@
       "discovered_at": "2026-11-06",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -78769,7 +79084,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -78932,7 +79247,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -79227,7 +79542,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -79337,7 +79652,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-06-02883befa7",
@@ -79363,7 +79680,7 @@
       "discovered_at": "2026-11-29",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -80006,7 +80323,7 @@
       "discovered_at": "2026-12-03",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -80189,7 +80506,7 @@
       "city": "spb",
       "date": "2026-12-08",
       "time": "18:30",
-      "title": "Название требует проверки",
+      "title": "ÐÑÐ¾Ð²ÐµÑÐºÐ° Ð±ÑÐ°ÑÐ·ÐµÑÐ° Ð¿ÐµÑÐµÐ´ Ð¿ÐµÑÐµÑ Ð¾Ð´Ð¾Ð¼ Ð½Ð° otkrytaya-gostinaya.timepad.ru",
       "venue": "Открытая гостиная",
       "address": "",
       "price": null,
@@ -80198,11 +80515,11 @@
       "categories": [
         "встреча"
       ],
-      "description": "P.S.: читать рассказ перед встречей НЕ рекомендуется Мероприятие проводится полностью на французском языке и подходит для тех, у кого уровень от В1. Ведущая клуба — Лариса Шакунова, преподавательница французского языка, выпускница Восточного факультета Санкт-Петербургского государственного университета (DALF C1), авторка подкаста о языках и культуре «хо-ро-шо!» («ÇA VA»)",
+      "description": "В этом месяце мы обратимся к рассказу Ги де Мопассана «Драгоценности». Обогатим наш словарный запас, расширим кругозор, а главное — почувствуем себя творцами и поможем Ги де Мопассану переписать его историю. P.S.: читать рассказ перед встречей НЕ рекомендуется Мероприятие проводится полностью на французском языке и подходит для тех, у кого уровень от В1. Ведущая клуба — Лариса Шакунова, преподавательница французского языка, выпускница Восточного факультета Санкт-Петербургского государственного университета (DALF C1), авторка",
       "url": "https://otkrytaya-gostinaya.timepad.ru/event/4327909/",
       "source": "Открытая гостиная — официальный Telegram",
       "checked_at": "",
-      "review_reason": "curated_telegram_source, invalid_title_from_description",
+      "review_reason": "curated_telegram_source",
       "discovered_at": "2026-11-29",
       "price_type": "unknown",
       "availability_evidence": "",
@@ -80236,9 +80553,9 @@
       "discovered_at": "2026-12-02",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -80645,8 +80962,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-03",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
@@ -80722,6 +81039,36 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-09-b6a4991c67",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-09",
+      "time": "",
+      "title": "Путем красоты вместе. Мастера Центральной академии изящных искусств (Пекин) в России",
+      "venue": "ММОМА",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "Московский музей современного искусства совместно с Центральной академией изящных искусств Пекина (CAFA) представляет выставку «Путем красоты вместе» в рамках перекрестных Годов образования России и Китая.",
+      "url": "https://mmoma.ru/visit/gallery/beijing-in-russia",
+      "source": "ММОМА — выставки",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "start_date": "2026-12-09",
+      "end_date": "2027-02-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-09-be93e1d577",
@@ -80844,9 +81191,9 @@
       "discovered_at": "2026-12-01",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "telegram_include": false,
         "instagram_include": false
@@ -80881,8 +81228,34 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04"
+    },
+    {
+      "id": "moscow-2026-12-09-ce7cef2b35",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-09",
+      "time": "18:00",
+      "title": "Арт-викторина «Культурный код: история русского искусства» по выставке «От авангарда до цифрового искусства»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "Арт-викторина для учащихся с 12 лет в рамках выставки «Стили и направления. От авангарда до цифрового искусства». Возможно участие как сборных, так и организованных команд. Количество игроков в одной команде – до 6 человек. Количество мест ограничено. Продолжительность – 1 час. Место проведения – антресоль 2 этажа Новой Третьяковки (Крымский Вал, д. 10). Сбор гостей – у стойки информации (1 этаж).",
+      "url": "https://www.tretyakovgallery.ru/events/o/art-viktorina-kulturnyy-kod-istoriya-russkogo-iskusstva-po-vystavke-ot-avangarda-do-tsifrovogo-iskus/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": "2026-12-03"
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-09-db65f82cdf",
@@ -80940,7 +81313,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-09-9fa9cdc46c",
@@ -81106,9 +81481,11 @@
       "discovered_at": "2026-12-03",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-09-214080e1da",
@@ -81136,7 +81513,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-10-5c6df8b2b1",
@@ -81168,6 +81547,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-0155066551",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "",
+      "title": "Вебинар «Как принимать продуктовые решения в кризис»",
+      "venue": "Школа дизайна НИУ ВШЭ",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Фэшн-рынок меняется быстрее, чем привычный цикл разработки коллекции. Снижается предсказуемость спроса, растут издержки, меняются каналы продаж. На встрече 10 декабря разберём, какие данные нужны для продуктовых решений, как пересматривать ассортимент и объёмы, какие модели сохранять, а от каких отказываться. Поговорим о коротких циклах, экономике продукта и о том, где в этой работе уже можно использовать ИИ. 10 декабря 2026",
+      "url": "https://design.hse.ru/news/7488",
+      "source": "Школа дизайна НИУ ВШЭ",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-10-fa69f8b311",
@@ -81237,7 +81642,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-10-da99cec964",
@@ -81332,6 +81739,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-10-3fa9d053ee",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "",
+      "title": "Песни джиннов",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "новинки проката"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/pesni-dzhinnov/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-10-672fc95973",
       "status": "new",
       "kind": "event",
@@ -81422,7 +81857,37 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-4262fad9f8",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "",
+      "title": "Чернила / INK",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "новинки проката"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/chernila-ink/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-10-734741274c",
@@ -81458,7 +81923,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-10",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -81547,6 +82012,71 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-6de6981347",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "17:00",
+      "title": "Контуры моды",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "медиаторский тур"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/fashion-contours",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Регистрация Билеты на индивидуальный медиаторский тур Дата: с 6 авг 2025 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Доступность  Возрастные ограничения 16+ Участники тура, созданного совместно с брендом LIMÉ , проследят взаимосвязь моды с повседневностью и искусством, используя ассоциативные карты, отсылающие к творчеству известных дизайнеров. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Одежда — это больше чем ткань и крой. Подобно художественному произведению искусства, это зашифрованное послание, где каждый шов или принт рассказывает историю. Почему сегодня мы выбираем oversize , а завтра — обтягивающие силуэты? Как подиумные образы становятся частью нашего гардероба, а уличная мода проникает в музеи? Тур регулярно проходит с переводом на русский жестовый язык. Глухие и слабослышащие люди могут зарегистрироваться, написав на почту access@ges-2.org или номер +7 (963) 996 3687 (SMS, WhatsApp, Telegram)*. Слышащих посетителей просим воспользоваться кнопкой «Регистрация». Иллюстрация: Маша Титова На медиаторском туре мы обратимся к специально созданным ассоциативным картам, которые помогут увидеть неочевидные связи между искусством, модой и повседневностью. Мы рассмотрим культовые показы, расшифруем фирменные паттерны брендов и проследим, как социальные изменения обусловливают тренды. Объединив изучение моды, выставочных проектов и пространства Дома культуры « ГЭС-2 », мы попробуем взглянуть на знакомые вещи по-новому. Официальный партнер направления медиации Дома культуры « ГЭС-2 » Авторы Анастасия Горбунова, Даша Горячева, Ника Карпенко, Карина Чернышова Художник-иллюстратор Маша Титова * Сообщая нам свои личные данные, вы даете согласие на их обработку в соответствии с нашей Политикой в отношении обработки и защиты персональных данных. Дизайнер Мария Виноградова {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-38ff5b71c2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "title": "Вещи, идолы, бананы",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": false,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/things-idols-bananas-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Проект : Вещи, идолы, бананы. 20 000 лет скульптуры Регистрация Билеты на индивидуальный медиаторский тур Дата: 4 дек 2026– 4 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Возрастные ограничения 12+ Обсуждаем 20 000 лет скульптуры, исследуя самые разные предметы, а также отношение человека к вещам. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Можно ли поставить на постамент древние ритуальные статуэтки, а рядом музейный шедевр и провокационный объект современного искусства? Выставка « Вещи. Идолы. Бананы. 20 000 лет скульптуры » дает однозначно положительный ответ на этот вопрос и приглашает нас взглянуть на результат такого эксперимента. Так что же нам принесет эта встреча? На выставке мы увидим примеры таких предметов из десятка эпох: от палеолитических Венер до средневековых религиозных скульптур и модернистских экспериментов с формой. Мы обсудим, как на протяжении истории человек трансформировал привычные окружающие вещи в предметы культа, образы из популярной культуры и, наконец, искусство. Что связывает эти объекты, несмотря на временную и географическую дистанцию? Как изменилось наше отношение к вещам за прошедшие тысячелетия? Приглашаем вместе с нами отличить вещи от идолов, искусство от мемов, гипсы от мраморов и разобраться, как банан, приклеенный на скотч, вместо повода для штрафа за мелкое хулиганство получил статус значимого объекта современного искусства. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      }
     },
     {
       "id": "moscow-2026-12-10-ceca5c9467",
@@ -81641,7 +82171,7 @@
       "discovered_at": "2026-11-25",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -81782,9 +82312,11 @@
       "discovered_at": "2026-12-04",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-10-cb4b302f85",
@@ -82031,6 +82563,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-11-191e6c10f9",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-11",
+      "time": "",
+      "title": "Пять неочевидных фактов из жизни и наследия легенды джаза ХХ века Азат подобрал специально для Дома Радио.",
+      "venue": "Дом Радио",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "перформанс"
+      ],
+      "description": "",
+      "url": "https://dom.radio/events/lektsiya-performans-azata-gayfullina-dukhovnaya-evolyutsiya-2026-12-11/?utm_source=tg&amp;utm_medium=social&amp;utm_campaign=coltrane",
+      "source": "Дом Радио — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-11-556173ab41",
       "status": "approved",
       "kind": "exhibition",
@@ -82085,7 +82645,7 @@
       "categories": [
         "выставка"
       ],
-      "description": "Эрарта с радостью представляет первую в стенах музея персональную выставку Рубена Монахова, чья картина «Портрет жены» с самого открытия висит на втором этаже музея. Художник сознательно отказывается от концептуальности современного искусства, где часто идея важнее формы.",
+      "description": "Музей современного искусства Эрарта с радостью представляет первую в своих стенах персональную выставку Рубена Монахова о красоте непарадного Петербурга, свете и цвете в остановленном моменте времени Рубен Монахов принципиально отказывается от концептуальности современного искусства, где мысль часто важнее формы.",
       "url": "https://www.erarta.com/ru/calendar/exhibitions/detail/021226/",
       "source": "Музей современного искусства Эрарта — выставки",
       "checked_at": "",
@@ -82093,7 +82653,7 @@
       "discovered_at": "2026-12-03",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "start_date": "2026-12-11",
@@ -82103,7 +82663,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-11-71121e7ad3",
@@ -82238,7 +82800,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-11",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -82270,6 +82832,42 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-19"
+    },
+    {
+      "id": "moscow-2026-12-11-38ff5b71c2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-11",
+      "time": "14:00",
+      "title": "Вещи, идолы, бананы",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": false,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/things-idols-bananas-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Проект : Вещи, идолы, бананы. 20 000 лет скульптуры Регистрация Билеты на индивидуальный медиаторский тур Дата: 4 дек 2026– 4 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Возрастные ограничения 12+ Обсуждаем 20 000 лет скульптуры, исследуя самые разные предметы, а также отношение человека к вещам. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Можно ли поставить на постамент древние ритуальные статуэтки, а рядом музейный шедевр и провокационный объект современного искусства? Выставка « Вещи. Идолы. Бананы. 20 000 лет скульптуры » дает однозначно положительный ответ на этот вопрос и приглашает нас взглянуть на результат такого эксперимента. Так что же нам принесет эта встреча? На выставке мы увидим примеры таких предметов из десятка эпох: от палеолитических Венер до средневековых религиозных скульптур и модернистских экспериментов с формой. Мы обсудим, как на протяжении истории человек трансформировал привычные окружающие вещи в предметы культа, образы из популярной культуры и, наконец, искусство. Что связывает эти объекты, несмотря на временную и географическую дистанцию? Как изменилось наше отношение к вещам за прошедшие тысячелетия? Приглашаем вместе с нами отличить вещи от идолов, искусство от мемов, гипсы от мраморов и разобраться, как банан, приклеенный на скотч, вместо повода для штрафа за мелкое хулиганство получил статус значимого объекта современного искусства. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      }
     },
     {
       "id": "moscow-2026-12-11-422be2d050",
@@ -82404,6 +83002,63 @@
       "reviewed_at": "2026-11-13"
     },
     {
+      "id": "moscow-2026-12-11-98f4534d25",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "title": "Знакомство с Домом культуры «ГЭС-2»",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "диалог"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/mediation/tour/meet-ges-2-house-of-culture",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Регистрация Билеты на индивидуальный медиаторский тур Дата: с 7 мар 2022 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 12 Тип: Медиаторский тур Место: ГЭС-2 Возрастные ограничения 12+ Тур об устройстве культурной институции, текущих программах и о том, как здание городской электростанции на Болотной набережной превратилось в Дом культуры. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Медиаторский тур «Знакомство с Домом культуры „ ГЭС-2 “» регулярно проводится с переводом на русский жестовый язык — на нем мы ждем слышащих, глухих и слабослышащих посетителей. Слышащие посетители могут зарегистрироваться через сайт. Глухие и слабослышащие посетители — оставить заявку на участие* по адресу access@ges-2.org или телефону +7 (963) 996 3687 (СМС, WhatsApp , Telegram ). * Сообщая нам свои личные данные, вы даете согласие на их обработку в соответствии с нашей Политикой в отношении обработки и защиты персональных данных . Фото: Иван Ерофеев Прогулка строится вокруг событий в истории ГЭС-2 , ее трансформации в культурную институцию и городское пространство, где в центре всех событий — творческое взаимодействие профессионалов и энтузиастов. Участники тура узнают об актуальных программах, миссии и ценностях Дома культуры, а также о проектах фонда V–A–C , предшествующих открытию « ГЭС-2 ». Мы обсудим архитектуру бывшей электростанции, принципы реконструкции, идейные сходства « ГЭС-2 » с народными домами и домами культуры 1920-х годов, а заодно — главные пространства Дома культуры и то, чем можно в них заняться людям разных возрастов и интересов. Прогулка охватывает все многообразие произвольных маршрутов: медиатор и участники выбирают точки и темы беседы в свободном и равном диалоге, делая акцент на тех или иных подробностях в зависимости от интересов группы. В турах с 5 по 25 октября на мостике между Галереями С7 и С6 мы также увидим и обсудим инсталляцию «Заоблачный дом 80/26» художницы Жени Эйснер. Это своего рода пульт управления, вдохновением для которого стали ретрофутуризм, дизайн космических аппаратов и эстетика торгов",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-11-03ec81bf83",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "title": "Премьера фильма о выставке «Все Бенуа — Всё Бенуа» 11 декабря 2026 19:00 — 20:30",
+      "venue": "Манеж",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "встреча"
+      ],
+      "description": "Музейно-выставочный комплекс «Манеж» приглашает 11 декабря в 19:00 на премьерный показ фильма о выставке «Все Бенуа — Всё Бенуа». Перед показом пройдёт встреча с создателями выставки. Экспозиция привлекла огромное внимание публики и стала одним из самых посещаемых проектов в истории Манежа.",
+      "url": "https://manege.spb.ru/events/premera-filma-o-vystavke-vse-benua-vsyo-benua/",
+      "source": "Манеж — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-11-0669761b29",
       "status": "new",
       "kind": "event",
@@ -82533,7 +83188,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-12",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -82644,6 +83299,32 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2026-12-12-6393daa0ab",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "title": "Ярмарка современного русского стиля «Светлица»",
+      "venue": "Улица Малая Ордынка, 14, стр. 1",
+      "address": "",
+      "price": 1350,
+      "price_text": "1350 ₽",
+      "registration": true,
+      "categories": [],
+      "description": "В событии примут участие более 100 локальных брендов, которые работают с культурным наследием и его духовными смыслами и воплощают их в современных изделиях. Гости смогут познакомиться с авторскими изделиями и приобрести керамику, одежду, предметы интерьера и, конечно, новогодние и рождественские украшения.",
+      "url": "https://design-mate.ru/go/events/yarmarka-sovremennogo-russkogo-stilya-svetlica",
+      "source": "Design Mate — календарь",
+      "checked_at": "",
+      "review_reason": "discovery_source_needs_primary_verification",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-12-c79f518cdc",
       "status": "new",
       "kind": "event",
@@ -82672,6 +83353,44 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-12-874cf58c70-1300",
+      "status": "approved",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-12",
+      "time": "13:00",
+      "title": "Наброски — Sketching Biro",
+      "venue": "Sketching Biro",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "наброски"
+      ],
+      "description": "21 ноября в 17:00 | Практическая встреча «Наброски в БИРО» | 16+ Тема: Нарядные позы и портреты Бесплатно, подробности и регистрация Продолжаем практический цикл по созданию набросков с натуры в БИРО. По многочисленным просьбам повторим одну из самых зрелищных тем. На этом практикуме порисуем друг друга в нарядах, обращая внимание на аспекты одежды и аксессуаров 👔 🌟 На встрече 🌟 • собираемся в громком зале БИРО; • рисуем моделей из зала; • в процессе меняем моделей; • начинаем с 1 минуты и далее увеличиваем время на позу; • на этой встрече можно фокусироваться как на позе, так и на портрете; • в конце устроим небольшой смотр, чтобы понаблюдать за прогрессом друг друга. 🌟 С собой: всё, что будете использовать для рисования. 👍 Порог входа: любой уровень рисования. Встреча рассчитана на ~1,5 часа практики и полчаса смотра работ. Покинуть встречу можно в любой момент, но опаздывать не рекомендуется. Вы сами рассчитываете своё вдохновение и силы. Ведёт: Настя Скворцова , иллюстратор и графический дизайнер. Чат цикла: https://t.me/sketching_biro (ранние анонсы, выбор тем, обмен набросками)",
+      "url": "https://t.me/birospb9/1702",
+      "source": "Sketching Biro — наброски",
+      "checked_at": "",
+      "review_reason": "sketch_post_verify_date_time",
+      "discovered_at": "2026-11-13",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "approved"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "reviewed_at": "2026-11-13",
+      "editor_note": ""
     },
     {
       "id": "moscow-2026-12-12-e68794b01d",
@@ -82735,11 +83454,47 @@
       "discovered_at": "2026-11-20",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-12-38ff5b71c2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "title": "Вещи, идолы, бананы",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": false,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/things-idols-bananas-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Проект : Вещи, идолы, бананы. 20 000 лет скульптуры Регистрация Билеты на индивидуальный медиаторский тур Дата: 4 дек 2026– 4 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Возрастные ограничения 12+ Обсуждаем 20 000 лет скульптуры, исследуя самые разные предметы, а также отношение человека к вещам. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Можно ли поставить на постамент древние ритуальные статуэтки, а рядом музейный шедевр и провокационный объект современного искусства? Выставка « Вещи. Идолы. Бананы. 20 000 лет скульптуры » дает однозначно положительный ответ на этот вопрос и приглашает нас взглянуть на результат такого эксперимента. Так что же нам принесет эта встреча? На выставке мы увидим примеры таких предметов из десятка эпох: от палеолитических Венер до средневековых религиозных скульптур и модернистских экспериментов с формой. Мы обсудим, как на протяжении истории человек трансформировал привычные окружающие вещи в предметы культа, образы из популярной культуры и, наконец, искусство. Что связывает эти объекты, несмотря на временную и географическую дистанцию? Как изменилось наше отношение к вещам за прошедшие тысячелетия? Приглашаем вместе с нами отличить вещи от идолов, искусство от мемов, гипсы от мраморов и разобраться, как банан, приклеенный на скотч, вместо повода для штрафа за мелкое хулиганство получил статус значимого объекта современного искусства. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      }
     },
     {
       "id": "spb-2026-12-12-1fead9e647",
@@ -82805,6 +83560,35 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-12-00c85a88e1",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "title": "Кто ты будешь такой",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/who-you-re-going-to-be",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Регистрация Билеты на индивидуальный медиаторский тур Дата: с 5 апр 2026 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 8 Тип: Медиаторский тур Место: ГЭС-2 Возрастные ограничения 6+ Медиаторский тур для детей и подростков расскажет об устройстве Дома культуры « ГЭС-2 » и познакомит с профессиями в сфере искусства. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Каждый день в « ГЭС-2 » проходят концерты и мастер-классы, кинопоказы и спектакли, лекции и выставки. Чтобы организовать все это, нужно, чтобы объединилось очень много людей самых разных профессий. Среди них — кураторы, звукорежиссеры, продюсеры, архитекторы, научные консультанты, технические специалисты. И это лишь часть большого списка! Фото: Аня Тодич А еще Дому культуры нужны профессионалы, благодаря которым сюда ежедневно могут приходить тысячи гостей, — это сотрудники по работе с посетителями, охранники, уборщики. Они делают пространство безопасным и удобным для всех. Во время тура мы обсудим, кто и как работает над нашими событиями, примерим на себя роли разных сотрудников « ГЭС-2 » и создадим собственный выставочный проект. Официальный партнер направления медиации Дома культуры « ГЭС-2 » Авторы тура Мария Колпакова, Алина Мирошник — медиаторы Дома культуры « ГЭС-2 ». {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true false {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура 5 лет  Посещение [+] Календарь Программа Направ",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -83151,8 +83935,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-03",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
@@ -83198,7 +83982,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-13-beb38aceb4",
@@ -83332,7 +84118,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-13",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -83395,6 +84181,35 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-13-98f4534d25",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "Знакомство с Домом культуры «ГЭС-2»",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "диалог"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/mediation/tour/meet-ges-2-house-of-culture",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Регистрация Билеты на индивидуальный медиаторский тур Дата: с 7 мар 2022 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 12 Тип: Медиаторский тур Место: ГЭС-2 Возрастные ограничения 12+ Тур об устройстве культурной институции, текущих программах и о том, как здание городской электростанции на Болотной набережной превратилось в Дом культуры. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Медиаторский тур «Знакомство с Домом культуры „ ГЭС-2 “» регулярно проводится с переводом на русский жестовый язык — на нем мы ждем слышащих, глухих и слабослышащих посетителей. Слышащие посетители могут зарегистрироваться через сайт. Глухие и слабослышащие посетители — оставить заявку на участие* по адресу access@ges-2.org или телефону +7 (963) 996 3687 (СМС, WhatsApp , Telegram ). * Сообщая нам свои личные данные, вы даете согласие на их обработку в соответствии с нашей Политикой в отношении обработки и защиты персональных данных . Фото: Иван Ерофеев Прогулка строится вокруг событий в истории ГЭС-2 , ее трансформации в культурную институцию и городское пространство, где в центре всех событий — творческое взаимодействие профессионалов и энтузиастов. Участники тура узнают об актуальных программах, миссии и ценностях Дома культуры, а также о проектах фонда V–A–C , предшествующих открытию « ГЭС-2 ». Мы обсудим архитектуру бывшей электростанции, принципы реконструкции, идейные сходства « ГЭС-2 » с народными домами и домами культуры 1920-х годов, а заодно — главные пространства Дома культуры и то, чем можно в них заняться людям разных возрастов и интересов. Прогулка охватывает все многообразие произвольных маршрутов: медиатор и участники выбирают точки и темы беседы в свободном и равном диалоге, делая акцент на тех или иных подробностях в зависимости от интересов группы. В турах с 5 по 25 октября на мостике между Галереями С7 и С6 мы также увидим и обсудим инсталляцию «Заоблачный дом 80/26» художницы Жени Эйснер. Это своего рода пульт управления, вдохновением для которого стали ретрофутуризм, дизайн космических аппаратов и эстетика торгов",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-13-422be2d050",
@@ -83531,6 +84346,35 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2026-12-13-6de6981347",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "title": "Контуры моды",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "медиаторский тур"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/fashion-contours",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Регистрация Билеты на индивидуальный медиаторский тур Дата: с 6 авг 2025 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Доступность  Возрастные ограничения 16+ Участники тура, созданного совместно с брендом LIMÉ , проследят взаимосвязь моды с повседневностью и искусством, используя ассоциативные карты, отсылающие к творчеству известных дизайнеров. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Одежда — это больше чем ткань и крой. Подобно художественному произведению искусства, это зашифрованное послание, где каждый шов или принт рассказывает историю. Почему сегодня мы выбираем oversize , а завтра — обтягивающие силуэты? Как подиумные образы становятся частью нашего гардероба, а уличная мода проникает в музеи? Тур регулярно проходит с переводом на русский жестовый язык. Глухие и слабослышащие люди могут зарегистрироваться, написав на почту access@ges-2.org или номер +7 (963) 996 3687 (SMS, WhatsApp, Telegram)*. Слышащих посетителей просим воспользоваться кнопкой «Регистрация». Иллюстрация: Маша Титова На медиаторском туре мы обратимся к специально созданным ассоциативным картам, которые помогут увидеть неочевидные связи между искусством, модой и повседневностью. Мы рассмотрим культовые показы, расшифруем фирменные паттерны брендов и проследим, как социальные изменения обусловливают тренды. Объединив изучение моды, выставочных проектов и пространства Дома культуры « ГЭС-2 », мы попробуем взглянуть на знакомые вещи по-новому. Официальный партнер направления медиации Дома культуры « ГЭС-2 » Авторы Анастасия Горбунова, Даша Горячева, Ника Карпенко, Карина Чернышова Художник-иллюстратор Маша Титова * Сообщая нам свои личные данные, вы даете согласие на их обработку в соответствии с нашей Политикой в отношении обработки и защиты персональных данных. Дизайнер Мария Виноградова {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-13-5b2d1dff63",
       "status": "check",
       "kind": "event",
@@ -83556,7 +84400,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-13-ae75ac70b2",
@@ -83594,6 +84440,42 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-13-38ff5b71c2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "title": "Вещи, идолы, бананы",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": false,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/things-idols-bananas-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "audience_text": "› Медиация › Туры Проект : Вещи, идолы, бананы. 20 000 лет скульптуры Регистрация Билеты на индивидуальный медиаторский тур Дата: 4 дек 2026– 4 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Возрастные ограничения 12+ Обсуждаем 20 000 лет скульптуры, исследуя самые разные предметы, а также отношение человека к вещам. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Можно ли поставить на постамент древние ритуальные статуэтки, а рядом музейный шедевр и провокационный объект современного искусства? Выставка « Вещи. Идолы. Бананы. 20 000 лет скульптуры » дает однозначно положительный ответ на этот вопрос и приглашает нас взглянуть на результат такого эксперимента. Так что же нам принесет эта встреча? На выставке мы увидим примеры таких предметов из десятка эпох: от палеолитических Венер до средневековых религиозных скульптур и модернистских экспериментов с формой. Мы обсудим, как на протяжении истории человек трансформировал привычные окружающие вещи в предметы культа, образы из популярной культуры и, наконец, искусство. Что связывает эти объекты, несмотря на временную и географическую дистанцию? Как изменилось наше отношение к вещам за прошедшие тысячелетия? Приглашаем вместе с нами отличить вещи от идолов, искусство от мемов, гипсы от мраморов и разобраться, как банан, приклеенный на скотч, вместо повода для штрафа за мелкое хулиганство получил статус значимого объекта современного искусства. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      }
     },
     {
       "id": "international-2026-12-14-490beaf85a",
@@ -83739,7 +84621,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-14",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -84079,7 +84961,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-15",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -84222,8 +85104,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-03",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
@@ -84375,7 +85257,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-16",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -84543,6 +85425,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "moscow-2026-12-16-7e39c2201e",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-16",
+      "time": "19:30",
+      "title": "50 вещей и явлений, необходимые композитору, и 10, которые ему не нужны",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "диалог"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/konstruktivnye-razgovory/50-veshhej-i-yavlenij-neobhodimye-kompozitoru-i-10-kotorye-emu-ne-nuzhny/",
+      "source": "Центр Зотов — отдельные события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-16-8cec522b70",
       "status": "new",
       "kind": "event",
@@ -84572,6 +85482,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-17-b7055ebca2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-17",
+      "time": "",
+      "title": "«Сделать красиво» — конференция об автоматизации дизайна и дизайнеров в контексте ИИ",
+      "venue": "Школа дизайна НИУ ВШЭ",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "17 декабря в 16:00 на площадке Креативный хаб / HSE CREATIVE HUB пройдет ежегодная конференция Лаборатории искусственного интеллекта Школы дизайна НИУ ВШЭ «Сделать красиво» — конференция об автоматизации дизайна и дизайнеров в контексте ИИ. Вместе с экспертами из Яндекса, МТС (MWS AI), Авито, Сбера и Школы дизайна НИУ ВШЭ обсудим, как искусственный интеллект меняет работу дизайнеров, какие процессы уже удалось автоматизировать и какие навыки становятся ключевыми для специалистов в новой профессиональной реальности. После выступлений участников ждет круглый стол, посвященный будущему профессии дизайнера в эпоху ИИ. 17 декабря 2026",
+      "url": "https://design.hse.ru/news/7487",
+      "source": "Школа дизайна НИУ ВШЭ",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-17-c0f0f9a5b5",
@@ -84645,7 +85581,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-17-85b823200b",
@@ -84860,7 +85798,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-17",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -85275,7 +86213,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-18",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -85413,6 +86351,62 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-19"
+    },
+    {
+      "id": "moscow-2026-12-18-94659aa406",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "Masa Madre. Нестандартная пекарня: открытое производство и сэндвичи из под-ножа",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "диалог"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/hlebnyj-god-v-czentre-zotov/zakvaska/masa-madre-nestandartnaya-pekarnya-otkrytoe-proizvodstvo-i-sendvichi-iz-pod-nozha/",
+      "source": "Центр Зотов — отдельные события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-18-a72cb3d2ce",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "«Просветительская среда». Лекционный цикл к выставке «Сцена действия» 25 сентября 2026 — 14 февраля 2027",
+      "venue": "Манеж",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Дорогие друзья, представляем вам программу «Просветительская среда» — специальный цикл лекций, подготовленный к выставке «Сцена действия». По средам вечером встречаемся с вами в аванзале Манежа и погружаемся в историю отечественного театра.",
+      "url": "https://manege.spb.ru/events/vystavochnyj-proekt-sczena-dejstviya-lekcyy/",
+      "source": "Манеж — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-18-9f9366aa84",
@@ -85765,7 +86759,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-19",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -86144,7 +87138,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-19-68a2f2ec8f",
@@ -86235,6 +87231,35 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "international-2026-12-20-ac7bab1a99",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2026-12-20",
+      "time": "",
+      "title": "EMERGING VOICES 2026 — International Contemporary Art Book",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/emerging-voices---international-contemporary-art-book/11407",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-04",
+      "audience_text": "Opportunity details | EMERGING VOICES 2026 — International Contemporary Art Book | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year. EMERGING VOICES 2026 — International Contemporary Art Book Deadline: 20/12/2026 Country: Portugal | Selma Eduarda Pereira Report this? Description Opportunity FAQs Make a submission Contact curator EMERGING VOICES 2026 — International Contemporary Art Book | Open Call An international collective art publication by 5ª AO SUL — Art Editions Submission deadline: 20 December 2026 Galeria 5ª ao Sul invites artists from around the world to submit their work for Emerging Voices 2026, an international contemporary art publication dedicated to celebrating artistic diversity, individual creative practices and contemporary approaches to visual expression. The publication aims to bring together artists from different geographical and cultural contexts, creating an editorial platform for artistic visibility, documentation and international cultural dialogue. We welcome applications from both emerging and established artists, regardless of nationality, geographical location or academic background. Eligible artistic practices Applications are open to a wide range of contemporary artistic practices, including: Painting and drawing; Illustration and printmaking; Sculpture and installation; Textile and fibre art; Photography; Digital art; Mixed media and collage; Conceptual art; Experimental and interdisciplinary practices. There is no predefined theme. Artists are encouraged to submit work that reflects their individual artistic identity, research interests and creative approach. Publication format and international distribution Emerging Voices 2026 will be professionally designed and published in both printed and digital formats, with an ISBN assigned to the printed edition. The printed edition will be produced through a print-on-demand model and made available for international purchase through Amazon, subject to availability within its distribution network. As the publication follows a print-on-demand model, there will be no predetermined print run. Copies will be produced according to demand, allowing the publication to remain available beyond its initial release. Selected artists will also receive access to the digital PDF edition of the publication. The anticipated publication date is 28 February 2027. Target audience and geographical reach The publication is intended for an international readership, particularly: Contemporary artists and creative practitioners; Curators and independent arts professionals; Art educators and researchers; Art and design students; Collectors and contemporary art enthusiasts; Readers interested in contemporary artistic practices and cultural diversity. The editorial project builds upon Galeria 5ª ao Sul’s international curatorial activity and its growing network of artists across Europe, Asia, Africa and North America. The publication will be promoted through the gallery’s website, social media and existing communication channels. Although the project aims to facilitate international artistic visibility, specific readership figures, sales or professional opportunities cannot be guaranteed. Participation packages Applications are free of charge. Participation fees apply only to selected artists who confirm their inclusion in the publication. Artists may choose from four editorial participation packages: ESSENTIAL — €45 Two dedicated editorial pages; Presentation of one or two artworks; Artist’s biography and artist statement; Professionally designed editorial layout; Inclusion in the printed and digital editions; Digital PDF copy of the complete publication. EXTENDED — €75 Four dedicated editorial pages; Presentation of up to four artworks; Artist’s biography and artist statement; Professionally designed editorial layout; Inclusion in the printed and digital editions; Digital PDF copy of the complete publication. FEATURED ARTIST — €110 Six dedicated editorial pages; Presentation of up to six artworks; Artist’s biography and artist statement; Individual artist interview; Extended editorial presentation; Inclusion in the printed and digital editions; Digital PDF copy of the complete publication. ARTIST IN FOCUS — €150 Eight dedicated editorial pages; Extended presentation of the artist’s portfolio; In-depth presentation of the artist’s creative practice; Individual artist interview; Professionally designed extended editorial feature; Inclusion in the printed and digital editions; Digital PDF copy of the complete publication. Participation fees contribute towards the editorial development, graphic design, administrative coordination, publication preparation and promotion of the project. Printed copies are not included in the participation fee but may be purchased separately once the publication becomes available. Benefits for selected artists In addition to their inclusion in the publication, selected artists will benefit from: A professionally designed presentation of their artistic practice; Inclusion in an international contemporary art publication with an ISBN; A digital copy of the complete publication for personal and professional use; International availability of the printed book through Amazon; A permanent bibliographic reference that artists may include in their CVs and professional portfolios; Collective promotion through Galeria 5ª ao Sul’s communication channels; Participation in an international editorial project bringing together diverse artistic and cultural perspectives; An opportunity to document and contextualise their artistic practice through written and visual content. Artists participating in the Featured Artist and Artist in Focus packages will also have the opportunity to articulate their creative processes, conceptual interests and artistic research through an individual interview. Application and selection process Artists are invited to submit examples of their work, a short biography and an artist statement through CuratorSpace. Applications will be reviewed according to the artistic quality, conceptual coherence, originality and suitability of the submitted work for the editorial project. Selected artists will be contacted with further information regarding their participation, payment arrangements and final submission requirements. There is no application fee and no obligation to pay unless the artist is selected and accepts the invitation to participate. Copyright and image permissions Artists retain full copyright and ownership of their artworks. By confirming participation, selected artists grant Galeria 5ª ao Sul non-exclusive permission to reproduce the submitted materials for the purposes of designing, publishing, distributing, documenting and promoting the publication. Participation does not impose any exclusivity restrictions on the artists or their artworks. Important dates Application deadline: 20 December 2026 Selection notification: following the review process Final submission of editorial materials: to be communicated to selected artists Anticipated publication date: 28 February 2027 About Galeria 5ª ao Sul Galeria 5ª ao Sul is an independent contemporary art and curatorial platform based in Portugal, dedicated to promoting artistic experimentation, cultural diversity and international dialogue through digital exhibitions, editorial initiatives and contemporary curatorial practices. Its activities aim to create opportunities for artists to present, contextualise and disseminate their work beyond geographical boundaries. About the curator Selma E. Pereira is a Portuguese artist, curator, academic and researcher working across contemporary art, digital media, textile practices and post-digital aesthetics. As the founder and curator of Galeria 5ª ao Sul, her curatorial practice focuses on contemporary artistic production, cultural diversity, digital exhibition environments and international artistic dialogue. Applications are open until 20 December 2026. Website: https://5aosul.com/ Make a submission Contact the curator Who is eligible for this opportunity? This opportunity is open to emerging and established visual artists aged 18 and over, from all countries, regardless of nationality, academic background or professional experience. Artists working across all contemporary visual art disciplines are welcome to apply. When is the deadline? 20 December 2026. How many works can I submit? Artists may submit works according to their preferred participation package. The Essential package includes 1–2 artworks, the Extended package includes up to 4 artworks, and the Featured Artist package includes up to 6 artworks. For the Artist in Focus package, the number of artworks will be agreed during the editorial process. When is the delivery date? Selected artists will be contacted by email with the deadline for submitting high-resolution images, final artwork details and any additional editorial materials. All materials must be submitted digitally. When do I need to collect my work? Not applicable. This is a publishing opportunity, and no physical artworks are required. How much does it cost? Applications are free of charge. Participation fees apply only to selected artists who confirm their participation. Essential — €45: 2 pages featuring 1–2 artworks. Extended — €75: 4 pages featuring up to 4 artworks. Featured Artist — €110: 6 pages featuring up to 6 artworks and an artist interview. Artist in Focus — €150: 8 pages featuring an extended presentation of the artist's practice and an in-depth interview. What publicity will be provided as part of the opportunity? The publication and its participating artists will be promoted through 5ª AO SUL's official website, social media and digital communication channels. The printed edition will have an ISBN and will be distributed internationally through Amazon, subject to regional availability. A digital edition will also be produced. How do you decide on proposals? All submissions will be reviewed by 5ª AO SUL through a curatorial and editorial selection process. Selection will consider artistic quality, originality, conceptual consistency, individual artistic identity and the suitability of the submitted works for the publication. The selection process will also seek to reflect a diversity of artistic disciplines, cultural backgrounds and geographical contexts. What happens if my proposal is chosen? Selected artists will receive an official acceptance email containing information about participation confirmation, payment procedures, editorial requirements, image specifications and the publication schedule. Depending on their selected participation package, artists may also be invited to complete a written interview exploring their artistic practice, creative processes and conceptual interests. What kind of proposals are you looking for? We are looking for distinctive and original contemporary artistic practices that reflect individual creative identities, conceptual exploration, cultural perspectives and material or technological experimentation. Submissions are welcome across painting, drawing, sculpture, installation, photography, textile and fibre art, digital and media art, illustration, printmaking, ceramics, mixed media, conceptual art and interdisciplinary practices. There is no prescribed thematic restriction. Emerging Voices 2026 aims to celebrate the diversity of contemporary artistic expression and provide an international editorial platform for artists at different stages of their careers. What are the selection criteria? Selection will be based on artistic quality and originality, conceptual depth and consistency, individual artistic identity, relevance to contempor",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2026-12-20-7d49348433",
@@ -86522,7 +87547,7 @@
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-20",
-      "time": "11:30",
+      "time": "12:00",
       "title": "А. А. Г. А. В. О. О. Ю. П. С. Е. А.",
       "venue": "ГЭС-2",
       "address": "",
@@ -86770,7 +87795,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-21-976e785497",
@@ -87457,7 +88484,7 @@
       "discovered_at": "2026-11-27",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -87545,9 +88572,9 @@
       "discovered_at": "2026-11-24",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -87967,8 +88994,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-03",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
@@ -88016,34 +89043,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-26-350f0d7c16",
-      "status": "rejected",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-26",
-      "time": "",
-      "title": "Экскурсия по выставке «Посвященная музам. Современная мозаика»",
-      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
-      "address": "",
-      "price": 600,
-      "price_text": "600 ₽",
-      "registration": null,
-      "categories": [
-        "экскурсия"
-      ],
-      "description": "",
-      "url": "https://mispxx-xxi.ru/about/afisha/22765/",
-      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
-      "checked_at": "",
-      "review_reason": "excluded_tour_mediation",
-      "discovered_at": "2026-12-04",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-26-0745347de9",
@@ -88184,6 +89183,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-26-350f0d7c16",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "15:00",
+      "title": "Экскурсия по выставке «Посвященная музам. Современная мозаика»",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "",
+      "url": "https://mispxx-xxi.ru/about/afisha/22765/",
+      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-26-d49178cd77",
       "status": "rejected",
       "kind": "event",
@@ -88289,7 +89316,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-27-422be2d050",
@@ -88594,7 +89623,7 @@
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-11-28",
-      "audience_text": "› Своды › Мастер-классы Дата: с 24 ноя 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 4000 руб. * Сложность: 1/10 Количество участников: 2 * За одного участника. В стоимость мастер-класса включены фотобумага и необходимые реактивы. T Заведующий фотолабораторией Андрей Шагин расскажет об основных принципах и приемах классической аналоговой печати и поможет самостоятельно напечатать снимок (размер готового фото не более 24×30,5 см). Вы можете выбрать один из наших негативов с видами « ГЭС-2 » и «Сводов» или принести собственный. Принимая решение об участии, пожалуйста, учтите, что вам придется четыре часа находиться в темном помещении с красным неоновым освещением. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Аня Тодич {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true true {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a - c@v - a - c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK Telegram Youtu",
+      "audience_text": "› Своды › Мастер-классы Дата: с 24 ноя 2025 Билеты Возраст: от 18 Тип: Мастер-класс в «Сводах» Место: Своды Возрастные ограничения 6+ Центр художественного производства «Своды» приглашает познакомиться с мастерскими, освоить новые навыки и поработать на профессиональном оборудовании. К участию в мастер-классах мы приглашаем людей, достигших 18 лет. Продолжительность: 4 часа Стоимость: 4000 руб. * Сложность: 1/10 Количество участников: 2 * За одного участника. В стоимость мастер-класса включены фотобумага и необходимые реактивы. T Заведующий фотолабораторией Андрей Шагин расскажет об основных принципах и приемах классической аналоговой печати и поможет самостоятельно напечатать снимок (размер готового фото не более 24×30,5 см). Вы можете выбрать один из наших негативов с видами « ГЭС-2 » и «Сводов» или принести собственный. Принимая решение об участии, пожалуйста, учтите, что вам придется четыре часа находиться в темном помещении с красным неоновым освещением. {\"points\":[{\"id\":1,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":3,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.6,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":2,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Официальный партнер Центра художественного производства «Своды» Все фото: Аня Тодич {\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10} default true 512 1100 false true true {\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}} {\"css\":\".editor {font-family: Diagramatika Text; font-size: 20px; font-weight: 400; line-height: 20px;}\"} ГЭС-2 Посещение [+] План здания Правила посещения Ателье Игровая Кинотеатр Концертный зал Библиотека Малые своды Магазин Ресторан и кафе Парковка Вокруг Доступность Как нас найти Календарь Программа Направления [+] Практики Медиация Дети и подростки Сообщества Школы Университеты Города Возможности [+] Своды Студии Резиденции Гранты Исследования Издательство  О нас [+] Дом культуры История и архитектура 5 лет  ru / en Посещение [+] Календарь Программа Направления [+] Возможности [+] Исследования Издательство О нас [+] 5 лет Болотная набережная, 15 , Москва Болотная набережная, 15 Москва +7 (495) 990 0000 v - a - c@v - a - c.org  V–A–C Доступность Пресс-офис Вакансии Контакты VK ",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
@@ -89177,7 +90206,38 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "international-2027-01-10-8741ac25b5",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-10",
+      "time": "",
+      "title": "DIGITAL CULTURE TRANSPOSITION — International Expanded Zine | Open Call",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/digital-culture-transposition--international-expanded-zine--open-call/11408",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-04",
+      "audience_text": "Opportunity details | DIGITAL CULTURE TRANSPOSITION — International Expanded Zine | Open Call | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year. DIGITAL CULTURE TRANSPOSITION — International Expanded Zine | Open Call Deadline: 10/01/2027 Country: Portugal | Selma Eduarda Pereira Report this? Description Opportunity FAQs Make a submission Contact curator DIGITAL CULTURE TRANSPOSITION — International Expanded Zine | Open Call 5ª AO SUL — Art Editions | Expanded Zine Series | Issue 001 Submission deadline: 10 January 2027 What happens when an image refuses to remain still, when urban culture enters digital environments, when illustration becomes movement, or when digital aesthetics are transposed into physical realities? DIGITAL CULTURE TRANSPOSITION International Expanded Zine — Issue 001 An international editorial initiative by 5ª AO SUL — Art Editions. About the project Galeria 5ª ao Sul invites artists, illustrators, animators, designers and experimental media practitioners from around the world to participate in the first issue of Digital Culture Transposition, an international expanded digital zine exploring the intersections between contemporary artistic practices and digital culture. Conceived as an independent experimental editorial platform, the zine investigates how digital culture is translated, reinterpreted and transformed across artistic languages, media, cultural contexts and territories. The project seeks to move beyond conventional publication formats by bringing together static images, moving images, audiovisual content and experimental approaches to visual communication within a curated digital editorial environment. Rather than functioning as a conventional exhibition catalogue, the expanded zine is conceived as an autonomous digital editorial and artistic object, exploring the creative potential of multimedia, non-linear narratives and hybrid artistic languages. Editorial theme: Digital Culture Transposition How does digital culture influence contemporary artistic production? How are its visual languages, behaviours, symbols and aesthetics translated into different media and cultural contexts? Artists are invited to explore these questions through their individual creative practices, addressing subjects such as: Digital and post-digital aesthetics; Internet culture and visual communication; Hybrid artistic languages; Digital identities and representations; Urban culture and contemporary visual expression; Relationships between analogue and digital practices; Experimental narratives and moving images; Technological transformations and cultural diversity. These thematic directions are intended as starting points rather than restrictive categories, encouraging diverse interpretations and individual approaches. Eligible artistic practices Applications are welcomed from artists working across: Illustration; Digital illustration and painting; Graphic and experimental design; Animation; Motion design and motion graphics; Video art; Urban art and street art; Digital collage; Experimental photography; Generative and computational art; Visual poetry and experimental typography; Hybrid and interdisciplinary media practices. Both emerging and established practitioners are welcome. Applications are open internationally to individuals aged 18 or over, regardless of nationality, geographical location or academic background. Publication format and distribution Digital Culture Transposition is an exclusively digital, independent and experimental expanded zine. The publication explores the possibilities of digital editorial environments through the integration of static images, moving images, audiovisual content and written narratives. Each artistic contribution will be presented through a curated digital editorial feature, adapted to the conceptual characteristics, media and technical requirements of the selected artworks. Depending on the nature of the submitted works, audiovisual content may be integrated through embedded media or direct digital links, allowing audiences to experience animation, video and motion-based practices in their original medium. There will be no printed edition, physical print run or ISBN/ISSN registration. The publication will be freely accessible to an international audience through Galeria 5ª ao Sul’s digital platform. The anticipated publication and online launch date is 15 February 2027. Target audience and international reach The zine is intended for an international audience interested in contemporary visual culture, digital creativity and experimental artistic practices, including: Artists, illustrators and designers; Animators and audiovisual practitioners; Curators and cultural professionals; Independent publishers and editorial designers; Art and design educators; Researchers and students; Readers interested in digital culture and contemporary visual expression. The publication will be promoted through Galeria 5ª ao Sul’s website, social media and existing international artistic network, which includes practitioners from Europe, Asia, Africa and North America. The project seeks to encourage international artistic visibility, cultural exchange and dialogue between different creative communities. Specific readership figures, website traffic or subsequent professional opportunities cannot, however, be guaranteed. Participation packages Submitting an application is entirely free of charge. Participation fees apply exclusively to selected artists who accept the invitation to participate and confirm their chosen editorial package. Each package offers a different level of editorial development, artistic representation and multimedia integration. VISUAL — €25 Presentation of up to two visual artworks; Short artist biography and contextual information; Curated digital editorial feature; Inclusion in the expanded digital zine; Collective promotion through the gallery’s communication channels. VISUAL EXTENDED — €40 Presentation of up to four visual artworks; Artist biography and contextual information; Extended digital editorial feature; Inclusion in the expanded digital zine; Collective promotion through the gallery’s communication channels. MOTION & MEDIA — €45 Presentation of up to two audiovisual artworks; Artist biography and contextual information; Selected still images, where appropriate; Integration of time-based and multimedia content within the digital editorial environment; Inclusion in the expanded digital zine; Collective promotion through the gallery’s communication channels. EXPANDED ARTIST — €65 Presentation of up to five visual and/or audiovisual artworks; Artist biography and contextual information; Individual mini-interview exploring the artist’s creative practice; Extended multimedia editorial feature; Integration of audiovisual content, where applicable; Inclusion in the expanded digital zine; Collective promotion through the gallery’s communication channels. The editorial design and presentation of each contribution will be developed according to the characteristics of the selected artworks, allowing flexibility and creative experimentation within the digital publication. Benefits for selected artists All selected artists will receive: A professionally designed and curated digital presentation of their selected artworks; Inclusion in an independent international experimental publication; Free access to the complete digital zine; A publicly accessible online presentation of their artistic contribution; An opportunity to contextualise their creative practice through visual, audiovisual and written content; Collective promotion through Galeria 5ª ao Sul’s website and social media; A digital publication reference that may be included in their professional CVs and portfolios; Participation in an international editorial initiative bringing together diverse artistic and cultural perspectives; Full retention of the copyright and ownership of their artworks. Artists working with animation, video and other time-based media will additionally benefit from an editorial format that enables audiences to experience their moving-image works rather than limiting their presentation to static documentation. Artists selecting the Expanded Artist package will also have the opportunity to articulate their creative processes, conceptual interests and artistic approaches through an individual mini-interview. No additional publication fees will be required beyond the confirmed participation package. Purpose of participation fees Participation fees contribute towards the professional development, production and dissemination of the expanded digital zine, including: Curatorial and editorial coordination; Digital editorial design; Preparation and organisation of visual and written materials; Development of the digital publication; Multimedia integration and technical testing; Artist communication and administrative coordination; Online dissemination and collective promotion. No payment is required before selection. Artists who are not selected will not incur any charges. Selected artists are under no obligation to participate until they have accepted the invitation and confirmed their participation. Application requirements Artists are invited to submit: Examples of their artistic work; A short biography; A brief description of their artistic practice or submitted artworks; Links to audiovisual content, where applicable; Their preferred participation package; Website or social media links, where available. All submitted materials must be the artist’s own work or materials for which the artist holds the necessary permissions. Further technical requirements and instructions for submitting final materials will be communicated to selected artists. Selection process Applications will be reviewed according to their artistic quality, originality, conceptual relevance and suitability for the editorial project. The first issue is expected to feature approximately 30 international artists, depending on the quality and suitability of the applications received. The selection process aims to establish a diverse editorial environment, bringing together different artistic languages, cultural backgrounds and approaches to contemporary digital culture. Selecting a participation package does not guarantee acceptance. All applications will be subject to curatorial review. Selected artists will receive further information regarding participation confirmation, payment arrangements and final material submission. Copyright and permissions Artists retain full copyright and ownership of their submitted artworks. By confirming participation, selected artists grant Galeria 5ª ao Sul non-exclusive permission to reproduce and present the selected materials for the purposes of editorial production, digital publication, documentation and promotion of the project. Participation does not impose any exclusivity restrictions on the artists or their artworks. Artists must hold the necessary rights and permissions for all submitted visual, audiovisual and written materials, including any third-party content incorporated into their artworks, such as music, sound recordings, images or video footage. Key dates Application deadline: 10 January 2027 Selection notification: 13 January 2027 Participation confirmation and payment deadline: 20 January 2027 Final materials submission: 25 January 2027 Curatorial and editorial development: 26 January – 5 February 2027 Multimedia integration and technical testing: 6–10 February 2027 Anticipated online publication and launch: 15 February 2027 About Galeria 5ª ao Sul Galeria 5ª ao Sul is an independent contemporary art and curatorial platform based in Portugal, dedicated to ",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-10-42819ba9a4",
@@ -89349,6 +90409,35 @@
       "instagram_include": false,
       "reviewed_at": "2026-11-10",
       "editor_note": ""
+    },
+    {
+      "id": "international-2027-01-11-6cb68d70ff",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-11",
+      "time": "",
+      "title": "Open Call for Artists - 45th Community Art Exhibition in Virtual Reality",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/open-call-for-artists--th-community-art-exhibition-in-virtual-reality/11423",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-04",
+      "audience_text": "Opportunity details | Open Call for Artists - 45th Community Art Exhibition in Virtual Reality | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year. Open Call for Artists - 45th Community Art Exhibition in Virtual Reality Deadline: 11/01/2027 Circular ArtSpace Report this? Description Opportunity FAQs Make a submission Contact curator Open Call for Artists! Be part of the 45th Community Art Exhibition in Virtual Reality — an immersive and accessible showcase open to artists worldwide. This exhibition offers a unique opportunity to exhibit in a professional 3D virtual gallery and connect directly with a global audience. Don't miss it! Circular ArtSpace invites artists of all disciplines to submit their work for our next group show — the 45th Community Art Exhibition in Virtual Reality , hosted in MetArtSpace , our virtual gallery. Exhibition dates: 19 January – 7 February 2027 This will be our 45th VR group exhibition — part of a broader programme of 55 curated virtual shows, including solo exhibitions and members' collectives accessible via our website. About Circular ArtSpace Circular ArtSpace is a not-for-profit gallery based in Bristol, UK, founded in March 2022. We curate physical and virtual exhibitions, as well as artist fairs and pop-up art exhibitions, with a focus on supporting emerging and underrepresented artists. Our physical gallery in Fishponds welcomes around 300 visitors per month, while our VR exhibitions in MetArtSpace attract an average of 600 monthly visitors from around the world. All exhibitions are accessible 24/7 from any device (computer, smartphone, or tablet). Why Exhibit in VR Participating in a Virtual Reality exhibition means gaining visibility in a fast-growing and forward-looking segment of the art world. Unlike static online showcases, virtual exhibitions offer a truly immersive environment that increases viewer engagement and fosters meaningful connections. By exhibiting in this space, artists reach a global audience already invested in digital innovation — opening new doors for creative and professional growth. Participation Fees (only if selected) £20 – 1 artwork £30 – 2 artworks £40 – 3 artworks What's Included Inclusion in a professionally curated immersive virtual exhibition More than three weeks' display in MetArtSpace, accessible 24/7 from any device Augmented Reality viewing — artists and visitors can preview exhibited works in any real-world environment using a dedicated app, available for iOS and Android Downloadable PDF catalogue of the exhibition Direct contact links for each artist — no commissions, no intermediaries Promotion through Instagram, Facebook, Bluesky, Threads, Discord and listings on CuratorSpace, VASW, and Bristol Creatives (shared via their networks and social media channels) Who Can Apply Artists working in all mediums are welcome: painting, photography, video art, illustration, digital art, sculpture, printmaking, installation, and more. No theme — full creative freedom. How to Apply Submit up to 3 artworks File naming: use the artwork title (e.g. \"Artwork.jpeg\") Add the following details for each piece: Title, Size, Medium, and Price (if for sale) Include a short artist bio or artwork description (max 120 words, third person) Add your website and social media links (if applicable) File formats: 2D: .jpeg / .png (max 4MB) 3D: .gltf / .glb file via link (max 5MB) Video: .mp4 file via link (max 100MB) Dates & Deadline Deadline to apply: 11 January 2027, 23:59 GMT Exhibition: 19 January – 7 February 2027 Make a submission Contact the curator When is the deadline? 11 January 2027, 23:59 GMT. How many works can I submit? Up to three. What are the exhibition opening hours? Open 24/7. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Other opportunities Call for Work: 'Asemic: Text As Art' This is a call for artists to submit artwork or essays/articles to be published in a special... Transcendence - 4th edition Call For Artists Will future generations grasp the depth of our love, the transformations we undergo, and the... Open Call for JustArt Newspaper Club Issue 9 Open Call - Issue 9 Digital Residues More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-12-fdba99f20b",
@@ -89871,7 +90960,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-02-25-4d4b8ad7bc",

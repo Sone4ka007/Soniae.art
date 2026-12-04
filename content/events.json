@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "events": [
     {
       "id": "moscow-2025-09-03-6b54dbdbf3",
@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -76116,136 +76118,6 @@
       "reviewed_at": "2026-11-26"
     },
     {
-      "id": "moscow-2026-12-03-f8cb215c0c",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Ведьмин лес / WILDWOOD",
-      "venue": "Центр Зотов",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "новинки проката"
-      ],
-      "description": "",
-      "url": "https://centrezotov.ru/events/vedmin-les-wildwood/",
-      "source": "Центр Зотов",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-11-26",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-03-5995f84169",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Государственный Эрмитаж",
-      "venue": "Государственный Эрмитаж",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
-      "source": "Государственный Эрмитаж — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-03",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-03-2d4558a337",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Дива",
-      "venue": "Центр Зотов",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "новинки проката"
-      ],
-      "description": "",
-      "url": "https://centrezotov.ru/events/diva/",
-      "source": "Центр Зотов",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-11-26",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-03-35786e4ac8",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Дневник Бриджет Джонс / Bridget Jones’s Diary",
-      "venue": "Центр Зотов",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "снова в кино"
-      ],
-      "description": "",
-      "url": "https://centrezotov.ru/events/dnevnik-bridzhet-dzhons-bridget-joness-diary/",
-      "source": "Центр Зотов",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-11-26",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-03-16ecd0d4fa",
       "status": "rejected",
       "kind": "event",
@@ -76274,134 +76146,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "moscow-2026-12-03-54107ce919",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Исчезновение / El deshielo / The Meltdow",
-      "venue": "Центр Зотов",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "новинки проката"
-      ],
-      "description": "",
-      "url": "https://centrezotov.ru/events/ischeznovenie-el-deshielo-the-meltdown/",
-      "source": "Центр Зотов",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-11-26",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-03-a7d21e5309",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Лекция «Авторский отпечаток»",
-      "venue": "РГБМ",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "Лекция «Авторский отпечаток» 16+ 3 декабря 2026 (четверг) 19:00 Малый зал (Вход № 2) Вход свободный 2026-12-3 19:00 2026-12-3 19:00 Europe/Moscow Лекция «Авторский отпечаток» Как сделать первые шаги в искусстве и понять, что ты можешь быть художником? РГБМ, Малый зал (Вход № 2) РГБМ info@rgub.ru Как сделать первые шаги в искусстве и понять, что ты можешь быть художником? Узнаем, где брать темы для работ, и разберёмся, как идентичность и личный опыт влияют на художественную практику. Поговорим о культурной, гендерной, социальной и профессиональной идентичности, а также о том, как события, воспоминания, эмоции и телесный опыт становятся источником художественного высказывания. На примерах работ современных художников проследим, как авторы обращаются к личной истории и коллективному опыту. В финале обсудим, как индивидуальные переживания связаны с социальным и историческим контекстом. Лекция посвящена выставке «Фактура фактора». Лектор: Варвара Гранкова, российская мультидисциплинарная художница, перформансистка и исследовательница, работающая на стыке социального искусства, экологии и феминизма. Основательница школы «Артист Стейтмент»",
-      "url": "https://rgub.ru/schedule/item.php?new_id=50171",
-      "source": "Российская государственная библиотека для молодёжи — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-01",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-03-ed94f9a21c",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Лучший короткий метр фестиваля «ПитерКиТ» покажут на «Ленфильме»",
-      "venue": "",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [],
-      "description": "9 декабря в рамках киноклуба «Ленфильма» в большом зале киностудии пройдёт показ лучших короткометражных фильмов фестиваля «ПитерКиТ» (2020-2025). Зрители увидят самые яркие игровые и анимационные картины, которые стали победителями фестиваля за последние годы. После показа можно задать свои вопросы авторам и поделиться впечатлениями.",
-      "url": "https://spbcult.ru/news/anonsy/luchshiy-korotkiy-metr-festivalya-piterkit-pokazhut-na-lenfilme/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-03",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-03-19606f2101",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Медленное чтение на французском языке: «Кармен» Проспера Мериме",
-      "venue": "РГБМ",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [],
-      "description": "Медленное чтение на французском языке: «Кармен» Проспера Мериме 12+ 3 декабря 2026 (четверг) 19:00 Зал редкой книги Вход свободный 2026-12-3 19:00 2026-12-3 19:00 Europe/Moscow Медленное чтение на французском языке: «Кармен» Проспера Мериме Желательный минимальный уровень знания языка — А2 РГБМ, Зал редкой книги РГБМ info@rgub.ru Желательный минимальный уровень знания языка — А2 Знаменитая новелла французского писателя впервые была опубликована в 1845 году. История о страстной цыганке Кармен и солдате Хосе, чья любовь приводит к трагедии, стала одним из самых известных сюжетов мировой литературы и легла в основу оперы Жоржа Бизе. Мы продолжим читать и переводить «Кармен» в оригинале. Разберём новеллу, обсудим особенности авторского стиля, поработаем с лексикой и грамматическими конструкциями. Также поговорим о том, как образ Кармен менялся в переводах на русский язык и в музыкальной традиции. Ведущая: Татьяна Сосенская, преподаватель французского языка",
-      "url": "https://rgub.ru/schedule/item.php?new_id=50170",
-      "source": "Российская государственная библиотека для молодёжи — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-01",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-03-84b65b4d8b",
       "status": "rejected",
       "kind": "event",
@@ -76426,34 +76170,6 @@
       "price_type": "free",
       "availability_evidence": "",
       "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-03-5bf68881ae",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "",
-      "title": "Сокровища и чудовища древнего мира",
-      "venue": "Еврейский музей и центр толерантности",
-      "address": "",
-      "price": 1100,
-      "price_text": "1100 ₽",
-      "registration": null,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "1 100 ₽ - разовое занятие 4 000 ₽ - абонемент на четыре занятия Сентябрь посвятим таинственной Египетской цивилизации: три занятия с мастер-классами для детей 5 — 7 лет, где дети познакомятся с древней историей Египта! Программа 03 декабря 2026 (16:00-17:00) 10 декабря 2026 (16:00-17:00) 17 декабря 2026 (16:00-17:00) 24 декабря 2026 (16:00-17:00)",
-      "url": "https://www.jewish-museum.ru/events/sokrovishcha-i-chudovishcha-drevnego-mira/",
-      "source": "Еврейский музей и центр толерантности",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-03",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -76552,82 +76268,6 @@
       "reviewed_at": "2026-11-23"
     },
     {
-      "id": "moscow-2026-10-25-c40e7952b7",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "12:00",
-      "title": "Воркшопы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/workshops/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
-    },
-    {
-      "id": "moscow-2026-10-25-fefbfbd35d",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "12:00",
-      "title": "Курсы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/course/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
-    },
-    {
       "id": "spb-2026-12-03-d49178cd77",
       "status": "rejected",
       "kind": "event",
@@ -76654,96 +76294,6 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-03-0712ceb2e5",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "16:00",
-      "title": "лекция «",
-      "venue": "Музей Москвы",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://t.me/mosmuseum/7697",
-      "source": "Музей Москвы — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "official_telegram_fallback_needs_primary_event_link",
-      "discovered_at": "2026-11-30",
-      "editor_note": "",
-      "reviewed_at": "",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "spb-2026-12-03-3b879b81c6",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "title": "Если у вас есть желание погулять по Петербургу, посетить выставку или сходить в кафе, то это отличная возможность найти компанию",
-      "venue": "Открытая гостиная",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "событие"
-      ],
-      "description": "При регистрации вы заполняете анкету в специальном телеграм-боте; За день до события вам придет рассылка с анкетами других участников; У вас будет от 3 до 8 бесед с самыми разными людьми, которые тоже ищут друзей. Не откладывайте регистрацию на потом: чтобы всем было комфортно, количество мест ограничено. — Серафима Николаева, организатор знакомств для дружбы и любви в Санкт-Петербурге «ФСД Тёплые знакомства Friendly Speed Dating»",
-      "url": "https://t.me/open_living/3237",
-      "source": "Открытая гостиная — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-11-24",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-03-6e7ac94eb1",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "title": "ÐÑÐ¾Ð²ÐµÑÐºÐ° Ð±ÑÐ°ÑÐ·ÐµÑÐ° Ð¿ÐµÑÐµÐ´ Ð¿ÐµÑÐµÑ Ð¾Ð´Ð¾Ð¼ Ð½Ð° tsentralnaya-events.timepad.ru",
-      "venue": "Библиотека Маяковского",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "диалог"
-      ],
-      "description": "Адаптивность и эмпатия: почему полезно узнать, как люди с инвалидностью занимаются спортом На встрече участники поговорят о спорте как об инструменте для выстраивания диалога между людьми с разным жизненным опытом. Спикеры поделятся мнением, какие коммуникативные навыки развивает адаптивный спорт и надо ли говорить об инвалидности с детьми. Наталья Камолинкова — мастер спорта, член сборной Петербурга по регби на колясках и сборной России по трейл-ориентированию; Сергей Александров — участник Паралимпиады-2018 по горным лыжам (ПОДА), тренер сборной СПб;",
-      "url": "https://tsentralnaya-events.timepad.ru/event/4301564/",
-      "source": "Библиотека Маяковского — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-11-28",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-03-f7e466876f",
@@ -76890,43 +76440,6 @@
       "reviewed_at": "2026-11-26"
     },
     {
-      "id": "moscow-2026-12-03-1b00bde016",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-03",
-      "time": "19:45",
-      "title": "Специальный показ. Взрослые под присмотром / Arkipelag",
-      "venue": "Центр Зотов",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "спецпоказ"
-      ],
-      "description": "",
-      "url": "https://centrezotov.ru/events/speczialnyj-pokaz-vzroslye-pod-prismotrom-arkipelag/",
-      "source": "Центр Зотов",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-11-26",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "international-2026-12-04-05b9b2ab9c",
       "status": "check",
       "kind": "open_call",
@@ -77067,6 +76580,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-04-5995f84169",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-04",
+      "time": "",
+      "title": "Государственный Эрмитаж",
+      "venue": "Государственный Эрмитаж",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
+      "source": "Государственный Эрмитаж — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-04-fc4f5d28f2",
       "status": "new",
       "kind": "event",
@@ -77160,7 +76699,7 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03"
     },
     {
@@ -77358,6 +76897,82 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-10-25-c40e7952b7",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "moscow-2026-10-25-fefbfbd35d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-04",
+      "time": "12:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
     },
     {
       "id": "moscow-2026-12-04-422be2d050",
@@ -77626,7 +77241,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-04-da81792ce4",
@@ -77690,7 +77307,7 @@
       "discovered_at": "2026-12-01",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -77765,7 +77382,7 @@
       "audience_text": "Opportunity details | Open Call for JustArt Newspaper Club Issue 9 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register Open Call for JustArt Newspaper Club Issue 9 Deadline: 05/12/2026 Jenny Ping Lam Lin Report this? Description Make a submission Contact curator Open Call - Issue 9 Digital Residues In an era of technological hyper-acceleration, we leave behind an expanding landscape of digital detritus: obsolete formats, corrupted data, forgotten archives and emotional traces embedded within our screens. For Issue 9, Digital Residues, JustArt invites artists, curators and writers to examine the blind spots of the virtual world and explore what remains when digital promises of seamless connectivity and permanence begin to fracture. We are particularly interested in the shifting relationship between human creativity and artificial intelligence. As generative technologies reshape artistic practice, how do we negotiate authorship, agency, and creative freedom? Should we defend the boundaries of human craftsmanship, or embrace collaboration with intelligent systems to expand the possibilities of expression? We welcome submissions that investigate the material, cultural, and psychological tensions between human expression and machine learning. From digital decay and forgotten archives to algorithmic aesthetics, technological memory and acts of creative resistance, we invite you to reconsider the remnants of our increasingly automated world. What does it mean to create, remember, and resist in a world shaped by machines? What We’re Looking For: Artists: Submit 5-8 images of your artwork, along with a description of your work, your bio, and an artist statement. Curators: Share your past projects, project concepts, and your bio, along with 5-8 accompanying images Participation Fee: £38 (Required for selected participants) - Includes a digital copy Social Media Exposure: Your work will be highlighted on our platforms - JustArt Collective Instagram and website. 5K+ Followers on Instagram, and we are growing! Monthly reviewers on Instagram: 50K+ Distribution: The newspaper will be distributed at various art exhibitions and bookshops across the UK. Bookshops: NewBridge Books (Newcastle Upon Tyne) Kafka Bookshop (London) Good Press (Glasgow) Books From Below (Newcastle Upon Tyne) The JustArt newspaper club (Print) ISSN 2979-5494 The JustArt newspaper club (Online) ISSN 2979-5508 We will feature participants on JustArt Collective social media. As a member of the JustArt community, we will select 1-2 participants for free exhibitions with JustArt. Past selected artists for free exhibitions: Jingyun Guan (Issue1): The Hechyeomoyeo 17 Exhibition in Dublin Aitor Moncho Tudanca (Collective Voices 1st Edition) and Anthony Hodgson(Collective Voices 1st Edition): HCMY Mexicali 2026 in Mexico Jingyun Guan (Issue 1) and Bahar Talebi Najafabadi (Issue 3): Human Voyage: The Day We Leave the Shore Exhibition in London Jenny Ping Lam Lin (Issue 4) and Esther Xiang (Issue 3): The Hechyeomoyeo 13 Exhibition in Thailand Sarah Muwanga (Issue 2) and Chaeyeon Kang (Issue 3): The Shape of Anxiety Exhibition in London Sean BW Parker and Sarah Muwanga (Issue 2): Borderlines Exhibition in London About US: Additional Opportunity Artists participating in this program will be prioritised for invitations to participate in JustArt Collective’s future art exhibitions. About JustArt Collective: JustArt Collective is a dynamic group of artists and curators united by a shared passion for the arts. Originally founded in Hong Kong, the collective is now actively engaged in the UK. Throughout our creative journey, we have recognised the vital role of community within the art world. Our mission is to bring together everyone involved in JustArt projects to form a vibrant new community. We encourage open dialogue and the exchange of ideas on a wide range of art-related topics. This includes not only discussions about artistic practices but also the exploration of how to make art more accessible and visible to a broader audience. By fostering these conversations, we aim to inspire fresh perspectives and a deeper appreciation for art among our community and the wider public. Through collaboration and sharing, we hope to cultivate an environment where creativity thrives and everyone's voice is heard. Join us as we work to redefine the art community and enrich our collective experience. For our newspaper, the first print run will be 50 copies. After we sell out the first round (normally sold out during preorder). We will do 30-50 copies for the second round (distributed at bookshops and exhibitions). More information about JustArt Collective can be found on our official website and Instagram account: @Justart_Collective Make a submission Contact the curator You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities The 17th Annual Pound Arts Open Exhibition Thank you for submitting your work to the 17th annual Pound Arts Open Exhibition. Please read... Revolution: Open Call for artists in any medium REVOLUTION What is REVOLUTION? Your ideas may be framed in terms of change, transformation, ... Life models wanted in Durham and Hartlepool Looking for life models for regular monthly in-person sessions in Durham, North East England.... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-03",
+      "availability_checked_at": "2026-12-04",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
@@ -77823,7 +77440,7 @@
       "categories": [
         "лекция"
       ],
-      "description": "Зул 6+ 5 декабря 2026 (суббота) 12:00 Зал визуальных искусств, Кабинет художника, Рыбный зал Вход свободный 2026-12-5 12:00 2026-12-5 12:00 Europe/Moscow Зул Празднуем калмыцкий Новый год: праздник света и семейного тепла РГБМ, Зал визуальных искусств, Кабинет художника, Рыбный зал РГБМ info@rgub.ru Празднуем калмыцкий Новый год: праздник света и семейного тепла В этот день калмыки отмечают общий день рождения всего народа, зажигают лампады, чтобы свет победил тьму, произносят йорял, в которых младшие получают от старших напутствие и опору. Один день, в котором соединяются память, тепло семьи и надежда на добрый год — как это живёт в обрядах и почему до сих пор важно. Что вас ждёт: 12:00 | Рыбный зал — Выставка Вы погрузитесь в волшебный мир калмыцких сказок для детей с яркими и тёплыми иллюстрациями, а также познакомитесь с книгами об обрядах и традициях народа от издательство «Бумба». Также здесь будут представлены авторские куклы в национальных костюмах от художника Галины Ушановой, вышивка, аксессуары и национальная одежда от бренда RDNI_etno дизайнера Оксаны Немгировой и сувениры из кожи от мастера по коже Натальи Джем. 12:00–15:00 | Кабинет художника — Мастер-класс по калмыцкой национальной игре-головоломке Начнём с того, как играть в эту игру, а продолжим настоящим состязанием. Победителей ждут призы: обладатель 1 места получит сертификат на посещение экологического маршрута «Страна Бумба» (включая посещение «Розового озера», «поющих» барханов, музея-кибитки и дегустацию национальных блюд), а обладатель 2-го — сувенирную игру-головоломку. 15:00 | Зал визуальных искусств — Лекция Оксаны Немгировой о Зуле Оксана расскажет, почему в Зул всё становятся старше на один год — и как это объединяет народ, поговорит о лампадах и обряда «продления жизни». Также узнаем, что такое йорял и в чём кроется их смысл. 15:30 | Центральный холл — «Степные мелодии» Музыкальный номер, в котором звучит дыхание простора, в исполнении Джиргал Дорджиевой и Оксаны Немгировой. «Приходите всей семьёй на праздник — здесь каждый найдёт своё» , — добавляют кураторы.",
+      "description": "Зул 6+ 5 декабря 2026 (суббота) 12:00 Центральный холл, Кабинет художника, Рыбный зал Вход свободный 2026-12-5 12:00 2026-12-5 12:00 Europe/Moscow Зул Празднуем калмыцкий Новый год: праздник света и семейного тепла РГБМ, Центральный холл, Кабинет художника, Рыбный зал РГБМ info@rgub.ru Празднуем калмыцкий Новый год: праздник света и семейного тепла В этот день калмыки отмечают общий день рождения всего народа, зажигают лампады, чтобы свет победил тьму, произносят йорял, в которых младшие получают от старших напутствие и опору. Один день, в котором соединяются память, тепло семьи и надежда на добрый год — как это живёт в обрядах и почему до сих пор важно. Что вас ждёт: 12:00 | Рыбный зал — Выставка Вы погрузитесь в волшебный мир калмыцких сказок для детей с яркими и тёплыми иллюстрациями, а также познакомитесь с книгами об обрядах и традициях народа от издательство «Бумба». Также здесь будут представлены авторские куклы в национальных костюмах от художника Галины Ушановой, вышивка, аксессуары и национальная одежда от бренда RDNI_etno дизайнера Оксаны Немгировой и сувениры из кожи от мастера по коже Натальи Джем. 12:00–15:00 | Кабинет художника — Мастер-класс по калмыцкой национальной игре-головоломке Начнём с того, как играть в эту игру, а продолжим настоящим состязанием. Победителей ждут призы: обладатель 1 места получит сертификат на посещение экологического маршрута «Страна Бумба» (включая посещение «Розового озера», «поющих» барханов, музея-кибитки и дегустацию национальных блюд), а обладатель 2-го — сувенирную игру-головоломку. 15:00 | Центральный холл — Лекция Оксаны Немгировой о Зуле Оксана расскажет, почему в Зул всё становятся старше на один год — и как это объединяет народ, поговорит о лампадах и обряда «продления жизни». Также узнаем, что такое йорял и в чём кроется их смысл. 15:30 | Центральный холл — «Степные мелодии» Музыкальный номер, в котором звучит дыхание простора, в исполнении Джиргал Дорджиевой и Оксаны Немгировой. «Приходите всей семьёй на праздник — здесь каждый найдёт своё» , — добавляют кураторы.",
       "url": "https://rgub.ru/schedule/item.php?new_id=50176",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -77890,7 +77507,7 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03",
       "editor_overrides": {
         "status": "approved",
@@ -78093,7 +77710,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-05-e3aefd4737",
@@ -78244,7 +77863,7 @@
       "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03"
     },
     {
@@ -78450,7 +78069,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-05-79fe60f4fa",
@@ -78541,9 +78162,9 @@
       "discovered_at": "2026-11-29",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "sold_out",
-      "availability_checked_at": "2026-12-03",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
         "instagram_include": false
@@ -78739,9 +78360,9 @@
       "discovered_at": "2026-11-29",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "sold_out",
-      "availability_checked_at": "2026-12-03",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -78806,7 +78427,7 @@
       "discovered_at": "2026-11-28",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -78838,7 +78459,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-05-e83aa45bd5",
@@ -78873,7 +78496,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-05-416058debe",
@@ -78994,7 +78619,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-06-42e262a1a0",
@@ -79048,9 +78675,9 @@
       "discovered_at": "2026-11-06",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "sold_out",
-      "availability_checked_at": "2026-12-03",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -79116,7 +78743,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-06-e80f39a559",
@@ -79142,7 +78771,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -79305,7 +78934,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -79382,7 +79011,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-06-d6f6e226ca",
@@ -79598,7 +79229,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -79635,7 +79266,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-06-ad38968bbb",
@@ -79675,6 +79308,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-06-06a82b0bc8",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-06",
+      "time": "18:00",
+      "title": "«КоЛаб Простые числа». Зачем в XXI веке нужно образование? Встреча с Артемом Соловейчиком",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "диалог"
+      ],
+      "description": "Принято говорить, что мы сталкиваемся со сверхинтенсивными вызовами, и ответ на эти вызовы требует предварительного переосмысления оснований наших обычных решений. Взаимодействуя с детьми в практиках воспитания и обучения, мы также обнаруживаем своё беспокойство — достаточны ли наши усилия, чтобы подготовить детей к небывалому будущему?",
+      "url": "https://www.newhollandsp.ru/events/education/colab-soloveychik/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-06-02883befa7",
       "status": "new",
       "kind": "event",
@@ -79698,7 +79359,7 @@
       "discovered_at": "2026-11-29",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -79868,7 +79529,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-07-ddfb8555bc",
@@ -80339,9 +80002,11 @@
       "discovered_at": "2026-12-03",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-08-d49178cd77",
@@ -80447,6 +80112,43 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-08-bca2e617e3",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "title": "Форум-театр «Школа: изменить сценарий» в CoLab «Простые числа»",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "встреча"
+      ],
+      "description": "Звонки, парты, перемены, контрольные, педсоветы и родительские собрания. Школьная жизнь разворачивается по знакомому сценарию, в котором у каждого своя роль, свои правила и ожидания. Учитель объясняет, ученик отвечает, директор принимает решения, родители задают вопросы.",
+      "url": "https://www.newhollandsp.ru/events/education/colab-forum-theater/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-11-12",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-11-13"
+    },
+    {
       "id": "spb-2026-12-08-378b993b6a",
       "status": "rejected",
       "kind": "event",
@@ -80483,7 +80185,7 @@
       "city": "spb",
       "date": "2026-12-08",
       "time": "18:30",
-      "title": "ÐÑÐ¾Ð²ÐµÑÐºÐ° Ð±ÑÐ°ÑÐ·ÐµÑÐ° Ð¿ÐµÑÐµÐ´ Ð¿ÐµÑÐµÑ Ð¾Ð´Ð¾Ð¼ Ð½Ð° otkrytaya-gostinaya.timepad.ru",
+      "title": "Название требует проверки",
       "venue": "Открытая гостиная",
       "address": "",
       "price": null,
@@ -80492,11 +80194,11 @@
       "categories": [
         "встреча"
       ],
-      "description": "В этом месяце мы обратимся к рассказу Ги де Мопассана «Драгоценности». Обогатим наш словарный запас, расширим кругозор, а главное — почувствуем себя творцами и поможем Ги де Мопассану переписать его историю. P.S.: читать рассказ перед встречей НЕ рекомендуется Мероприятие проводится полностью на французском языке и подходит для тех, у кого уровень от В1. Ведущая клуба — Лариса Шакунова, преподавательница французского языка, выпускница Восточного факультета Санкт-Петербургского государственного университета (DALF C1), авторка",
+      "description": "P.S.: читать рассказ перед встречей НЕ рекомендуется Мероприятие проводится полностью на французском языке и подходит для тех, у кого уровень от В1. Ведущая клуба — Лариса Шакунова, преподавательница французского языка, выпускница Восточного факультета Санкт-Петербургского государственного университета (DALF C1), авторка подкаста о языках и культуре «хо-ро-шо!» («ÇA VA»)",
       "url": "https://otkrytaya-gostinaya.timepad.ru/event/4327909/",
       "source": "Открытая гостиная — официальный Telegram",
       "checked_at": "",
-      "review_reason": "curated_telegram_source",
+      "review_reason": "curated_telegram_source, invalid_title_from_description",
       "discovered_at": "2026-11-29",
       "price_type": "unknown",
       "availability_evidence": "",
@@ -80530,9 +80232,9 @@
       "discovered_at": "2026-12-02",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "sold_out",
-      "availability_checked_at": "2026-12-03",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -80939,7 +80641,7 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03",
       "editor_overrides": {
         "registration": false,
@@ -81138,9 +80840,9 @@
       "discovered_at": "2026-12-01",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "sold_out",
-      "availability_checked_at": "2026-12-03",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
         "instagram_include": false
@@ -81175,7 +80877,7 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03"
     },
     {
@@ -81204,7 +80906,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-09-6728d10afb",
@@ -81398,7 +81102,35 @@
       "discovered_at": "2026-12-03",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-09-214080e1da",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-09",
+      "time": "19:40",
+      "title": "Лектор — Марина Дмитриевская, главный редактор «Петербургского театрального журнала». Встреча проходит в рамках",
+      "venue": "Библиотека Маяковского",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "Театр оттепели. Ленинград Оттепель — время ослабления цензуры, «неповиновения» (как охарактеризовал его Сергей Чупринин), надежд и их краха — по-разному проходила в двух столицах. В Москве эта эпоха дала толчок к рождению новых театров. В Ленинграде всё было иначе. Символами оттепели здесь стали великий спектакль Александра Володина и Георгия Товстоногова «Пять вечеров», Иннокентий Смоктуновский в роли Мышкина и так и не появившийся театр Евгения Шифферса, который, по мнению свидетелей того времени, мог стать известнее молодой Таганки.",
+      "url": "https://pl.spb.ru/events/detail.php?ELEMENT_ID=48d8cf8a7f34088a373f9bc903efe672",
+      "source": "Библиотека Маяковского — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -81432,6 +81164,62 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-fa69f8b311",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "",
+      "title": "Взрослые под присмотром (Дубляж) / Arkipelag",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "новинки проката"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/vzroslye-pod-prismotrom-dublyazh-arkipelag/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-3366d3fccf",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "",
+      "title": "Взрослые под присмотром / Arkipelag",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "новинки проката"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/vzroslye-pod-prismotrom-arkipelag/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-10-da99cec964",
@@ -81521,7 +81309,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-10-672fc95973",
@@ -81580,6 +81370,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-acf0f6b535",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "",
+      "title": "Сумерки. Сега. Рассвет: Часть 1 / The Twilight Saga: Breaking Dawn — Part 1",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "снова в кино"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/sumerki-sega-rassvet-chast-1-the-twilight-saga-breaking-dawn-part-1/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-10-734741274c",
@@ -81798,9 +81616,11 @@
       "discovered_at": "2026-11-25",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-10-e6b1aa9fbb",
@@ -81912,6 +81732,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-23"
+    },
+    {
+      "id": "moscow-2026-12-10-4fff82254e",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "title": "Я тебе верю: как говорить о насилии, чтобы помогать, а не ранить",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "программа"
+      ],
+      "description": "Интерактивная лекцию о том, как мы реагируем на чужой рассказ о насилии. 10 декабря, в Международный день прав человека и последний день кампании «16 дней активных действий против насилия в отношении женщин и девочек», Центр толерантности и Центр «Сестры» проводят интерактивную лекцию о том, как мы реагируем на чужой рассказ о насилии.",
+      "url": "https://www.jewish-museum.ru/events/ya-tebe-veryu-kak-govorit-o-nasilii-chtoby-pomogat-a-ne-ranit/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-10-cb4b302f85",
@@ -82220,7 +82068,7 @@
       "discovered_at": "2026-12-03",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "start_date": "2026-12-11",
@@ -82771,32 +82619,6 @@
       "editor_note": ""
     },
     {
-      "id": "moscow-2026-12-12-6393daa0ab",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "12:00",
-      "title": "Ярмарка современного русского стиля «Светлица»",
-      "venue": "Улица Малая Ордынка, 14, стр. 1",
-      "address": "",
-      "price": 1350,
-      "price_text": "1350 ₽",
-      "registration": true,
-      "categories": [],
-      "description": "В событии примут участие более 100 локальных брендов, которые работают с культурным наследием и его духовными смыслами и воплощают их в современных изделиях. Гости смогут познакомиться с авторскими изделиями и приобрести керамику, одежду, предметы интерьера и, конечно, новогодние и рождественские украшения.",
-      "url": "https://design-mate.ru/go/events/yarmarka-sovremennogo-russkogo-stilya-svetlica",
-      "source": "Design Mate — календарь",
-      "checked_at": "",
-      "review_reason": "discovery_source_needs_primary_verification",
-      "discovered_at": "2026-12-03",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "spb-2026-12-12-c79f518cdc",
       "status": "new",
       "kind": "event",
@@ -82820,7 +82642,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -82888,7 +82710,7 @@
       "discovered_at": "2026-11-20",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -83062,7 +82884,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-12-d49178cd77",
@@ -83302,7 +83126,7 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03",
       "editor_overrides": {
         "registration": false,
@@ -83314,6 +83138,35 @@
       "instagram_include": false,
       "reviewed_at": "2026-11-13",
       "editor_note": ""
+    },
+    {
+      "id": "spb-2026-12-13-d3c2d7f7ac",
+      "status": "check",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-13",
+      "time": "",
+      "title": "Поговорили о выставке «Комната» в галерее Арт-Лига с её куратором Таей Чудиновой",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "читайте карточки, чтобы узнать, почему художница решила сочетать эскапизм и тему детство, и получить ответы на многие неочевидные вопросы.",
+      "url": "https://t.me/pushkinskaya10/1629",
+      "source": "Пушкинская-10 — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-13"
     },
     {
       "id": "spb-2026-12-13-beb38aceb4",
@@ -83407,7 +83260,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-13-1ecfd857f7",
@@ -83435,7 +83290,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-13-91c3c05e64",
@@ -83642,6 +83499,34 @@
       "editor_note": ""
     },
     {
+      "id": "spb-2026-12-13-5b2d1dff63",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "title": "В Библиотеке Комиксов (7-я Красноармейская, д.30) пройдет новая встреча клуба обсуждения комиксов.",
+      "venue": "Библиотека комиксов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "На декабрьской встрече клуба обсуждения комиксов, конечно же, зимние истории — такие, чтоб холодом повеяло от страниц, с обязательным снегом в лицо, две полярные интонации по традиции: героическое фэнтези и тихая сказка без возрастного маркера. Первый объект радости ­­­­­­­­­– первый том комикса (основная серия 2015 года) легендарного автора DC и Marvel Гранта Моррисона и художника Дэна Моры. Авторы переосмысляют фольклорный канон, возвращая образ Санты к архаике скандинавского эпоса и средневековой рыцарской баллады.",
+      "url": "https://clck.ru/3XQp6G",
+      "source": "Библиотека комиксов — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-13-ae75ac70b2",
       "status": "new",
       "kind": "event",
@@ -83812,7 +83697,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-14-91c3c05e64",
@@ -84120,7 +84007,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-15-717791ec54",
@@ -84301,7 +84190,7 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03",
       "editor_overrides": {
         "registration": false,
@@ -84691,6 +84580,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-16"
+    },
+    {
+      "id": "moscow-2026-12-17-a4f84f7759",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-17",
+      "time": "",
+      "title": "Зимние каникулы в Центре «Зотов» 2026-2027",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "программа"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/zimnie-kanikuly-v-czentre-zotov-2026-2027/",
+      "source": "Центр Зотов — отдельные события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-17-85b823200b",
@@ -85530,7 +85447,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-18-8cec522b70",
@@ -85647,7 +85566,7 @@
       "categories": [
         "лекция"
       ],
-      "description": "Лекция «Основа силуэта Галантного века: о женском костюме» 12+ 19 декабря 2026 (суббота) 14:00 Особняк Носова Стоимость: 1400 руб. 2026-12-19 14:00 2026-12-19 14:00 Europe/Moscow Лекция «Основа силуэта Галантного века: о женском костюме» Вторая лекция из цикла «Мода барокко и рококо» РГБМ, Особняк Носова РГБМ info@rgub.ru Вторая лекция из цикла «Мода барокко и рококо» После первой встречи мы убедились, сколь разнообразным был женский костюм XVII—XVIII веков. Теперь пришло время разобраться в том, что помогало даме создавать образ. Мы обсудим, какие корсеты и юбки скрывались под разными фасонами платьев и какие прически было принято с ними сочетать. Вы узнаете, что позволяла себе дама в будуаре, в чем выходила к близким друзьям и что надевала для прогулки по собственному саду. Отдельное внимание уделим «невидимым» деталям, которые не принято было демонстрировать, но которые так любили изображать художники того времени. Также мы рассмотрим маленькие мелочи, без которых образ не сложился бы: карманы, перчатки, шатлены, веера и шляпки. Лектор – Татьяна Ефремова Стоимость билета — 1400 рублей Билеты проданы",
+      "description": "Лекция «Основа силуэта Галантного века: о женском костюме» 12+ 19 декабря 2026 (суббота) 15:00 Особняк Носова Стоимость: 1400 руб. 2026-12-19 15:00 2026-12-19 15:00 Europe/Moscow Лекция «Основа силуэта Галантного века: о женском костюме» Вторая лекция из цикла «Мода барокко и рококо» РГБМ, Особняк Носова РГБМ info@rgub.ru Вторая лекция из цикла «Мода барокко и рококо» После первой встречи мы убедились, сколь разнообразным был женский костюм XVII—XVIII веков. Теперь пришло время разобраться в том, что помогало даме создавать образ. Мы обсудим, какие корсеты и юбки скрывались под разными фасонами платьев и какие прически было принято с ними сочетать. Вы узнаете, что позволяла себе дама в будуаре, в чем выходила к близким друзьям и что надевала для прогулки по собственному саду. Отдельное внимание уделим «невидимым» деталям, которые не принято было демонстрировать, но которые так любили изображать художники того времени. Также мы рассмотрим маленькие мелочи, без которых образ не сложился бы: карманы, перчатки, шатлены, веера и шляпки. Лектор – Татьяна Ефремова Стоимость билета — 1400 рублей Билеты проданы",
       "url": "https://rgub.ru/schedule/item.php?new_id=50227",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -86155,6 +86074,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-19-4f5cb4bff0",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "title": "Новогодний мастер-класс «Зимняя сказка Траугот»",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "",
+      "url": "https://mispxx-xxi.ru/about/afisha/22761/",
+      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-19-68a2f2ec8f",
       "status": "new",
       "kind": "event",
@@ -86240,7 +86187,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-20-7d49348433",
@@ -86306,7 +86255,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-20-3cc7d0008a",
@@ -86744,6 +86695,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-21-e67cd97edb",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-21",
+      "time": "",
+      "title": "Кино и театр",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://www.newhollandsp.ru/events/cinema-and-theatre/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-21-976e785497",
       "status": "new",
       "kind": "event",
@@ -86810,7 +86787,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-21-734741274c",
@@ -87030,7 +87009,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-22-422be2d050",
@@ -87121,7 +87102,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-23-5ac9744ef4",
@@ -87243,6 +87226,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-23-350f0d7c16",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-23",
+      "time": "",
+      "title": "Экскурсия по выставке «Посвященная музам. Современная мозаика»",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "",
+      "url": "https://mispxx-xxi.ru/about/afisha/22762/",
+      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-23-9dfc8f92b3",
@@ -87394,7 +87405,7 @@
       "discovered_at": "2026-11-27",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -87482,9 +87493,9 @@
       "discovered_at": "2026-11-24",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "sold_out",
-      "availability_checked_at": "2026-12-03",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -87904,7 +87915,7 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "sold_out",
+      "availability": "unknown",
       "availability_checked_at": "2026-12-03",
       "editor_overrides": {
         "registration": false,
@@ -87953,6 +87964,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-26-350f0d7c16",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "",
+      "title": "Экскурсия по выставке «Посвященная музам. Современная мозаика»",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "",
+      "url": "https://mispxx-xxi.ru/about/afisha/22765/",
+      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-26-0745347de9",
@@ -88027,7 +88066,7 @@
       "city": "moscow",
       "date": "2026-12-26",
       "time": "14:00",
-      "title": "О хэппи дэй! Предновогодний госпел хор",
+      "title": "О хэппи дэй! Предновогодний госпел хор с Hot horis",
       "venue": "Центр Зотов",
       "address": "",
       "price": null,
@@ -88052,7 +88091,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-b737973ef6",
@@ -88096,7 +88137,7 @@
       "kind": "event",
       "city": "spb",
       "date": "2026-12-26",
-      "time": "15:00",
+      "time": "16:00",
       "title": "Экскурсия по выставке «Остров Траугот»",
       "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
       "address": "",
@@ -88171,6 +88212,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-27-8e004b1b65",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-27",
+      "time": "",
+      "title": "Да, целых три дня! За это время можно успеть:",
+      "venue": "Библиотека Маяковского",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "— сдать задержанные книги без денежной компенсации; — сделать это на любой из площадок (даже если брали на другой); — списать компенсацию, если вы уже вернули издания; — начать составлять список чтения на 2027 год и взять новые книги со спокойной душой. Адреса и режим работы отделов Маяковки можно Ждём в гости вас (и книги!) Записывайте даты и пересылайте этот пост друзьям, чтобы не забыть",
+      "url": "https://pl.spb.ru/contacts/addresses/",
+      "source": "Библиотека Маяковского — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-27-422be2d050",
@@ -88709,7 +88776,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-31-195576b4b2",
@@ -89021,6 +89090,35 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-04"
+    },
+    {
+      "id": "international-2027-01-10-4eb0e92397",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-10",
+      "time": "",
+      "title": "Artist Expressions of Interest - work with Saltaire Collection and Saltaire Inspired in 2027",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/artist-expressions-of-interest--work-with-saltaire-collection-and-saltaire-inspired-in/11406",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-04",
+      "audience_text": "Opportunity details | Artist Expressions of Interest - work with Saltaire Collection and Saltaire Inspired in 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year. Artist Expressions of Interest - work with Saltaire Collection and Saltaire Inspired in 2027 Deadline: 10/01/2027 City: Saltaire | Country: United Kingdom | Saltaire Inspired Team Expenses paid Report this? Description Opportunity FAQs Make a submission Contact curator Call for Expressions of Interest November 2026 Saltaire Collection and Saltaire Inspired seek a contemporary artist to support the development and delivery of an exhibition co-produced with local community members and organisations, inspired by objects in the Saltaire Collection. About the project Saltaire Collection is working with Saltaire Inspired, professional artists, diverse local communities and education providers, to create the first community co-produced exhibition of the internationally significant Saltaire Collection in its new permanent public home at The James Roberts Centre. Through creative exploration of Collection objects, participants will become co-authors of interpretation, working with an artist to create new responses that broaden representation and reveal overlooked stories. The Saltaire Collection (archive of the UNESCO World Heritage Site, Saltaire Village, in West Yorkshire, UK) charts the history of one of the world's most important industrial communities, yet many of its stories remain unseen and unknown. Prior exhibitions have shared the factual history of Saltaire, but recent community consultations have identified a need to complement this with more creative, participatory approaches that will engage wider audiences, making the Collection more accessible and relatable. As the Collection moves into its first public home in The James Roberts Centre, a new multi-million-pound education, arts and heritage hub in Saltaire, there is a unique opportunity to rethink how people experience its resources. Saltaire Collection in partnership with Saltaire Inspired will recruit a professional contemporary artist in Winter 2026, with appointment conditional on securing ACE funding, to work with local people, volunteers, community organisations and students to create the first community-led, co-produced exhibition of the Saltaire Collection. This is not a project in which an artist simply delivers workshops or communities are consulted on finished ideas. Participants, heritage specialists and an artist will work collaboratively throughout the creative process, sharing ideas, exploring objects, experimenting with materials, developing interpretation and making creative decisions together. Participants will be active contributors to the exhibition rather than end audiences. The project will begin with local people and the artist exploring objects in the Saltaire Collection. Building on existing partnerships and inviting new participants, a series of artist-supported workshops will encourage people to respond creatively to the Collection through discussion, making, writing, sound, digital media and other contemporary artistic practice. Participants will develop individual and collaborative responses before refining ideas together through peer critique, testing and shared decision-making. These creative outcomes will shape the exhibition's interpretation, artwork and the final visitor experience. The role With support from Saltaire Collection and Saltaire Inspired, the selected artist will lead four exploratory workshop sessions held over Saltaire Arts Trail 2027 (1–3 May 2027) to engage the public, partners and volunteers and initiate ideas for themes. Supported by the Saltaire Collection Project Manager, the artist will be inducted to the full resources of Saltaire Collection and its archive, including the online catalogue, objects and replicas. Expert volunteers and Trustees will also share their in-depth knowledge, to ground the artist in the Collection and its context. Over Summer 2027 the artist will lead a further eight workshops exploring co-curation, interpretation creative development and review sound recording and oral histories, accessibility and graphic design. These workshops will inform the fabrication by the artist of an exhibition based on the co-produced outcomes of the preceding workshops. The exhibition will open to the public in October 2027. The budget An artist commission of £16,500 is available to support artist fees to deliver the workshop programme and final exhibition. This fee has been calculated based on the time commitment required and in line with Artist Union of England recommended rates of pay. A creative materials budget of £9000 is available towards materials for the workshops and final exhibition. There will be a budget of £2000 to support travel and accommodation costs for an artist should they be based outside the local area. A further budget of £950 for project documentation is available. These figures are subject to a final decision on funding for this project. Interested in working with us? At this stage we are awaiting a final decision on funding for the project but we are seeking expressions of interest from contemporary artists specialising in any media. A strong proven track record of working in contemporary art and heritage involving community and stakeholder co-production is essential. Accessibility, inclusivity and sustainability are also at the heart of our work. Artists should be able to share previous work that evidences their commitment to these values. If you would like to register interest, please complete the EOI form below. We will contact you early in 2027 with more information about how to apply. Make a submission Contact the curator Who is eligible for this opportunity? UK based contemporary artists working in any media with a strong track record of exploring contempory art, heritage and public particiaption through their practice. When is the deadline? 10th January 2027. How many works can I submit? You can submit up to 5 images of your past work. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Other opportunities Call for Work: 'Asemic: Text As Art' This is a call for artists to submit artwork or essays/articles to be published in a special... Transcendence - 4th edition Call For Artists Will future generations grasp the depth of our love, the transformations we undergo, and the... Open Call for JustArt Newspaper Club Issue 9 Open Call - Issue 9 Digital Residues More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-10-42819ba9a4",
@@ -89688,6 +89786,35 @@
       "reviewed_at": ""
     },
     {
+      "id": "international-2027-02-16-d1c8acf662",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-02-16",
+      "time": "",
+      "title": "Membership Applications Winter 2027",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/membership-applications-winter/11254",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-04",
+      "audience_text": "Opportunity details | Membership Applications Winter 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until the we return in the new year. Membership Applications Winter 2027 Deadline: 16/02/2027 Royal Society of Sculptors Report this? Description Opportunity FAQs Make a submission Contact curator The Royal Society of Sculptors champions sculpture and the artists who create it. As a member, you will join our professional network of sculptors from around the world. We support and connect our members at all stages of their career. Applications are reviewed and assessed by the sculptor Trustees of the Society's Board on an ANONYMOUS BASIS to ensure fairness so make sure you do not include your name in the statement, CV / resume or in the captions / file names of the images submitted. Prospective Members should demonstrate evidence of making sculpture in any of its forms as a significant part of a coherent professional practice. They will be selected for membership based on the quality of the application and provide evidence of: 1. Distinctive and high-quality work which adds to the language of sculpture 2. A critically engaged practice with contemporary understanding 3. Accomplished use of materials, techniques and processes Please note that those still in full-time education are not eligible for membership. If in doubt, contact us before applying. Become a Member The Royal Society of Sculptors champions sculpture and the artists who create it. As a member, you will join our professional network of sculptors from around the world. We support and connect our members at all stages of their career. Hear directly from members about their experience in the Society on the Society's Vimeo Channel Anonymous Process Applications are reviewed and assessed by the sculptor Trustees of the Society's Board on an ANONYMOUS BASIS to ensure fairness so make sure you do not include your name in the statement, CV / resume or in the captions / file names of the images submitted. The Society reviews membership applications anonymously—sometimes called “blind judging”—to make the process as fair as possible for everyone. By removing names and any identifying details, the reviewers can focus entirely on the quality of each application rather than who the applicant is. For more information, see the FAQ section Join our Creative Community Our membership gives you access to expert knowledge, advice and opportunities, expands your network and keeps you up to date. It also gives you recognition: Members and Fellows can use professional accreditation after their name, MRSS and FRSS accordingly. The sculptor members of our Board review all applications and select new members by majority vote. There are two rounds of applications each year, in winter (typically opening in December / January) and summer (typically opening in June/July). If you have any questions, please contact us. How to apply? We are open for applications twice a year. Applicants are required to submit an online application form, which comprises a short CV and artist statement, as well as up to 12 images. The entry fee is £45.00 and is non-refundable. Regrettably, we are unable to provide individual feedback on membership applications. Who is eligible to apply? Established, national or international, professional artists who make sculpture in any of its forms as a significant part of a coherent professional practice, whose work adds to the language of sculpture and who can demonstrate a high level of expertise, experience, and contemporary understanding. Successful applicants will demonstrate a high level of expertise, experience and contemporary understanding. Applicant's work should be high quality, distinctive and add to the language of sculpture, whilst also demonstrating the skilled realisation of ideas. The selection panel is keen to see evidence of enquiry and reflection. Regrettably, we are unable to provide individual feedback on membership applications. Benefits of Membership Our membership gives you access to expert knowledge, advice and opportunities, expands your network and keeps you up to date. Be part of an internationally recognised organisation with professional accreditation (Member MRSS and Fellow FRSS) and members who generously share their experience, skills and knowledge. Access member-only opportunities, including a growing number of residencies, awards, commissions and continuing professional development workshops Discover the latest opportunities, both member-only and from across the sector, in our weekly members’ e-news Promote your work online in our searchable directory of members’ portfolios; see Our Sculptors Portfolios, including a beautiful image gallery, links to your website and contact details Publicise your exhibitions and events online in Our Sculptors On View Access our online members’ area to connect with fellow sculptors both virtually and in person via the Regional Connect Groups, which meet for studio tours and talks Participate in regular regional Zoom calls hosted by your local Trustee representative Receive invitations to our private views, exhibitions, seminars and talks Feature in the Society’s archive Develop your practice with regular peer-to-peer support as part of the Connect groups led by Trustees and open to all member Are there different levels of membership? Yes, in addition to the main Membership category, it is possible for Members to be nominated as a Fellow. Fellowships are awarded by the Board in recognition of outstanding reputation, experience and talent. Membership fees The yearly fees for 2027 are: Members (MRSS): £240 per year (£60 per quarter) Fellows (FRSS): £290 per year (£72.50 per quarter) Questions? If you have any questions, please check the Frequently Asked Questions here on CuratorSpace or contact us before applying. Submission fees The following submission fees apply to this opportunity. Submission Fee - 45.00 GBP The appropriate fee will be payable using a debit or credit card after the first submission has been completed. If the submission fee allows you to submit more than once, you will be able to make further submissions after the first. Contact the curator if you have any questions about the opportunity or the submission fee, or email help@curatorspace.com if you have any questions about the payment process. Make a submission Contact the curator When is the deadline to apply? Tuesday 16 February 2027 at 5 pm UK time - please note the portal remains open until 23.59 but no technical support can be provided after 5pm. We strongly recommend you apply early as no extension to the deadline is possible. If you have questions or doubts, contact us through the Contact Curator tab or if your question is of a technical nature, contact CuratorSpace via the help (AT) curatorspace (DOT) com How much does it cost? The non-refundable fee to apply for membership is £45. If successful you will be asked to pay the membership fees of £240 per year (pro-rata). When will I find out whether my application was successful? All applicants will be informed during the week commencing 5 April 2027. Who is eligible to apply for membership of the Royal Society of Sculptors? Established, national or international, professional artists who make sculpture in any of its forms as a significant part of a coherent professional practice, whose work adds to the language of sculpture and who can demonstrate a high level of expertise, experience, and contemporary understanding. Successful applicants will demonstrate a high level of expertise, experience and contemporary understanding. Applicant's work should be high quality, distinctive and adds to the language of sculpture; whilst also demonstrating the skilled realisation of ideas. The selection panel is keen to see evidence of enquiry and reflection. Regrettably, we are unable to provide individual feedback on membership applications. Please note: Applications are reviewed and assessed by the sculptor Trustees of the Society's Board on an ANONYMOUS BASIS to ensure fairness so make sure you do not include your name in the statement, CV / resume or in the captions / file names of the images submitted. Who assesses applications for membership of the Royal Society of Sculptors? Applications are reviewed and assessed by the sculptor Trustees of the Society's Board. They are currently: Laura Ford PRSS https://sculptors.org.uk/artists/laura-ford Nick Hornby VPRSS https://sculptors.org.uk/artists/nick-hornby Barbara Beyer FRSS https://sculptors.org.uk/artists/barbara-beyer Tere Chad MRSS https://sculptors.org.uk/artists/tere-chad Andrea Geile FRSS https://sculptors.org.uk/artists/andrea-geile Anna Gillespie MRSS https://sculptors.org.uk/artists/anna-gillespie Eugene Macki MRSS https://sculptors.org.uk/artists/eugene-macki How do you decide on applications? Applications are reviewed and assessed by the sculptor Trustees of the Society's Board on an ANONYMOUS BASIS to ensure fairness so make sure you do not include your name in the statement, CV / resume or in the captions / file names of the images submitted. Established, national or international, professional artists who make sculpture in any of its forms as a significant part of a coherent professional practice, whose work adds to the language of sculpture and who can demonstrate a high level of expertise, experience, and contemporary understanding. In their application, prospective members should demonstrate evidence of making sculpture in any of its forms as a significant part of a coherent professional practice. They will be selected for membership based on the quality of the application and provide evidence of: 1. Distinctive and high quality work which adds to the language of sculpture 2. A critically engaged practice with contemporary understanding 3. Accomplished use of materials, techniques and processes Why is the Society asking that I submit the application anonymously? The Society reviews membership applications anonymously—sometimes called “blind judging”—to make the process as fair as possible for everyone. By removing names and any identifying details, the reviewers can focus entirely on the quality of each application rather than who the applicant is. This approach helps prevent unconscious bias, whether related to background, education, personal connections, or other factors that shouldn’t influence the decision. It ensures that every applicant is judged on the same criteria and given an equal opportunity to be considered. In short, blind judging supports a more objective, consistent, and fair selection process, helping the Society choose members based on merit alone. Can I apply if I am still at University? No, those still in full-time education are not eligible for membership. Those enrolled in a PhD may be eligible. If in doubt contact us before applying. How much are the membership fees? The yearly fees for 2027 are: Members (MRSS): £240 per year (£60 per quarter) Fellows (FRSS): £290 per year (£72.5 per quarter) I cannot upload my images or CV, what should I do? Contact CuratorSpace via help@curatorspace.com Who can help if I am having problems submitting my application? If you've taken a look through the CuratorSpace's FAQs and tutorials, and you still have questions that need answering, you can email CuratorSpace at help@curatorspace.com and they will get back to you as soon possible. How many works can I submit? You can submit up to 12 works in support of your application for membership. We recommend you use the FULL ALLOWANCE (ie upload 12 different works) to showcase the depth and breadth of your practice. Please make sure the images you submit have no captions that include your name or information that would identify you. What",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "international-2027-02-25-4d4b8ad7bc",
       "status": "check",
       "kind": "open_call",
@@ -89759,7 +89886,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     }
   ]
 }

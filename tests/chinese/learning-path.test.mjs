@@ -59,9 +59,9 @@ test('navigation styles and scripts are offline cached without changing progress
   assert.match(html,/id="today-entry"/);
   assert.match(html,/id="review-entry" data-action="open-review"/);
   assert.match(html,/id="mode-subnav"/);
-  assert.match(html,/learning-path\.js\?v=20261202-3/);
+  assert.match(html,/learning-path\.js\?v=20261205-2/);
   assert.match(html,/learning-path\.css\?v=20261202-3/);
-  assert.match(sw,/learning-path\.js\?v=20261202-3/);
+  assert.match(sw,/learning-path\.js\?v=20261205-2/);
   assert.match(sw,/learning-path\.css\?v=20261202-3/);
   assert.match(sw,/hsk4-chinese-lab-pwa-v\d+/);
   assert.match(read('chinese/js/progress-store.js'),/sonya-chinese-lab-progress-v1/);

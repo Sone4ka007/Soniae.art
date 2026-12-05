@@ -77985,7 +77985,7 @@
       "address": "",
       "price": 500,
       "price_text": "500 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "кинопоказ"
       ],
@@ -77999,7 +77999,14 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2026-12-05-e83aa45bd5",
@@ -79766,7 +79773,7 @@
       "address": "",
       "price": 0,
       "price_text": "Бесплатно",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "Мове тон (Mauvais Ton) — независимая арт-резиденция и творческая мастерская в Санкт-Петербурге, созданная как пространство для профессионального и личного развития женщин В основе концепции Мове тон (Mauvais Ton) — коллективная модель развития. Здесь нет закреплённых персональных мастерских: художницы разделяют общее пространство, работают в собственном ритме и становятся частью постоянно меняющегося творческого сообщества. Где: Лиговский пр-т, 99 (вход через Библиотеку «Лиговская»).",
       "url": "https://t.me/omasterskie/1971",
@@ -79778,7 +79785,14 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2026-12-08-f4a3a380dd",
@@ -79862,7 +79876,13 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-08-ea789b4ba4",

@@ -66,6 +66,10 @@ try {
   await page.locator('#lexicon-dialog .drawer-close').click();
   await page.locator('#mode-nav [data-action="stage"][data-id="games"]').click();
   assert.equal(await page.locator('#mode-subnav [data-action="mode"]').count(),7);
+  await page.locator('#mode-subnav [data-id="pairs"]').tap();
+  const pairButton=page.locator('.pair-btn').first();
+  assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopWidth),'1px');
+  assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopLeftRadius),'10px');
   await page.locator('#mode-subnav [data-id="sceneMatch"]').click();
   const picture=page.locator('.scene-match-picture');
   await page.waitForFunction(()=>document.querySelector('.scene-match-picture img')?.naturalWidth>0);

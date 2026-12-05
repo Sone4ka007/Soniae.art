@@ -944,6 +944,7 @@
 .review-session-nav [aria-current] { border-bottom: 2px solid var(--zine-blue); }
 .review-session button:focus-visible { outline: 2px solid var(--zine-blue); outline-offset: 3px; }
 </style>
+<link rel="stylesheet" href="./css/study-theme.css?v=20261205-2">
 </head>
 <body>
   <div class="site-frame">
@@ -967,7 +968,7 @@
         <div class="lesson-select-wrap"><div><label for="lesson-select" class="lesson-select-label">Выбери урок</label><select id="lesson-select" class="lesson-select"></select></div></div>
         <details class="lesson-chooser" id="lesson-chooser"><summary>Все уроки</summary><div class="lesson-tabs" id="lesson-tabs" role="group" aria-label="Выбрать урок"></div></details>
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
-        <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>МАРШРУТ ОБУЧЕНИЯ</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">◴ СЕГОДНЯ</button></div>
+        <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>Практика урока</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
         <section id="game-panel" class="game-panel" tabindex="-1" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
@@ -1004,28 +1005,28 @@
 <script src="./js/word-context.js?v=20261203-1"></script>
 <script src="./js/writing.js?v=20261203-1"></script>
 <script src="./js/scene-match.js?v=20261202-3"></script>
-<script src="./js/learning-path.js?v=20261202-3"></script>
+<script src="./js/learning-path.js?v=20261205-2"></script>
 <script src="./js/hsk3-base.js?v=20261112-1"></script>
 <script src="./js/sentence-coach.js?v=20261112-2"></script>
 <script>
 const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
 const modeInfo = [
-  { id: 'today', icon: '◴', title: 'СЕГОДНЯ' },
-  { id: 'words', icon: '◖', title: 'СЛОВАРЬ + ЗВУК' },
-  { id: 'pairs', icon: '↔', title: 'ПАРЫ' },
-  { id: 'sceneMatch', icon: '▤', title: 'СЛОВА И ПРЕДМЕТЫ' },
-  { id: 'translate', icon: '中', title: 'ИЕРОГЛИФ → ПЕРЕВОД' },
-  { id: 'reverse', icon: 'Я', title: 'ПЕРЕВОД → ИЕРОГЛИФ' },
-  { id: 'build', icon: '▦', title: 'СОБЕРИ СЛОВО' },
-  { id: 'review', icon: '◴', title: 'ПОВТОРЕНИЕ · ANKI' },
-  { id: 'input', icon: '文', title: 'ИСТОРИИ · ПО ГЛАВАМ' },
-  { id: 'story', icon: '◎', title: 'СЮЖЕТ · КВЕСТ' },
-  { id: 'sentence', icon: '句', title: 'СОБЕРИ ПРЕДЛОЖЕНИЕ' },
-  { id: 'substitute', icon: '填', title: 'ПОДСТАНОВКА СЛОВ' },
-  { id: 'progress', icon: '◫', title: 'МОЙ ПРОГРЕСС' },
-  { id: 'writing', icon: '✎', title: 'ПИСЬМО · ИЕРОГЛИФЫ' },
-  { id: 'video', icon: '▷', title: 'ВИДЕО' },
+  { id: 'today', icon: '◴', title: 'Сегодня' },
+  { id: 'words', icon: '◖', title: 'Словарь + звук' },
+  { id: 'pairs', icon: '↔', title: 'Пары' },
+  { id: 'sceneMatch', icon: '▤', title: 'Слова и предметы' },
+  { id: 'translate', icon: '中', title: 'Иероглиф → перевод' },
+  { id: 'reverse', icon: 'Я', title: 'Перевод → иероглиф' },
+  { id: 'build', icon: '▦', title: 'Собери слово' },
+  { id: 'review', icon: '◴', title: 'Повторение · anki' },
+  { id: 'input', icon: '文', title: 'Истории · по главам' },
+  { id: 'story', icon: '◎', title: 'Сюжет · квест' },
+  { id: 'sentence', icon: '句', title: 'Собери предложение' },
+  { id: 'substitute', icon: '填', title: 'Подстановка слов' },
+  { id: 'progress', icon: '◫', title: 'Мой прогресс' },
+  { id: 'writing', icon: '✎', title: 'Письмо · иероглифы' },
+  { id: 'video', icon: '▷', title: 'Видео' },
 ];
 const progressDefaults = { xp: 0, correct: 0, attempts: 0, stories: {}, weak: {}, sound: true, rate: 0.9, saved: {}, srs: {}, ciDone: {}, questWords: {}, mnemonicSeen: {}, reviewDir: "hanzi", reviewScope: "all", lastLessonId: 1, lastMode: "today", lastStudyMode: "words", lastGameMode: "pairs", lastPracticeMode: "writing" };
 const stored = ChineseLabProgress.load(progressDefaults);
@@ -1108,9 +1109,9 @@ function speech(text, force = true) {
 function autoSpeech(text) { if (state.interacted) speech(text, false); }
 function speakButton(text, label='Послушать') { return `<button type="button" class="speak-inline" data-speak="${esc(text)}" aria-label="${esc(label)}: ${esc(text)}">◖))</button>`; }
 function header(title, desc = '', tag = '') {
-  const head = `<div class="panel-head"><div><div class="eyebrow">${esc(lesson().label.toUpperCase())} / ${esc(lesson().topic.toUpperCase())}</div><h3>${esc(title)}</h3>${desc?`<p class="panel-desc">${esc(desc)}</p>`:''}</div>${tag ? `<span class="chip">${esc(tag)}</span>` : ''}</div>`;
+  const head = `<div class="panel-head"><div><div class="eyebrow">${esc(lesson().label)} · ${esc(lesson().topic)}</div><h3>${esc(title)}</h3>${desc?`<p class="panel-desc">${esc(desc)}</p>`:''}</div>${tag ? `<span class="chip">${esc(tag)}</span>` : ''}</div>`;
   return head + (ChineseLabSessions.modes.has(state.mode)
-    ? '<div class="exercise-resume-bar"><span>АВТОСОХРАНЕНИЕ ЗАДАНИЙ</span><button type="button" data-action="exercise-restart">НАЧАТЬ ЗАНОВО ↻</button></div>'
+    ? '<div class="exercise-resume-bar"><span>Прогресс сохраняется</span><button type="button" data-action="exercise-restart">Начать заново</button></div>'
     : '');
 }
 function activateLesson(id) {
@@ -1797,7 +1798,7 @@ function renderPairs(){
   const done=g.covered+g.matched.length;
   if(done>=g.total){$('#game-panel').innerHTML=completedBlock('ВСЕ ПАРЫ НАЙДЕНЫ','Пройдены все '+g.total+' слов.','pairs');return;}
   const column=(items,side)=>items.map(w=>`<button type="button" class="pair-btn ${side==='left'?'is-zh':''} ${g.matched.includes(w.hanzi)?'is-matched':''} ${(side==='left'?g.chosenLeft:g.chosenRight)===w.hanzi?'is-selected':''}" data-action="pair" data-side="${side}" data-id="${esc(w.hanzi)}" ${g.matched.includes(w.hanzi)?'disabled':''}>${esc(side==='left'?w.hanzi:w.ru)}</button>`).join('');
-  $('#game-panel').innerHTML=`${header('СОЕДИНИ ПАРЫ','Соединяй пары, пока не пройдёшь все слова урока. Следующая группа появится автоматически.',`НАЙДЕНО ${done}/${g.total}`)}<div class="progress-track" role="progressbar" aria-label="Пройдено слов" aria-valuemin="0" aria-valuemax="${g.total}" aria-valuenow="${done}"><div style="width:${100*done/g.total}%"></div></div><div class="pairs-grid"><div class="pairs-column">${column(g.left,'left')}</div><div class="pairs-column">${column(g.right,'right')}</div></div><p class="progress-foot">Осталось слов: ${g.total-done}. Клик по иероглифу воспроизводит произношение. ${esc(g.notice)}</p>`;
+  $('#game-panel').innerHTML=`${header('Соедини пары','Найди перевод каждого слова. Следующая группа откроется автоматически.',`Найдено ${done}/${g.total}`)}<div class="progress-track" role="progressbar" aria-label="Пройдено слов" aria-valuemin="0" aria-valuemax="${g.total}" aria-valuenow="${done}"><div style="width:${100*done/g.total}%"></div></div><div class="pairs-grid"><div class="pairs-column">${column(g.left,'left')}</div><div class="pairs-column">${column(g.right,'right')}</div></div><p class="progress-foot">Осталось слов: ${g.total-done}. Клик по иероглифу воспроизводит произношение. ${esc(g.notice)}</p>`;
 }
 function initQuiz(){const questions=isReviewLesson()?shuffle(lesson().words):sample(lesson().words,10);state.game={questions,index:0,answered:false,correct:0,selected:-1,choices:[],analysisIndex:-1};prepareChoices();}
 function prepareChoices(){const g=state.game;if(g.index>=g.questions.length)return;const answer=g.questions[g.index];g.choices=shuffle([answer,...sample(lesson().words.filter(x=>x.hanzi!==answer.hanzi && x.ru!==answer.ru),3)]);}

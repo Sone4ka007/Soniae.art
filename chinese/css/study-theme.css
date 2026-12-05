@@ -1,0 +1,104 @@
+:root {
+  --paper: #f7f6f2;
+  --white: #fff;
+  --ink: #222628;
+  --muted: #565d64;
+  --line: #c9cdd0;
+  --soft: #f0f1f0;
+  --accent-soft: #edf2f8;
+  --accent-hover: #e3ebf5;
+  --zine-blue: #28558e;
+  --zine-blue-dark: #1d416e;
+  --zine-paper: var(--paper);
+  --study-radius: 16px;
+  --control-radius: 10px;
+  --study-heading: Georgia, "Times New Roman", serif;
+}
+body { background: var(--paper); color: var(--ink); }
+body .site-frame > header.topbar,
+.hero.hero-editorial { background: var(--paper); border-bottom: 1px solid var(--line); }
+body .site-frame > header.topbar .brand-divider,
+body .site-frame > header.topbar .topbar-line { background: var(--line); }
+body .site-frame > header.topbar :is(.cl-auth-header .cl-account, .streak-header) {
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 650;
+}
+body .site-frame > header.topbar .cl-auth-header .cl-account.is-signed-in {
+  border-color: var(--line);
+  background: var(--accent-soft);
+  color: var(--zine-blue-dark);
+}
+body .site-frame > header.topbar .brand-wordmark { font-family: var(--study-heading); letter-spacing: 0; }
+.hero-editorial h1,
+.lesson-intro.zine-cover h2,
+#game-panel :is(.panel-head h3, .review-session h3, .quest-scene-heading h4, .complete h4),
+body.reading-page :is(h1, h2) { font-family: var(--study-heading); letter-spacing: -.025em; }
+#game-panel :is(.panel-head h3, .complete h4) { font-size: clamp(1.65rem, 5vw, 2.45rem); }
+#workspace :is(.lesson-intro.zine-cover, .lesson-chooser, .mode-subnav, .game-panel, .word-card,
+  .quiz-card, .sentence-question, .review-card, .review-session-settings, .quest-scene,
+  .scene-match-picture, .writing-prompt, .writing-setting, .writing-breakdown, .progress-metric,
+  .today-focus, .ci-paragraph, .word-context),
+body.reading-page article,
+body .lexicon-dialog {
+  border: 1px solid var(--line);
+  border-radius: var(--study-radius);
+  background: var(--white);
+  box-shadow: none;
+}
+#workspace .game-panel:has(.review-session) { border: 0; background: transparent; padding-inline: 0; }
+#workspace .mode-subnav { gap: 8px; padding: 10px; }
+#workspace .mode-subnav .mode-btn,
+#workspace .learning-step-label,
+#workspace :is(.lesson-select-label, .lesson-chooser summary, .learning-path-head .section-cap) {
+  font-size: .875rem;
+  font-weight: 650;
+  letter-spacing: 0;
+  text-transform: none;
+}
+#workspace :is(.learning-step-icon, .mode-icon) { display: none; }
+#workspace .learning-step { align-items: center; min-height: 48px; text-align: center; padding: 8px; }
+#workspace :is(.pair-btn, .answer-btn, .tile, .sentence-tile, .target-word, .scene-match-word,
+  .scene-match-zoom, .writing-choice, .writing-secondary, .writing-select, .review-grades button,
+  .review-option-buttons button, .review-lesson-options button, .exercise-resume-bar button,
+  .lesson-select, .words-search, .quest-mission-option, .quiz-option-card, .quest-choice-btn,
+  .ci-switch, .plot-option, .today-actions button),
+body.reading-page :is(select, .gloss button) {
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  box-shadow: none;
+}
+#workspace :is(.pair-btn, .mode-btn, .exercise-resume-bar button, .lesson-start) { font-weight: 650; }
+#workspace .pair-btn { background: var(--white); color: var(--ink); }
+#workspace .pair-btn:not(.is-zh) { font-size: .95rem; }
+#workspace .pair-btn.is-selected { border-color: var(--zine-blue); background: var(--accent-soft); color: var(--zine-blue-dark); }
+#workspace .pair-btn.is-matched { border-color: var(--line); background: var(--soft); color: var(--muted); }
+#workspace :is(.progress-track, .progress-track > div) { border-radius: 99px; }
+#workspace .progress-track > div { background: var(--zine-blue); }
+#workspace :is(.action-btn:not(.secondary, .ghost), .writing-primary) {
+  border: 1px solid var(--zine-blue);
+  border-radius: var(--control-radius);
+  background: var(--zine-blue);
+  color: #fff;
+  box-shadow: none;
+}
+#workspace :is(.action-btn:not(.secondary, .ghost), .writing-primary):not(:disabled):hover { background: var(--zine-blue-dark); }
+#workspace :is(.action-btn.secondary, .action-btn.ghost) { border: 1px solid var(--line); }
+#workspace :is(.panel-head .eyebrow, .panel-head .chip, .exercise-resume-bar) {
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+#workspace .panel-head .chip { border-radius: 6px; background: var(--accent-soft); }
+#workspace .exercise-resume-bar { margin: 0 0 14px; padding: 0 0 12px; }
+#workspace .exercise-resume-bar button { min-height: 40px; font-size: .825rem; letter-spacing: 0; }
+body.reading-page a { color: var(--zine-blue-dark); }
+body.reading-page .gloss { border: 1px solid var(--zine-blue); border-radius: var(--control-radius); background: var(--accent-soft); }
+body.reading-page .word:hover,
+body.reading-page .word[aria-pressed="true"] { background: var(--accent-soft); color: var(--zine-blue-dark); }
+@media (max-width: 640px) {
+  #workspace .mode-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  #workspace .learning-step-label { overflow-wrap: normal; }
+}

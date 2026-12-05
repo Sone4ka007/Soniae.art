@@ -70,6 +70,9 @@ try {
   const pairButton=page.locator('.pair-btn').first();
   assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopWidth),'1px');
   assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopLeftRadius),'10px');
+  for (const selector of ['.brand-wordmark','#hero-heading','.pair-btn','.pair-btn.is-zh']) {
+    assert.match(await page.locator(selector).first().evaluate(el=>getComputedStyle(el).fontFamily),/Noto Sans SC/);
+  }
   await page.locator('#mode-subnav [data-id="sceneMatch"]').click();
   const picture=page.locator('.scene-match-picture');
   await page.waitForFunction(()=>document.querySelector('.scene-match-picture img')?.naturalWidth>0);

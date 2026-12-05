@@ -240,42 +240,46 @@
       </div>${explanations}`;
       return;
     }
-    const w = g.queue[0], record = reviewRecord(w.hanzi);
+    const w = g.queue[0];
     const direction = state.progress.reviewDir || 'hanzi';
-    const hint = direction === 'ru' ? 'Попробуй вспомнить иероглифы.'
-      : direction === 'audio' ? 'Нажми на динамик и узнай слово по звучанию.'
-        : 'Попробуй вспомнить перевод.';
-    $('#game-panel').innerHTML = `${head}
+    const current = Math.min(g.total, g.uniqueSeen.length + (g.uniqueSeen.includes(w.hanzi) ? 0 : 1));
+    $('#game-panel').innerHTML = `<div class="review-session">
+      <h3>Повторение</h3>
       <div class="review-live-bar">
-        <span>СЛОВ: ${g.uniqueSeen.length} / ${g.total}</span>
-        ${g.goal === 'minutes' ? `<span>ОСТАЛОСЬ: <strong id="review-timer">${remainingText(g)}</strong></span>` : ''}
-        <button type="button" data-action="review-end">ЗАВЕРШИТЬ</button>
+        <span>${current} из ${g.total}</span>
+        ${g.goal === 'minutes' ? `<span>Осталось <strong id="review-timer">${remainingText(g)}</strong></span>` : ''}
+        <button type="button" data-action="review-end">Закончить</button>
       </div>
-      ${g.earlyCount ? '<p class="review-config-note">В сессию также включены слова, запланированные на более поздние даты.</p>' : ''}
-      <div class="review-directions"><span>ВСПОМИНАЙ:</span>
-        ${[['hanzi', 'Иероглиф → значение'], ['ru', 'Перевод → иероглиф'], ['audio', 'Только звук']]
-          .map(([id, name]) => `<button type="button" data-action="review-direction"
-          data-direction="${id}" class="${direction === id ? 'is-active' : ''}">${name}</button>`).join('')}
-      </div>
+      <progress class="review-session-progress" aria-label="Прогресс повторения" value="${g.uniqueSeen.length}" max="${g.total}"></progress>
       <div class="review-card">
-        <div class="eyebrow">${record ? 'ПОВТОРЕНИЕ' : 'НОВОЕ СЛОВО'} · ${esc(w.origin || 'МОЙ СЛОВАРЬ')}</div>
         ${direction === 'ru' && !g.reveal
           ? `<div class="review-russian">${esc(w.ru || 'Значение не указано')}</div>`
           : direction === 'audio' && !g.reveal
             ? `<button class="review-audio-prompt" type="button" data-speak="${esc(w.hanzi)}">◖))<small>СЛУШАЙ И ВСПОМИНАЙ</small></button>`
-            : `<button class="review-word" type="button" data-speak="${esc(w.hanzi)}">${esc(w.hanzi)} <span>◖))</span></button>`}
+            : `<div class="review-word" lang="zh-CN">${esc(w.hanzi)}</div><button class="review-listen" type="button" data-speak="${esc(w.hanzi)}">Послушать</button>`}
         ${g.reveal ? `<div class="review-answer"><div>${esc(w.pinyin || '—')}</div>
           <strong>${esc(w.ru || 'Перевод не указан')}</strong>
           <button type="button" class="inspect-small" data-action="inspect" data-zh="${esc(w.hanzi)}">ИЗМЕНИТЬ КАРТОЧКУ</button></div>`
-          : `<p class="review-hidden">${hint} Затем раскрой карточку.</p>`}
+          : ''}
       </div>
       ${g.reveal ? `<div class="review-grades">
         <button type="button" data-action="review-grade" data-grade="again">СНОВА<small>1 мин</small></button>
         <button type="button" data-action="review-grade" data-grade="hard">ТРУДНО</button>
         <button type="button" data-action="review-grade" data-grade="good">ХОРОШО</button>
         <button type="button" data-action="review-grade" data-grade="easy">ЛЕГКО</button>
-      </div>` : '<button type="button" class="action-btn review-reveal" data-action="review-reveal">ПОКАЗАТЬ ОТВЕТ ↓</button>'}
-      ${explanations}`;
+      </div>` : '<button type="button" class="action-btn review-reveal" data-action="review-reveal">Показать ответ</button>'}
+      <details class="review-session-options"><summary>Режим карточек</summary>
+        <div class="review-directions">
+          ${[['hanzi', 'Иероглиф → значение'], ['ru', 'Перевод → иероглиф'], ['audio', 'Только звук']]
+            .map(([id, name]) => `<button type="button" data-action="review-direction"
+            data-direction="${id}" aria-pressed="${direction === id}" class="${direction === id ? 'is-active' : ''}">${name}</button>`).join('')}
+        </div>
+        ${g.earlyCount ? '<p class="review-config-note">Включены карточки, запланированные на более поздние даты.</p>' : ''}
+      </details>
+      <nav class="review-session-nav" aria-label="Разделы Chinese Lab">
+        <button type="button" data-action="open-lessons">Уроки</button><span aria-current="page">Повторение</span><a href="./reading/">Чтение</a>
+      </nav>
+      </div>`;
   };
 
   gradeReview = function (level) {

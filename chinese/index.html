@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7efdf">
+  <meta name="theme-color" content="#f7f6f2">
   <meta name="description" content="Интерактивная практика китайского HSK 4: жизненные ситуации, озвучка, пары, переводы и сборка слов.">
   <title>HSK4 Chinese lab</title>
   <link rel="icon" type="image/svg+xml" href="./icons/duck.svg">
@@ -636,8 +636,8 @@
 /* Lesson covers use warm paper and ink. Exercises use a white grid. */
 :root {
   --zine-paper: #f7efdf;
-  --zine-blue: #2035d4;
-  --zine-blue-dark: #16259f;
+  --zine-blue: #28558e;
+  --zine-blue-dark: #1d416e;
   --zine-serif: Georgia, "Times New Roman", serif;
 }
 .hero.hero-editorial {
@@ -856,6 +856,93 @@
     font-size: 1rem;
   }
 }
+/* Quieter surfaces for study, with a single primary action. */
+:root {
+  --paper: #f7f6f2;
+  --ink: #222628;
+  --muted: #565d64;
+  --line: #d3d5d6;
+  --accent-soft: #edf2f8;
+  --accent-hover: #e3ebf5;
+  --soft: #f0f1f0;
+}
+.topbar, .hero.hero-editorial { border-color: var(--line); }
+.lesson-intro.zine-cover,
+#game-panel,
+.review-session-settings,
+.quiz-layout :is(.quiz-card, .sentence-question) {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: none;
+  background: #fff;
+}
+#workspace :is(.today-entry, .learning-step, .mode-btn, .lesson-tab, .option-btn, .answer-btn, .word-card,
+  .review-option-buttons button, .review-lesson-options button, .lesson-select, .action-btn),
+.lesson-cover-start {
+  border-width: 1px;
+  border-radius: 10px;
+  box-shadow: none;
+}
+#workspace :is(.learning-step, .mode-btn, .lesson-tab, .today-entry):not(.is-active) {
+  border-color: var(--line);
+}
+.learning-step-number { display: none; }
+.workspace .learning-step { justify-content: center; }
+#game-panel:has(.review-session) {
+  background: transparent;
+  border: 0;
+  padding-inline: 0;
+}
+.review-session { width: min(100%, 560px); margin-inline: auto; }
+.review-session h3 { font: 700 clamp(2rem, 7vw, 3.25rem)/1.12 Georgia, serif; margin: 0 0 12px; }
+.review-session .review-live-bar {
+  margin: 0 0 2px;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  font-size: .95rem;
+  font-weight: 600;
+}
+.review-session .review-live-bar button {
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--zine-blue-dark);
+  font: inherit;
+}
+.review-session-progress { display: block; width: 100%; height: 7px; accent-color: var(--zine-blue); margin-bottom: 18px; }
+.review-session .review-card {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  min-height: clamp(200px, 42vh, 360px);
+  margin: 0 0 14px;
+  padding: clamp(14px, 5vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: none;
+}
+.review-session .review-word { font: 700 clamp(46px, 15vw, 96px)/1.15 var(--han); cursor: auto; overflow-wrap: anywhere; }
+.review-listen {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font-size: .95rem;
+}
+#game-panel .review-session .review-reveal { width: 100%; font-size: 1.05rem; text-transform: none; letter-spacing: 0; }
+.review-session .review-grades button { min-height: 44px; border-width: 1px; border-radius: 10px; }
+.review-session-options { margin: 18px 0; color: var(--muted); font-size: .95rem; }
+.review-session-options summary { cursor: pointer; }
+.review-session-nav { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding-block: 12px; }
+.review-session-nav :is(a, button) { color: var(--zine-blue-dark); font: inherit; }
+.review-session-nav button { border: 0; background: transparent; padding: 0; text-decoration: underline; }
+.review-session-nav [aria-current] { border-bottom: 2px solid var(--zine-blue); }
+.review-session button:focus-visible { outline: 2px solid var(--zine-blue); outline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -876,7 +963,7 @@
       </section>
       <section class="workspace" id="workspace">
         <a class="today-entry review-entry reading-entry" href="./reading/">Чтение</a>
-        <button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение · Anki</button>
+        <button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение</button>
         <div class="lesson-select-wrap"><div><label for="lesson-select" class="lesson-select-label">Выбери урок</label><select id="lesson-select" class="lesson-select"></select></div></div>
         <details class="lesson-chooser" id="lesson-chooser"><summary>Все уроки</summary><div class="lesson-tabs" id="lesson-tabs" role="group" aria-label="Выбрать урок"></div></details>
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
@@ -2388,6 +2475,13 @@ document.addEventListener('click', event => {
  case 'auth-profile':activateMode('progress');$('#workspace')?.scrollIntoView({behavior:'smooth'});break;
  case 'auth-choice':ChineseLabCloud.choose(btn.dataset.choice);break;
  case 'auth-backup':{const content=ChineseLabCloud.backupText(btn.dataset.source);if(content)downloadProgressPayload(content,btn.dataset.source+'-backup');break;}
+ case 'open-lessons': {
+   activateMode('words');
+   const selector=$('#lesson-select');
+   selector.focus({preventScroll:true});
+   selector.scrollIntoView({block:'center'});
+   break;
+ }
  case 'open-review': {
    activateMode('review');
    const panel=$('#game-panel');
@@ -2462,7 +2556,7 @@ async function bootstrap(){try{
 bootstrap();
 
 </script>
-<script src="./js/review-fsrs.js?v=20261202-2"></script>
+<script src="./js/review-fsrs.js?v=20261205-1"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

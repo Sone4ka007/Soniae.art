@@ -46,6 +46,12 @@ try {
   await page.locator('#review-entry').click();
   assert.equal(await page.locator('#review-entry').getAttribute('aria-pressed'),'true');
   await page.locator('.review-session-settings').waitFor();
+  await page.locator('[data-action="review-start"]').click();
+  await page.locator('.review-session-progress').waitFor();
+  await page.locator('[data-action="review-reveal"]').click();
+  await page.locator('[data-action="review-grade"][data-grade="good"]').click();
+  await page.locator('[data-action="review-end"]').click();
+  assert.match(await page.locator('#game-panel').innerText(),/СЕССИЯ ЗАВЕРШЕНА/);
   assert.equal(await page.locator('#mode-subnav [data-id="review"]').count(),0);
   const lastValue=await page.locator('#lesson-select option').last().getAttribute('value');
   await page.locator('#lesson-select').selectOption(lastValue);

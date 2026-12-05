@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58732,7 +58734,7 @@
       "end_date": "2027-04-01",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -76747,6 +76749,32 @@
       "reviewed_at": "2026-10-25"
     },
     {
+      "id": "spb-2026-12-05-b9003a6a91",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-05",
+      "time": "",
+      "title": "Ансамбль свободной импровизации",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [],
+      "description": "Pavel Tundra (Павел Михеев) — музыкант — мультиинструменталист, композитор и звукорежиссёр, стажер отделения джазовых ударных University school of music, USA. Активный деятель питерского музыкального андерграунда.",
+      "url": "https://p-10.ru/events/ansambl-svobodnoj-improvizacii/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-05-58309d269c",
       "status": "new",
       "kind": "event",
@@ -76800,7 +76828,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-05-afcbfe0632",
@@ -76831,6 +76861,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-05-1461f05f9b",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-05",
+      "time": "",
+      "title": "Клуб любителей бонсай «Кэнгай»: принципы построения объема",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "Друзья, очередная встреча Клуба состоится 5 декабря в 13.00 Приносите свои деревья для обсуждения и формирования — будем применять на практике свежеполученные знания.",
+      "url": "https://p-10.ru/events/klub-ljubitelej-bonsaj-kengaj-principy-postroeniya-obema/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-05-838f658fd9",
@@ -76965,7 +77023,7 @@
       "title": "ПОДПИШИТЕСЬ И ПОЛУЧАЙТЕ НОВОСТИ МУЗЕЯ ПЕРВЫМИ",
       "venue": "Еврейский музей и центр толерантности",
       "address": "",
-      "price": 3300,
+      "price": 600,
       "price_text": "1000 ₽",
       "registration": null,
       "categories": [
@@ -78656,6 +78714,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-06-2960fc6218",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "title": "Чтение книги «Вещи моего детства» и мастер-класс с антропологом Федором Орловым",
+      "venue": "Музей «Гараж»",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Книга Александры Ершанской «Вещи моего детства» знакомит детей с повседневными предметами из прошлого: перьевой ручкой, авоськой, керосинкой и другими. Вместе с антропологом Федором Орловым участники прочитают несколько глав из книги и обсудят, что бытовые предметы могут рассказать о жизни людей из прошлого.",
+      "url": "https://garagemca.org/event/reading-things-from-my-childhood-and-a-workshop-with-anthropologist-fyodor-orlov",
+      "source": "Музей современного искусства «Гараж»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-06-d49178cd77",
       "status": "rejected",
       "kind": "event",
@@ -78984,6 +79070,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-06-5fae950893",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "title": "Кинопоказ «Дневник Бриджит Джонс»",
+      "venue": "Музей «Гараж»",
+      "address": "",
+      "price": 500,
+      "price_text": "500 ₽",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "Классический британский ромком 2000-х о поиске себя с Рене Зеллвегер, Колином Фёртом и Хью Грантом в главных ролях. Тридцатидвухлетняя Бриджит Джонс (Рене Зеллвегер) приезжает к родителям на праздники, как и каждый год до этого. Она недовольна своей личной жизнью, телом, работой и постоянными попытками родителей сосватать ее первому встречному.",
+      "url": "https://garagemca.org/event/film-screening-bridget-jones-s-diary-0b7f38c3-f151-42ab-ac0d-3875bc7225c5",
+      "source": "Музей современного искусства «Гараж»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-06-beef62faa1",
@@ -79792,7 +79906,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-08-f4a3a380dd",
@@ -79818,7 +79934,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-08-dbf1bc6ca7",
@@ -79882,7 +80000,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-08-ea789b4ba4",
@@ -80423,7 +80543,7 @@
       "end_date": "2027-01-17",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -80453,7 +80573,7 @@
       "end_date": "2027-01-17",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -80794,6 +80914,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-23"
+    },
+    {
+      "id": "moscow-2026-12-09-c3ca9e1f95",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "title": "Презентация книги «Сумские гусары в Белом движении и эмиграции»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "презентация"
+      ],
+      "description": "9 декабря 2026 года в 19 часов приглашаем на презентацию книги «Сумские гусары в Белом движении и эмиграции», подготовленной и изданной Домом русского зарубежья им. А.Солженицына к двойному юбилею 1-го гусарского Сумского генерала Сеславина полка — 375-летию со дня основания (1651–2026) и 150-летию расквартирования в Москве (1876–2026).",
+      "url": "https://www.domrz.ru/event/prezentatsiya_knigi_sumskie_gusary_v_belom_dvizhenii_i_emigratsii/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-05"
     },
     {
       "id": "spb-2026-12-09-d49178cd77",
@@ -81374,6 +81522,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "moscow-2026-12-10-22a7d7c1f0",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "14:00",
+      "title": "Лекция-экскурсия «Александр Вертинский. Три жизни “Русского Пьеро”»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "10 декабря 2026 года в 14 часов приглашаем на лекцию-экскурсию «Александр Вертинский. Три жизни “Русского Пьеро”». Александр Вертинский принадлежит к числу наиболее ярких русских исполнителей первой половины XX столетия.",
+      "url": "https://www.domrz.ru/event/71157_lektsiya_ekskursiya_aleksandr_vertinskiy_tri_zhizni_russkogo_pero/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-05",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-05"
+    },
+    {
       "id": "spb-2026-12-10-76a5ae26cc",
       "status": "rejected",
       "kind": "event",
@@ -81469,6 +81645,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-10-9e1396dbfb",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "18:00",
+      "title": "Лекция Н.Ю.Масоликовой «Сибирская “герцогиня” и искусство майя: Татьяна Проскурякова»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "10 декабря 2026 года в 18 часов приглашаем на лекцию Н.Ю.Масоликовой «Сибирская “герцогиня” и искусство майя: Татьяна Проскурякова» из авторского цикла «Женские портреты русского научного зарубежья ХХ века».",
+      "url": "https://www.domrz.ru/event/71422_lektsiya_n_yu_masolikovoy_sibirskaya_gertsoginya_i_iskusstvo_mayya_tatyana_proskuryakova/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-05"
+    },
+    {
       "id": "moscow-2026-12-10-ceca5c9467",
       "status": "rejected",
       "kind": "event",
@@ -81536,6 +81740,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-10-9abb7ebe99",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "title": "Лекция «Илья Репин»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №13 «Великие мастера русской живописи. Часть 2. От Перова до Поленова». 12 ноября 2026 — 17 декабря 2026 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-ilya-repin-12-2026/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-10-77c322d49b",
@@ -81732,7 +81964,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-10-cb4b302f85",
@@ -83147,6 +83381,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "moscow-2026-12-12-3d557a719c",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "title": "Мастера русского балета: кинопоказ и лекция",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 350,
+      "price_text": "350 ₽",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Смотрим документальный фильм-антологию отечественного балетного искусства, объединившую фрагменты трех известных постановок: «Лебединого озера» Петра Чайковского, «Бахчисарайского фонтана» и «Пламени Парижа» Бориса Асафьева.",
+      "url": "https://www.jewish-museum.ru/events/mastera-russkogo-baleta-kinopokaz-i-lektsiya-/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "international-2026-12-13-9159523e94",
       "status": "rejected",
       "kind": "open_call",
@@ -83332,6 +83594,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-13-af168207ea",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-13",
+      "time": "",
+      "title": "Лекторий центра «Прожито» ЕУСПб. Что делать дальше?",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Систематизировать документы, атрибутировать фотографии и расшифровать письма — это только полпути. Самое сложное начинается потом: как сделать так, чтобы семейный архив не остался мёртвым грузом на жёстком диске или в шкафу, а стал актуальной частью памяти, историей, которую захочется исследовать и обсуждать?",
+      "url": "https://www.newhollandsp.ru/events/education/prozhito-4/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-13-a02693dce8",
@@ -87044,6 +87334,32 @@
       "reviewed_at": "2026-11-23"
     },
     {
+      "id": "spb-2026-12-20-7faa09c6a6",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-20",
+      "time": "13:30",
+      "title": "Английский разговорный клуб в «Сообществе»",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": null,
+      "categories": [],
+      "description": "Разговорный клуб на английском языке с носителем языка — Синтией Карсон из Новой Зеландии. Синтия занимается созданием и развитием собственного бизнеса, и последние 10 лет она помогает российским профессионалам в развитии навыков английского языка. Синтия Карсон — совладелец и креативный директор брендов Delonatelo и Freelabel .",
+      "url": "https://www.newhollandsp.ru/events/education/english-speaking-club/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-05",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-20-422be2d050",
       "status": "rejected",
       "kind": "event",
@@ -89294,7 +89610,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-31-a864c72883",

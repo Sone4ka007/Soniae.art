@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -77263,6 +77265,34 @@
       "reviewed_at": "2026-11-06"
     },
     {
+      "id": "spb-2026-12-06-aa2610a85b",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-06",
+      "time": "",
+      "title": "«Свободная пара» итальянская комедия по пьесе Дарио Фо и Франки Раме",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 1200,
+      "price_text": "1200 ₽",
+      "registration": null,
+      "categories": [
+        "диалог"
+      ],
+      "description": "Итальянская комедия-фарс о попытке создать «свободную любовь» в супружеской паре. Как-то раз инженер Мамбретти предложил жене жить в браке по законам «свободной пары» — без взаимных обязательств супружеской верности.",
+      "url": "https://p-10.ru/events/svobodnaya-para-italyanskaya-komediya-po-pese-dario-fo-i-franki-rame-11/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-06",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-06-5995f84169",
       "status": "new",
       "kind": "event",
@@ -77286,7 +77316,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-06-48abbe0a76",
@@ -77412,6 +77444,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-06-a8a5e655c9",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-06",
+      "time": "",
+      "title": "Ракета «ВАСТОК-2» по мотивам произведения Виктора Драгунского «Денискины рассказы»",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 1200,
+      "price_text": "1200 ₽",
+      "registration": null,
+      "categories": [],
+      "description": "Дениска, Машка и их друзья загораются идеей улететь в космос. И если настоящей ракеты у них нет — значит, её нужно построить! За дело берутся решительно: в ход идут старая бочка, самовар, жестянки, верёвки и, конечно, безграничная фантазия.",
+      "url": "https://p-10.ru/events/raketa-vastok-2-po-motivam-proizvedeniya-viktora-dragunskogo-deniskiny-rasskazy-2/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-06",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-06-50b35e876d",
       "status": "new",
       "kind": "event",
@@ -77427,7 +77485,7 @@
       "categories": [
         "семинар"
       ],
-      "description": "Семинар по сочинению Майстера Экхарта «Духовные проповеди и рассуждения» 16+ 6 декабря 2026 (воскресенье) 17:00 Зал редкой книги Вход свободный 2026-12-6 17:00 2026-12-6 17:00 Europe/Moscow Семинар по сочинению Майстера Экхарта «Духовные проповеди и рассуждения» Кто такой Майстер Экхарт и как его идеи повлияли на европейскую философию и религиозную мысль? РГБМ, Зал редкой книги РГБМ info@rgub.ru Кто такой Майстер Экхарт и как его идеи повлияли на европейскую философию и религиозную мысль? Майстер Экхарт (ок. 1260 — ок. 1328) — немецкий философ и теолог, монах католического Доминиканского ордена, один из крупнейших представителей западноевропейской средневековой мистики. Его труды оказали значительное влияние на развитие христианской мистической традиции и немецкой философской мысли. В своих сочинениях Экхарт обращается к фундаментальным вопросам о сущности Бога и человеческой души, природе познания и возможности непосредственного постижения божественного. Его философия опирается на схоластическую традицию, но при этом раскрывает её через мистическое созерцание и размышления о возможности единения человеческой души с Богом. На семинаре разберём одну из центральных мыслей учения Экхарта — различение Бога (Gott) и Божества (Gottheit). К семинару желательно прочитать сочинение Экхарта «Духовные проповеди и рассуждения». Ведущий: Константин Казаченко, преподаватель философии, выпускник философского факультета РГГУ",
+      "description": "Семинар по сочинению Майстера Экхарта «Духовные проповеди и рассуждения» 16+ 6 декабря 2026 (воскресенье) 17:00 Зал редкой книги Вход свободный Кто такой Майстер Экхарт и как его идеи повлияли на европейскую философию и религиозную мысль? Майстер Экхарт (ок. 1260 — ок. 1328) — немецкий философ и теолог, монах католического Доминиканского ордена, один из крупнейших представителей западноевропейской средневековой мистики. Его труды оказали значительное влияние на развитие христианской мистической традиции и немецкой философской мысли. В своих сочинениях Экхарт обращается к фундаментальным вопросам о сущности Бога и человеческой души, природе познания и возможности непосредственного постижения божественного. Его философия опирается на схоластическую традицию, но при этом раскрывает её через мистическое созерцание и размышления о возможности единения человеческой души с Богом. На семинаре разберём одну из центральных мыслей учения Экхарта — различение Бога (Gott) и Божества (Gottheit). К семинару желательно прочитать сочинение Экхарта «Духовные проповеди и рассуждения». Ведущий: Константин Казаченко, преподаватель философии, выпускник философского факультета РГГУ",
       "url": "https://rgub.ru/schedule/item.php?new_id=50180",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -81888,7 +81946,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-11-03ec81bf83",
@@ -81950,7 +82010,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-11-0669761b29",
@@ -82116,6 +82178,34 @@
       "reviewed_at": "2026-11-19"
     },
     {
+      "id": "moscow-2026-12-12-2903e7ff1f",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "title": "Лекция «Искусство первой половины ХХ века»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №03 «Тысяча лет русского искусства». 3 октября 2026 – 26 декабря 2026 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка). Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-iskusstvo-pervoy-poloviny-khkh-veka-01-2026/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-06",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-12-8cb3f8d42f",
       "status": "rejected",
       "kind": "event",
@@ -82202,9 +82292,9 @@
       "title": "Ярмарка современного русского стиля «Светлица»",
       "venue": "Улица Малая Ордынка, 14, стр. 1",
       "address": "",
-      "price": 1350,
+      "price": 0,
       "price_text": "1350 ₽",
-      "registration": null,
+      "registration": true,
       "categories": [],
       "description": "В событии примут участие более 100 локальных брендов, которые работают с культурным наследием и его духовными смыслами и воплощают их в современных изделиях. Гости смогут познакомиться с авторскими изделиями и приобрести керамику, одежду, предметы интерьера и, конечно, новогодние и рождественские украшения.",
       "url": "https://design-mate.ru/go/events/yarmarka-sovremennogo-russkogo-stilya-svetlica",
@@ -82212,7 +82302,7 @@
       "checked_at": "",
       "review_reason": "discovery_source_needs_primary_verification",
       "discovered_at": "2026-12-06",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
@@ -82521,7 +82611,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-12-b737973ef6",
@@ -82650,6 +82742,60 @@
       "checked_at": "",
       "review_reason": "excluded_tour_mediation",
       "discovered_at": "2026-11-30",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-12-5910b15a71",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "title": "Долой тоску: как Бразилия изменила музыку XX века",
+      "venue": "Библиотека Маяковского",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [],
+      "description": "Многие знают Антонио Карлоса Жобима как автора «Девушки из Ипанемы», но его вклад в музыку гораздо шире. Жобим — один из создателей босса-новы, жанра, который объединил самбу и джаз и стал важной частью музыкальной культуры XX века. На лекции проследим историю босса-новы через биографию Жобима: от музыкальной жизни Рио-де-Жанейро 1960-х годов до мировой известности. Поговорим о «Святой Троице» босса-новы — стеснительном пианисте, поэте-дипломате и гитаристе с уникальной техникой игры, — и о том, как их сотрудничество изменило звучание популярной музыки.",
+      "url": "https://t.me/mayakovka/2206",
+      "source": "Библиотека Маяковского — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-06",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-12-9b3489d0dd",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "title": "Кинопоказ «Анатомия падения»",
+      "venue": "Музей «Гараж»",
+      "address": "",
+      "price": 500,
+      "price_text": "500 ₽",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "Детективная драма Жюстин Трие о семье писателей. Фильм получил «Золотую ветвь» Каннского кинофестиваля — 2023. Успешная писательница Сандра живет во французской глубинке с мужем, менее удачливым начинающим автором, и слабовидящим сыном.",
+      "url": "https://garagemca.org/event/film-screening-anatomy-of-a-fall-8d2705e5-873e-4e44-bfde-a829685ea48b",
+      "source": "Музей современного искусства «Гараж»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-06",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
@@ -83157,6 +83303,34 @@
       "reviewed_at": "2026-11-19"
     },
     {
+      "id": "moscow-2026-12-13-5da4476da2",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "12:30",
+      "title": "Правосудие руками жертв: память и травма в пыли еврейских погромов в России",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Об истории погромов и жизни после них рассказывает Данила Голубев Входной билет на основную экспозицию приобретается отдельно Об истории погромов и жизни после них рассказывает Данила Голубев На экскурсии поговорим о причинах погромных настроений в Российской империи и основных вехах этой трагической страницы истории.",
+      "url": "https://www.jewish-museum.ru/events/pravosudie-rukami-zhertv-pamyat-i-travma-v-pyli-evreyskikh-pogromov-v-rossii/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-11-16",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-13-b6085bfe07",
       "status": "check",
       "kind": "event",
@@ -83182,7 +83356,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-13-a2eb6c16ad",
@@ -83321,6 +83497,34 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2026-12-13-1be518d829",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "Экскурсия для грустных: еврейские традиции похорон",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Грустно рассказываем о традициях похорон и скорби, узнаем как читать символы, выгравированные на могильных камнях, о том, как менялся ритуал похорон в эпоху Российской Империи и СССР Входные билеты на основную экспозицию приобретаются отдельно С давних пор человечество интересовал вопрос: что будет после смерти?",
+      "url": "https://www.jewish-museum.ru/events/ekskursiya-dlya-grustnykh-evreyskie-traditsii-pokhoron/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-06",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-13-d49178cd77",
       "status": "rejected",
       "kind": "event",
@@ -83387,6 +83591,34 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2026-12-13-9f672cfead",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "title": "Из местечка в Новый свет: как евреи искали свою землю",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Говорим об эмиграции евреев — с XVIII века до наших дней. Входной билет на основную экспозицию приобретается отдельно",
+      "url": "https://www.jewish-museum.ru/events/iz-mestechka-v-novyy-svet-kak-evrei-iskali-svoyu-zemlyu/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-06",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-13-6de6981347",
       "status": "rejected",
       "kind": "event",
@@ -83412,6 +83644,34 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-13-2d4c276381",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "16:30",
+      "title": "Путешествие по накрытым столам: шакшука",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 2000,
+      "price_text": "2000 ₽",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Еврейский музей продолжает цикл кулинарных встреч в формате экскурсии с последующим мастер-классом. В воскресенье участники отправятся в кулинарное путешествие на Восток, чтобы открыть для себя один из самых запоминающихся и колоритных вкусов израильской кухни — шакшуку — блюдо из овощей и яиц. Входной билет на постоянную экспозицию входит в стоимость программы",
+      "url": "https://www.jewish-museum.ru/events/puteshestvie-po-nakrytym-stolam-shakshuka/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-06",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -89166,7 +89426,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-05-8449789f61",
@@ -89339,7 +89601,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-09-056d3d13a0",
@@ -89661,7 +89925,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-11-beb6d7fb4b",
@@ -89842,7 +90108,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-19-4d15b95664",

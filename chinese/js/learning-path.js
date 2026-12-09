@@ -8,8 +8,9 @@
     Object.freeze({id:'story',mode:'story',title:'Квест',icon:'◎',modes:['story']}),
     Object.freeze({id:'practice',mode:'writing',title:'Письмо и видео',icon:'✎',modes:['writing','video']})
   ]);
-  const MODES = new Set([...STAGES.flatMap(stage=>stage.modes),'review']);
-  const stageForMode = mode => STAGES.find(stage=>stage.modes.includes(mode))?.id || null;
+  const EXTRA_GAME_MODES=['synonyms','restoreStory','conversation'];
+  const MODES = new Set([...STAGES.flatMap(stage=>stage.modes),'review',...EXTRA_GAME_MODES]);
+  const stageForMode = mode => EXTRA_GAME_MODES.includes(mode)?'games':STAGES.find(stage=>stage.modes.includes(mode))?.id || null;
   function modeForStage(stageId, progress) {
     const stage=STAGES.find(item=>item.id===stageId);
     if(!stage)return null;

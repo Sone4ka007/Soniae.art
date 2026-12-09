@@ -49,38 +49,69 @@ jobs:
             ./ "$RUNNER_TEMP/site/"
 
       - name: Upload site
+        id: upload
         uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: "${{ runner.temp }}/site"
 
 
-      # Artifact upload can finish before the Actions REST API indexes the new
-      # artifact. deploy-pages looks up artifacts via that API; verify the exact
-      # artifact from this run attempt is visible before starting deployment.
-      - name: Wait for Pages artifact to become visible
+      # Use the ID returned by the upload action instead of the internal
+      # artifact-name lookup, which has repeatedly returned stale results.
+      - name: Deploy exact artifact to GitHub Pages
+        id: deployment
         env:
           GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
           ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
         shell: bash
         run: |
           set -euo pipefail
+          [[ "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
+          visible=false
           for attempt in $(seq 1 36); do
-            if count=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" | jq -r --arg name "$ARTIFACT_NAME" '.artifacts[] | select(.name == $name and .expired == false) | .id' | wc -l); then
-              if [ "$count" -eq 1 ]; then
-                echo "Artifact $ARTIFACT_NAME is visible in the Actions REST API."
-                exit 0
-              fi
+            if info=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" 2>/dev/null) &&
+              jq -e --arg name "$ARTIFACT_NAME" '.name == $name and .expired == false' <<< "$info" >/dev/null; then
+              visible=true
+              break
             fi
-            echo "Artifact not indexed yet (attempt $attempt/36)"
             sleep 5
           done
-          echo "::error::Pages artifact $ARTIFACT_NAME was not indexed after upload."
+          if [ "$visible" != true ]; then
+            echo "::error::Uploaded artifact $ARTIFACT_ID is not available"
+            exit 1
+          fi
+          echo "Publishing verified artifact ID $ARTIFACT_ID"
+          oidc=$(curl --fail --silent --show-error \
+            -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -er '.value')
+          echo "::add-mask::$oidc"
+          build_version=$(git rev-parse HEAD)
+          payload=$(jq -n --argjson artifact "$ARTIFACT_ID" --arg sha "$build_version" --arg token "$oidc" \
+            '{artifact_id:$artifact,pages_build_version:$sha,oidc_token:$token}')
+          deployment=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pages/deployments" --input - <<< "$payload")
+          unset oidc payload
+          deployment_id=$(jq -r '.id // empty' <<< "$deployment")
+          if [ -z "$deployment_id" ]; then
+            deployment_id=$(jq -r '.status_url // empty' <<< "$deployment")
+            deployment_id=${deployment_id%/status}
+            deployment_id=${deployment_id##*/}
+          fi
+          deployment_id=${deployment_id:-$build_version}
+          page_url=$(jq -r '.page_url // empty' <<< "$deployment")
+          echo "page_url=$page_url" >> "$GITHUB_OUTPUT"
+          echo "Created Pages deployment $deployment_id"
+          for attempt in $(seq 1 120); do
+            status=$(gh api "repos/$GITHUB_REPOSITORY/pages/deployments/$deployment_id" --jq '.status' 2>/dev/null || true)
+            echo "Pages status: ${status:-unavailable}"
+            case "$status" in
+              succeed) exit 0 ;;
+              deployment_failed|deployment_perms_error|deployment_content_failed|deployment_cancelled|deployment_lost)
+                echo "::error::Pages deployment failed: $status"
+                exit 1 ;;
+            esac
+            sleep 5
+          done
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/deployments/$deployment_id/cancel" >/dev/null || true
+          echo "::error::Timed out waiting for Pages deployment"
           exit 1
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
-        with:
-          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          timeout: 600000

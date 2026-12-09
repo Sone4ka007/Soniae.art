@@ -1044,6 +1044,239 @@ const shuffledIndices = length => {
 };
 const sample = (items, n) => shuffle(items).slice(0, Math.min(items.length, n));
 const REVIEW_ID=104;
+// italki vocabulary: generic learning terms only; no personal lesson notes.
+const italkiWords = [
+  {
+    "hanzi": "现代化",
+    "pinyin": "xiàndàihuà",
+    "ru": "модернизация; современный, модернизированный",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "将来",
+    "pinyin": "jiānglái",
+    "ru": "в будущем; будущее",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "未来",
+    "pinyin": "wèilái",
+    "ru": "будущее; будущий",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "以后",
+    "pinyin": "yǐhòu",
+    "ru": "после; в дальнейшем",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "画家",
+    "pinyin": "huàjiā",
+    "ru": "художник, живописец",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "搬家",
+    "pinyin": "bānjiā",
+    "ru": "переезжать",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "在网上工作",
+    "pinyin": "zài wǎngshàng gōngzuò",
+    "ru": "работать онлайн",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "辞职",
+    "pinyin": "cízhí",
+    "ru": "увольняться по собственному желанию",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "刻板印象",
+    "pinyin": "kèbǎn yìnxiàng",
+    "ru": "стереотип",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "严肃",
+    "pinyin": "yánsù",
+    "ru": "серьёзный, строгий",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "话题",
+    "pinyin": "huàtí",
+    "ru": "тема разговора",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "通过",
+    "pinyin": "tōngguò",
+    "ru": "проходить; успешно сдавать (экзамен)",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "教师",
+    "pinyin": "jiàoshī",
+    "ru": "учитель, преподаватель (официально)",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "书面语",
+    "pinyin": "shūmiànyǔ",
+    "ru": "письменная речь",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "正式场合",
+    "pinyin": "zhèngshì chǎnghé",
+    "ru": "официальная обстановка",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "教师节",
+    "pinyin": "jiàoshījié",
+    "ru": "День учителя",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "ru": "учитель, преподаватель; обращение к учителю",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "教授",
+    "pinyin": "jiàoshòu",
+    "ru": "профессор; преподавать",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "老公",
+    "pinyin": "lǎogōng",
+    "ru": "муж (разг.)",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "农村",
+    "pinyin": "nóngcūn",
+    "ru": "сельская местность, деревня",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "只",
+    "pinyin": "zhī",
+    "ru": "счётное слово для животных",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "收养",
+    "pinyin": "shōuyǎng",
+    "ru": "брать на воспитание; приютить",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "流浪猫",
+    "pinyin": "liúlàngmāo",
+    "ru": "бездомная кошка",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "流浪狗",
+    "pinyin": "liúlànggǒu",
+    "ru": "бездомная собака",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "建议",
+    "pinyin": "jiànyì",
+    "ru": "совет, предложение; советовать",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "女老师",
+    "pinyin": "nǚ lǎoshī",
+    "ru": "женщина-преподаватель",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "脸书",
+    "pinyin": "liǎnshū",
+    "ru": "Facebook",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "介绍",
+    "pinyin": "jièshào",
+    "ru": "представлять, знакомить; рассказывать о",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "简介",
+    "pinyin": "jiǎnjiè",
+    "ru": "краткое описание, краткая информация",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "房东",
+    "pinyin": "fángdōng",
+    "ru": "арендодатель, хозяин жилья",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "租房子的人",
+    "pinyin": "zū fángzi de rén",
+    "ru": "человек, снимающий жильё",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "房客",
+    "pinyin": "fángkè",
+    "ru": "квартиросъёмщик, жилец",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "养宠物",
+    "pinyin": "yǎng chǒngwù",
+    "ru": "держать домашних животных",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "空闲时间",
+    "pinyin": "kòngxián shíjiān",
+    "ru": "свободное время",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "柏林",
+    "pinyin": "Bólín",
+    "ru": "Берлин",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "画展",
+    "pinyin": "huàzhǎn",
+    "ru": "выставка живописи",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "卖出去",
+    "pinyin": "mài chūqu",
+    "ru": "продать",
+    "origin": "italki · 09.12.2026"
+  },
+  {
+    "hanzi": "打乒乓球",
+    "pinyin": "dǎ pīngpāngqiú",
+    "ru": "играть в настольный теннис",
+    "origin": "italki · 09.12.2026"
+  }
+];
+function italkiVocabulary(){return italkiWords.map(w=>({...w,...(state.progress.saved?.[w.hanzi]||{}),hanzi:w.hanzi,origin:w.origin,pinyin:state.progress.saved?.[w.hanzi]?.pinyin||w.pinyin,ru:state.progress.saved?.[w.hanzi]?.ru||w.ru}));}
+
 const isReviewLesson=()=>state.lessonId===REVIEW_ID;
 const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress']);
 const lessonNumber=l=>l.id===REVIEW_ID?'1–4':String(l.id).padStart(2,'0');
@@ -1996,10 +2229,10 @@ function renderWords(){
  const source=allVocabulary();
  const lessonCards=l.words.map(w=>({...source.get(w.hanzi),lessonId:l.id}));
  const common=[...source.values()].filter(w=>!l.words.some(x=>x.hanzi===w.hanzi));
- const all=state.wordsSection==='lesson'?lessonCards:state.wordsSection==='all'?[...lessonCards,...common]:Object.values(state.progress.saved||{}).map(w=>{const base=source.get(w.hanzi)||{};return {...base,...w,pinyin:String(w.pinyin||'').trim()||base.pinyin||guessPinyin(w.hanzi)};});
- const cards=all.map(w=>`<div class="word-card" data-search="${esc(`${w.hanzi} ${w.pinyin||''} ${w.ru||''}`.toLowerCase())}"><button class="word-open" type="button" data-action="inspect" data-zh="${esc(w.hanzi)}"><span class="speaker-symbol" aria-hidden="true">◖))</span><span class="hanzi">${esc(w.hanzi)}</span><span class="pinyin">${esc(w.pinyin||'◖)) СЛУШАТЬ')}</span><span class="translation" hidden>${esc(w.ru||'Значение пока не проверено')}</span></button><button class="quest-reveal word-reveal" data-action="word-reveal" type="button">ПЕРЕВОД ↓</button><button class="word-add" data-action="save-quick" data-zh="${esc(w.hanzi)}" type="button" aria-label="Добавить ${esc(w.hanzi)} в повторение">${state.progress.saved?.[w.hanzi]?'✓ В КОЛОДЕ':'+ В КОЛОДУ'}</button></div>`).join('');
- const tabs=[['lesson',`${isReviewLesson()?'УРОКИ 1–4':'УРОК '+l.id} · ${lessonCards.length}`],['all',`ВЕСЬ СЛОВАРЬ · ${source.size}`],['saved',`МОЯ КОЛОДА · ${Object.keys(state.progress.saved||{}).length}`]].map(([id,label])=>`<button class="dictionary-tab ${state.wordsSection===id?'active':''}" type="button" data-action="dictionary-tab" data-id="${id}">${label}</button>`).join('');
- $('#game-panel').innerHTML=`${header('СЛОВАРЬ СО ЗВУКОМ','Все использованные слова и выражения доступны во вкладке «Весь словарь». Значения скрыты до нажатия.', 'СЛОВА / КВЕСТЫ / ИСТОРИИ')}<div class="dictionary-tabs">${tabs}</div><div class="words-tools"><label for="words-search" class="sr-only">Найти слово</label><input class="words-search" id="words-search" placeholder="Поиск по иероглифам, пиньинь, переводу…" autocomplete="off"><div class="speed-row"><span>СКОРОСТЬ:</span>${[.7,.9,1].map(v=>`<button data-action="rate" data-rate="${v}" class="${Number(state.progress.rate)===v?'is-active':''}">${v===.7?'МЕДЛЕННО':v===.9?'0.9×':'1×'}</button>`).join('')}</div></div><div class="word-grid" id="word-grid">${cards}</div><p class="audio-note">Слова из контекста не попадают автоматически в интервальные повторы. Добавляй только те, которые хочешь учить. Произношение воспроизводит китайский голос устройства.</p>`;
+ const all=state.wordsSection==='lesson'?lessonCards:state.wordsSection==='all'?[...lessonCards,...common]:state.wordsSection==='italki'?italkiVocabulary():Object.values(state.progress.saved||{}).map(w=>{const base=source.get(w.hanzi)||{};return {...base,...w,pinyin:String(w.pinyin||'').trim()||base.pinyin||guessPinyin(w.hanzi)};});
+ const cards=all.map(w=>`<div class="word-card" data-search="${esc(`${w.hanzi} ${w.pinyin||''} ${w.ru||''}`.toLowerCase())}"><button class="word-open" type="button" data-action="inspect" data-zh="${esc(w.hanzi)}"><span class="speaker-symbol" aria-hidden="true">◖))</span><span class="hanzi">${esc(w.hanzi)}</span><span class="pinyin">${esc(w.pinyin||'◖)) СЛУШАТЬ')}</span><span class="translation" hidden>${esc(w.ru||'Значение пока не проверено')}</span></button><button class="quest-reveal word-reveal" data-action="word-reveal" type="button">ПЕРЕВОД ↓</button><button class="word-add" data-action="save-quick" data-zh="${esc(w.hanzi)}" type="button" aria-label="Добавить ${esc(w.hanzi)} в повторение">${state.progress.saved?.[w.hanzi]?'✓ В КОЛОДЕ':state.wordsSection==='italki'?'✓ В ПОВТОРЕНИИ':'+ В КОЛОДУ'}</button></div>`).join('');
+ const tabs=[['lesson',`${isReviewLesson()?'УРОКИ 1–4':'УРОК '+l.id} · ${lessonCards.length}`],['all',`ВЕСЬ СЛОВАРЬ · ${source.size}`],['italki',`СЛОВА С ITALKI · ${italkiWords.length}`],['saved',`МОЯ КОЛОДА · ${Object.keys(state.progress.saved||{}).length}`]].map(([id,label])=>`<button class="dictionary-tab ${state.wordsSection===id?'active':''}" type="button" data-action="dictionary-tab" data-id="${id}">${label}</button>`).join('');
+ $('#game-panel').innerHTML=`${header('СЛОВАРЬ СО ЗВУКОМ','Все использованные слова и выражения доступны во вкладке «Весь словарь». Значения скрыты до нажатия.', 'СЛОВА / КВЕСТЫ / ИСТОРИИ')}<div class="dictionary-tabs">${tabs}</div>${state.wordsSection==='italki'?'<p class="audio-note">Занятие 09.12.2026 · Все слова уже включены в общее интервальное повторение. Если слово есть в учебнике, история повторений общая.</p>':''}<div class="words-tools"><label for="words-search" class="sr-only">Найти слово</label><input class="words-search" id="words-search" placeholder="Поиск по иероглифам, пиньинь, переводу…" autocomplete="off"><div class="speed-row"><span>СКОРОСТЬ:</span>${[.7,.9,1].map(v=>`<button data-action="rate" data-rate="${v}" class="${Number(state.progress.rate)===v?'is-active':''}">${v===.7?'МЕДЛЕННО':v===.9?'0.9×':'1×'}</button>`).join('')}</div></div><div class="word-grid" id="word-grid">${cards}</div><p class="audio-note">Слова из контекста не попадают автоматически в интервальные повторы. Добавляй только те, которые хочешь учить. Произношение воспроизводит китайский голос устройства.</p>`;
 }
 function videoUrl(v){
   const provided=String(v?.source||'').trim();
@@ -2042,6 +2275,7 @@ function guessPinyin(zh) {
 function allVocabulary() {
   const map = new Map();
   for (const l of state.lessons.filter(l=>l.id!==REVIEW_ID)) for (const w of l.words) map.set(w.hanzi, {...w, origin: l.topic, lessonId:l.id});
+  for (const w of italkiWords) if (!map.has(w.hanzi)) map.set(w.hanzi,{...w});
   for (const w of (state.extraWords || [])) if (!map.has(w.hanzi)) map.set(w.hanzi,{...w,origin:'Поясняющая лексика'});
   for (const w of (state.contextWords || [])) if (!map.has(w.hanzi)) map.set(w.hanzi,{...w,origin:'Слова из квестов и историй'});
   for (const [hanzi,w] of Object.entries(state.progress.saved || {})) {
@@ -2056,6 +2290,7 @@ function allVocabulary() {
 function coreVocabulary() {
   const map = new Map();
   for (const l of state.lessons.filter(l=>l.id!==REVIEW_ID)) for (const w of l.words) map.set(w.hanzi,{...w,lessonId:l.id});
+  for (const w of italkiWords) if (!map.has(w.hanzi)) map.set(w.hanzi,{...w});
   for (const [h,w] of Object.entries(state.progress.saved || {})) {
     const base=map.get(h)||{};
     map.set(h,{...base,...w,hanzi:h,pinyin:String(w.pinyin||'').trim()||base.pinyin||guessPinyin(h)});
@@ -2103,6 +2338,7 @@ function reviewRecord(zh){return state.progress.srs?.[zh]||null;}
 function getReviewItems(){
  const scope=state.progress.reviewScope || 'all';
  if(scope==='all')return coreVocabulary();
+ if(scope==='italki')return italkiVocabulary();
  if(scope==='saved'){
   const map=allVocabulary();
   return Object.keys(state.progress.saved||{}).map(zh=>map.get(zh)||state.progress.saved[zh]).filter(Boolean);
@@ -2116,7 +2352,7 @@ function getReviewItems(){
 function getReviewStats(){let due=0, newer=0, future=0;for(const w of getReviewItems()) {const r=reviewRecord(w.hanzi);if(!r)newer++;else if(r.due<=moment())due++;else future++;}return {due,newer,future};}
 function reviewScopeControls(){
  const selected=state.progress.reviewScope||'all';
- const buttons=[['all','ВСЕ УРОКИ'],...state.lessons.map(l=>[`lesson:${l.id}`,`УРОК ${lessonNumber(l)}`]),['saved','МОИ СЛОВА']];
+ const buttons=[['all','ВСЕ СЛОВА'],['italki','СЛОВА С ITALKI'],...state.lessons.map(l=>[`lesson:${l.id}`,`УРОК ${lessonNumber(l)}`]),['saved','МОИ СЛОВА']];
  return `<div class="review-scopes" role="group" aria-label="Выбор колоды для повторения"><div class="review-scope-title">КАКИЕ СЛОВА ПОВТОРЯТЬ?</div><div class="review-scope-buttons">${buttons.map(([value,title])=>`<button type="button" data-action="review-scope" data-scope="${esc(value)}" class="${selected===value?'is-active':''}" aria-pressed="${selected===value}">${esc(title)}</button>`).join('')}</div><p class="review-scope-caption">Интервалы сохраняются для каждого китайского слова во всех подборках. Выбор урока не обнуляет прогресс.</p></div>`;
 }
 function reviewDate(ms){const delta=ms-moment();if(delta<=0)return 'сейчас';if(delta<3600000)return `через ${Math.max(1,Math.ceil(delta/60000))} мин`;if(delta<DAY)return `через ${Math.ceil(delta/3600000)} ч`;return `через ${Math.round(delta/DAY)} дн`;}
@@ -2557,7 +2793,7 @@ async function bootstrap(){try{
 bootstrap();
 
 </script>
-<script src="./js/review-fsrs.js?v=20261205-1"></script>
+<script src="./js/review-fsrs.js?v=20261209-1"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

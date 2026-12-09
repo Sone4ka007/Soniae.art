@@ -945,6 +945,20 @@
 .review-session button:focus-visible { outline: 2px solid var(--zine-blue); outline-offset: 3px; }
 </style>
 <link rel="stylesheet" href="./css/study-theme.css?v=20261205-3">
+<style id="adventure-games-style">
+.adv-battle{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0}
+.adv-battle>div{border:2px solid var(--ink);padding:12px;background:var(--white);text-align:center;min-width:0}
+.adv-battle svg{display:block;width:min(100%,150px);height:100px;margin:auto}
+.adv-battle .progress-track{margin:8px 0}
+.adv-prompt{border:2px solid var(--ink);padding:clamp(16px,4vw,32px);margin:14px 0;background:var(--white);text-align:center;overflow-wrap:anywhere}
+.adv-chinese{font:700 clamp(24px,5vw,40px)/1.5 var(--han);margin-bottom:10px}
+.adv-russian{font-size:clamp(19px,4vw,30px);font-weight:700;line-height:1.35;margin-bottom:10px}
+.adv-context{border-left:3px solid var(--ink);padding:8px 12px;font-size:19px;line-height:1.6}
+.adv-actions,.adv-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.adv-actions button,.adv-options button{white-space:normal;overflow-wrap:anywhere;min-width:0;height:auto;min-height:44px}
+.adv-form{display:grid;gap:8px;margin:14px 0}.adv-form input{border:2px solid var(--ink);padding:12px;font:inherit;font-size:20px;min-width:0;background:var(--white);color:var(--ink)}
+@media(max-width:480px){.adv-options{grid-template-columns:1fr}.adv-battle{gap:8px}.adv-battle>div{padding:8px}.adv-battle svg{height:74px}}
+</style>
 </head>
 <body>
   <div class="site-frame">
@@ -989,7 +1003,7 @@
 <script src="./js/google-auth.js"></script>
 <script src="./js/pinyin-chars.js"></script>
 <script src="./js/sentence-tiles.js"></script>
-<script src="./js/exercise-sessions.js?v=20261112-1"></script>
+<script src="./js/exercise-sessions.js?v=20261209-1"></script>
 <script src="./js/quest-mnemonics.js?v=20261109-2"></script>
 <script src="./js/quest-roleplay.js?v=20261110-4"></script>
 <script src="./js/quest-roleplay-extended.js?v=20261110-3"></script>
@@ -1005,9 +1019,10 @@
 <script src="./js/word-context.js?v=20261203-1"></script>
 <script src="./js/writing.js?v=20261203-1"></script>
 <script src="./js/scene-match.js?v=20261202-3"></script>
-<script src="./js/learning-path.js?v=20261205-2"></script>
+<script src="./js/learning-path.js?v=20261209-1"></script>
 <script src="./js/hsk3-base.js?v=20261112-1"></script>
 <script src="./js/sentence-coach.js?v=20261112-2"></script>
+<script src="./js/adventure-games.js?v=20261209-1"></script>
 <script>
 const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
@@ -1019,6 +1034,11 @@ const modeInfo = [
   { id: 'translate', icon: '中', title: 'Иероглиф → перевод' },
   { id: 'reverse', icon: 'Я', title: 'Перевод → иероглиф' },
   { id: 'build', icon: '▦', title: 'Собери слово' },
+  { id: 'rogue', icon: '⚔', title: 'Рогалик' },
+  { id: 'recall', icon: '字', title: 'Вспомни слово' },
+  { id: 'synonyms', icon: '≠', title: 'Ловушка синонимов' },
+  { id: 'restoreStory', icon: '文', title: 'Восстанови историю' },
+  { id: 'conversation', icon: '言', title: 'Разговорный симулятор' },
   { id: 'review', icon: '◴', title: 'Повторение · anki' },
   { id: 'input', icon: '文', title: 'Истории · по главам' },
   { id: 'story', icon: '◎', title: 'Сюжет · квест' },
@@ -1046,7 +1066,7 @@ const sample = (items, n) => shuffle(items).slice(0, Math.min(items.length, n));
 const REVIEW_ID=104;
 const ITALKI_ID=109;
 const isItalkiLesson=()=>state.lessonId===ITALKI_ID;
-const italkiGameModes=['pairs','translate','reverse','build'];
+const italkiGameModes=['pairs','translate','reverse','build',...ChineseLabAdventure.modes];
 const italkiModes=new Set(['today','words',...italkiGameModes,'review','progress']);
 // italki vocabulary: generic learning terms only; no personal lesson notes.
 const italkiWords = [
@@ -1282,7 +1302,7 @@ const italkiWords = [
 function italkiVocabulary(){return italkiWords.map(w=>({...w,...(state.progress.saved?.[w.hanzi]||{}),hanzi:w.hanzi,origin:w.origin,pinyin:state.progress.saved?.[w.hanzi]?.pinyin||w.pinyin,ru:state.progress.saved?.[w.hanzi]?.ru||w.ru}));}
 
 const isReviewLesson=()=>state.lessonId===REVIEW_ID;
-const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress']);
+const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress','rogue','recall']);
 const lessonNumber=l=>l.id===ITALKI_ID?'italki':l.id===REVIEW_ID?'1–4':String(l.id).padStart(2,'0');
 const lesson = () => state.lessons.find(x => x.id === state.lessonId);
 const word = zh => lesson().words.find(w => w.hanzi === zh);
@@ -1369,9 +1389,11 @@ function activateMode(mode, reset = false) {
   if (!modeInfo.some(x => x.id === mode)) return;
   if(isReviewLesson()&&!reviewModes.has(mode))mode='pairs';
   if(isItalkiLesson()&&!italkiModes.has(mode))mode='pairs';
+  if(!isItalkiLesson()&&['synonyms','restoreStory','conversation'].includes(mode))mode='rogue';
   saveActiveSession();
   state.mode = mode;
   if (reset && ChineseLabSessions.clear(state.progress, state.lessonId, mode)) save();
+  if (ChineseLabAdventure.modes.includes(mode)) state.game=ChineseLabAdventure.init(lesson(),mode,state.progress);
   if (mode === 'story') initQuest();
   if (mode === 'pairs') initPairs();
   if (mode === 'sceneMatch') state.game = ChineseLabSceneMatch.init(lesson());
@@ -1406,6 +1428,7 @@ function activateMode(mode, reset = false) {
     save();
   }
   renderShell(); renderGame();
+  if (state.interacted && ChineseLabAdventure.modes.includes(mode)) ChineseLabAdventure.speakPrompt(state.game,lesson(),adventureAPI());
   if (state.interacted && mode==='translate') autoSpeech(state.game.questions[state.game.index]?.hanzi);
   if (state.interacted && mode==='story' && state.game.status==='intro') autoSpeech(lesson().quest.introZh);
 }
@@ -1429,7 +1452,7 @@ function renderShell() {
     <a class="lesson-cover-start" href="#lesson-activities">${isItalkiLesson()?'Перейти к упражнениям':isReviewLesson() ? 'Начать повторение' : 'Начать урок'}</a>
     <div class="stat-strip"><span class="stat-big">${isItalkiLesson()?l.words.length:completed}</span><span>${isItalkiLesson()?'СЛОВ И<br>ВЫРАЖЕНИЙ':'ПРОЙДЕНО<br>СЮЖЕТОВ'}</span></div>
   </div>`;
-  const reviewGames=['pairs','translate','reverse','build','sentence'];
+  const reviewGames=['pairs','translate','reverse','build','sentence','rogue','recall'];
   const navigation = isItalkiLesson()?{
     stages:[['words','СЛОВАРЬ','字'],['pairs','ИГРЫ','↔'],['review','ПОВТОРЕНИЕ','◴']].map(([id,title,icon],i)=>`<button type="button" class="learning-step${(id==='pairs'&&italkiGameModes.includes(state.mode)||id===state.mode)?' is-active':''}" data-action="${id==='review'?'italki-review':'mode'}" data-id="${id}"><span class="learning-step-number">0${i+1}</span><span class="learning-step-icon">${icon}</span><span class="learning-step-label">${title}</span></button>`).join(''),
     modes:italkiGameModes.includes(state.mode)?modeInfo.filter(m=>italkiGameModes.includes(m.id)).map(m=>`<button type="button" class="mode-btn${state.mode===m.id?' is-active':''}" data-action="mode" data-id="${m.id}">${esc(m.icon)} ${esc(m.title)}</button>`).join(''):''
@@ -1446,9 +1469,13 @@ function renderShell() {
   $('#audio-label').textContent = state.progress.sound ? 'ЗВУК ВКЛ.' : 'АВТОЗВУК ВЫКЛ.';
   $('#audio-toggle').setAttribute('aria-pressed', String(state.progress.sound));
 }
+function adventureAPI(){return {esc,header,award,miss,speech,progress:state.progress};}
+function renderAdventure(){ $('#game-panel').innerHTML=ChineseLabAdventure.render(state.game,lesson(),adventureAPI()); }
+function adventureAction(act,value){if(!ChineseLabAdventure.modes.includes(state.mode))return;state.game=ChineseLabAdventure.action(state.game,lesson(),act,value,adventureAPI());renderAdventure();saveActiveSession();}
 function renderGame() {
   if (!lesson()) return;
   const kind = state.mode;
+  if (ChineseLabAdventure.modes.includes(kind)) {renderAdventure();return;}
   if (kind === 'story') renderStory();
   if (kind === 'pairs') renderPairs();
   if (kind === 'sceneMatch') renderSceneMatch();
@@ -2708,6 +2735,7 @@ document.addEventListener('click', event => {
  state.interacted=true;
  if(btn.dataset.speak) speech(btn.dataset.speak);
  const action=btn.dataset.action; if(!action)return;
+ if (action.startsWith('adventure-')) {adventureAction(action.slice(10),btn.dataset.value);return;}
  if (action.startsWith('writing-')) { ChineseLabWriting.action(action, btn); return; }
  switch(action){
  case 'lesson':activateLesson(Number(btn.dataset.id));break;
@@ -2775,6 +2803,7 @@ document.addEventListener('click', event => {
  }
  saveActiveSession();
 });
+document.addEventListener('submit',event=>{if(!event.target.matches('.adv-form'))return;event.preventDefault();const input=event.target.querySelector('#adv-answer');if(input?.value.trim())adventureAction('answer',input.value);});
 document.addEventListener('change',event=>{if(event.target.id==='lesson-select')activateLesson(Number(event.target.value));});
 document.addEventListener('input', event => {if(event.target.id!=='words-search')return;const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.word-card').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
 $('#audio-toggle').addEventListener('click', ()=>{state.interacted=true;state.progress.sound=!state.progress.sound;save();renderShell();toast(state.progress.sound?'АВТОЗВУК ВКЛЮЧЁН':'АВТОЗВУК ВЫКЛЮЧЕН');});

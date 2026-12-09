@@ -30,7 +30,7 @@ for(let c=0;c<N;c++){let old=[];for(let r=N-1;r>=0;r--){const i=r*N+c;if(!remove
 for(let r=N-1,k=0;r>=0;r--,k++){let i=r*N+c;if(k<old.length){b[i]=old[k].v;if(old[k].r!==r)fresh.push(i);}else{b[i]=randomChar(l);fresh.push(i);}}}
 g.board=b;g.fall=fresh;
 }
-function nextMatch(g,l){g.index++;g.selected=[];g.result=null;g.feedback='';g.hints=0;if(g.index>=g.queue.length){g.done=true;return;}g.target=g.queue[g.index];seedPath(g.board,g.target);}
+function nextMatch(g,l){g.index++;g.selected=[];g.fall=[];g.result=null;g.feedback='';g.hints=0;if(g.index>=g.queue.length){g.done=true;return;}g.target=g.queue[g.index];seedPath(g.board,g.target);}
 function matchAction(g,l,act,val,a){
 if(act==='restart')return matchInit(l,a.progress);
 if(g.done)return g;
@@ -129,7 +129,7 @@ out+=`<div class="wordarc-selection">${e(char(w.hanzi).slice(0,g.part).join(''))
 if(g.result)out+=`<div class="feedback"><b>${e(w.hanzi)} · ${e(w.pinyin||'')}</b><p>${e(w.ru)}</p>${say(w.hanzi)}${btn('next','СЛЕДУЮЩЕЕ СЛОВО')}</div>`;
 else out+=`<div class="wordarc-controls">${btn('pause',g.paused?'СТАРТ / ПРОДОЛЖИТЬ':'ПАУЗА')}${btn('slow',g.slow?'УСКОРИТЬ':'ЗАМЕДЛИТЬ','','secondary')}</div><div class="snake-dpad">${btn('dir','↑','up','secondary')}${btn('dir','←','left','secondary')}${btn('dir','↓','down','secondary')}${btn('dir','→','right','secondary')}</div>`;
 }
-if(g.feedback&&!g.result)out+=`<p class="audio-note" role="status">${e(g.feedback)}</p>`;
+if(!g.result)out+=`<p class="audio-note wordarc-status" role="status">${e(g.feedback||'')}</p>`;
 return out;
 }
 global.ChineseLabWordArcade=Object.freeze({modes,init,action,render,pathFor,get});

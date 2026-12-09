@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -54,9 +55,32 @@ jobs:
           path: "${{ runner.temp }}/site"
 
 
+      # Artifact upload can finish before the Actions REST API indexes the new
+      # artifact. deploy-pages looks up artifacts via that API; verify the exact
+      # artifact from this run attempt is visible before starting deployment.
+      - name: Wait for Pages artifact to become visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 36); do
+            if count=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[] | select(.name == env.ARTIFACT_NAME and .expired == false) | .id' | wc -l); then
+              if [ "$count" -eq 1 ]; then
+                echo "Artifact $ARTIFACT_NAME is visible in the Actions REST API."
+                exit 0
+              fi
+            fi
+            echo "Artifact not indexed yet (attempt $attempt/36)"
+            sleep 5
+          done
+          echo "::error::Pages artifact $ARTIFACT_NAME was not indexed after upload."
+          exit 1
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          timeout: 1800000
+          timeout: 600000

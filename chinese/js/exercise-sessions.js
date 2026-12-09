@@ -5,13 +5,26 @@
  */
 (function (global) {
   'use strict';
-  const MODES = new Set(['story', 'pairs', 'sceneMatch', 'translate', 'reverse', 'build', 'sentence', 'substitute', 'rogue', 'recall', 'synonyms', 'restoreStory', 'conversation', 'duckPond']);
+  const MODES = new Set(['story', 'pairs', 'sceneMatch', 'translate', 'reverse', 'build', 'sentence', 'substitute', 'rogue', 'recall', 'synonyms', 'restoreStory', 'conversation', 'duckPond', 'hanziMatch', 'wordSnake']);
   const MAX_SNAPSHOT_LENGTH = 250000;
   const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   const validIndex = (value, count) => Number.isInteger(value) && value >= 0 && value <= count;
 
   function validGame(mode, game, lesson) {
     if (!MODES.has(mode) || !isObject(game)) return false;
+    if(mode==='hanziMatch'||mode==='wordSnake'){
+      const known=new Set((lesson?.words||[]).map(w=>w.hanzi));
+      if(game.arcade!==1||game.mode!==mode||!Array.isArray(game.queue)||!game.queue.every(w=>known.has(w))||
+        !validIndex(game.index,game.queue.length)||(!game.done&&(game.index>=game.queue.length||game.target!==game.queue[game.index]))||
+        !Array.isArray(game.found)||!game.found.every(w=>known.has(w))||!Number.isFinite(game.points)||typeof game.done!=='boolean')return false;
+      if(mode==='hanziMatch')return Array.isArray(game.board)&&game.board.length===36&&game.board.every(c=>typeof c==='string'&&[...c].length===1)&&
+        Array.isArray(game.selected)&&game.selected.every(n=>Number.isInteger(n)&&n>=0&&n<36)&&Array.isArray(game.fall);
+      const dirs=['up','down','left','right'];
+      return Array.isArray(game.body)&&game.body.length>=3&&game.body.every(n=>Number.isInteger(n)&&n>=0&&n<121)&&
+        Array.isArray(game.food)&&game.food.every(f=>Number.isInteger(f.pos)&&f.pos>=0&&f.pos<121&&typeof f.c==='string')&&
+        dirs.includes(game.dir)&&dirs.includes(game.pendingDir)&&Number.isInteger(game.part)&&Number.isInteger(game.hearts)&&
+        typeof game.paused==='boolean'&&typeof game.slow==='boolean';
+    }
     if(mode==='duckPond'){
       const known=new Set((lesson?.words||[]).map(w=>w.hanzi));
       return game.duckGame===1 && Array.isArray(game.queue) && game.queue.every(q=>known.has(q?.id)&&['translate','reverse','audio'].includes(q.type)&&Number.isInteger(q.attempt)) &&

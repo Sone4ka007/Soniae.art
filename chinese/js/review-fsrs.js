@@ -145,7 +145,7 @@
         ${controlButton('review-saved', 'saved', 'МОИ СЛОВА', s.kind === 'saved')}
       </div>
       <div class="review-lesson-options" role="group" aria-label="Можно выбрать несколько уроков">
-        ${state.lessons.map(l => controlButton('review-lesson-toggle', String(l.id),
+        ${state.lessons.filter(l => l.id !== ITALKI_ID).map(l => controlButton('review-lesson-toggle', String(l.id),
           `УРОК ${lessonNumber(l)}`, s.kind === 'lessons' && s.lessonIds.includes(l.id))).join('')}
       </div>
       <p class="review-config-note">Нажми на несколько уроков подряд, чтобы объединить их слова. Повторяющиеся слова появятся только один раз.</p>

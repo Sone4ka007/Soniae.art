@@ -66,7 +66,7 @@ jobs:
         run: |
           set -euo pipefail
           for attempt in $(seq 1 36); do
-            if count=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[] | select(.name == env.ARTIFACT_NAME and .expired == false) | .id' | wc -l); then
+            if count=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" | jq -r --arg name "$ARTIFACT_NAME" '.artifacts[] | select(.name == $name and .expired == false) | .id' | wc -l); then
               if [ "$count" -eq 1 ]; then
                 echo "Artifact $ARTIFACT_NAME is visible in the Actions REST API."
                 exit 0

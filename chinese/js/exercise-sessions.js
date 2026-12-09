@@ -5,13 +5,19 @@
  */
 (function (global) {
   'use strict';
-  const MODES = new Set(['story', 'pairs', 'sceneMatch', 'translate', 'reverse', 'build', 'sentence', 'substitute']);
+  const MODES = new Set(['story', 'pairs', 'sceneMatch', 'translate', 'reverse', 'build', 'sentence', 'substitute', 'rogue', 'recall', 'synonyms', 'restoreStory', 'conversation']);
   const MAX_SNAPSHOT_LENGTH = 250000;
   const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   const validIndex = (value, count) => Number.isInteger(value) && value >= 0 && value <= count;
 
   function validGame(mode, game, lesson) {
     if (!MODES.has(mode) || !isObject(game)) return false;
+    if (['rogue','recall','synonyms','restoreStory','conversation'].includes(mode)) {
+      return game.adventure===1 && game.mode===mode && Array.isArray(game.deck) &&
+        validIndex(game.index,game.deck.length) && Number.isInteger(game.turn) &&
+        Number.isFinite(game.hp) && Number.isFinite(game.enemyHp) &&
+        typeof game.done==='boolean' && isObject(game.mistakes);
+    }
     if (mode === 'story') {
       const count = lesson?.quest?.steps?.length || 0;
       return game.isQuest === true &&

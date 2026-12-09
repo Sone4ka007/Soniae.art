@@ -37,26 +37,29 @@ if(g.done)return g;
 const w=get(g,l);if(!w)return g;
 if(act==='next'&&g.result){nextMatch(g,l);if(!g.done&&g.index%3===2)a.speech(g.target,false);return g;}
 if(g.result){
-if(act==='meaning'){
+if(act==='meaning'&&!g.result.checked&&g.result.options.includes(val)){
 const ok=val===w.ru;g.result={...g.result,checked:true,ok};
 if(ok&&!g.result.hinted){g.combo++;g.best=Math.max(g.best,g.combo);g.points+=10+Math.min(5,g.combo)*3;a.award(10,'СЛОВО СОБРАНО');}
-else{g.combo=0;if(!ok)a.miss(w.hanzi);}
+else{g.combo=0;if(!ok){a.miss(w.hanzi);if(g.queue.filter(x=>x===w.hanzi).length<3)g.queue.splice(Math.min(g.queue.length,g.index+3),0,w.hanzi);}}
 return g;
 }
 return g;
 }
-if(act==='clear'){g.selected=[];g.feedback='';return g;}
+if(act==='clear'){g.selected=[];g.feedback='';g.fall=[];return g;}
 if(act==='hint'){
-const p=pathFor(g.board,w.hanzi)||[];g.hints++;g.selected=p.slice(0,Math.min(p.length,g.hints));g.feedback='Подсказка: продолжи цепочку.';return g;
+g.fall=[];
+const p=pathFor(g.board,w.hanzi)||[];g.hints++;g.selected=p.slice(0,Math.min(Math.max(0,p.length-1),g.hints));g.feedback='Подсказка: продолжи цепочку.';return g;
 }
 if(act==='shuffle'){g.board=shuffle(g.board);seedPath(g.board,w.hanzi);g.selected=[];g.fall=Array.from({length:N*N},(_,i)=>i);return g;}
 if(act==='tile'){
+g.fall=[];
 const i=Number(val);if(!Number.isInteger(i)||i<0||i>=N*N)return g;
 if(g.selected.at(-1)===i){g.selected.pop();return g;}
 if(g.selected.includes(i)||g.selected.length&&!adjacent(g.selected.at(-1),i,N)){g.selected=[i];}else g.selected.push(i);
 const str=g.selected.map(i=>g.board[i]).join('');const word=bank(l).find(x=>x.hanzi===str);
-if(word&&str===w.hanzi){
-const path=[...g.selected];g.found.push(str);g.points+=char(str).length*5;collapse(g,l,path);
+if(word&&str!==w.hanzi&&!w.hanzi.startsWith(str)){const path=[...g.selected];g.points+=char(str).length*2;collapse(g,l,path);seedPath(g.board,w.hanzi);g.selected=[];g.feedback='Бонусное слово: '+word.hanzi+' — '+word.ru;a.speech(str,false);}
+else if(word&&str===w.hanzi){
+const path=[...g.selected];if(!g.found.includes(str))g.found.push(str);g.points+=char(str).length*5;collapse(g,l,path);
 let opts=shuffle([...new Set(bank(l).filter(x=>x.hanzi!==str).map(x=>x.ru))].filter(x=>x!==word.ru)).slice(0,3);
 g.result={word:str,hinted:g.hints>0,checked:false,options:shuffle([word.ru,...opts])};g.selected=[];a.speech(str,false);
 }else if(!w.hanzi.startsWith(str)){g.feedback='Это не начало нужного слова. Попробуй другую цепочку.';}
@@ -76,18 +79,19 @@ const cells=freeCells(g);if(!cells.length)break;const pos=cells[Math.floor(Math.
 }
 }
 function snakeInit(l,p){
-const queue=order(l,p);const g={arcade:1,mode:'wordSnake',queue,index:0,target:queue[0]||'',body:[5*S+5,5*S+4,5*S+3],dir:'right',part:0,food:[],points:0,combo:0,best:0,found:[],hearts:3,paused:true,slow:true,done:!queue.length,feedback:'Нажми «Старт», затем управляй змейкой.',result:null};
+const queue=order(l,p);const g={arcade:1,mode:'wordSnake',queue,index:0,target:queue[0]||'',body:[5*S+5,5*S+4,5*S+3],dir:'right',pendingDir:'right',part:0,food:[],points:0,combo:0,best:0,found:[],hearts:3,paused:true,slow:true,done:!queue.length,feedback:'Нажми «Старт», затем управляй змейкой.',result:null};
 food(g,l);return g;
 }
-function resetSnake(g,l){g.body=[5*S+5,5*S+4,5*S+3];g.dir='right';g.paused=true;food(g,l);}
+function resetSnake(g,l){g.body=[5*S+5,5*S+4,5*S+3];g.dir='right';g.pendingDir='right';g.paused=true;food(g,l);}
 function snakeAction(g,l,act,value,a){
 if(act==='restart')return snakeInit(l,a.progress);
 if(g.done)return g;
 if(act==='pause'){g.paused=!g.paused;return g;}
 if(act==='slow'){g.slow=!g.slow;return g;}
-if(act==='dir'){if(dirs[value]&&opposite[g.dir]!==value)g.dir=value;return g;}
+if(act==='dir'){if(dirs[value]&&opposite[g.dir]!==value)g.pendingDir=value;return g;}
 if(act==='next'&&g.result){g.index++;g.part=0;g.result=null;if(g.index>=g.queue.length){g.done=true;g.paused=true;return g;}g.target=g.queue[g.index];resetSnake(g,l);g.feedback='Новое слово!';if(g.index%3===2)a.speech(g.target,false);return g;}
 if(act!=='tick'||g.paused||g.result)return g;
+g.dir=g.pendingDir||g.dir;
 const [x,y]=xy(g.body[0]),[dx,dy]=dirs[g.dir],nx=x+dx,ny=y+dy,n=ny*S+nx;
 const hit=g.food.find(f=>f.pos===n),w=get(g,l),needed=char(w.hanzi)[g.part];
 const right=hit?.c===needed;
@@ -96,8 +100,8 @@ if(collision){g.hearts--;g.combo=0;g.feedback='Столкновение! Про�
 g.body.unshift(n);if(!right)g.body.pop();
 if(hit){
 if(right){g.part++;g.points+=5;g.feedback='Иероглиф пойман!';a.speech(hit.c,false);
-if(g.part>=char(w.hanzi).length){g.found.push(w.hanzi);g.combo++;g.best=Math.max(g.best,g.combo);g.points+=10+Math.min(5,g.combo)*3;a.award(12,'СЛОВО СОБРАНО');a.speech(w.hanzi,false);g.result={word:w.hanzi};g.paused=true;return g;}
-}else{g.combo=0;g.feedback='Нужен другой иероглиф. Вспомни порядок.';a.miss(w.hanzi);}
+if(g.part>=char(w.hanzi).length){if(!g.found.includes(w.hanzi))g.found.push(w.hanzi);g.combo++;g.best=Math.max(g.best,g.combo);g.points+=10+Math.min(5,g.combo)*3;a.award(12,'СЛОВО СОБРАНО');a.speech(w.hanzi,false);g.result={word:w.hanzi};g.paused=true;return g;}
+}else{g.combo=0;g.feedback='Нужен другой иероглиф. Вспомни порядок.';a.miss(w.hanzi);if(g.queue.filter(x=>x===w.hanzi).length<3)g.queue.splice(Math.min(g.queue.length,g.index+3),0,w.hanzi);}
 food(g,l);
 }
 return g;
@@ -110,8 +114,8 @@ const btn=(act,label,value='',cls='')=>`<button type="button" class="action-btn 
 const say=(zh,label='ПОСЛУШАТЬ')=>`<button type="button" class="quest-reveal" data-speak="${e(zh)}">◖)) ${label}</button>`;
 const title=g.mode==='hanziMatch'?'Иероглифы · Word Match':'Китайская змейка';
 let out=a.header(title,g.mode==='hanziMatch'?'Соединяй соседние иероглифы в нужное слово. После сборки плитки падают, а поле меняется.':'Управляй змейкой и собирай иероглифы слова по порядку. Свайпы, стрелки или кнопки.','АРКАДА / СО ЗВУКОМ');
-out+=`<div class="wordarc-hud"><span>ОЧКИ <b>${g.points}</b></span><span>КОМБО <b>×${g.combo}</b></span><span>СЛОВА <b>${g.found.length}/${g.queue.length}</b></span>${g.mode==='wordSnake'?`<span>ЖИЗНИ <b>${'♥'.repeat(g.hearts)}</b></span>`:''}</div>`;
-if(g.done)return out+`<div class="complete"><div class="mega">${g.mode==='wordSnake'&&!g.hearts?'再试一次':'完成'}</div><h4>${g.mode==='wordSnake'&&!g.hearts?'Змейка отдохнёт':'Все слова пройдены!'}</h4><p>Собрано: ${g.found.length}/${g.queue.length} · Лучшее комбо: ${g.best} · Очки: ${g.points}</p>${btn('restart','НОВАЯ ИГРА')}</div>`;
+out+=`<div class="wordarc-hud"><span>ОЧКИ <b>${g.points}</b></span><span>КОМБО <b>×${g.combo}</b></span><span>СЛОВА <b>${g.found.length}/${bank(l).length}</b></span>${g.mode==='wordSnake'?`<span>ЖИЗНИ <b>${'♥'.repeat(g.hearts)}</b></span>`:''}</div>`;
+if(g.done)return out+`<div class="complete"><div class="mega">${g.mode==='wordSnake'&&!g.hearts?'再试一次':'完成'}</div><h4>${g.mode==='wordSnake'&&!g.hearts?'Змейка отдохнёт':'Все слова пройдены!'}</h4><p>Собрано: ${g.found.length}/${bank(l).length} · Лучшее комбо: ${g.best} · Очки: ${g.points}</p>${btn('restart','НОВАЯ ИГРА')}</div>`;
 if(!w)return out;
 const audio=g.index%3===2;
 out+=`<div class="wordarc-prompt"><span>${audio?'ЗАДАНИЕ НА СЛУХ':'СОБЕРИ СЛОВО'}</span><strong>${audio?'Что прозвучало?':e(w.ru)}</strong>${say(w.hanzi)}<small>${char(w.hanzi).length} иерогл.</small></div>`;

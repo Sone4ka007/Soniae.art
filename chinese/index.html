@@ -992,6 +992,26 @@
 @media(min-width:660px){.duck-target{width:calc(100% - 100px);max-width:none;animation-name:duck-swim-wide}@keyframes duck-swim-wide{from{transform:translateX(0)}to{transform:translateX(94px)}}}
 @media(prefers-reduced-motion:reduce){.duck-target,.duck-art,.duck-mini,.duck-splash{animation:none!important}}
 </style>
+<style id="word-arcade-style">
+.wordarc-hud{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.wordarc-hud span{flex:1;min-width:72px;border:2px solid var(--ink);background:var(--white);padding:8px;text-align:center;font-size:10px;font-weight:700}
+.wordarc-hud b{display:block;font-size:clamp(18px,4vw,25px);font-variant-numeric:tabular-nums}
+.wordarc-prompt{text-align:center;border:2px solid var(--ink);background:var(--white);padding:12px;margin:12px 0;overflow-wrap:anywhere}
+.wordarc-prompt span,.wordarc-prompt small{display:block;font-size:12px}.wordarc-prompt strong{display:block;font-size:clamp(18px,4vw,28px);line-height:1.35;margin:5px 0}
+.wordarc-selection{min-height:44px;font:700 clamp(19px,5vw,28px)/1.4 var(--han);text-align:center;overflow-wrap:anywhere;padding:8px}
+.wordarc-match{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:5px;border:2px solid var(--ink);background:#d6dfc7;max-width:510px;margin:auto;overflow:hidden}
+.wordarc-tile{aspect-ratio:1;min-width:0;padding:0;border:1px solid #474c39;background:#fffef6;color:#24271f;font:700 clamp(19px,6vw,36px)/1 var(--han);cursor:pointer;box-shadow:0 2px 0 #8e9b7b;touch-action:manipulation}
+.wordarc-tile.picked{background:#d5ee70;border:2px solid #343b1c;transform:scale(.94)}
+.wordarc-tile.fall{animation:arcade-fall .32s ease-out both;animation-delay:var(--delay)}
+.wordarc-tile:disabled{opacity:.9}.wordarc-controls,.wordarc-options{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.wordarc-controls button,.wordarc-options button{flex:1;white-space:normal;overflow-wrap:anywhere;min-height:42px}
+.wordarc-snake{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:2px;max-width:510px;margin:auto;padding:5px;border:2px solid #2d3f26;background:#d9e7ce;touch-action:none;user-select:none;outline-offset:3px;box-sizing:border-box}
+.snake-cell{display:grid;place-items:center;aspect-ratio:1;min-width:0;background:#f0f3e8;border-radius:3px;color:#243224;font:700 clamp(14px,4.6vw,24px)/1 var(--han)}
+.snake-body{background:#92bd5e;border:1px solid #54783e}.snake-head{background:#426f35;color:#fff;border-radius:6px;font-size:12px}.snake-food{background:#f6d77e;border:1px solid #aa8740;color:#282817;animation:arcade-pulse 1.4s ease-in-out infinite alternate}
+.snake-dpad{display:grid;grid-template-columns:repeat(3,54px);gap:5px;justify-content:center;margin:10px auto}.snake-dpad button{padding:0!important;min-height:46px;font-size:24px}.snake-dpad button:first-child{grid-column:2}.snake-dpad button:nth-child(2){grid-column:1}
+@keyframes arcade-fall{from{transform:translateY(-65px);opacity:.2}to{transform:translateY(0);opacity:1}}@keyframes arcade-pulse{from{box-shadow:inset 0 0 0 0 #e7b64f}to{box-shadow:inset 0 0 0 2px #e7b64f}}
+@media(prefers-reduced-motion:reduce){.wordarc-tile.fall,.snake-food{animation:none!important}}
+</style>
 </head>
 <body>
   <div class="site-frame">
@@ -1036,7 +1056,7 @@
 <script src="./js/google-auth.js"></script>
 <script src="./js/pinyin-chars.js"></script>
 <script src="./js/sentence-tiles.js"></script>
-<script src="./js/exercise-sessions.js?v=20261209-2"></script>
+<script src="./js/exercise-sessions.js?v=20261209-3"></script>
 <script src="./js/quest-mnemonics.js?v=20261109-2"></script>
 <script src="./js/quest-roleplay.js?v=20261110-4"></script>
 <script src="./js/quest-roleplay-extended.js?v=20261110-3"></script>
@@ -1052,11 +1072,12 @@
 <script src="./js/word-context.js?v=20261203-1"></script>
 <script src="./js/writing.js?v=20261203-1"></script>
 <script src="./js/scene-match.js?v=20261202-3"></script>
-<script src="./js/learning-path.js?v=20261209-3"></script>
+<script src="./js/learning-path.js?v=20261209-4"></script>
 <script src="./js/hsk3-base.js?v=20261112-1"></script>
 <script src="./js/sentence-coach.js?v=20261112-2"></script>
 <script src="./js/adventure-games.js?v=20261209-2"></script>
 <script src="./js/duck-game.js?v=20261209-1"></script>
+<script src="./js/word-arcade.js?v=20261209-1"></script>
 <script>
 const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
@@ -1070,6 +1091,8 @@ const modeInfo = [
   { id: 'build', icon: '▦', title: 'Собери слово' },
   { id: 'rogue', icon: '⚔', title: 'Рогалик' },
   { id: 'duckPond', icon: '鸭', title: 'Утиный патруль' },
+  { id: 'hanziMatch', icon: '▦', title: 'Иероглифы · Match' },
+  { id: 'wordSnake', icon: '蛇', title: 'Китайская змейка' },
   { id: 'recall', icon: '字', title: 'Вспомни слово' },
   { id: 'synonyms', icon: '≠', title: 'Ловушка синонимов' },
   { id: 'restoreStory', icon: '文', title: 'Восстанови историю' },
@@ -1101,7 +1124,7 @@ const sample = (items, n) => shuffle(items).slice(0, Math.min(items.length, n));
 const REVIEW_ID=104;
 const ITALKI_ID=109;
 const isItalkiLesson=()=>state.lessonId===ITALKI_ID;
-const italkiGameModes=['pairs','translate','reverse','build','duckPond',...ChineseLabAdventure.modes];
+const italkiGameModes=['pairs','translate','reverse','build','duckPond',...ChineseLabWordArcade.modes,...ChineseLabAdventure.modes];
 const italkiModes=new Set(['today','words',...italkiGameModes,'review','progress']);
 // italki vocabulary: generic learning terms only; no personal lesson notes.
 const italkiWords = [
@@ -1337,7 +1360,7 @@ const italkiWords = [
 function italkiVocabulary(){return italkiWords.map(w=>({...w,...(state.progress.saved?.[w.hanzi]||{}),hanzi:w.hanzi,origin:w.origin,pinyin:state.progress.saved?.[w.hanzi]?.pinyin||w.pinyin,ru:state.progress.saved?.[w.hanzi]?.ru||w.ru}));}
 
 const isReviewLesson=()=>state.lessonId===REVIEW_ID;
-const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress','rogue','recall','duckPond']);
+const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress','rogue','recall','duckPond',...ChineseLabWordArcade.modes]);
 const lessonNumber=l=>l.id===ITALKI_ID?'italki':l.id===REVIEW_ID?'1–4':String(l.id).padStart(2,'0');
 const lesson = () => state.lessons.find(x => x.id === state.lessonId);
 const word = zh => lesson().words.find(w => w.hanzi === zh);
@@ -1428,6 +1451,7 @@ function activateMode(mode, reset = false) {
   saveActiveSession();
   state.mode = mode;
   if (reset && ChineseLabSessions.clear(state.progress, state.lessonId, mode)) save();
+  if (ChineseLabWordArcade.modes.includes(mode)) state.game=ChineseLabWordArcade.init(lesson(),mode,state.progress);
   if (mode==='duckPond') state.game=ChineseLabDuckGame.init(lesson(),state.progress);
   if (ChineseLabAdventure.modes.includes(mode)) state.game=ChineseLabAdventure.init(lesson(),mode,state.progress);
   if (mode === 'story') initQuest();
@@ -1442,6 +1466,7 @@ function activateMode(mode, reset = false) {
   if (mode === 'input') initCI();
   if (mode === 'words' || mode === 'video' || mode === 'progress' || mode === 'today') state.game = {};
   if (!reset && ChineseLabSessions.modes.has(mode)) restoreActiveSession(mode);
+  if(mode==='wordSnake')state.game.paused=true;
   if (mode==='sentence' && state.game?.questions) {
     const known=sentenceAllowedWords(),gloss=sentenceGlossary();
     const revised=state.game.questions.map(q=>ChineseLabSentenceCoach.prepareQuestion(q,known,gloss));
@@ -1489,7 +1514,7 @@ function renderShell() {
     <a class="lesson-cover-start" href="#lesson-activities">${isItalkiLesson()?'Перейти к упражнениям':isReviewLesson() ? 'Начать повторение' : 'Начать урок'}</a>
     <div class="stat-strip"><span class="stat-big">${isItalkiLesson()?l.words.length:completed}</span><span>${isItalkiLesson()?'СЛОВ И<br>ВЫРАЖЕНИЙ':'ПРОЙДЕНО<br>СЮЖЕТОВ'}</span></div>
   </div>`;
-  const reviewGames=['pairs','translate','reverse','build','sentence','rogue','recall','duckPond'];
+  const reviewGames=['pairs','translate','reverse','build','sentence','rogue','recall','duckPond',...ChineseLabWordArcade.modes];
   const navigation = isItalkiLesson()?{
     stages:[['words','СЛОВАРЬ','字'],['pairs','ИГРЫ','↔'],['review','ПОВТОРЕНИЕ','◴']].map(([id,title,icon],i)=>`<button type="button" class="learning-step${(id==='pairs'&&italkiGameModes.includes(state.mode)||id===state.mode)?' is-active':''}" data-action="${id==='review'?'italki-review':'mode'}" data-id="${id}"><span class="learning-step-number">0${i+1}</span><span class="learning-step-icon">${icon}</span><span class="learning-step-label">${title}</span></button>`).join(''),
     modes:italkiGameModes.includes(state.mode)?modeInfo.filter(m=>italkiGameModes.includes(m.id)).map(m=>`<button type="button" class="mode-btn${state.mode===m.id?' is-active':''}" data-action="mode" data-id="${m.id}">${esc(m.icon)} ${esc(m.title)}</button>`).join(''):''
@@ -1511,9 +1536,39 @@ function renderAdventure(){ $('#game-panel').innerHTML=ChineseLabAdventure.rende
 function adventureAction(act,value){if(!ChineseLabAdventure.modes.includes(state.mode))return;state.game=ChineseLabAdventure.action(state.game,lesson(),act,value,adventureAPI());renderAdventure();saveActiveSession();}
 function renderDuckPond(){ $('#game-panel').innerHTML=ChineseLabDuckGame.render(state.game,lesson(),adventureAPI()); }
 function duckAction(act,value){if(state.mode!=='duckPond')return;state.game=ChineseLabDuckGame.action(state.game,lesson(),act,value,adventureAPI());renderDuckPond();saveActiveSession();}
+function renderWordArcade(){ $('#game-panel').innerHTML=ChineseLabWordArcade.render(state.game,lesson(),adventureAPI()); }
+function wordArcAction(act,value){
+ if(!ChineseLabWordArcade.modes.includes(state.mode))return;
+ const g=state.game,before=[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|');
+ state.game=ChineseLabWordArcade.action(g,lesson(),act,value,adventureAPI());
+ if(act==='dir')return;
+ if(act==='tick'&&!g.paused&&!g.done&&!g.result){
+   // Preserve the actual board and controls during movement; swipes and taps stay responsive.
+   const temp=document.createElement('div');temp.innerHTML=ChineseLabWordArcade.render(g,lesson(),adventureAPI());
+   for(const selector of ['.wordarc-snake','.wordarc-hud','.wordarc-selection','.wordarc-status']){
+     const old=$('#game-panel '+selector),fresh=temp.querySelector(selector);
+     if(old&&fresh)old.innerHTML=fresh.innerHTML;
+   }
+ }else renderWordArcade();
+ if(act!=='tick'||before!==[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'))saveActiveSession();
+}
+let snakeTickAt=0;
+setInterval(()=>{
+ if(state.mode!=='wordSnake'||!state.game||state.game.paused||state.game.done||document.hidden){snakeTickAt=0;return;}
+ const now=Date.now(),delay=state.game.slow?480:260;
+ if(!snakeTickAt){snakeTickAt=now;return;}
+ if(now-snakeTickAt>=delay){snakeTickAt=now;wordArcAction('tick','');}
+},60);
+let snakeSwipe=null;
+document.addEventListener('pointerdown',event=>{if(state.mode==='wordSnake'&&event.target.closest('.wordarc-snake'))snakeSwipe={id:event.pointerId,x:event.clientX,y:event.clientY};});
+document.addEventListener('pointerup',event=>{if(!snakeSwipe||snakeSwipe.id!==event.pointerId)return;const dx=event.clientX-snakeSwipe.x,dy=event.clientY-snakeSwipe.y;snakeSwipe=null;if(state.mode==='wordSnake'&&Math.max(Math.abs(dx),Math.abs(dy))>=15)wordArcAction('dir',Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'));});
+document.addEventListener('pointercancel',()=>{snakeSwipe=null;});
+document.addEventListener('keydown',event=>{const direction={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'}[event.key];if(state.mode==='wordSnake'&&direction&&!event.target.matches('input,textarea,select')){event.preventDefault();wordArcAction('dir',direction);}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.mode==='wordSnake'&&state.game&&!state.game.paused){state.game.paused=true;saveActiveSession();renderWordArcade();}});
 function renderGame() {
   if (!lesson()) return;
   const kind = state.mode;
+  if (ChineseLabWordArcade.modes.includes(kind)) {renderWordArcade();return;}
   if (kind==='duckPond') {renderDuckPond();return;}
   if (ChineseLabAdventure.modes.includes(kind)) {renderAdventure();return;}
   if (kind === 'story') renderStory();
@@ -2775,6 +2830,7 @@ document.addEventListener('click', event => {
  state.interacted=true;
  if(btn.dataset.speak) speech(btn.dataset.speak);
  const action=btn.dataset.action; if(!action)return;
+ if (action.startsWith('wordarc-')) {wordArcAction(action.slice(8),btn.dataset.value);return;}
  if (action.startsWith('duck-')) {duckAction(action.slice(5),btn.dataset.value);return;}
  if (action.startsWith('adventure-')) {adventureAction(action.slice(10),btn.dataset.value);return;}
  if (action.startsWith('writing-')) { ChineseLabWriting.action(action, btn); return; }

@@ -90,7 +90,7 @@
           : { kind: 'all', lessonIds: [] };
     }
     const s = p.reviewSelect;
-    if (!['all', 'lessons', 'saved'].includes(s.kind)) s.kind = 'all';
+    if (!['all', 'lessons', 'saved', 'italki'].includes(s.kind)) s.kind = 'all';
     if (!Array.isArray(s.lessonIds)) s.lessonIds = [];
     s.lessonIds = [...new Set(s.lessonIds.map(Number).filter(n =>
       Number.isInteger(n) && state.lessons.some(l => l.id === n)))];
@@ -119,6 +119,7 @@
   getReviewItems = function () {
     const selected = reviewPrefs();
     if (selected.kind === 'all') return dedupe(coreVocabulary());
+    if (selected.kind === 'italki') return dedupe(italkiVocabulary());
     const glossary = allVocabulary();
     if (selected.kind === 'saved') {
       return dedupe(Object.keys(state.progress.saved || {})
@@ -139,7 +140,8 @@
     return `<section class="review-session-settings" aria-label="Настройки интервального повторения">
       <h4>ВЫБЕРИ УРОКИ</h4>
       <div class="review-option-buttons">
-        ${controlButton('review-all', 'all', 'ВСЕ УРОКИ', s.kind === 'all')}
+        ${controlButton('review-all', 'all', 'ВСЕ СЛОВА', s.kind === 'all')}
+        ${controlButton('review-italki', 'italki', 'СЛОВА С ITALKI', s.kind === 'italki')}
         ${controlButton('review-saved', 'saved', 'МОИ СЛОВА', s.kind === 'saved')}
       </div>
       <div class="review-lesson-options" role="group" aria-label="Можно выбрать несколько уроков">
@@ -194,7 +196,17 @@
     const items = getReviewItems();
     const due = items.filter(w => reviewRecord(w.hanzi)?.due <= now)
       .sort((a, b) => reviewRecord(a.hanzi).due - reviewRecord(b.hanzi).due);
-    const unseen = items.filter(w => !reviewRecord(w.hanzi));
+    let unseen = items.filter(w => !reviewRecord(w.hanzi));
+    if (reviewPrefs().kind === 'all') {
+      const italkiSet = new Set(italkiWords.map(w => w.hanzi));
+      const extra = unseen.filter(w => italkiSet.has(w.hanzi));
+      const regular = unseen.filter(w => !italkiSet.has(w.hanzi));
+      unseen = [];
+      for (let i=0, j=0; i<extra.length || j<regular.length;) {
+        if(i<extra.length) unseen.push(extra[i++]);
+        for(let n=0;n<3 && j<regular.length;n++) unseen.push(regular[j++]);
+      }
+    }
     const future = items.filter(w => reviewRecord(w.hanzi)?.due > now)
       .sort((a, b) => reviewRecord(a.hanzi).due - reviewRecord(b.hanzi).due);
     const limit = p.reviewGoal === 'words' ? p.reviewWords : items.length;
@@ -313,6 +325,7 @@
     if (state.mode !== 'review') return;
     if (act === 'review-all') { prefs.kind = 'all'; prefs.lessonIds = []; }
     else if (act === 'review-saved') { prefs.kind = 'saved'; prefs.lessonIds = []; }
+    else if (act === 'review-italki') { prefs.kind = 'italki'; prefs.lessonIds = []; }
     else if (act === 'review-lesson-toggle') {
       const id = Number(button.dataset.value);
       if (!state.lessons.some(l => l.id === id)) return;

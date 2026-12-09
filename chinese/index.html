@@ -1002,7 +1002,7 @@
 .wordarc-match{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:5px;border:2px solid var(--ink);background:#d6dfc7;max-width:510px;margin:auto;overflow:hidden}
 .wordarc-tile{aspect-ratio:1;min-width:0;padding:0;border:1px solid #474c39;background:#fffef6;color:#24271f;font:700 clamp(19px,6vw,36px)/1 var(--han);cursor:pointer;box-shadow:0 2px 0 #8e9b7b;touch-action:manipulation}
 .wordarc-tile.picked{background:#d5ee70;border:2px solid #343b1c;transform:scale(.94)}
-.wordarc-tile.fall{animation:arcade-fall .32s ease-out both;animation-delay:var(--delay)}
+.wordarc-tile.fall{animation:arcade-fall .18s ease-out both;animation-delay:var(--delay)}
 .wordarc-tile:disabled{opacity:.9}.wordarc-controls,.wordarc-options{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
 .wordarc-controls button,.wordarc-options button{flex:1;white-space:normal;overflow-wrap:anywhere;min-height:42px}
 .wordarc-snake{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:2px;max-width:510px;margin:auto;padding:5px;border:2px solid #2d3f26;background:#d9e7ce;touch-action:none;user-select:none;outline-offset:3px;box-sizing:border-box}
@@ -1010,6 +1010,19 @@
 .snake-body{background:#92bd5e;border:1px solid #54783e}.snake-head{background:#426f35;color:#fff;border-radius:6px;font-size:12px}.snake-food{background:#f6d77e;border:1px solid #aa8740;color:#282817;animation:arcade-pulse 1.4s ease-in-out infinite alternate}
 .snake-dpad{display:grid;grid-template-columns:repeat(3,54px);gap:5px;justify-content:center;margin:10px auto}.snake-dpad button{padding:0!important;min-height:46px;font-size:24px}.snake-dpad button:first-child{grid-column:2}.snake-dpad button:nth-child(2){grid-column:1}
 @keyframes arcade-fall{from{transform:translateY(-65px);opacity:.2}to{transform:translateY(0);opacity:1}}@keyframes arcade-pulse{from{box-shadow:inset 0 0 0 0 #e7b64f}to{box-shadow:inset 0 0 0 2px #e7b64f}}
+#game-panel .match-last-word{min-height:110px;margin:10px auto 8px;padding:12px 14px;max-width:510px;box-sizing:border-box;background:#f4f6ed;color:#151711;border:1.5px solid #6d775f;overflow-wrap:anywhere;line-height:1.35}
+#game-panel .match-last-label{display:block;color:#44483d;font:700 12px/1.35 var(--font);letter-spacing:.04em}
+#game-panel .match-last-main{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:5px 0}
+#game-panel .match-last-main strong{font:700 clamp(24px,6vw,32px)/1.3 var(--han);color:#171a13}
+#game-panel .match-last-main span{font:500 17px/1.4 var(--font);color:#33362e}
+#game-panel .match-last-word p{font:500 17px/1.45 var(--font);color:#20231c;margin:4px 0}
+#game-panel .match-last-word .quest-reveal{color:#20231c;background:#fff;min-height:36px;border-color:#444}
+#game-panel .match-controls{max-width:510px;margin:8px auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#game-panel .match-controls .action-btn{font:700 13px/1.25 var(--font)!important;color:#161812!important;background:#fff!important;border:1.5px solid #42463a!important;padding:10px 6px;min-height:44px}
+#game-panel .wordarc-status{font-size:15px;line-height:1.4;color:var(--ink);overflow-wrap:anywhere}
+.wordarc-match.match-paused .wordarc-tile{color:transparent!important;background:#d6dfc7!important}
+.wordarc-hud .match-clock{font-variant-numeric:tabular-nums}
+@media(max-width:440px){.wordarc-hud span{min-width:60px;padding:7px 4px;box-sizing:border-box}.wordarc-hud{gap:4px}.wordarc-hud b{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.wordarc-tile.fall,.snake-food{animation:none!important}}
 </style>
 <style id="arcade-shortcut-style">
@@ -1086,7 +1099,7 @@
 <script src="./js/sentence-coach.js?v=20261112-2"></script>
 <script src="./js/adventure-games.js?v=20261209-2"></script>
 <script src="./js/duck-game.js?v=20261209-1"></script>
-<script src="./js/word-arcade.js?v=20261209-1"></script>
+<script src="./js/word-arcade.js?v=20261209-2"></script>
 <script>
 const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
@@ -1380,6 +1393,7 @@ function save() {
 }
 function saveActiveSession() {
   if (!state.game || !ChineseLabSessions.modes.has(state.mode)) return;
+  if(state.mode==='hanziMatch')ChineseLabWordArcade.syncMatchClock(state.game);
   if (ChineseLabSessions.persist(state.progress, state.lessonId, state.mode, state.game, lesson())) save();
 }
 function restoreActiveSession(mode) {
@@ -1476,6 +1490,7 @@ function activateMode(mode, reset = false) {
   if (mode === 'words' || mode === 'video' || mode === 'progress' || mode === 'today') state.game = {};
   if (!reset && ChineseLabSessions.modes.has(mode)) restoreActiveSession(mode);
   if(mode==='wordSnake')state.game.paused=true;
+  if(mode==='hanziMatch')ChineseLabWordArcade.resumeMatch(state.game,lesson());
   if (mode==='sentence' && state.game?.questions) {
     const known=sentenceAllowedWords(),gloss=sentenceGlossary();
     const revised=state.game.questions.map(q=>ChineseLabSentenceCoach.prepareQuestion(q,known,gloss));
@@ -1557,7 +1572,7 @@ function openArcadeLink(){
 function renderWordArcade(){ $('#game-panel').innerHTML=ChineseLabWordArcade.render(state.game,lesson(),adventureAPI()); }
 function wordArcAction(act,value){
  if(!ChineseLabWordArcade.modes.includes(state.mode))return;
- const g=state.game,before=[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|');
+ const g=state.game,before=[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'),oldIndex=g.index;
  state.game=ChineseLabWordArcade.action(g,lesson(),act,value,adventureAPI());
  if(act==='dir')return;
  if(act==='tick'&&!g.paused&&!g.done&&!g.result){
@@ -1569,7 +1584,12 @@ function wordArcAction(act,value){
    }
  }else renderWordArcade();
  if(act!=='tick'||before!==[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'))saveActiveSession();
+ if(state.mode==='hanziMatch'&&g===state.game&&oldIndex!==g.index&&!g.done&&g.index%3===2){
+   const seq=speakingSequence,index=g.index;
+   setTimeout(()=>{if(state.mode==='hanziMatch'&&state.game===g&&g.index===index&&!g.clockPaused&&!document.hidden&&speakingSequence===seq)autoSpeech(g.target);},900);
+ }
 }
+setInterval(()=>{if(state.mode==='hanziMatch'&&state.game&&!state.game.done&&!document.hidden){const clock=$('#game-panel .match-clock');if(clock)clock.textContent=ChineseLabWordArcade.clockText(ChineseLabWordArcade.matchTime(state.game));}},200);
 let snakeTickAt=0;
 setInterval(()=>{
  if(state.mode!=='wordSnake'||!state.game||state.game.paused||state.game.done||document.hidden){snakeTickAt=0;return;}
@@ -1582,7 +1602,8 @@ document.addEventListener('pointerdown',event=>{if(state.mode==='wordSnake'&&eve
 document.addEventListener('pointerup',event=>{if(!snakeSwipe||snakeSwipe.id!==event.pointerId)return;const dx=event.clientX-snakeSwipe.x,dy=event.clientY-snakeSwipe.y;snakeSwipe=null;if(state.mode==='wordSnake'&&Math.max(Math.abs(dx),Math.abs(dy))>=15)wordArcAction('dir',Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'));});
 document.addEventListener('pointercancel',()=>{snakeSwipe=null;});
 document.addEventListener('keydown',event=>{const direction={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'}[event.key];if(state.mode==='wordSnake'&&direction&&!event.target.matches('input,textarea,select')){event.preventDefault();wordArcAction('dir',direction);}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.mode==='wordSnake'&&state.game&&!state.game.paused){state.game.paused=true;saveActiveSession();renderWordArcade();}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden||!state.game)return;if(state.mode==='wordSnake'&&!state.game.paused){state.game.paused=true;saveActiveSession();renderWordArcade();}if(state.mode==='hanziMatch'&&state.game.clockSince>0){ChineseLabWordArcade.stopMatchClock(state.game);state.game.clockPaused=true;saveActiveSession();renderWordArcade();}});
+window.addEventListener('pagehide',()=>{if(state.mode==='hanziMatch'&&state.game){ChineseLabWordArcade.stopMatchClock(state.game);saveActiveSession();}});
 function renderGame() {
   if (!lesson()) return;
   const kind = state.mode;

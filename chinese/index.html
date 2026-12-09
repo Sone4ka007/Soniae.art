@@ -1008,7 +1008,12 @@
 .wordarc-snake{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:2px;max-width:510px;margin:auto;padding:5px;border:2px solid #2d3f26;background:#d9e7ce;touch-action:none;user-select:none;outline-offset:3px;box-sizing:border-box}
 .snake-cell{display:grid;place-items:center;aspect-ratio:1;min-width:0;background:#f0f3e8;border-radius:3px;color:#243224;font:700 clamp(14px,4.6vw,24px)/1 var(--han)}
 .snake-body{background:#92bd5e;border:1px solid #54783e}.snake-head{background:#426f35;color:#fff;border-radius:6px;font-size:12px}.snake-food{background:#f6d77e;border:1px solid #aa8740;color:#282817;animation:arcade-pulse 1.4s ease-in-out infinite alternate}
-.snake-dpad{display:grid;grid-template-columns:repeat(3,54px);gap:5px;justify-content:center;margin:10px auto}.snake-dpad button{padding:0!important;min-height:46px;font-size:24px}.snake-dpad button:first-child{grid-column:2}.snake-dpad button:nth-child(2){grid-column:1}
+.snake-dpad{display:grid;grid-template-columns:repeat(3,minmax(60px,76px));gap:7px;justify-content:center;margin:10px auto}.snake-dpad button{padding:0!important;min-height:54px;font-size:28px!important;background:#fff!important;color:#172019!important;border:2px solid #496047!important;touch-action:manipulation}.snake-dpad button:first-child{grid-column:2}.snake-dpad button:nth-child(2){grid-column:1}
+#game-panel .wordarc-prompt.snake-preview{background:#e5efbe;color:#1b2117;animation:snake-new-word .3s ease-out}
+#game-panel .wordarc-prompt.snake-preview strong{color:#1b2117}
+#game-panel .snake-food{font-size:clamp(16px,5vw,26px);background:#ffe5a0;border:1.5px solid #897138}
+#game-panel .snake-last-word{min-height:88px}
+@keyframes snake-new-word{from{transform:scale(.97)}to{transform:scale(1)}}
 @keyframes arcade-fall{from{transform:translateY(-65px);opacity:.2}to{transform:translateY(0);opacity:1}}@keyframes arcade-pulse{from{box-shadow:inset 0 0 0 0 #e7b64f}to{box-shadow:inset 0 0 0 2px #e7b64f}}
 #game-panel .match-last-word{min-height:110px;margin:10px auto 8px;padding:12px 14px;max-width:510px;box-sizing:border-box;background:#f4f6ed;color:#151711;border:1.5px solid #6d775f;overflow-wrap:anywhere;line-height:1.35}
 #game-panel .match-last-label{display:block;color:#44483d;font:700 12px/1.35 var(--font);letter-spacing:.04em}
@@ -1099,7 +1104,7 @@
 <script src="./js/sentence-coach.js?v=20261112-2"></script>
 <script src="./js/adventure-games.js?v=20261209-2"></script>
 <script src="./js/duck-game.js?v=20261209-1"></script>
-<script src="./js/word-arcade.js?v=20261209-2"></script>
+<script src="./js/word-arcade.js?v=20261209-3"></script>
 <script>
 const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
@@ -1489,7 +1494,7 @@ function activateMode(mode, reset = false) {
   if (mode === 'input') initCI();
   if (mode === 'words' || mode === 'video' || mode === 'progress' || mode === 'today') state.game = {};
   if (!reset && ChineseLabSessions.modes.has(mode)) restoreActiveSession(mode);
-  if(mode==='wordSnake')state.game.paused=true;
+  if(mode==='wordSnake')ChineseLabWordArcade.resumeSnake(state.game,lesson());
   if(mode==='hanziMatch')ChineseLabWordArcade.resumeMatch(state.game,lesson());
   if (mode==='sentence' && state.game?.questions) {
     const known=sentenceAllowedWords(),gloss=sentenceGlossary();
@@ -1574,26 +1579,27 @@ function wordArcAction(act,value){
  if(!ChineseLabWordArcade.modes.includes(state.mode))return;
  const g=state.game,before=[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'),oldIndex=g.index;
  state.game=ChineseLabWordArcade.action(g,lesson(),act,value,adventureAPI());
- if(act==='dir')return;
- if(act==='tick'&&!g.paused&&!g.done&&!g.result){
+ if(act==='dir'&&before===[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'))return;
+ if(act==='tick'&&!g.paused&&!g.done&&!g.result&&oldIndex===g.index){
    // Preserve the actual board and controls during movement; swipes and taps stay responsive.
    const temp=document.createElement('div');temp.innerHTML=ChineseLabWordArcade.render(g,lesson(),adventureAPI());
    for(const selector of ['.wordarc-snake','.wordarc-hud','.wordarc-selection','.wordarc-status']){
      const old=$('#game-panel '+selector),fresh=temp.querySelector(selector);
      if(old&&fresh)old.innerHTML=fresh.innerHTML;
    }
+   $('#game-panel .wordarc-prompt')?.classList.toggle('snake-preview',g.previewUntil>Date.now());
  }else renderWordArcade();
  if(act!=='tick'||before!==[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'))saveActiveSession();
- if(state.mode==='hanziMatch'&&g===state.game&&oldIndex!==g.index&&!g.done&&g.index%3===2){
+ if(ChineseLabWordArcade.modes.includes(state.mode)&&g===state.game&&oldIndex!==g.index&&!g.done&&g.index%3===2){
    const seq=speakingSequence,index=g.index;
-   setTimeout(()=>{if(state.mode==='hanziMatch'&&state.game===g&&g.index===index&&!g.clockPaused&&!document.hidden&&speakingSequence===seq)autoSpeech(g.target);},900);
+   setTimeout(()=>{if(state.game===g&&g.index===index&&!g.clockPaused&&!g.paused&&!document.hidden&&speakingSequence===seq)autoSpeech(g.target);},900);
  }
 }
 setInterval(()=>{if(state.mode==='hanziMatch'&&state.game&&!state.game.done&&!document.hidden){const clock=$('#game-panel .match-clock');if(clock)clock.textContent=ChineseLabWordArcade.clockText(ChineseLabWordArcade.matchTime(state.game));}},200);
 let snakeTickAt=0;
 setInterval(()=>{
  if(state.mode!=='wordSnake'||!state.game||state.game.paused||state.game.done||document.hidden){snakeTickAt=0;return;}
- const now=Date.now(),delay=state.game.slow?480:260;
+ const now=Date.now(),delay=ChineseLabWordArcade.snakeDelay(state.game,now);
  if(!snakeTickAt){snakeTickAt=now;return;}
  if(now-snakeTickAt>=delay){snakeTickAt=now;wordArcAction('tick','');}
 },60);

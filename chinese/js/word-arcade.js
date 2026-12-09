@@ -106,7 +106,11 @@ function nextSnake(g,l,now=Date.now()){
 }
 function resumeSnake(g,l){
  if(g.result){const last=get(g,l);if(last)g.lastWord={hanzi:last.hanzi,pinyin:last.pinyin,ru:last.ru};nextSnake(g,l);}
- g.version=2;g.hearts=3;g.slow=true;g.previewUntil=0;g.paused=true;
+ if(g.version!==2){
+   if(g.done&&g.hearts===0&&g.index<g.queue.length){g.done=false;g.body=[5*S+5,5*S+4,5*S+3];g.dir=g.pendingDir='right';food(g,l);}
+   g.hearts=3;g.slow=true;g.version=2;
+ }
+ g.previewUntil=0;g.paused=true;
  return g;
 }
 function snakeDelay(g,now=Date.now()){return g.previewUntil>now?1100:(g.slow?680:430);}

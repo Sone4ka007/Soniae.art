@@ -1,5 +1,5 @@
 /* HSK4 Chinese lab — scoped offline support. Network-first keeps course data fresh. */
-const CACHE_NAME = 'hsk4-chinese-lab-pwa-v44';
+const CACHE_NAME = 'hsk4-chinese-lab-pwa-v45';
 const CORE_URLS = [
   "/chinese/",
   "/chinese/index.html",
@@ -13,7 +13,7 @@ const CORE_URLS = [
   "/chinese/css/progress.css?v=20261202-2",
   "/chinese/css/google-auth.css?v=20261202-2",
   "/chinese/css/review-session.css?v=20261202-2",
-  "/chinese/js/review-fsrs.js?v=20261205-1",
+  "/chinese/js/review-fsrs.js?v=20261209-1",
   "/chinese/css/writing.css?v=20261202-2",
   "/chinese/css/scene-match.css?v=20261202-3",
   "/chinese/css/learning-path.css?v=20261202-3",

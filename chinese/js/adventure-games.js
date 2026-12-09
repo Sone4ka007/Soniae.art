@@ -76,7 +76,7 @@
     else if(q.kind==='story'){const excluded=new Set(q.answer);g.options=shuffle([q.word,...shuffle(bank(l).map(w=>w.hanzi).filter(w=>!excluded.has(w))).slice(0,3)]);}
     else g.options=[];
   }
-  function speakPrompt(g,l,api){const q=current(g,l);if(!q||g.done||g.chooseRelic)return;if(q.kind==='audio')api.speech(q.word,true);else if(['translate','dialog'].includes(q.kind))api.speech(q.text,false);}
+  function speakPrompt(g,l,api){const q=current(g,l);if(!q||g.done||g.chooseRelic||g.result)return;if(q.kind==='audio')api.speech(q.word,true);else if(['translate','dialog'].includes(q.kind))api.speech(q.text,false);}
   function evaluate(g,l,value){
     const q=current(g,l);if(!q||g.result||!String(value||'').trim())return null;
     const v=norm(value);let ok;
@@ -90,7 +90,8 @@
     const r=g.result;
     if(g.mode==='rogue'){
       if(r.ok){g.enemyHp=Math.max(0,g.enemyHp-(g.hint?10:g.relic==='sword'?30:20));}
-      else {g.hp=Math.max(0,g.hp-(g.relic==='shield'?10:20));g.deck.push(r.word);}
+      else {g.hp=Math.max(0,g.hp-(g.relic==='shield'?10:20));}
+      if(!r.ok||r.hint)g.deck.splice(Math.min(g.deck.length,g.index+3),0,r.word);
       if(g.hp<=0){g.done=true;return;}
       if(g.enemyHp===0){g.enemy++;if(g.enemy>=3){g.done=true;return;}g.chooseRelic=true;g.enemyHp=60+g.enemy*20;}
     }else if(!r.ok||r.hint){
@@ -120,8 +121,8 @@
     }
     if(g.mode==='conversation'){const d=dialogs[g.dialog];out+=`<h4>${e(d.title)}</h4><p>${e(d.goal)}</p>`+d.turns.slice(0,g.deck[g.index]).map(t=>`<p class="adv-context">${e(t[0])}<br>${e(t[2][0])}</p>`).join('');}
     let prompt=q.kind==='recall'?q.ru:q.kind==='audio'?'Что ты услышала?':q.text;
-    out+=`<div class="adv-prompt"><div class="${q.kind==='recall'||q.kind==='audio'?'adv-russian':'adv-chinese'}">${e(prompt)}</div>${q.kind==='audio'?say(q.word,'Слушать слово'):['translate','dialog'].includes(q.kind)?say(q.text):''}${q.kind==='dialog'?`<p>${e(q.ru)}</p>`:''}${(q.kind==='story'||q.kind==='synonym')&&g.hint?`<p>${e(q.ru)}</p>`:''}</div>`;
-    if(g.result){const r=g.result;const full=q.kind==='story'||q.kind==='synonym'?q.text.replace('___',q.answer[0]):q.kind==='dialog'?q.answer[0]:q.word;return out+`<div class="feedback ${r.ok?'':'is-error'}"><b>${r.ok?(r.hint?'Верно с подсказкой':'Верно'):'Нужно повторить'}</b><p>${e(r.answer)}</p>${q.pinyin?`<p>${e(q.pinyin)}</p>`:''}${q.ru?`<p>${e(q.ru)}</p>`:''}${r.why?`<p>${e(r.why)}</p>`:''}${say(full,'Послушать ответ')}${button('next','ДАЛЬШЕ →')}</div>`;}
+    out+=`<div class="adv-prompt"><div class="${q.kind==='recall'||q.kind==='audio'?'adv-russian':'adv-chinese'}">${e(prompt)}</div>${q.kind==='audio'?say(q.word,'Слушать слово'):['translate','dialog'].includes(q.kind)?say(q.text):''}${q.kind==='dialog'?`<p>${e(q.ru)}</p>`:''}${(q.kind==='story'&&g.hint||q.kind==='synonym')?`<p>${e(q.ru)}</p>`:''}</div>`;
+    if(g.result){const r=g.result;const full=q.kind==='story'||q.kind==='synonym'?q.text.replace('___',q.answer[0]):q.kind==='dialog'?q.answer[0]:q.word;return out+`<div class="feedback ${r.ok?'':'is-error'}"><b>${r.ok?(r.hint?'Верно с подсказкой':'Верно'):'Нужно повторить'}</b><p>${e(r.answer)}</p>${q.kind==='audio'?`<p class="adv-chinese">${e(q.word)}</p>`:''}${q.pinyin?`<p>${e(q.pinyin)}</p>`:''}${q.ru?`<p>${e(q.ru)}</p>`:''}${r.why?`<p>${e(r.why)}</p>`:''}${say(full,'Послушать ответ')}${button('next','ДАЛЬШЕ →')}</div>`;}
     const typed=['recall','story','dialog'].includes(q.kind);
     if(typed)out+=`<form class="adv-form"><label for="adv-answer">${q.kind==='recall'?'Введи иероглифы или пиньинь':'Введи ответ по-китайски'}</label><input id="adv-answer" autocomplete="off" placeholder="Ответ…"><button type="submit" class="action-btn">ПРОВЕРИТЬ</button></form>`;
     if(!typed||g.hint>=2&&g.options.length)out+=`<div class="adv-options">${g.options.map(v=>button('answer',v,v,'secondary')).join('')}</div>`;

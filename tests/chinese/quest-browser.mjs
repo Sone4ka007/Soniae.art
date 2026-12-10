@@ -70,7 +70,7 @@ try {
   await page.locator('#mode-subnav [data-id="pairs"]').tap();
   const pairButton=page.locator('.pair-btn').first();
   assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopWidth),'1px');
-  assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopLeftRadius),'10px');
+  assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopLeftRadius),await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--control-radius').trim()));
   for (const selector of ['.brand-wordmark','#hero-heading','.pair-btn','.pair-btn.is-zh']) {
     assert.match(await page.locator(selector).first().evaluate(el=>getComputedStyle(el).fontFamily),/Noto Sans SC/);
   }

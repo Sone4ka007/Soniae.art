@@ -17,8 +17,8 @@ test('five stages preserve every study mode and legacy progress access',()=>{
   assert.equal(path.STAGES.length,5);
   assert.deepEqual(Array.from(path.STAGES,stage=>stage.id),['words','games','input','story','practice']);
   const modes=path.STAGES.flatMap(stage=>stage.modes);
-  assert.equal(new Set(modes).size,12);
-  assert(['sentence','substitute','sceneMatch','writing','video'].every(id=>modes.includes(id)));
+  assert.equal(new Set(modes).size,modes.length);
+  assert(['sentence','substitute','sceneMatch','writing','video','tones','wordSnake','hanziMatch','recall','rogue','duckPond'].every(id=>modes.includes(id)));
   assert.equal(path.stageForMode('review'),null);
   assert.equal(path.stageForMode('sentence'),'games');
   assert.equal(path.stageForMode('substitute'),'games');
@@ -59,9 +59,10 @@ test('navigation styles and scripts are offline cached without changing progress
   assert.match(html,/id="today-entry"/);
   assert.match(html,/id="review-entry" data-action="open-review"/);
   assert.match(html,/id="mode-subnav"/);
-  assert.match(html,/learning-path\.js\?v=20261205-2/);
+  const pathVersion=html.match(/learning-path\.js\?v=[\d-]+/)?.[0];
+  assert.ok(pathVersion);
+  assert.ok(sw.includes(pathVersion));
   assert.match(html,/learning-path\.css\?v=20261202-3/);
-  assert.match(sw,/learning-path\.js\?v=20261205-2/);
   assert.match(sw,/learning-path\.css\?v=20261202-3/);
   assert.match(sw,/hsk4-chinese-lab-pwa-v\d+/);
   assert.match(read('chinese/js/progress-store.js'),/sonya-chinese-lab-progress-v1/);

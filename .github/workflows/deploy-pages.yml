@@ -48,6 +48,27 @@ jobs:
             --exclude='site_optimized_for_github (1)/' \
             ./ "$RUNNER_TEMP/site/"
 
+      # Keep audio generation independent of publication: a missing optional
+      # fallback must never prevent updates to the main website.
+      - name: Restore Mandarin audio cache
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/chinese-audio-cache
+          key: mandarin-audio-v1-${{ hashFiles('chinese/data/*.json', 'chinese/index.html', 'chinese/js/*.js', 'scripts/build-chinese-audio.py') }}
+          restore-keys: mandarin-audio-v1-
+
+      - name: Generate independent Mandarin audio
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          set -euo pipefail
+          if ! command -v espeak-ng >/dev/null || ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends espeak-ng ffmpeg
+          fi
+          python3 scripts/build-chinese-audio.py --cache "$RUNNER_TEMP/chinese-audio-cache" --output "$RUNNER_TEMP/site/chinese/audio"
+
       - name: Upload site
         id: upload
         uses: actions/upload-pages-artifact@v4

@@ -3,7 +3,7 @@
   'use strict';
   const STAGES = Object.freeze([
     Object.freeze({id:'words',mode:'words',title:'Словарь',icon:'字',modes:['words']}),
-    Object.freeze({id:'games',mode:'pairs',title:'Игры',icon:'↔',modes:['pairs','sceneMatch','translate','reverse','build','sentence','substitute','rogue','recall','duckPond','hanziMatch','wordSnake']}),
+    Object.freeze({id:'games',mode:'pairs',title:'Игры',icon:'↔',modes:['pairs','sceneMatch','translate','reverse','build','sentence','substitute','rogue','recall','duckPond','hanziMatch','wordSnake','tones']}),
     Object.freeze({id:'input',mode:'input',title:'История',icon:'文',modes:['input']}),
     Object.freeze({id:'story',mode:'story',title:'Квест',icon:'◎',modes:['story']}),
     Object.freeze({id:'practice',mode:'writing',title:'Письмо и видео',icon:'✎',modes:['writing','video']})

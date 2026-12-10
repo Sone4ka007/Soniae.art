@@ -1038,6 +1038,12 @@
 .arcade-quick:hover,.arcade-quick:focus-visible{background:var(--white,#fff)}
 @media(max-width:480px){.arcade-quick{grid-template-columns:25px minmax(0,1fr);padding:10px 6px;gap:3px 5px}.arcade-quick>span{font-size:24px}.arcade-quick small{font-size:8px}}
 </style>
+<style id="speech-tools-style">
+.speech-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 12px}
+#speech-test{background:var(--white);color:var(--ink);font-size:12px;min-height:40px}
+#speech-status{flex:1 1 100%;font-size:14px;line-height:1.45;color:var(--ink);background:var(--soft);border:1px solid var(--line);padding:10px;margin:0}
+#speech-status[hidden]{display:none}
+</style>
 </head>
 <body>
   <div class="site-frame">
@@ -1063,6 +1069,7 @@
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
         <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>Практика урока</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button></div>
         <div class="arcade-quick-links" aria-label="Новые игры"><button type="button" class="arcade-quick" data-action="arcade-open" data-id="hanziMatch"><span aria-hidden="true">▦</span><strong>Иероглифы · Match</strong><small>СОБИРАЙ СЛОВА</small></button><button type="button" class="arcade-quick" data-action="arcade-open" data-id="wordSnake"><span aria-hidden="true">蛇</span><strong>Китайская змейка</strong><small>ЛОВИ ИЕРОГЛИФЫ</small></button></div>
+        <div class="speech-tools"><button type="button" class="quest-reveal" id="speech-test">Проверить звук ◖))</button><p id="speech-status" role="status" hidden></p></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
         <section id="game-panel" class="game-panel" tabindex="-1" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
@@ -1076,6 +1083,7 @@
   </div>
   <dialog id="lexicon-dialog" class="lexicon-dialog" aria-label="Карточка слова"></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./js/speech-engine.js?v=20261210-1"></script>
   <script src="./js/offline-bundle.js"></script>
 <script src="./js/progress-store.js"></script>
 <script src="./js/streak.js?v=20261110-1"></script>
@@ -1436,18 +1444,25 @@ function miss(zh) {
   if (zh) state.progress.weak[zh] = (state.progress.weak[zh] || 0) + 1;
   save(); toast('ПОПРОБУЙ ЕЩЁ РАЗ');
 }
+let lastSpeechErrorAt=0;
+function speechError(error,force=false){
+  if(!force&&Date.now()-lastSpeechErrorAt<12000)return;
+  lastSpeechErrorAt=Date.now();
+  const status=ChineseLabSpeech.status();
+  const msg=error==='unsupported'?'Озвучка недоступна в этом браузере. Открой сайт в Chrome.':
+    error==='not-allowed'?'Нажми кнопку «Проверить звук», чтобы разрешить озвучку.':
+    !status.chineseVoices?'Не найден китайский голос. Проверь синтез речи и китайский язык в настройках устройства.':
+    'Не удалось воспроизвести звук. Нажми «Проверить звук».';
+  const notice=$('#speech-status');if(notice){notice.textContent=msg;notice.hidden=false;}
+  toast(msg);
+}
 function speech(text, force = true) {
-  if (readerPlayback.status !== 'stopped') stopReader();
   if (!force && !state.progress.sound) return;
-  if (!('speechSynthesis' in window)) { toast('ОЗВУЧКА НЕ ПОДДЕРЖИВАЕТСЯ БРАУЗЕРОМ'); return; }
-  if(typeof speakingSequence!=='undefined') speakingSequence++;
-  const synth = window.speechSynthesis;
-  const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = 'zh-CN'; utter.rate = Number(state.progress.rate || .9); utter.pitch = 1;
-  const voices = synth.getVoices();
-  const chinese = voices.find(v => /zh[-_]CN/i.test(v.lang)) || voices.find(v => /^zh/i.test(v.lang));
-  if (chinese) utter.voice = chinese;
-  synth.cancel(); synth.speak(utter);
+  if (readerPlayback.status !== 'stopped') stopReader();
+  speakingSequence++;
+  ChineseLabSpeech.speak(text,{rate:state.progress.rate,
+    onStart:()=>{const notice=$('#speech-status');if(notice){notice.hidden=true;notice.textContent='';}},
+    onError:error=>speechError(error,force)});
 }
 function autoSpeech(text) { if (state.interacted) speech(text, false); }
 function speakButton(text, label='Послушать') { return `<button type="button" class="speak-inline" data-speak="${esc(text)}" aria-label="${esc(label)}: ${esc(text)}">◖))</button>`; }
@@ -2603,7 +2618,7 @@ function currentReading(){const g=state.mode==='input'?state.game:null;return g?
 function readerMatches(){const r=currentReading();return !!r&&readerPlayback.lessonId===state.lessonId&&readerPlayback.chapterId===r.id;}
 function stopReader(){
  readerPlayback.token++;
- if(readerPlayback.status!=='stopped'&&'speechSynthesis' in window) window.speechSynthesis.cancel();
+ if(readerPlayback.status!=='stopped') ChineseLabSpeech.stop();
  readerPlayback.status='stopped';readerPlayback.index=0;readerPlayback.end=0;
  syncReaderUI(false);
 }
@@ -2624,28 +2639,29 @@ function speakReaderSentence(){
  if(readerPlayback.status!=='playing'||!readerMatches())return;
  const r=currentReading(),i=readerPlayback.index;
  if(i>=readerPlayback.end){stopReader();return;}
- const synth=window.speechSynthesis,token=++readerPlayback.token;
- const utter=new SpeechSynthesisUtterance(r.lines[i][0]);utter.lang='zh-CN';utter.rate=Number(state.progress.rate||.9);utter.pitch=1;
- const vs=synth.getVoices(),chinese=vs.find(v=>/zh[-_]CN/i.test(v.lang))||vs.find(v=>/^zh/i.test(v.lang));if(chinese)utter.voice=chinese;
- utter.onend=()=>{if(token!==readerPlayback.token||readerPlayback.status!=='playing')return;readerPlayback.index++;if(readerPlayback.index>=readerPlayback.end){stopReader();return;}speakReaderSentence();};
- utter.onerror=event=>{if(token!==readerPlayback.token||readerPlayback.status!=='playing')return;stopReader();if(event.error!=='interrupted'&&event.error!=='canceled')toast('НЕ УДАЛОСЬ ПРОИЗНЕСТИ ФРАЗУ');};
- syncReaderUI(true);synth.speak(utter);
+ const token=++readerPlayback.token;
+ syncReaderUI(true);
+ ChineseLabSpeech.speak(r.lines[i][0],{rate:state.progress.rate,
+   onStart:()=>{const notice=$('#speech-status');if(notice){notice.hidden=true;notice.textContent='';}},
+   onEnd:()=>{if(token!==readerPlayback.token||readerPlayback.status!=='playing')return;readerPlayback.index++;if(readerPlayback.index>=readerPlayback.end){stopReader();return;}speakReaderSentence();},
+   onError:error=>{if(token!==readerPlayback.token||readerPlayback.status!=='playing')return;stopReader();speechError(error,true);}
+ });
 }
 function startReader(start=0,end=null){
  const r=currentReading();if(!r)return;
- if(!('speechSynthesis' in window)){toast('ОЗВУЧКА НЕ ПОДДЕРЖИВАЕТСЯ БРАУЗЕРОМ');return;}
+ if(!ChineseLabSpeech.available()){speechError('unsupported',true);return;}
  stopReader();readerPlayback.lessonId=state.lessonId;readerPlayback.chapterId=r.id;
  readerPlayback.index=Math.max(0,Math.min(start,r.lines.length-1));readerPlayback.end=Math.min(end??r.lines.length,r.lines.length);
  readerPlayback.status='playing';speakReaderSentence();
 }
-function pauseReader(){if(readerPlayback.status!=='playing')return;readerPlayback.status='paused';readerPlayback.token++;window.speechSynthesis.cancel();syncReaderUI(false);}
+function pauseReader(){if(readerPlayback.status!=='playing')return;readerPlayback.status='paused';readerPlayback.token++;ChineseLabSpeech.stop();syncReaderUI(false);}
 function resumeReader(){if(readerPlayback.status!=='paused'||!readerMatches())return;readerPlayback.status='playing';speakReaderSentence();}
 function skipReader(direction){
  const r=currentReading();if(!r)return;
  const from=readerMatches()?readerPlayback.index:0;
  const target=Math.max(0,Math.min(r.lines.length-1,from+direction));
  const wasPaused=readerPlayback.status==='paused'&&readerMatches();
- if(wasPaused){readerPlayback.token++;window.speechSynthesis.cancel();readerPlayback.index=target;readerPlayback.end=r.lines.length;syncReaderUI(true);return;}
+ if(wasPaused){readerPlayback.token++;ChineseLabSpeech.stop();readerPlayback.index=target;readerPlayback.end=r.lines.length;syncReaderUI(true);return;}
  startReader(target);
 }
 function ciAction(action,btn){const g=state.game;const r=g.works[g.idx];
@@ -2949,7 +2965,8 @@ document.addEventListener('click', event => {
 document.addEventListener('submit',event=>{if(!event.target.matches('.adv-form'))return;event.preventDefault();const input=event.target.querySelector('#adv-answer');if(input?.value.trim())adventureAction('answer',input.value);});
 document.addEventListener('change',event=>{if(event.target.id==='lesson-select')activateLesson(Number(event.target.value));});
 document.addEventListener('input', event => {if(event.target.id!=='words-search')return;const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.word-card').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
-$('#audio-toggle').addEventListener('click', ()=>{state.interacted=true;state.progress.sound=!state.progress.sound;save();renderShell();toast(state.progress.sound?'АВТОЗВУК ВКЛЮЧЁН':'АВТОЗВУК ВЫКЛЮЧЕН');});
+$('#audio-toggle').addEventListener('click', ()=>{state.interacted=true;state.progress.sound=!state.progress.sound;save();renderShell();if(state.progress.sound)speech('你好');else{if(readerPlayback.status!=='stopped')stopReader();ChineseLabSpeech.stop();toast('АВТОЗВУК ВЫКЛЮЧЕН');}});
+$('#speech-test').addEventListener('click',()=>{state.interacted=true;speech('你好，欢迎学习中文！',true);});
 async function bootstrap(){try{
  const manifestResponse=await window.chineseLabLessonFetch('./data/manifest.json');if(!manifestResponse.ok)throw new Error('Манифест уроков недоступен');
  const manifest=await manifestResponse.json();

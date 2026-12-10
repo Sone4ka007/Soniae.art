@@ -5,13 +5,22 @@
  */
 (function (global) {
   'use strict';
-  const MODES = new Set(['story', 'pairs', 'sceneMatch', 'translate', 'reverse', 'build', 'sentence', 'substitute', 'rogue', 'recall', 'synonyms', 'restoreStory', 'conversation', 'duckPond', 'hanziMatch', 'wordSnake']);
+  const MODES = new Set(['story', 'pairs', 'sceneMatch', 'translate', 'reverse', 'build', 'sentence', 'substitute', 'rogue', 'recall', 'synonyms', 'restoreStory', 'conversation', 'duckPond', 'hanziMatch', 'wordSnake', 'tones']);
   const MAX_SNAPSHOT_LENGTH = 250000;
   const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   const validIndex = (value, count) => Number.isInteger(value) && value >= 0 && value <= count;
 
   function validGame(mode, game, lesson) {
     if (!MODES.has(mode) || !isObject(game)) return false;
+    if(mode==='tones'){
+      const known=new Set((lesson?.words||[]).map(w=>w.hanzi));
+      return game.toneGame===1&&Array.isArray(game.queue)&&game.queue.every(w=>known.has(w))&&
+        validIndex(game.index,game.queue.length)&&(game.done||game.index<game.queue.length)&&
+        Array.isArray(game.selected)&&game.selected.every(t=>Number.isInteger(t)&&t>=1&&t<=5)&&
+        Array.isArray(game.found)&&game.found.every(w=>known.has(w))&&Array.isArray(game.wrong)&&game.wrong.every(w=>known.has(w))&&
+        Number.isFinite(game.points)&&Number.isInteger(game.combo)&&typeof game.done==='boolean'&&
+        (game.feedback===null||isObject(game.feedback));
+    }
     if(mode==='hanziMatch'||mode==='wordSnake'){
       const known=new Set((lesson?.words||[]).map(w=>w.hanzi));
       if(game.arcade!==1||game.mode!==mode||!Array.isArray(game.queue)||!game.queue.every(w=>known.has(w))||

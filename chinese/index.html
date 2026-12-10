@@ -3526,13 +3526,15 @@ async function bootstrap(){try{
  const [rExtras,rReadings]=await Promise.all([window.chineseLabLessonFetch('./data/extra-words.json'),window.chineseLabLessonFetch('./data/readings.json')]);
  state.extraWords=rExtras.ok?await rExtras.json():[];state.readings=rReadings.ok?await rReadings.json():{};
  if(!window.ChineseLabQuestBranches)throw new Error('Модуль сюжетных квестов не загрузился');
+ let questReadings={};
+ try{const response=await window.chineseLabLessonFetch('./data/quest-readings.json');if(response.ok)questReadings=await response.json();}catch(error){console.warn('Chinese Lab: using embedded quest source',error);}
  // Reading chapters can be edited independently from legacy story quests.
  // The quest rewriter for lessons 1–10 expects the original full chapters.
  // Keep that source separate, and never replace state.readings with it.
  state.lessons.forEach(l=>{
    const original=l.quest;
    const source=Number(l.id)<=10
-     ? (window.__offlineData?.['readings.json']?.[String(l.id)]||state.readings[String(l.id)])
+     ? (questReadings[String(l.id)]||window.__offlineData?.['readings.json']?.[String(l.id)]||state.readings[String(l.id)])
      : state.readings[String(l.id)];
    try{l.quest=window.ChineseLabQuestBranches.build(l,source)||original;}
    catch(error){console.warn('Chinese Lab: retaining standalone quest for lesson',l.id,error);l.quest=original;}

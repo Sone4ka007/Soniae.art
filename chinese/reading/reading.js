@@ -146,12 +146,13 @@ article.addEventListener('click', event => {
 });
 document.querySelector('#close-gloss').addEventListener('click', () => hideGloss(true));
 const speak = document.querySelector('#speak-word');
-speak.hidden = !('speechSynthesis' in window);
+speak.hidden = false;
 speak.addEventListener('click', () => {
   if (!selectedWord) return;
-  const utterance = new SpeechSynthesisUtterance(selectedWord.textContent);
-  utterance.lang = 'zh-CN';
-  speechSynthesis.cancel();
-  speechSynthesis.speak(utterance);
+  const original=selectedWord;
+  ChineseLabSpeech.speak(selectedWord.textContent,{
+    onStart:()=>{if(selectedWord===original)speak.textContent='Озвучить';},
+    onError:()=>{if(selectedWord===original)speak.textContent='Повторить звук';}
+  });
 });
 renderMaterial();

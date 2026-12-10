@@ -1046,6 +1046,17 @@
 .speech-diagnostics{flex:1 1 100%;font-size:14px;line-height:1.45;color:var(--ink)}
 .speech-diagnostics label,.speech-diagnostics select{display:block;width:100%;margin-top:8px}.speech-diagnostics select{font:inherit;padding:8px;color:var(--ink);background:var(--white)}
 </style>
+<style id="tone-game-style">
+.tone-shortcut{grid-column:1/-1}
+#game-panel .tone-card{padding:18px 10px;text-align:center;background:var(--white,#fff);border:1.5px solid var(--ink,#222);border-radius:12px}
+.tone-card>p{font-size:clamp(17px,4vw,24px);margin:0 0 16px;line-height:1.4}.tone-card>small{display:block;color:var(--muted);font-size:13px;margin-top:12px}
+.tone-slots{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}.tone-slot{min-width:57px;padding:8px 7px;border:2px solid var(--line,#ccc);border-radius:8px;display:grid;justify-items:center;gap:3px;box-sizing:border-box}.tone-slot strong{font:700 clamp(27px,7vw,39px)/1.2 var(--han);color:var(--ink)}.tone-slot span{font-size:17px;font-weight:600}.tone-slot b{font-size:27px;line-height:1;min-height:28px}.tone-slot.active{border-color:var(--ink);background:var(--accent-soft)}.tone-slot.good{background:#e2efd2;border-color:#637e46;color:#234124}.tone-slot.bad{background:#ffe5d9;border-color:#ad6048;color:#652b17}
+#game-panel .tone-keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:12px 0}
+#game-panel .tone-keys button{min-width:0;min-height:90px;padding:6px 2px;background:#fff;color:#202720;border:1.5px solid #53604d;border-radius:8px;display:grid;justify-items:center;align-content:center;gap:3px;cursor:pointer;touch-action:manipulation}
+.tone-keys svg{width:100%;max-width:52px;height:34px}.tone-keys b{font-size:22px}.tone-keys small{font-size:9px;line-height:1.1;overflow-wrap:anywhere;max-width:100%}
+.tone-keys button:active:not(:disabled){background:#d9ec9e!important;transform:scale(.96)}.tone-keys button:disabled{opacity:.55}
+.tone-result{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:8px;min-height:85px;box-sizing:border-box}.tone-result strong{font-size:20px;flex:1 1 100%}.tone-result small{flex:1 1 100%;font-size:13px;line-height:1.4}.tone-result.good{background:#e2efd2;color:#234124}.tone-result.bad{background:#ffe5d9;color:#652b17}.tone-result .quest-reveal{color:inherit;background:#fff;font-size:12px}
+</style>
 </head>
 <body>
   <div class="site-frame">
@@ -1070,7 +1081,7 @@
         <details class="lesson-chooser" id="lesson-chooser"><summary>Все уроки</summary><div class="lesson-tabs" id="lesson-tabs" role="group" aria-label="Выбрать урок"></div></details>
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
         <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>Практика урока</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button></div>
-        <div class="arcade-quick-links" aria-label="Новые игры"><button type="button" class="arcade-quick" data-action="arcade-open" data-id="hanziMatch"><span aria-hidden="true">▦</span><strong>Иероглифы · Match</strong><small>СОБИРАЙ СЛОВА</small></button><button type="button" class="arcade-quick" data-action="arcade-open" data-id="wordSnake"><span aria-hidden="true">蛇</span><strong>Китайская змейка</strong><small>ЛОВИ ИЕРОГЛИФЫ</small></button></div>
+        <div class="arcade-quick-links" aria-label="Новые игры"><button type="button" class="arcade-quick" data-action="arcade-open" data-id="hanziMatch"><span aria-hidden="true">▦</span><strong>Иероглифы · Match</strong><small>СОБИРАЙ СЛОВА</small></button><button type="button" class="arcade-quick" data-action="arcade-open" data-id="wordSnake"><span aria-hidden="true">蛇</span><strong>Китайская змейка</strong><small>ЛОВИ ИЕРОГЛИФЫ</small></button><button type="button" class="arcade-quick tone-shortcut" data-action="arcade-open" data-id="tones"><span aria-hidden="true">ˇ</span><strong>Тоны · 声调</strong><small>ВОССТАНОВИ МЕЛОДИЮ СЛОВА</small></button></div>
         <div class="speech-tools"><button type="button" class="quest-reveal" id="speech-test">Проверить речь ◖))</button><button type="button" class="quest-reveal" id="speaker-test">Проверить динамик</button><details class="speech-diagnostics" id="speech-diagnostics"><summary>Настройки голоса и диагностика</summary><label for="speech-mode">Способ озвучки</label><select id="speech-mode"><option value="auto">Автоматически (с резервом)</option><option value="native">Системный голос</option><option value="files">Готовое аудио курса</option></select><label for="speech-voice">Китайский голос (системный)</label><select id="speech-voice"><option value="">Автоматически</option></select><p id="speech-info"></p></details><p id="speech-status" role="status" hidden></p></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
@@ -1093,7 +1104,7 @@
 <script src="./js/google-auth.js"></script>
 <script src="./js/pinyin-chars.js"></script>
 <script src="./js/sentence-tiles.js"></script>
-<script src="./js/exercise-sessions.js?v=20261209-3"></script>
+<script src="./js/exercise-sessions.js?v=20261210-1"></script>
 <script src="./js/quest-mnemonics.js?v=20261109-2"></script>
 <script src="./js/quest-roleplay.js?v=20261110-4"></script>
 <script src="./js/quest-roleplay-extended.js?v=20261110-3"></script>
@@ -1109,12 +1120,13 @@
 <script src="./js/word-context.js?v=20261203-1"></script>
 <script src="./js/writing.js?v=20261203-1"></script>
 <script src="./js/scene-match.js?v=20261202-3"></script>
-<script src="./js/learning-path.js?v=20261209-4"></script>
+<script src="./js/learning-path.js?v=20261210-1"></script>
 <script src="./js/hsk3-base.js?v=20261112-1"></script>
 <script src="./js/sentence-coach.js?v=20261112-2"></script>
 <script src="./js/adventure-games.js?v=20261209-2"></script>
 <script src="./js/duck-game.js?v=20261209-1"></script>
 <script src="./js/word-arcade.js?v=20261209-5"></script>
+<script src="./js/tone-game.js?v=20261210-1"></script>
 <script>
 const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
@@ -1128,6 +1140,7 @@ const modeInfo = [
   { id: 'build', icon: '▦', title: 'Собери слово' },
   { id: 'rogue', icon: '⚔', title: 'Рогалик' },
   { id: 'duckPond', icon: '鸭', title: 'Утиный патруль' },
+  { id: 'tones', icon: 'ˇ', title: 'Тоны' },
   { id: 'hanziMatch', icon: '▦', title: 'Иероглифы · Match' },
   { id: 'wordSnake', icon: '蛇', title: 'Китайская змейка' },
   { id: 'recall', icon: '字', title: 'Вспомни слово' },
@@ -1161,7 +1174,7 @@ const sample = (items, n) => shuffle(items).slice(0, Math.min(items.length, n));
 const REVIEW_ID=104;
 const ITALKI_ID=109;
 const isItalkiLesson=()=>state.lessonId===ITALKI_ID;
-const italkiGameModes=['pairs','translate','reverse','build','duckPond',...ChineseLabWordArcade.modes,...ChineseLabAdventure.modes];
+const italkiGameModes=['pairs','translate','reverse','build','duckPond','tones',...ChineseLabWordArcade.modes,...ChineseLabAdventure.modes];
 const italkiModes=new Set(['today','words',...italkiGameModes,'review','progress']);
 // italki vocabulary: generic learning terms only; no personal lesson notes.
 const italkiWords = [
@@ -1397,7 +1410,7 @@ const italkiWords = [
 function italkiVocabulary(){return italkiWords.map(w=>({...w,...(state.progress.saved?.[w.hanzi]||{}),hanzi:w.hanzi,origin:w.origin,pinyin:state.progress.saved?.[w.hanzi]?.pinyin||w.pinyin,ru:state.progress.saved?.[w.hanzi]?.ru||w.ru}));}
 
 const isReviewLesson=()=>state.lessonId===REVIEW_ID;
-const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress','rogue','recall','duckPond',...ChineseLabWordArcade.modes]);
+const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress','rogue','recall','duckPond','tones',...ChineseLabWordArcade.modes]);
 const lessonNumber=l=>l.id===ITALKI_ID?'italki':l.id===REVIEW_ID?'1–4':String(l.id).padStart(2,'0');
 const lesson = () => state.lessons.find(x => x.id === state.lessonId);
 const word = zh => lesson().words.find(w => w.hanzi === zh);
@@ -1501,6 +1514,7 @@ function activateMode(mode, reset = false) {
   if (reset && ChineseLabSessions.clear(state.progress, state.lessonId, mode)) save();
   if (ChineseLabWordArcade.modes.includes(mode)) state.game=ChineseLabWordArcade.init(lesson(),mode,state.progress);
   if (mode==='duckPond') state.game=ChineseLabDuckGame.init(lesson(),state.progress);
+  if (mode==='tones') state.game=ChineseLabToneGame.init(lesson(),state.progress);
   if (ChineseLabAdventure.modes.includes(mode)) state.game=ChineseLabAdventure.init(lesson(),mode,state.progress);
   if (mode === 'story') initQuest();
   if (mode === 'pairs') initPairs();
@@ -1563,7 +1577,7 @@ function renderShell() {
     <a class="lesson-cover-start" href="#lesson-activities">${isItalkiLesson()?'Перейти к упражнениям':isReviewLesson() ? 'Начать повторение' : 'Начать урок'}</a>
     <div class="stat-strip"><span class="stat-big">${isItalkiLesson()?l.words.length:completed}</span><span>${isItalkiLesson()?'СЛОВ И<br>ВЫРАЖЕНИЙ':'ПРОЙДЕНО<br>СЮЖЕТОВ'}</span></div>
   </div>`;
-  const reviewGames=['pairs','translate','reverse','build','sentence','rogue','recall','duckPond',...ChineseLabWordArcade.modes];
+  const reviewGames=['pairs','translate','reverse','build','sentence','rogue','recall','duckPond','tones',...ChineseLabWordArcade.modes];
   const navigation = isItalkiLesson()?{
     stages:[['words','СЛОВАРЬ','字'],['pairs','ИГРЫ','↔'],['review','ПОВТОРЕНИЕ','◴']].map(([id,title,icon],i)=>`<button type="button" class="learning-step${(id==='pairs'&&italkiGameModes.includes(state.mode)||id===state.mode)?' is-active':''}" data-action="${id==='review'?'italki-review':'mode'}" data-id="${id}"><span class="learning-step-number">0${i+1}</span><span class="learning-step-icon">${icon}</span><span class="learning-step-label">${title}</span></button>`).join(''),
     modes:italkiGameModes.includes(state.mode)?modeInfo.filter(m=>italkiGameModes.includes(m.id)).map(m=>`<button type="button" class="mode-btn${state.mode===m.id?' is-active':''}" data-action="mode" data-id="${m.id}">${esc(m.icon)} ${esc(m.title)}</button>`).join(''):''
@@ -1587,7 +1601,7 @@ function renderDuckPond(){ $('#game-panel').innerHTML=ChineseLabDuckGame.render(
 function duckAction(act,value){if(state.mode!=='duckPond')return;state.game=ChineseLabDuckGame.action(state.game,lesson(),act,value,adventureAPI());renderDuckPond();saveActiveSession();}
 function openArcadeLink(){
  const q=new URLSearchParams(location.search);
- const mode=({match:'hanziMatch',snake:'wordSnake'})[q.get('game')];
+ const mode=({match:'hanziMatch',snake:'wordSnake',tones:'tones'})[q.get('game')];
  if(!mode||!state.lessons.length)return;
  if(q.get('lesson')==='italki'&&!isItalkiLesson())activateLesson(ITALKI_ID);
  activateMode(mode);$('#game-panel')?.scrollIntoView({block:'start'});
@@ -1630,11 +1644,26 @@ document.addEventListener('pointercancel',()=>{snakeSwipe=null;});
 document.addEventListener('keydown',event=>{const direction={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'}[event.key];if(state.mode==='wordSnake'&&direction&&!event.target.matches('input,textarea,select')){event.preventDefault();wordArcAction('dir',direction);}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden||!state.game)return;if(state.mode==='wordSnake'&&!state.game.paused){state.game.paused=true;saveActiveSession();renderWordArcade();}if(state.mode==='hanziMatch'&&state.game.clockSince>0){ChineseLabWordArcade.stopMatchClock(state.game);state.game.clockPaused=true;saveActiveSession();renderWordArcade();}});
 window.addEventListener('pagehide',()=>{if(state.mode==='hanziMatch'&&state.game){ChineseLabWordArcade.stopMatchClock(state.game);saveActiveSession();}});
+let toneAdvanceTimer=null;
+function renderTones(){
+ clearTimeout(toneAdvanceTimer);
+ const g=state.game;
+ $('#game-panel').innerHTML=ChineseLabToneGame.render(g,lesson(),adventureAPI());
+ if(g.feedback&&!g.done)toneAdvanceTimer=setTimeout(()=>{if(state.mode==='tones'&&state.game===g&&!document.hidden)toneAction('advance','');},g.feedback.ok?850:2200);
+}
+function toneAction(act,val){
+ if(state.mode!=='tones'||!state.game)return;
+ state.game=ChineseLabToneGame.action(state.game,lesson(),act,val,adventureAPI());
+ renderTones();saveActiveSession();
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&state.mode==='tones'&&state.game?.feedback)renderTones();});
+document.addEventListener('keydown',event=>{if(state.mode==='tones'&&!event.target.matches('input,textarea,select')&&!event.repeat&&/^[0-5]$/.test(event.key)){event.preventDefault();toneAction('tone',event.key==='0'?5:Number(event.key));}});
 function renderGame() {
   if (!lesson()) return;
   const kind = state.mode;
   if (ChineseLabWordArcade.modes.includes(kind)) {renderWordArcade();return;}
   if (kind==='duckPond') {renderDuckPond();return;}
+  if (kind==='tones') {renderTones();return;}
   if (ChineseLabAdventure.modes.includes(kind)) {renderAdventure();return;}
   if (kind === 'story') renderStory();
   if (kind === 'pairs') renderPairs();
@@ -2896,6 +2925,7 @@ document.addEventListener('click', event => {
  state.interacted=true;
  if(btn.dataset.speak) speech(btn.dataset.speak);
  const action=btn.dataset.action; if(!action)return;
+ if (action.startsWith('tone-')) {toneAction(action==='tone-pick'?'tone':action.slice(5),btn.dataset.value);return;}
  if (action.startsWith('wordarc-')) {wordArcAction(action.slice(8),btn.dataset.value);return;}
  if (action.startsWith('duck-')) {duckAction(action.slice(5),btn.dataset.value);return;}
  if (action.startsWith('adventure-')) {adventureAction(action.slice(10),btn.dataset.value);return;}
@@ -2925,7 +2955,7 @@ document.addEventListener('click', event => {
    panel.scrollIntoView({block:'start'});
    break;
  }
- case 'arcade-open':if(lesson()&&ChineseLabWordArcade.modes.includes(btn.dataset.id)){activateMode(btn.dataset.id);$('#game-panel').scrollIntoView({block:'start',behavior:'smooth'});}break;
+ case 'arcade-open':if(lesson()&&(btn.dataset.id==='tones'||ChineseLabWordArcade.modes.includes(btn.dataset.id))){activateMode(btn.dataset.id);$('#game-panel').scrollIntoView({block:'start',behavior:'smooth'});}break;
  case 'mode':activateMode(btn.dataset.id);break;
   case 'stage':{const next=ChineseLabLearningPath.modeForStage(btn.dataset.id,state.progress);if(next)activateMode(next);break;}
   case 'today-continue':{const target=ChineseLabLearningPath.resumeTarget(state.progress,state.lessons);

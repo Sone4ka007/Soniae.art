@@ -1071,7 +1071,7 @@
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
         <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>Практика урока</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button></div>
         <div class="arcade-quick-links" aria-label="Новые игры"><button type="button" class="arcade-quick" data-action="arcade-open" data-id="hanziMatch"><span aria-hidden="true">▦</span><strong>Иероглифы · Match</strong><small>СОБИРАЙ СЛОВА</small></button><button type="button" class="arcade-quick" data-action="arcade-open" data-id="wordSnake"><span aria-hidden="true">蛇</span><strong>Китайская змейка</strong><small>ЛОВИ ИЕРОГЛИФЫ</small></button></div>
-        <div class="speech-tools"><button type="button" class="quest-reveal" id="speech-test">Проверить речь ◖))</button><button type="button" class="quest-reveal" id="speaker-test">Проверить динамик</button><details class="speech-diagnostics" id="speech-diagnostics"><summary>Настройки голоса и диагностика</summary><label for="speech-voice">Китайский голос</label><select id="speech-voice"><option value="">Автоматически</option></select><p id="speech-info"></p></details><p id="speech-status" role="status" hidden></p></div>
+        <div class="speech-tools"><button type="button" class="quest-reveal" id="speech-test">Проверить речь ◖))</button><button type="button" class="quest-reveal" id="speaker-test">Проверить динамик</button><details class="speech-diagnostics" id="speech-diagnostics"><summary>Настройки голоса и диагностика</summary><label for="speech-mode">Способ озвучки</label><select id="speech-mode"><option value="auto">Автоматически (с резервом)</option><option value="native">Системный голос</option><option value="files">Готовое аудио курса</option></select><label for="speech-voice">Китайский голос (системный)</label><select id="speech-voice"><option value="">Автоматически</option></select><p id="speech-info"></p></details><p id="speech-status" role="status" hidden></p></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
         <section id="game-panel" class="game-panel" tabindex="-1" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
@@ -1085,7 +1085,7 @@
   </div>
   <dialog id="lexicon-dialog" class="lexicon-dialog" aria-label="Карточка слова"></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./js/speech-engine.js?v=20261210-2"></script>
+  <script src="./js/speech-engine.js?v=20261210-3"></script>
   <script src="./js/offline-bundle.js"></script>
 <script src="./js/progress-store.js"></script>
 <script src="./js/streak.js?v=20261110-1"></script>
@@ -1454,7 +1454,8 @@ function speechError(error,force=false){
   const msg=error==='unsupported'?'Озвучка недоступна в этом браузере. Открой сайт в Chrome.':
     error==='not-allowed'?'Нажми кнопку «Проверить звук», чтобы разрешить озвучку.':
     !status.chineseVoices?'Не найден китайский голос. Проверь синтез речи и китайский язык в настройках устройства.':
-    'Не удалось воспроизвести звук. Нажми «Проверить звук».';
+    error==='audio-not-in-course'?'Для этой фразы пока нет резервной записи. Попробуй системный голос.':
+    'Не удалось воспроизвести речь. Выбери «Готовое аудио курса» и проверь ещё раз.';
   const notice=$('#speech-status');if(notice){notice.textContent=msg+' Код: '+error+(status.failure?.history?.length?' · Попытки: '+status.failure.history.join(', '):'')+' · Китайских голосов: '+status.chineseVoices;notice.hidden=false;}
   refreshSpeechVoices();
   $('#speech-diagnostics').open=true;
@@ -1464,8 +1465,8 @@ function speech(text, force = true) {
   if (!force && !state.progress.sound) return;
   if (readerPlayback.status !== 'stopped') stopReader();
   speakingSequence++;
-  ChineseLabSpeech.speak(text,{rate:state.progress.rate,
-    onStart:()=>{const notice=$('#speech-status');if(notice){notice.hidden=true;notice.textContent='';}},
+  ChineseLabSpeech.speak(text,{rate:state.progress.rate,automatic:!force,
+    onStart:()=>{const notice=$('#speech-status');if(notice){notice.hidden=true;notice.textContent='';}refreshSpeechVoices();},
     onError:error=>speechError(error,force)});
 }
 function autoSpeech(text) { if (state.interacted) speech(text, false); }
@@ -2976,12 +2977,14 @@ function refreshSpeechVoices(){
  select.replaceChildren(new Option('Автоматически',''),...status.voices.map(v=>new Option(v.name+' · '+v.lang+(v.local?' · локальный':' · сетевой'),v.id)));
  select.value=status.preferred;
  if(select.selectedIndex<0)select.selectedIndex=0;
- info.textContent='Китайских голосов: '+status.chineseVoices+(status.failure?' · Последний голос: '+status.failure.voice:'');
+ $('#speech-mode').value=status.mode;
+ info.textContent='Китайских голосов: '+status.chineseVoices+(status.lastEngine?' · Воспроизведение: '+(status.lastEngine==='files'?'готовое аудио':'системный голос'):'')+(status.filesCount!==null?' · Резервных записей: '+status.filesCount:'')+(status.failure?' · Последний голос: '+status.failure.voice:'');
 }
 refreshSpeechVoices();
 window.speechSynthesis?.addEventListener?.('voiceschanged',refreshSpeechVoices);
 $('#speech-diagnostics').addEventListener('toggle',()=>{if($('#speech-diagnostics').open)refreshSpeechVoices();});
-$('#speech-voice').addEventListener('change',event=>{ChineseLabSpeech.setVoice(event.target.value);speech('你好',true);});
+$('#speech-mode').addEventListener('change',event=>{ChineseLabSpeech.setMode(event.target.value);speech('你好',true);});
+$('#speech-voice').addEventListener('change',event=>{ChineseLabSpeech.setVoice(event.target.value);ChineseLabSpeech.setMode('native');speech('你好',true);});
 $('#speech-test').addEventListener('click',()=>{state.interacted=true;speech('你好',true);});
 $('#speaker-test').addEventListener('click',async()=>{
  const status=$('#speech-status');try{

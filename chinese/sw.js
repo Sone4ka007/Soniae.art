@@ -1,5 +1,5 @@
 /* HSK4 Chinese lab — scoped offline support. Network-first keeps course data fresh. */
-const CACHE_NAME = 'hsk4-chinese-lab-pwa-v63';
+const CACHE_NAME = 'hsk4-chinese-lab-pwa-v64';
 const CORE_URLS = [
   "/chinese/",
   "/chinese/index.html",
@@ -103,6 +103,7 @@ const CORE_URLS = [
   "/chinese/assets/family-room.svg",
   "/chinese/data/extra-words.json",
   "/chinese/data/readings.json",
+  "/chinese/data/quest-readings.json",
   "/chinese/data/context-glossary.json"
 ];
 self.addEventListener('install', event => {

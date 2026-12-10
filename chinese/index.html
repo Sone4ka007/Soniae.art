@@ -1043,6 +1043,8 @@
 #speech-test{background:var(--white);color:var(--ink);font-size:12px;min-height:40px}
 #speech-status{flex:1 1 100%;font-size:14px;line-height:1.45;color:var(--ink);background:var(--soft);border:1px solid var(--line);padding:10px;margin:0}
 #speech-status[hidden]{display:none}
+.speech-diagnostics{flex:1 1 100%;font-size:14px;line-height:1.45;color:var(--ink)}
+.speech-diagnostics label,.speech-diagnostics select{display:block;width:100%;margin-top:8px}.speech-diagnostics select{font:inherit;padding:8px;color:var(--ink);background:var(--white)}
 </style>
 </head>
 <body>
@@ -1069,7 +1071,7 @@
         <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
         <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>Практика урока</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button></div>
         <div class="arcade-quick-links" aria-label="Новые игры"><button type="button" class="arcade-quick" data-action="arcade-open" data-id="hanziMatch"><span aria-hidden="true">▦</span><strong>Иероглифы · Match</strong><small>СОБИРАЙ СЛОВА</small></button><button type="button" class="arcade-quick" data-action="arcade-open" data-id="wordSnake"><span aria-hidden="true">蛇</span><strong>Китайская змейка</strong><small>ЛОВИ ИЕРОГЛИФЫ</small></button></div>
-        <div class="speech-tools"><button type="button" class="quest-reveal" id="speech-test">Проверить звук ◖))</button><p id="speech-status" role="status" hidden></p></div>
+        <div class="speech-tools"><button type="button" class="quest-reveal" id="speech-test">Проверить речь ◖))</button><button type="button" class="quest-reveal" id="speaker-test">Проверить динамик</button><details class="speech-diagnostics" id="speech-diagnostics"><summary>Настройки голоса и диагностика</summary><label for="speech-voice">Китайский голос</label><select id="speech-voice"><option value="">Автоматически</option></select><p id="speech-info"></p></details><p id="speech-status" role="status" hidden></p></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
         <section id="game-panel" class="game-panel" tabindex="-1" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
@@ -1083,7 +1085,7 @@
   </div>
   <dialog id="lexicon-dialog" class="lexicon-dialog" aria-label="Карточка слова"></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./js/speech-engine.js?v=20261210-1"></script>
+  <script src="./js/speech-engine.js?v=20261210-2"></script>
   <script src="./js/offline-bundle.js"></script>
 <script src="./js/progress-store.js"></script>
 <script src="./js/streak.js?v=20261110-1"></script>
@@ -1453,7 +1455,9 @@ function speechError(error,force=false){
     error==='not-allowed'?'Нажми кнопку «Проверить звук», чтобы разрешить озвучку.':
     !status.chineseVoices?'Не найден китайский голос. Проверь синтез речи и китайский язык в настройках устройства.':
     'Не удалось воспроизвести звук. Нажми «Проверить звук».';
-  const notice=$('#speech-status');if(notice){notice.textContent=msg;notice.hidden=false;}
+  const notice=$('#speech-status');if(notice){notice.textContent=msg+' Код: '+error+(status.failure?.history?.length?' · Попытки: '+status.failure.history.join(', '):'')+' · Китайских голосов: '+status.chineseVoices;notice.hidden=false;}
+  refreshSpeechVoices();
+  $('#speech-diagnostics').open=true;
   toast(msg);
 }
 function speech(text, force = true) {
@@ -2966,7 +2970,29 @@ document.addEventListener('submit',event=>{if(!event.target.matches('.adv-form')
 document.addEventListener('change',event=>{if(event.target.id==='lesson-select')activateLesson(Number(event.target.value));});
 document.addEventListener('input', event => {if(event.target.id!=='words-search')return;const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.word-card').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
 $('#audio-toggle').addEventListener('click', ()=>{state.interacted=true;state.progress.sound=!state.progress.sound;save();renderShell();if(state.progress.sound)speech('你好');else{if(readerPlayback.status!=='stopped')stopReader();ChineseLabSpeech.stop();toast('АВТОЗВУК ВЫКЛЮЧЕН');}});
-$('#speech-test').addEventListener('click',()=>{state.interacted=true;speech('你好，欢迎学习中文！',true);});
+function refreshSpeechVoices(){
+ const status=ChineseLabSpeech.status(),select=$('#speech-voice'),info=$('#speech-info');
+ if(!select||!info)return;
+ select.replaceChildren(new Option('Автоматически',''),...status.voices.map(v=>new Option(v.name+' · '+v.lang+(v.local?' · локальный':' · сетевой'),v.id)));
+ select.value=status.preferred;
+ if(select.selectedIndex<0)select.selectedIndex=0;
+ info.textContent='Китайских голосов: '+status.chineseVoices+(status.failure?' · Последний голос: '+status.failure.voice:'');
+}
+refreshSpeechVoices();
+window.speechSynthesis?.addEventListener?.('voiceschanged',refreshSpeechVoices);
+$('#speech-diagnostics').addEventListener('toggle',()=>{if($('#speech-diagnostics').open)refreshSpeechVoices();});
+$('#speech-voice').addEventListener('change',event=>{ChineseLabSpeech.setVoice(event.target.value);speech('你好',true);});
+$('#speech-test').addEventListener('click',()=>{state.interacted=true;speech('你好',true);});
+$('#speaker-test').addEventListener('click',async()=>{
+ const status=$('#speech-status');try{
+ const Context=window.AudioContext||window.webkitAudioContext;if(!Context)throw Error('Web Audio недоступен');
+ const ctx=new Context();await ctx.resume();
+ const oscillator=ctx.createOscillator(),gain=ctx.createGain(),now=ctx.currentTime;
+ oscillator.frequency.value=550;gain.gain.setValueAtTime(.08,now);gain.gain.exponentialRampToValueAtTime(.001,now+.45);
+ oscillator.connect(gain);gain.connect(ctx.destination);oscillator.start(now);oscillator.stop(now+.45);oscillator.onended=()=>ctx.close();
+ status.textContent='Должен прозвучать короткий сигнал. Если его слышно, динамик работает; проверь синтез речи.';status.hidden=false;
+ }catch(e){status.textContent='Не удалось запустить звуковой сигнал: '+e.message;status.hidden=false;}
+});
 async function bootstrap(){try{
  const manifestResponse=await window.chineseLabLessonFetch('./data/manifest.json');if(!manifestResponse.ok)throw new Error('Манифест уроков недоступен');
  const manifest=await manifestResponse.json();

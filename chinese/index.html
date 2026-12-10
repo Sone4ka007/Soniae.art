@@ -1167,6 +1167,43 @@ body .site-frame>header.topbar{min-height:64px;padding-block:10px}
 @media(max-width:365px){#workspace .game-picker-wrap{display:block}#workspace .game-picker-wrap label{display:block;margin-bottom:5px}#game-panel .tone-keys small{font-size:9px}}
 
 </style>
+<style id="study-shell-v3">
+#workspace .study-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+#workspace .study-course{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+#workspace .study-course h1{font-size:23px;line-height:1.2;font-weight:700;letter-spacing:-.02em;margin:0}
+#workspace .study-course>span{font-size:12px;color:var(--muted)}
+#workspace .study-toolbar .study-utilities{margin:0;gap:6px}
+#workspace .study-toolbar .today-entry{min-height:38px;padding:8px 12px;font-size:13px;font-weight:600}
+#workspace .compact-lesson-select{display:block;margin:0 0 12px}
+#workspace .compact-lesson-select>div:first-child{display:flex;gap:10px;align-items:center;min-width:0}
+#workspace .compact-lesson-select .lesson-select-label{margin:0;flex-shrink:0}
+#workspace .compact-lesson-select .lesson-select{width:auto;flex:1;min-width:0;max-width:100%;margin:0}
+#workspace .compact-lesson-info{display:block;min-height:0;border:0;background:transparent;padding:0;margin:0;box-shadow:none}
+#workspace .compact-lesson-info .lesson-description{margin:4px 0 0;font-size:12px;color:var(--muted)}
+#workspace .compact-lesson-info .lesson-description summary{min-height:24px;padding:2px 0}
+#workspace .compact-lesson-info .lesson-description p{margin:4px 0 8px;line-height:1.5;font-size:14px}
+#workspace .compact-lesson-info .lesson-meta{font-size:12px;color:var(--muted)}
+#workspace #lesson-activities{height:0;margin:0;padding:0;scroll-margin-top:85px}
+#workspace .mode-subnav.game-picker-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0 0 14px;padding:10px 0;border:0;background:transparent}
+#workspace .game-choice-group{min-width:0;display:grid;grid-template-columns:144px minmax(0,1fr);gap:8px 12px;align-items:start}
+#workspace .game-choice-group h4{font-size:12px;color:var(--muted);font-weight:600;line-height:1.4;margin:0;padding:10px 0}
+#workspace .game-choice-buttons{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+#workspace .game-choice-buttons .mode-btn{min-width:0;max-width:100%;min-height:40px;padding:8px 12px;font-size:13px;font-weight:600;line-height:1.25;letter-spacing:0;text-transform:none;text-align:center;white-space:normal;overflow-wrap:anywhere;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+#workspace .game-choice-buttons .mode-btn.is-active{background:var(--zine-blue);border-color:var(--zine-blue);color:white}
+#workspace .game-choice-buttons .mode-btn:not(.is-active):hover{background:var(--accent-soft);border-color:#aabed2}
+@media(max-width:640px){
+ #workspace .study-toolbar{gap:8px;margin-bottom:10px}
+ #workspace .study-course h1{font-size:19px}
+ #workspace .study-toolbar .study-utilities{gap:5px}
+ #workspace .study-toolbar .today-entry{min-height:40px;padding:7px 10px;font-size:12px}
+ #workspace .compact-lesson-select .lesson-select{font-size:14px}
+ #workspace .game-choice-group{display:block}
+ #workspace .game-choice-group h4{padding:0 0 6px}
+ #workspace .game-choice-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ #workspace .game-choice-buttons .mode-btn{min-height:44px;padding:7px 6px;font-size:12px}
+ #workspace .mode-subnav.game-picker-wrap{gap:12px;padding:2px 0 0}
+}
+</style>
 </head>
 <body>
   <div class="site-frame">
@@ -1180,16 +1217,13 @@ body .site-frame>header.topbar{min-height:64px;padding-block:10px}
       </div>
     </header>
     <main>
-      <section class="hero hero-editorial" aria-labelledby="hero-heading">
-        <h1 id="hero-heading">HSK 4</h1>
-        <p class="hero-book-line">По учебнику <span lang="zh-CN">新 HSK 教程 4</span> · тома 1 и 2</p>
-      </section>
       <section class="workspace" id="workspace">
-        <div class="study-utilities"><button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение</button><a class="today-entry review-entry reading-entry" href="./reading/">Чтение</a></div>
-        <div class="lesson-select-wrap"><div><label for="lesson-select" class="lesson-select-label">Урок</label><select id="lesson-select" class="lesson-select"></select></div></div>
-        <details class="lesson-chooser" id="lesson-chooser"><summary>Все уроки</summary><div class="lesson-tabs" id="lesson-tabs" role="group" aria-label="Выбрать урок"></div></details>
-        <div class="lesson-intro" id="lesson-intro" aria-live="polite"></div>
-        <div class="section-cap modes-cap learning-path-head" id="lesson-activities" tabindex="-1"><div class="section-cap" style="margin-bottom:0"><span>Практика урока</span></div><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button></div>
+        <div class="study-toolbar">
+          <div class="study-course"><h1 id="hero-heading">HSK 4</h1><span>新 HSK 教程 4 · 1 и 2</span></div>
+          <div class="study-utilities"><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button><button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение</button><a class="today-entry review-entry reading-entry" href="./reading/">Чтение</a></div>
+        </div>
+        <div class="lesson-select-wrap compact-lesson-select"><div><label for="lesson-select" class="lesson-select-label">Урок</label><select id="lesson-select" class="lesson-select"></select></div><div class="lesson-intro compact-lesson-info" id="lesson-intro" aria-live="polite"></div></div>
+        <div id="lesson-activities" tabindex="-1"></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
         <section id="game-panel" class="game-panel" tabindex="-1" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
@@ -1668,24 +1702,10 @@ function activateMode(mode, reset = false) {
 function renderShell() {
   const l = lesson(); if (!l) return;
   $('#lesson-select').innerHTML = state.lessons.map(item => '<option value="'+item.id+'"'+(item.id===l.id?' selected':'')+'>'+lessonNumber(item)+' · '+esc(item.topic)+'</option>').join('');
-  $('#lesson-tabs').innerHTML = state.lessons.map(item => `<button class="lesson-tab ${item.id===l.id?'is-active':''}" type="button" data-action="lesson" data-id="${item.id}" aria-pressed="${item.id===l.id}"><span><span class="lesson-num">${lessonNumber(item)}</span><span class="lesson-name">${esc(item.topic)}</span></span><span class="lesson-count">${item.words.length} СЛОВ ↗</span></button>`).join('');
   const completed = Number(state.progress.stories[l.id] || 0);
-  const intro = $('#lesson-intro');
+  const intro = $('#lesson-intro'), wasOpen=!!intro.querySelector('details[open]');
   $('#workspace').dataset.view=state.mode;
-  const apartmentCover = Number(l.id) === 2;
-  intro.classList.add('zine-cover');
-  intro.classList.toggle('has-illustration', apartmentCover);
-  intro.innerHTML = `<div>
-    <span class="lesson-cover-label">${isItalkiLesson()?'Дополнительная лексика':isReviewLesson() ? 'Повторение' : 'Урок ' + lessonNumber(l)}</span>
-    ${apartmentCover ? '<span class="cover-hanzi" lang="zh-CN">租房</span><span class="cover-pinyin">zūfáng</span>' : ''}
-    <h2>${esc(l.topic)}</h2>
-    <details class="lesson-description"><summary>Об уроке</summary><p>${esc(l.subtitle)}</p></details>
-  </div>
-  ${apartmentCover ? '<img class="lesson-cover-art" src="./assets/zine-apartment.webp" alt="" width="522" height="452">' : ''}
-  <div class="lesson-cover-actions">
-    <a class="lesson-cover-start" href="#lesson-activities">К упражнениям</a>
-    <div class="stat-strip"><span class="stat-big">${isItalkiLesson()?l.words.length:completed}</span><span>${isItalkiLesson()?'слов и выражений':'сюжетов пройдено'}</span></div>
-  </div>`;
+  intro.innerHTML = `<details class="lesson-description"${wasOpen?' open':''}><summary>Об уроке</summary><p>${esc(l.subtitle)}</p><p class="lesson-meta">${l.words.length} слов${isItalkiLesson()||isReviewLesson()?'':' · '+completed+' сюжетов пройдено'}</p></details>`;
   const reviewGames=['pairs','translate','reverse','build','sentence','rogue','recall','duckPond','tones',...ChineseLabWordArcade.modes];
   const navigation = isItalkiLesson()?{
     stages:[['words','Словарь','字'],['pairs','Игры','↔'],['review','Повторение','◴']].map(([id,title,icon],i)=>`<button type="button" class="learning-step${(id==='pairs'&&italkiGameModes.includes(state.mode)||id===state.mode)?' is-active':''}" data-action="${id==='review'?'italki-review':'mode'}" data-id="${id}"><span class="learning-step-number">0${i+1}</span><span class="learning-step-icon">${icon}</span><span class="learning-step-label">${title}</span></button>`).join(''),
@@ -1702,12 +1722,12 @@ function renderShell() {
     ];
     const grouped=new Set(groups.flatMap(g=>g[1]));
     const other=games.filter(id=>!grouped.has(id));if(other.length)groups.push(['Другие',other]);
-    const options=groups.map(([label,ids])=>{
+    const buttons=groups.map(([label,ids])=>{
       const choices=ids.filter(id=>games.includes(id)).map(id=>modeInfo.find(m=>m.id===id)).filter(Boolean);
-      return choices.length?'<optgroup label="'+esc(label)+'">'+choices.map(m=>'<option value="'+esc(m.id)+'"'+(state.mode===m.id?' selected':'')+'>'+esc(m.title)+'</option>').join('')+'</optgroup>':'';
+      return choices.length?'<div class="game-choice-group"><h4>'+esc(label)+'</h4><div class="game-choice-buttons">'+choices.map(m=>'<button type="button" class="mode-btn'+(state.mode===m.id?' is-active':'')+'" data-action="mode" data-id="'+esc(m.id)+'" aria-pressed="'+(state.mode===m.id)+'">'+esc(m.title)+'</button>').join('')+'</div></div>':'';
     }).join('');
     subnav.classList.add('game-picker-wrap');
-    subnav.innerHTML='<label for="game-picker">Игра</label><select class="game-picker" id="game-picker" aria-label="Выбрать игру">'+options+'</select>';
+    subnav.innerHTML=buttons;
     subnav.hidden=false;
   }else{
     subnav.classList.remove('game-picker-wrap');
@@ -3126,7 +3146,7 @@ document.addEventListener('click', event => {
  saveActiveSession();
 });
 document.addEventListener('submit',event=>{if(!event.target.matches('.adv-form'))return;event.preventDefault();const input=event.target.querySelector('#adv-answer');if(input?.value.trim())adventureAction('answer',input.value);});
-document.addEventListener('change',event=>{if(event.target.id==='lesson-select')activateLesson(Number(event.target.value));if(event.target.id==='game-picker'){state.interacted=true;activateMode(event.target.value);}});
+document.addEventListener('change',event=>{if(event.target.id==='lesson-select')activateLesson(Number(event.target.value));});
 document.addEventListener('input', event => {if(event.target.id!=='words-search')return;const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.word-card').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
 $('#audio-toggle').addEventListener('click', ()=>{state.interacted=true;state.progress.sound=!state.progress.sound;save();renderShell();if(state.progress.sound)speech('你好');else{if(readerPlayback.status!=='stopped')stopReader();ChineseLabSpeech.stop();toast('АВТОЗВУК ВЫКЛЮЧЕН');}});
 function refreshSpeechVoices(){

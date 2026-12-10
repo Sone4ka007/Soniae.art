@@ -1204,6 +1204,51 @@ body .site-frame>header.topbar{min-height:64px;padding-block:10px}
  #workspace .mode-subnav.game-picker-wrap{gap:12px;padding:2px 0 0}
 }
 </style>
+<style id="training-style">
+#workspace .training-config{display:grid;gap:18px;max-width:760px;margin:0 auto}
+.training-config>section,.training-summary{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--white)}
+.training-config h4,.training-summary h4{font-size:15px;margin:0 0 10px;font-weight:700}
+.training-section-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.training-section-head>div{display:flex;gap:6px;flex-wrap:wrap}
+.training-section-head button,.training-durations button,.training-live-controls button{border:1px solid var(--line);background:var(--white);color:var(--ink);border-radius:8px;min-height:40px;padding:7px 10px;font-weight:600;font-size:13px;cursor:pointer}
+.training-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;max-height:300px;overflow:auto}
+.training-lesson{display:flex;align-items:center;gap:8px;padding:8px;min-height:43px;border:1px solid var(--line);border-radius:8px;font-size:13px;cursor:pointer;min-width:0}
+.training-lesson input{width:18px;height:18px;accent-color:var(--zine-blue);flex-shrink:0}
+.training-lesson span{flex:1;min-width:0;overflow-wrap:anywhere}
+.training-lesson small{color:var(--muted);font-size:11px}
+.training-muted{font-size:13px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.training-durations{display:flex;flex-wrap:wrap;gap:6px}
+.training-durations button{flex:1;min-width:56px}
+.training-durations button.is-active{background:var(--zine-blue);border-color:var(--zine-blue);color:#fff}
+.training-route{display:grid;gap:4px}
+.training-route-item{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.training-route-item:last-child{border-bottom:0}
+.training-route-item>span:nth-child(2){flex:1}
+.training-route-item small{font-size:12px;color:var(--muted);white-space:nowrap}
+.training-step-number{border-radius:50%;background:var(--soft);width:26px;height:26px;display:grid;place-items:center;flex-shrink:0;font-size:12px;font-weight:700}
+.training-start{width:100%;min-height:48px}
+.training-bar{position:sticky;top:8px;z-index:10;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;scroll-margin-top:85px}
+.training-bar[hidden]{display:none}
+.training-live-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.training-live-top strong{display:block;font-size:17px}
+.training-live-top small{display:block;color:var(--muted);font-size:11px}
+.training-live-clock{text-align:right}
+.training-live-clock b{font-size:25px;font-variant-numeric:tabular-nums;line-height:1.15}
+.training-live-progress{height:5px;border-radius:4px;background:var(--soft);overflow:hidden;margin:8px 0}
+.training-live-progress>div{height:100%;background:var(--zine-blue)}
+.training-live-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.training-live-controls>span{flex:1;font-variant-numeric:tabular-nums}
+.training-live-controls button{font-size:12px;min-height:36px;padding:6px 9px}
+.training-summary{margin:0 auto 16px;max-width:760px}
+.training-summary-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.training-summary-stats span{background:var(--soft);border-radius:8px;padding:8px 4px;font-size:11px;text-align:center;color:var(--muted)}
+.training-summary-stats b{display:block;font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.training-summary p{font-size:13px;line-height:1.5;margin:10px 0}
+#workspace[data-training="active"] :is(.study-toolbar,.compact-lesson-select,.mode-nav,.mode-subnav,.speech-tools){display:none}
+#workspace[data-training="active"] #game-panel :is(.ci-switches,.ci-toolbar button[data-action="mode"],button[data-action$="-restart"]){display:none}
+#workspace[data-training="active"] #game-panel[inert]{opacity:.55}
+@media(max-width:640px){.training-lessons{grid-template-columns:1fr;max-height:230px}.training-config>section{padding:10px}.training-bar{top:4px;padding:8px}.training-live-controls{gap:4px}.training-live-controls button{padding:6px 7px}.training-summary-stats b{font-size:17px}}
+</style>
 </head>
 <body>
   <div class="site-frame">
@@ -1220,12 +1265,13 @@ body .site-frame>header.topbar{min-height:64px;padding-block:10px}
       <section class="workspace" id="workspace">
         <div class="study-toolbar">
           <div class="study-course"><h1 id="hero-heading">HSK 4</h1><span>新 HSK 教程 4 · 1 и 2</span></div>
-          <div class="study-utilities"><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button><button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение</button><a class="today-entry review-entry reading-entry" href="./reading/">Чтение</a></div>
+          <div class="study-utilities"><button class="today-entry" type="button" id="today-entry" data-action="mode" data-id="today" aria-pressed="false">Сегодня</button><button type="button" class="today-entry" id="training-entry" data-action="mode" data-id="training" aria-pressed="false">Тренировка</button><button type="button" class="today-entry review-entry" id="review-entry" data-action="open-review" aria-pressed="false">Повторение</button><a class="today-entry review-entry reading-entry" href="./reading/">Чтение</a></div>
         </div>
         <div class="lesson-select-wrap compact-lesson-select"><div><label for="lesson-select" class="lesson-select-label">Урок</label><select id="lesson-select" class="lesson-select"></select></div><div class="lesson-intro compact-lesson-info" id="lesson-intro" aria-live="polite"></div></div>
         <div id="lesson-activities" tabindex="-1"></div>
         <nav class="mode-nav" id="mode-nav" aria-label="Пять этапов обучения"></nav>
         <div class="mode-subnav" id="mode-subnav" role="group" aria-label="Упражнения этапа" hidden></div>
+        <section id="training-bar" class="training-bar" aria-label="Ход тренировки" hidden></section>
         <section id="game-panel" class="game-panel" tabindex="-1" aria-live="polite"><div class="loading">ЗАГРУЖАЮ УРОКИ...</div></section>
         <div class="speech-tools"><details class="speech-diagnostics" id="speech-diagnostics"><summary>Настройки звука</summary><div class="speech-settings-body"><div class="speech-test-actions"><button type="button" class="quest-reveal" id="speech-test">Проверить речь</button><button type="button" class="quest-reveal" id="speaker-test">Проверить динамик</button></div><label for="speech-mode">Способ озвучки</label><select id="speech-mode"><option value="auto">Автоматически (с резервом)</option><option value="native">Системный голос</option><option value="files">Готовое аудио курса</option></select><label for="speech-voice">Китайский голос (системный)</label><select id="speech-voice"><option value="">Автоматически</option></select><p id="speech-info"></p><p id="speech-status" role="status" hidden></p></div></details></div>
       </section>
@@ -1269,11 +1315,13 @@ body .site-frame>header.topbar{min-height:64px;padding-block:10px}
 <script src="./js/duck-game.js?v=20261209-1"></script>
 <script src="./js/word-arcade.js?v=20261209-5"></script>
 <script src="./js/tone-game.js?v=20261210-1"></script>
+<script src="./js/training-planner.js?v=20261210-1"></script>
 <script>
 const sceneURL = name => window.__offlineScenes?.[name] || ("assets/"+name+".svg");
 const $ = (selector) => document.querySelector(selector);
 const modeInfo = [
   { id: 'today', icon: '◴', title: 'Сегодня' },
+  { id: 'training', icon: '◷', title: 'Тренировка' },
   { id: 'words', icon: '◖', title: 'Словарь' },
   { id: 'pairs', icon: '↔', title: 'Пары' },
   { id: 'sceneMatch', icon: '▤', title: 'Слова и предметы' },
@@ -1317,7 +1365,7 @@ const REVIEW_ID=104;
 const ITALKI_ID=109;
 const isItalkiLesson=()=>state.lessonId===ITALKI_ID;
 const italkiGameModes=['pairs','translate','reverse','build','duckPond','tones',...ChineseLabWordArcade.modes,...ChineseLabAdventure.modes];
-const italkiModes=new Set(['today','words',...italkiGameModes,'review','progress']);
+const italkiModes=new Set(['today','training','words',...italkiGameModes,'review','progress']);
 // italki vocabulary: generic learning terms only; no personal lesson notes.
 const italkiWords = [
   {
@@ -1552,9 +1600,9 @@ const italkiWords = [
 function italkiVocabulary(){return italkiWords.map(w=>({...w,...(state.progress.saved?.[w.hanzi]||{}),hanzi:w.hanzi,origin:w.origin,pinyin:state.progress.saved?.[w.hanzi]?.pinyin||w.pinyin,ru:state.progress.saved?.[w.hanzi]?.ru||w.ru}));}
 
 const isReviewLesson=()=>state.lessonId===REVIEW_ID;
-const reviewModes=new Set(['today','words','pairs','translate','reverse','build','sentence','review','input','progress','rogue','recall','duckPond','tones',...ChineseLabWordArcade.modes]);
+const reviewModes=new Set(['today','training','words','pairs','translate','reverse','build','sentence','review','input','progress','rogue','recall','duckPond','tones',...ChineseLabWordArcade.modes]);
 const lessonNumber=l=>l.id===ITALKI_ID?'italki':l.id===REVIEW_ID?'1–4':String(l.id).padStart(2,'0');
-const lesson = () => state.lessons.find(x => x.id === state.lessonId);
+const lesson = () => state.training?.active&&state.training.lesson?state.training.lesson:state.lessons.find(x => x.id === state.lessonId);
 const word = zh => lesson().words.find(w => w.hanzi === zh);
 const formatXP = value => String(value).padStart(3, '0');
 function save() {
@@ -1562,6 +1610,8 @@ function save() {
   ChineseLabCloud.schedule();
 }
 function saveActiveSession() {
+  // Timed practice uses temporary rounds, not the user's saved standalone games.
+  if(state.training?.active)return;
   if (!state.game || !ChineseLabSessions.modes.has(state.mode)) return;
   if(state.mode==='hanziMatch')ChineseLabWordArcade.syncMatchClock(state.game);
   if (ChineseLabSessions.persist(state.progress, state.lessonId, state.mode, state.game, lesson())) save();
@@ -1579,6 +1629,7 @@ function toast(message) {
   clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 2100);
 }
 function award(points, reason = 'ВЕРНО') {
+  if(state.training?.active)recordTrainingAnswer(true,trainingTarget());
   state.progress.xp += points; state.progress.correct++; state.progress.attempts++;
   const streakUpdate = ChineseLabStreak.record(state.progress);
   save(); $('#header-xp').textContent = formatXP(state.progress.xp);
@@ -1597,6 +1648,7 @@ function updateStreakHeader() {
   badge.setAttribute('aria-label', 'Ударный режим: ' + stats.current + ' дней подряд. Сегодня ' + stats.todayCount + ' из ' + stats.goal + ' действий с XP.');
 }
 function miss(zh) {
+  if(state.training?.active)recordTrainingAnswer(false,zh);
   state.progress.attempts++;
   if (zh) state.progress.weak[zh] = (state.progress.weak[zh] || 0) + 1;
   save(); toast('ПОПРОБУЙ ЕЩЁ РАЗ');
@@ -1628,11 +1680,12 @@ function autoSpeech(text) { if (state.interacted) speech(text, false); }
 function speakButton(text, label='Послушать') { return `<button type="button" class="speak-inline" data-speak="${esc(text)}" aria-label="${esc(label)}: ${esc(text)}">◖))</button>`; }
 function header(title, desc = '', tag = '') {
   const head = `<div class="panel-head"><div><div class="eyebrow">${esc(lesson().label)} · ${esc(lesson().topic)}</div><h3>${esc(title)}</h3>${desc?`<p class="panel-desc">${esc(desc)}</p>`:''}</div>${tag ? `<span class="chip">${esc(tag)}</span>` : ''}</div>`;
-  return head + (ChineseLabSessions.modes.has(state.mode)
+  return head + (!state.training?.active && ChineseLabSessions.modes.has(state.mode)
     ? '<div class="exercise-resume-bar"><span>Прогресс сохраняется</span><button type="button" data-action="exercise-restart">Начать заново</button></div>'
     : '');
 }
 function activateLesson(id) {
+  if(state.training?.active)finishTraining('Тренировка завершена');
   stopReader();
   saveActiveSession();
   if (!state.lessons.some(x => x.id === id)) return;
@@ -1646,6 +1699,7 @@ function activateLesson(id) {
   renderShell(); activateMode(state.mode);
 }
 function activateMode(mode, reset = false) {
+  if(state.training?.active)finishTraining('Тренировка завершена');
   stopReader();
   if (!modeInfo.some(x => x.id === mode)) return;
   if(isReviewLesson()&&!reviewModes.has(mode))mode='pairs';
@@ -1668,7 +1722,7 @@ function activateMode(mode, reset = false) {
   if (mode === 'review') initReview();
   if (mode === 'writing') state.game = {};
   if (mode === 'input') initCI();
-  if (mode === 'words' || mode === 'video' || mode === 'progress' || mode === 'today') state.game = {};
+  if (mode === 'words' || mode === 'video' || mode === 'progress' || mode === 'today' || mode === 'training') state.game = {};
   if (!reset && ChineseLabSessions.modes.has(mode)) restoreActiveSession(mode);
   if(mode==='wordSnake')ChineseLabWordArcade.resumeSnake(state.game,lesson());
   if(mode==='hanziMatch')ChineseLabWordArcade.resumeMatch(state.game,lesson());
@@ -1684,12 +1738,12 @@ function activateMode(mode, reset = false) {
       if(changed){state.game.questions=revised;saveActiveSession();}
     }
   }
-  if (mode !== 'today' && mode !== 'progress') {
+  if (mode !== 'today' && mode !== 'progress' && mode !== 'training') {
     state.progress.lastStudyMode = mode;
     if (ChineseLabLearningPath.stageForMode(mode) === 'games') state.progress.lastGameMode = mode;
     if (ChineseLabLearningPath.stageForMode(mode) === 'practice') state.progress.lastPracticeMode = mode;
   }
-  if (state.progress.lastMode !== mode || (mode !== 'today' && mode !== 'progress')) {
+  if (state.progress.lastMode !== mode || (mode !== 'today' && mode !== 'progress' && mode !== 'training')) {
     state.progress.lastMode = mode;
     save();
   }
@@ -1700,6 +1754,7 @@ function activateMode(mode, reset = false) {
   if (state.interacted && mode==='story' && state.game.status==='intro') autoSpeech(lesson().quest.introZh);
 }
 function renderShell() {
+  if(state.training?.active){$('#header-xp').textContent=formatXP(state.progress.xp);updateStreakHeader();$('#audio-label').textContent=state.progress.sound?'Звук вкл.':'Звук выкл.';$('#audio-toggle').setAttribute('aria-pressed',String(state.progress.sound));return;}
   const l = lesson(); if (!l) return;
   $('#lesson-select').innerHTML = state.lessons.map(item => '<option value="'+item.id+'"'+(item.id===l.id?' selected':'')+'>'+lessonNumber(item)+' · '+esc(item.topic)+'</option>').join('');
   const completed = Number(state.progress.stories[l.id] || 0);
@@ -1735,6 +1790,8 @@ function renderShell() {
   }
   $('#review-entry').classList.toggle('is-active',state.mode==='review');
   $('#review-entry').setAttribute('aria-pressed',String(state.mode==='review'));
+  $('#training-entry').classList.toggle('is-active',state.mode==='training');
+  $('#training-entry').setAttribute('aria-pressed',String(state.mode==='training'));
   $('#today-entry').classList.toggle('is-active',state.mode==='today');
   $('#today-entry').setAttribute('aria-pressed',String(state.mode==='today'));
   $('#header-xp').textContent = formatXP(state.progress.xp);
@@ -1744,12 +1801,12 @@ function renderShell() {
 }
 function adventureAPI(){return {esc,header,award,miss,speech,progress:state.progress};}
 function renderAdventure(){ $('#game-panel').innerHTML=ChineseLabAdventure.render(state.game,lesson(),adventureAPI()); }
-function adventureAction(act,value){if(!ChineseLabAdventure.modes.includes(state.mode))return;state.game=ChineseLabAdventure.action(state.game,lesson(),act,value,adventureAPI());renderAdventure();saveActiveSession();}
+function adventureAction(act,value){if(!ChineseLabAdventure.modes.includes(state.mode)||state.training?.paused)return;state.game=ChineseLabAdventure.action(state.game,lesson(),act,value,adventureAPI());renderAdventure();saveActiveSession();}
 function renderDuckPond(){ $('#game-panel').innerHTML=ChineseLabDuckGame.render(state.game,lesson(),adventureAPI()); }
 function duckAction(act,value){if(state.mode!=='duckPond')return;state.game=ChineseLabDuckGame.action(state.game,lesson(),act,value,adventureAPI());renderDuckPond();saveActiveSession();}
 function openArcadeLink(){
  const q=new URLSearchParams(location.search);
- const mode=({match:'hanziMatch',snake:'wordSnake',tones:'tones'})[q.get('game')];
+ const mode=({match:'hanziMatch',snake:'wordSnake',tones:'tones',training:'training'})[q.get('game')];
  if(!mode||!state.lessons.length)return;
  if(q.get('lesson')==='italki'&&!isItalkiLesson())activateLesson(ITALKI_ID);
  activateMode(mode);$('#game-panel')?.scrollIntoView({block:'start'});
@@ -1758,7 +1815,7 @@ function openArcadeLink(){
 }
 function renderWordArcade(){ $('#game-panel').innerHTML=ChineseLabWordArcade.render(state.game,lesson(),adventureAPI()); }
 function wordArcAction(act,value){
- if(!ChineseLabWordArcade.modes.includes(state.mode))return;
+ if(!ChineseLabWordArcade.modes.includes(state.mode)||state.training?.paused)return;
  const g=state.game,before=[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'),oldIndex=g.index;
  state.game=ChineseLabWordArcade.action(g,lesson(),act,value,adventureAPI());
  if(act==='dir'&&before===[g.part,g.hearts,g.points,g.index,g.done,g.paused].join('|'))return;
@@ -1780,7 +1837,7 @@ function wordArcAction(act,value){
 setInterval(()=>{if(state.mode==='hanziMatch'&&state.game&&!state.game.done&&!document.hidden){const clock=$('#game-panel .match-clock');if(clock)clock.textContent=ChineseLabWordArcade.clockText(ChineseLabWordArcade.matchTime(state.game));}},200);
 let snakeTickAt=0;
 setInterval(()=>{
- if(state.mode!=='wordSnake'||!state.game||state.game.paused||state.game.done||document.hidden){snakeTickAt=0;return;}
+ if(state.mode!=='wordSnake'||!state.game||state.game.paused||state.game.done||document.hidden||state.training?.paused){snakeTickAt=0;return;}
  const now=Date.now(),delay=ChineseLabWordArcade.snakeDelay(state.game,now);
  if(!snakeTickAt){snakeTickAt=now;return;}
  if(now-snakeTickAt>=delay){snakeTickAt=now;wordArcAction('tick','');}
@@ -1797,10 +1854,10 @@ function renderTones(){
  clearTimeout(toneAdvanceTimer);
  const g=state.game;
  $('#game-panel').innerHTML=ChineseLabToneGame.render(g,lesson(),adventureAPI());
- if(g.feedback&&!g.done)toneAdvanceTimer=setTimeout(()=>{if(state.mode==='tones'&&state.game===g&&!document.hidden)toneAction('advance','');},g.feedback.ok?850:2200);
+ if(g.feedback&&!g.done)toneAdvanceTimer=setTimeout(()=>{if(state.mode==='tones'&&state.game===g&&!document.hidden&&!state.training?.paused)toneAction('advance','');},g.feedback.ok?850:2200);
 }
 function toneAction(act,val){
- if(state.mode!=='tones'||!state.game)return;
+ if(state.mode!=='tones'||!state.game||state.training?.paused)return;
  state.game=ChineseLabToneGame.action(state.game,lesson(),act,val,adventureAPI());
  renderTones();saveActiveSession();
 }
@@ -1827,6 +1884,7 @@ function renderGame() {
   if (kind === 'video') renderVideo();
   if (kind === 'progress') renderProgress();
   if (kind === 'today') renderToday();
+  if (kind === 'training') renderTraining();
 }
 /* CHINESE LAB — QUEST ENGINE V8
    Data-driven episodic scenes, evidence, inventory, branching choices and dialogue.
@@ -2934,6 +2992,7 @@ function renderGoogleAuthPanel() {
   return '<section class="cl-auth-panel">'+title+text+'<div class="cl-auth-actions">'+actions+'</div></section>';
 }
 function applyAccountProgress(progress) {
+  clearTrainingRuntime();state.trainingDraft=null;
   state.progress={...progressDefaults,...progress};
   state.lessonId=Number(state.progress.lastLessonId)||1;
   if(state.lessons.length && !state.lessons.some(l=>l.id===state.lessonId))state.lessonId=state.lessons[0].id;
@@ -2942,6 +3001,7 @@ function applyAccountProgress(progress) {
   if(state.lessons.length) activateMode(state.progress.lastMode || 'today');
 }
 function onCloudIdentity(user) {
+  clearTrainingRuntime();state.trainingDraft=null;
   state.cloudUserId=user?.id||null;
   state.progress=ChineseLabProgress.load(progressDefaults,state.cloudUserId);
   state.lessonId=Number(state.progress.lastLessonId)||1;
@@ -2958,6 +3018,148 @@ function onCloudStatus() {
 }
 
 /* LOCAL-FIRST LEARNING PROFILE — Google sync when configured, offline backup always. */
+
+/* Training orchestration: reuse existing game state and rendering, but never
+ * overwrite the standalone exercise snapshots or FSRS due dates. */
+function trainingDraft(){
+ const ids=new Set(state.lessons.map(l=>Number(l.id)));
+ if(!state.trainingDraft){const prefs=state.progress.trainingPrefs||{};state.trainingDraft={ids:Array.isArray(prefs.ids)?prefs.ids.map(Number).filter(x=>ids.has(x)):[state.lessonId],minutes:ChineseLabTraining.durations.includes(prefs.minutes)?prefs.minutes:15};if(!state.trainingDraft.ids.length)state.trainingDraft.ids=[state.lessonId];}
+ return state.trainingDraft;
+}
+function renderTraining(){
+ const d=trainingDraft(),m=ChineseLabTraining,words=m.pool(state.lessons,d.ids),plan=m.plan(d.minutes,d.ids,state.lessons,state.readings,state.progress);
+ const due=words.filter(w=>state.progress.srs?.[w.hanzi]?.due<=Date.now()).length,weak=words.filter(w=>(state.progress.weak?.[w.hanzi]||0)>0).length;
+ const summary=state.trainingResult;
+ const labels=state.lessons.map(l=>'<label class="training-lesson"><input type="checkbox" data-training-lesson value="'+l.id+'" '+(d.ids.includes(l.id)?'checked':'')+'><span>'+esc(lessonNumber(l)+' · '+l.topic)+'</span><small>'+l.words.length+'</small></label>').join('');
+ const route=plan.map((x,i)=>'<div class="training-route-item"><span class="training-step-number">'+(i+1)+'</span><span>'+esc(x.label)+'</span><small>≈ '+Math.round(x.seconds/60*10)/10+' мин</small></div>').join('');
+ const result=summary?'<section class="training-summary"><h4>'+esc(summary.title)+'</h4><div class="training-summary-stats"><span><b>'+m.clock(summary.elapsedMs)+'</b>Время</span><span><b>'+summary.correct+'</b>Верно</span><span><b>'+summary.wrong+'</b>Ошибки</span><span><b>'+summary.words+'</b>Слов</span></div><p>'+esc(summary.stages.join(' · ')||'Нет завершённых этапов')+'</p>'+(summary.weak.length?'<p>Ещё повторить: '+summary.weak.map(esc).join(' · ')+'</p>':'')+'<button type="button" class="quest-reveal" data-action="training-dismiss">Закрыть результат</button></section>':'';
+ $('#game-panel').innerHTML=header('Тренировка на время','Выбери уроки и длительность. Приложение составит последовательность из существующих игр и историй с приоритетом сложных слов.','')+result+
+ '<div class="training-config"><section><div class="training-section-head"><h4>1. Уроки</h4><div><button type="button" data-action="training-all">Все</button><button type="button" data-action="training-current">Текущий</button><button type="button" data-action="training-clear">Снять</button></div></div><div class="training-lessons">'+labels+'</div><p class="training-muted">Выбрано: '+d.ids.length+' · '+words.length+' уникальных слов · '+due+' пора повторить · '+weak+' с ошибками</p></section>'+
+ '<section><h4>2. Время</h4><div class="training-durations">'+m.durations.map(t=>'<button type="button" data-action="training-minutes" data-value="'+t+'" class="'+(d.minutes===t?'is-active':'')+'" aria-pressed="'+(d.minutes===t)+'">'+t+' мин</button>').join('')+'</div></section>'+
+ '<section><h4>3. Программа</h4><div class="training-route">'+(route||'<p class="training-muted">Выбери хотя бы один урок.</p>')+'</div><p class="training-muted">Время этапов ориентировочное. Если закончишь раньше, оставшееся время перейдёт к другим упражнениям. Сложные слова будут подбираться заново перед каждым этапом.</p></section>'+
+ '<button type="button" class="action-btn training-start" data-action="training-start" '+(!plan.length?'disabled':'')+'>Начать · '+d.minutes+' мин</button></div>';
+}
+function trainingTarget(){
+ const g=state.game;if(!g)return '';
+ if(state.mode==='pairs')return g.chosenLeft;
+ if(state.mode==='tones')return g.queue?.[g.index];
+ if(ChineseLabWordArcade.modes.includes(state.mode))return g.target;
+ if(ChineseLabAdventure.modes.includes(state.mode))return ChineseLabAdventure.current(g,lesson())?.word;
+ if(['translate','reverse','build'].includes(state.mode))return g.questions?.[g.index]?.hanzi;
+ return '';
+}
+function recordTrainingAnswer(ok,hanzi){
+ const run=state.training;if(!run?.active)return;
+ run[ok?'correct':'wrong']++;if(run.stage)run.stage[ok?'correct':'wrong']++;
+ ChineseLabTraining.record(state.progress,run,state.mode,hanzi,ok);
+}
+function trainingAction(action,value){
+ const run=state.training;
+ if(action==='pause'&&run?.active){pauseTraining(!run.paused);return;}
+ if(action==='next'&&run?.active){nextTrainingStage('Пропущен');return;}
+ if(action==='finish'&&run?.active){finishTraining('Тренировка завершена');return;}
+ if(state.mode!=='training'||run?.active)return;
+ const d=trainingDraft();
+ if(action==='minutes'&&ChineseLabTraining.durations.includes(Number(value)))d.minutes=Number(value);
+ else if(action==='all')d.ids=state.lessons.filter(l=>l.id!==REVIEW_ID).map(l=>l.id);
+ else if(action==='current')d.ids=[state.lessonId];
+ else if(action==='clear')d.ids=[];
+ else if(action==='dismiss')state.trainingResult=null;
+ else if(action==='start'){startTraining();return;}
+ renderTraining();
+}
+function startTraining(){
+ const d=trainingDraft(),m=ChineseLabTraining,plan=m.plan(d.minutes,d.ids,state.lessons,state.readings,state.progress);
+ if(!plan.length)return;
+ saveActiveSession();state.trainingResult=null;
+ state.progress.trainingPrefs={ids:[...d.ids],minutes:d.minutes};save();
+ const run={active:true,paused:false,originLessonId:state.lessonId,ids:[...d.ids],words:m.pool(state.lessons,d.ids),plan,index:0,remainingMs:d.minutes*60000,totalMs:d.minutes*60000,stageRemainingMs:0,records:{},readIds:[],completed:[],correct:0,wrong:0,lesson:null,stage:null,lastTick:0,earlyFinishAt:0};
+ state.training=run;
+ $('#workspace').dataset.training='active';$('#training-bar').hidden=false;
+ startTrainingStage();
+}
+function startTrainingStage(){
+ const run=state.training,m=ChineseLabTraining;if(!run?.active)return;
+ if(run.remainingMs<=0){finishTraining('Время вышло');return;}
+ if(run.index>=run.plan.length&&!m.extend(run,state.lessons,state.readings,state.progress)){finishTraining('Тренировка завершена');return;}
+ const step=run.plan[run.index],seconds=m.budget(run);
+ run.stageRemainingMs=seconds*1000;run.earlyFinishAt=0;run.stage={mode:step.mode,label:step.label,correct:0,wrong:0,initialReadingDone:false};
+ stopReader();ChineseLabSpeech.stop();clearTimeout(toneAdvanceTimer);
+ const base=state.lessons.find(l=>run.ids.includes(l.id))||state.lessons[0];
+ state.game=null;state.mode=step.mode;state.lessonId=base.id;
+ run.lesson={...base,words:m.selectWords(run.words,state.progress,run,step.mode,seconds),label:'Тренировка',topic:step.label};
+ if(step.mode==='input'){
+   const choice=m.readingChoices(state.lessons,run.ids,state.readings,run.words,state.progress,run)[0];
+   if(!choice){nextTrainingStage('Нет главы');return;}
+   const source=state.lessons.find(l=>l.id===choice.lessonId);state.lessonId=source.id;run.lesson=source;
+   initCI();state.game.idx=choice.idx;restoreCIProgress();run.stage.initialReadingDone=state.game.decision>=0;
+   run.readIds.push(choice.id);run.stage.label='История · '+choice.name;
+ }else if(step.mode==='restoreStory'){
+   const source=state.lessons.find(l=>l.id===ITALKI_ID);state.lessonId=source.id;run.lesson=source;
+   state.game=ChineseLabAdventure.init(run.lesson,step.mode,state.progress);
+ }else{
+   if(!run.lesson.words.length){nextTrainingStage('Нет подходящих слов');return;}
+   if(step.mode==='pairs')initPairs();
+   else if(step.mode==='build')initBuild();
+   else if(step.mode==='tones')state.game=ChineseLabToneGame.init(run.lesson,state.progress);
+   else if(ChineseLabWordArcade.modes.includes(step.mode)){
+     state.game=ChineseLabWordArcade.init(run.lesson,step.mode,state.progress);
+     if(step.mode==='wordSnake'){state.game.paused=false;state.game.previewUntil=Date.now()+2200;}
+   }else if(ChineseLabAdventure.modes.includes(step.mode))state.game=ChineseLabAdventure.init(run.lesson,step.mode,state.progress);
+ }
+ if(!state.game){nextTrainingStage('Нет заданий');return;}
+ // Normal engine functions can render the same tasks against the temporary bank.
+ $('#game-panel').inert=false;run.paused=false;run.lastTick=Date.now();
+ renderTrainingBar();renderGame();
+ if(ChineseLabAdventure.modes.includes(step.mode))ChineseLabAdventure.speakPrompt(state.game,lesson(),adventureAPI());
+ $('#training-bar').scrollIntoView({block:'start',behavior:'smooth'});
+}
+function renderTrainingBar(){
+ const run=state.training;if(!run?.active)return;
+ const m=ChineseLabTraining,bar=$('#training-bar'),step=run.plan[run.index];
+ bar.innerHTML='<div class="training-live-top"><div><small>Тренировка · этап '+(run.index+1)+' из '+run.plan.length+'</small><strong>'+esc(step?.label||'')+'</strong></div><div class="training-live-clock"><b id="training-clock">'+m.clock(run.remainingMs)+'</b><small>всего осталось</small></div></div><div class="training-live-progress"><div id="training-fill" style="width:'+100*(1-run.remainingMs/run.totalMs)+'%"></div></div><div class="training-live-controls"><span id="training-stage-clock">Этап: '+m.clock(run.stageRemainingMs)+'</span><button type="button" data-action="training-pause">'+(run.paused?'Продолжить':'Пауза')+'</button><button type="button" data-action="training-next">Дальше</button><button type="button" data-action="training-finish">Завершить</button></div>'+(run.paused?'<p class="training-muted">Тренировка на паузе.</p>':'');
+}
+function trainingClockTick(){
+ const run=state.training;if(!run?.active||run.paused||document.hidden)return;
+ const now=Date.now(),elapsed=Math.max(0,now-(run.lastTick||now));run.lastTick=now;
+ run.remainingMs=Math.max(0,run.remainingMs-elapsed);run.stageRemainingMs=Math.max(0,run.stageRemainingMs-elapsed);
+ const m=ChineseLabTraining;
+ if($('#training-clock'))$('#training-clock').textContent=m.clock(run.remainingMs);
+ if($('#training-stage-clock'))$('#training-stage-clock').textContent='Этап: '+m.clock(run.stageRemainingMs);
+ if($('#training-fill'))$('#training-fill').style.width=100*(1-run.remainingMs/run.totalMs)+'%';
+ if(!run.remainingMs){finishTraining('Время вышло');return;}
+ const g=state.game,mode=state.mode;
+ const complete=!!g&&(g.done===true||(mode==='pairs'&&g.total>0&&g.covered+g.matched.length>=g.total)||(mode==='build'&&g.index>=g.questions.length)||(mode==='input'&&!run.stage.initialReadingDone&&g.decision>=0));
+ if(complete&&!run.earlyFinishAt)run.earlyFinishAt=now+1200;
+ if(!run.stageRemainingMs||(run.earlyFinishAt&&now>=run.earlyFinishAt))nextTrainingStage(complete?'Выполнен':'Время этапа вышло');
+}
+function pauseTraining(paused){
+ const run=state.training;if(!run?.active||run.paused===paused)return;
+ if(paused){trainingClockTick();if(state.training!==run||!run.active)return;run.paused=true;run.lastTick=0;stopReader();ChineseLabSpeech.stop();clearTimeout(toneAdvanceTimer);if(state.mode==='wordSnake')state.game.paused=true;}
+ else{run.paused=false;run.lastTick=Date.now();if(run.earlyFinishAt)run.earlyFinishAt=Date.now()+800;if(state.mode==='wordSnake'&&!state.game.done){state.game.paused=false;state.game.previewUntil=Date.now()+1500;}if(state.mode==='tones')renderTones();if(state.mode==='wordSnake')renderWordArcade();}
+ $('#game-panel').inert=paused;renderTrainingBar();
+}
+function nextTrainingStage(reason){
+ const run=state.training;if(!run?.active)return;
+ if(run.stage)run.completed.push({...run.stage,reason});
+ run.index++;run.stage=null;
+ startTrainingStage();
+}
+function clearTrainingRuntime(){
+ if(!state.training?.active)return;
+ state.training.active=false;state.training=null;clearTimeout(toneAdvanceTimer);stopReader();ChineseLabSpeech.stop();
+ $('#workspace').dataset.training='';$('#training-bar').hidden=true;$('#game-panel').inert=false;
+}
+function finishTraining(title){
+ const run=state.training;if(!run?.active)return;
+ if(run.stage)run.completed.push({...run.stage,reason:'Завершён'});
+ const summary={title,elapsedMs:run.totalMs-run.remainingMs,correct:run.correct,wrong:run.wrong,words:Object.keys(run.records).length,stages:run.completed.map(x=>x.label),weak:Object.entries(run.records).filter(([,v])=>v.wrong>v.correct).sort((a,b)=>b[1].wrong-a[1].wrong).slice(0,12).map(([h])=>h)};
+ clearTrainingRuntime();state.lessonId=run.originLessonId;state.mode='training';state.game={};state.trainingResult=summary;
+ state.progress.trainingLast={...summary,at:Date.now()};state.progress.lastMode='training';save();renderShell();renderTraining();
+}
+setInterval(trainingClockTick,250);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.training?.active&&!state.training.paused)pauseTraining(true);});
+
 function renderToday() {
   const l=lesson(),p=state.progress;
   const target=ChineseLabLearningPath.resumeTarget(p,state.lessons);
@@ -2977,7 +3179,7 @@ function renderToday() {
     '<h4>'+esc(toResume.topic)+'</h4><p>'+esc(mode?.title||'СЛОВАРЬ')+'. Незаконченные задания сохраняются автоматически и откроются с последнего шага.</p>'+
     '<button type="button" class="action-btn" data-action="today-continue">ПРОДОЛЖИТЬ →</button></section>'+
     '<div class="today-metrics">'+metrics.map(([n,name])=>'<div class="today-metric"><strong>'+esc(n)+'</strong><span>'+esc(name)+'</span></div>').join('')+'</div></div>'+
-    '<div class="today-actions"><button type="button" data-action="today-review">ПОВТОРИТЬ СЛОВА ↗</button>'+
+    '<div class="today-actions"><button type="button" data-action="mode" data-id="training">ТРЕНИРОВКА НА ВРЕМЯ</button><button type="button" data-action="today-review">ПОВТОРИТЬ СЛОВА ↗</button>'+
     '<button type="button" data-action="today-lesson">ОТКРЫТЬ СЛОВАРЬ ↗</button>'+
     '<button type="button" data-action="today-progress">МОЙ ПРОГРЕСС ↗</button></div>';
 }
@@ -3073,6 +3275,11 @@ document.addEventListener('click', event => {
  state.interacted=true;
  if(btn.dataset.speak) speech(btn.dataset.speak);
  const action=btn.dataset.action; if(!action)return;
+ if(action.startsWith('training-')){trainingAction(action.slice(9),btn.dataset.value);return;}
+ if(state.training?.active&&state.training.paused&&btn.closest('#game-panel'))return;
+ if(state.training?.active&&action==='ci-next'){nextTrainingStage('Глава завершена');return;}
+ if(state.training?.active&&action==='ci-select')return;
+ if(state.training?.active&&action==='exercise-restart'){nextTrainingStage('Этап пропущен');return;}
  if (action.startsWith('tone-')) {toneAction(action==='tone-pick'?'tone':action.slice(5),btn.dataset.value);return;}
  if (action.startsWith('wordarc-')) {wordArcAction(action.slice(8),btn.dataset.value);return;}
  if (action.startsWith('duck-')) {duckAction(action.slice(5),btn.dataset.value);return;}
@@ -3146,7 +3353,7 @@ document.addEventListener('click', event => {
  saveActiveSession();
 });
 document.addEventListener('submit',event=>{if(!event.target.matches('.adv-form'))return;event.preventDefault();const input=event.target.querySelector('#adv-answer');if(input?.value.trim())adventureAction('answer',input.value);});
-document.addEventListener('change',event=>{if(event.target.id==='lesson-select')activateLesson(Number(event.target.value));});
+document.addEventListener('change',event=>{if(event.target.id==='lesson-select')activateLesson(Number(event.target.value));if(event.target.matches('[data-training-lesson]')&&state.mode==='training'){const draft=trainingDraft(),id=Number(event.target.value);draft.ids=event.target.checked?[...new Set([...draft.ids,id])]:draft.ids.filter(x=>x!==id);renderTraining();}});
 document.addEventListener('input', event => {if(event.target.id!=='words-search')return;const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.word-card').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
 $('#audio-toggle').addEventListener('click', ()=>{state.interacted=true;state.progress.sound=!state.progress.sound;save();renderShell();if(state.progress.sound)speech('你好');else{if(readerPlayback.status!=='stopped')stopReader();ChineseLabSpeech.stop();toast('АВТОЗВУК ВЫКЛЮЧЕН');}});
 function refreshSpeechVoices(){

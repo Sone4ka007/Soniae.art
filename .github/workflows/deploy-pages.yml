@@ -17,7 +17,7 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -103,15 +103,38 @@ jobs:
             exit 1
           fi
           echo "Publishing verified artifact ID $ARTIFACT_ID"
-          oidc=$(curl --fail --silent --show-error \
-            -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
-            "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -er '.value')
-          echo "::add-mask::$oidc"
           build_version=$(git rev-parse HEAD)
-          payload=$(jq -n --argjson artifact "$ARTIFACT_ID" --arg sha "$build_version" --arg token "$oidc" \
-            '{artifact_id:$artifact,pages_build_version:$sha,oidc_token:$token}')
-          deployment=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pages/deployments" --input - <<< "$payload")
-          unset oidc payload
+          deployment=""
+          # This prior workflow was confirmed cancelled in Actions, but its
+          # Pages deployment may still be blocking the queue.
+          orphan="741332814c4b7be53c0557e35925ef9578e8ea5d"
+          for attempt in $(seq 1 36); do
+            oidc=$(curl --fail --silent --show-error \
+              -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -er '.value')
+            echo "::add-mask::$oidc"
+            payload=$(jq -n --argjson artifact "$ARTIFACT_ID" --arg sha "$build_version" --arg token "$oidc" \
+              '{artifact_id:$artifact,pages_build_version:$sha,oidc_token:$token}')
+            if deployment=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pages/deployments" --input - <<< "$payload" 2>"$RUNNER_TEMP/pages-error"); then
+              unset oidc payload
+              break
+            fi
+            unset oidc payload
+            if ! grep -qi 'in progress deployment' "$RUNNER_TEMP/pages-error"; then
+              cat "$RUNNER_TEMP/pages-error"
+              exit 1
+            fi
+            if grep -Fq "$orphan" "$RUNNER_TEMP/pages-error"; then
+              echo "Clearing confirmed orphan deployment $orphan"
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/deployments/$orphan/cancel" >/dev/null 2>&1 || true
+            fi
+            echo "Earlier Pages deployment is still active; retry $attempt/36"
+            sleep 10
+          done
+          if [ -z "$deployment" ]; then
+            echo "::error::Previous Pages deployment did not release its lock"
+            exit 1
+          fi
           deployment_id=$(jq -r '.id // empty' <<< "$deployment")
           if [ -z "$deployment_id" ]; then
             deployment_id=$(jq -r '.status_url // empty' <<< "$deployment")
@@ -122,6 +145,8 @@ jobs:
           page_url=$(jq -r '.page_url // empty' <<< "$deployment")
           echo "page_url=$page_url" >> "$GITHUB_OUTPUT"
           echo "Created Pages deployment $deployment_id"
+          cleanup() { gh api --method POST "repos/$GITHUB_REPOSITORY/pages/deployments/$deployment_id/cancel" >/dev/null 2>&1 || true; }
+          trap 'cleanup; exit 130' INT TERM
           for attempt in $(seq 1 120); do
             status=$(gh api "repos/$GITHUB_REPOSITORY/pages/deployments/$deployment_id" --jq '.status' 2>/dev/null || true)
             echo "Pages status: ${status:-unavailable}"

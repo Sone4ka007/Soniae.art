@@ -56,7 +56,8 @@ try {
   const lastValue=await page.locator('#lesson-select option').last().getAttribute('value');
   await page.locator('#lesson-select').selectOption(lastValue);
   assert.equal(await page.locator('#lesson-select').inputValue(),lastValue);
-  assert((await page.locator('#lesson-intro h2').innerText()).length>0);
+  assert((await page.locator('#lesson-select option:checked').innerText()).length>0);
+  assert(await page.locator('#lesson-intro .lesson-description summary').isVisible());
   await page.locator('#lesson-select').selectOption('1');
   await page.locator('#mode-nav [data-id="words"]').click();
   await page.locator('.word-open[data-zh="签证"]').click();
@@ -65,7 +66,7 @@ try {
   assert.match(await page.locator('#lexicon-dialog .word-context a').first().getAttribute('href'),/^https:\/\/isd\.pku\.edu\.cn\//);
   await page.locator('#lexicon-dialog .drawer-close').click();
   await page.locator('#mode-nav [data-action="stage"][data-id="games"]').click();
-  assert.equal(await page.locator('#mode-subnav [data-action="mode"]').count(),7);
+  assert.equal(await page.locator('#mode-subnav [data-action="mode"]').count(),await page.evaluate(()=>ChineseLabLearningPath.STAGES.find(x=>x.id==='games').modes.length));
   await page.locator('#mode-subnav [data-id="pairs"]').tap();
   const pairButton=page.locator('.pair-btn').first();
   assert.equal(await pairButton.evaluate(el=>getComputedStyle(el).borderTopWidth),'1px');
@@ -73,6 +74,34 @@ try {
   for (const selector of ['.brand-wordmark','#hero-heading','.pair-btn','.pair-btn.is-zh']) {
     assert.match(await page.locator(selector).first().evaluate(el=>getComputedStyle(el).fontFamily),/Noto Sans SC/);
   }
+  // Timed training must reuse the live exercise engines without overwriting
+  // a standalone game session.
+  await page.locator('#training-entry').click();
+  await page.locator('[data-action="training-current"]').click();
+  await page.locator('[data-training-lesson][value="3"]').check();
+  await page.locator('[data-action="training-minutes"][data-value="5"]').click();
+  assert.equal(await page.locator('.training-route-item').count(),4);
+  const oldPairs=await page.evaluate(()=>JSON.stringify(state.progress.sessions?.['1']?.pairs||null));
+  await page.locator('[data-action="training-start"]').click();
+  await page.locator('#training-bar').waitFor();
+  assert.equal(await page.evaluate(()=>state.mode),'pairs');
+  assert(await page.evaluate(()=>state.training.ids.includes(1)&&state.training.ids.includes(3)));
+  await page.locator('[data-action="training-pause"]').click();
+  const remaining=await page.evaluate(()=>state.training.remainingMs);
+  await page.waitForTimeout(500);
+  assert.equal(await page.evaluate(()=>state.training.remainingMs),remaining);
+  await page.locator('[data-action="training-pause"]').click();
+  await page.locator('[data-action="training-next"]').click();
+  await page.locator('.wordarc-snake').waitFor();
+  await page.locator('[data-action="training-next"]').click();
+  await page.locator('.tone-keys').waitFor();
+  await page.locator('[data-action="training-next"]').click();
+  await page.locator('.ci-paragraph').first().waitFor();
+  assert(await page.evaluate(()=>[1,3].includes(state.lessonId)));
+  await page.locator('[data-action="training-finish"]').click();
+  await page.locator('.training-summary').waitFor();
+  assert.equal(await page.evaluate(()=>JSON.stringify(state.progress.sessions?.['1']?.pairs||null)),oldPairs);
+  await page.locator('#mode-nav [data-action="stage"][data-id="games"]').click();
   await page.locator('#mode-subnav [data-id="sceneMatch"]').click();
   const picture=page.locator('.scene-match-picture');
   await page.waitForFunction(()=>document.querySelector('.scene-match-picture img')?.naturalWidth>0);

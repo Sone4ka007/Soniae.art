@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -78258,7 +78260,7 @@
       "title": "Коллективная выставка Хотелки под лапником",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 12000,
+      "price": 1800,
       "price_text": "Бесплатно",
       "registration": null,
       "categories": [
@@ -80015,7 +80017,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-12-4330fc0079",
@@ -80164,6 +80168,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-12-be2c35c4fa",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-12",
+      "time": "",
+      "title": "Презентация книги «Рассказанные песни»",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "презентация"
+      ],
+      "description": "«А проведу-ка я 12 декабря, в субботу, у себя в Музее презентацию новой книги. К книге прилагается си-ди. Приходи, Амиго, и получи счастье!» (с) Владимир Рекшан",
+      "url": "https://p-10.ru/events/prezentaciya-knigi-rasskazannye-pesni/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-12",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-12-883f64a212",
       "status": "new",
       "kind": "event",
@@ -80192,82 +80224,6 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-10-25-c40e7952b7",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "title": "Воркшопы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/workshops/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
-    },
-    {
-      "id": "moscow-2026-10-25-fefbfbd35d",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "title": "Курсы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/course/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
     },
     {
       "id": "moscow-2026-12-12-91c3c05e64",
@@ -81919,6 +81875,82 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-10-25-c40e7952b7",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "10:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "moscow-2026-10-25-fefbfbd35d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-13",
+      "time": "10:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
       "id": "spb-2026-12-13-b09cbe0d5a",
       "status": "rejected",
       "kind": "event",
@@ -83375,6 +83407,36 @@
       }
     },
     {
+      "id": "manual-weekly-ai-international-2026-12-15-bindle-winter",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2026-12-15",
+      "start_date": "",
+      "end_date": "",
+      "time": "",
+      "title": "Open call: Bindle Zine — Winter 2027",
+      "venue": "Онлайн",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "price_type": "free",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "open-call"
+      ],
+      "description": "Рисунок, живопись, коллаж и другие работы для печатного и цифрового зина. Без взносов и гонорара. Права сохраняются. От 14 лет; ограничений по стране не указано.",
+      "url": "https://bindlezine.com/submissions/",
+      "source": "Bindle Zine",
+      "checked_at": "2026-12-13",
+      "discovered_at": "2026-12-13",
+      "reviewed_at": "",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение"
+    },
+    {
       "id": "international-2026-12-15-cfcda89dea",
       "status": "check",
       "kind": "open_call",
@@ -84501,7 +84563,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-12"
+      "availability_checked_at": "2026-12-12",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-16-bdd02ceb4d",
@@ -85258,6 +85322,34 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2026-12-17-03d65bd16a",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-17",
+      "time": "14:00",
+      "title": "Бесплатная обзорная экскурсия по Музею русского зарубежья",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "5 декабря 2026 года в 14 часов приглашаем на бесплатную обзорную экскурсию по Музею русского зарубежья. Русское зарубежье — это уникальное явление в мировой истории и культуре.",
+      "url": "https://www.domrz.ru/event/71565_besplatnaya_obzornaya_ekskursiya_po_muzeyu_russkogo_zarubezhya5605/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-03",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-12"
+    },
+    {
       "id": "moscow-2026-12-17-422be2d050",
       "status": "rejected",
       "kind": "event",
@@ -85355,7 +85447,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -85369,7 +85461,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-17-93971ab962",
@@ -85514,6 +85615,36 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-ai-moscow-2026-12-18-art-ostozhenka",
+      "status": "check",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "time": "",
+      "title": "АРТ-Остоженка",
+      "venue": "ИнфоПространство",
+      "address": "1-й Зачатьевский переулок, 4",
+      "price": null,
+      "price_text": "Уточняется",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "выставка"
+      ],
+      "description": "Выставка современного и классического искусства, графики и авторских украшений. 18–20 декабря.",
+      "url": "https://art-ostozhenka.ru/",
+      "source": "ИнфоПространство",
+      "checked_at": "2026-12-13",
+      "discovered_at": "2026-12-13",
+      "reviewed_at": "",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение"
     },
     {
       "id": "spb-2026-12-18-e95336d249",
@@ -85873,6 +86004,37 @@
       "editor_note": ""
     },
     {
+      "id": "manual-weekly-ai-moscow-2026-12-18-kucha-fabrika",
+      "status": "check",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "time": "12:00–22:00",
+      "title": "Куча в кубе — ярмарка независимого искусства и книгоиздания",
+      "venue": "ЦТИ Фабрика",
+      "address": "Переведеновский переулок, 18",
+      "price": null,
+      "price_text": "Уточняется",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "фестиваль",
+        "выставка"
+      ],
+      "description": "Независимые издательства и художественные образовательные инициативы. 18–20 декабря, 12:00–22:00.",
+      "url": "https://fabrikacci.com/exhibitions/other-spaces/yarmarka-nezavisimogo-iskusstva-i-knigoizdaniya-kucha-v-kube.html",
+      "source": "ЦТИ Фабрика",
+      "checked_at": "2026-12-13",
+      "discovered_at": "2026-12-13",
+      "reviewed_at": "",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение"
+    },
+    {
       "id": "moscow-2026-12-18-422be2d050",
       "status": "rejected",
       "kind": "event",
@@ -85950,7 +86112,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "Мероприятие из цикла «Книжный клуб» в рамках выставки «Русский стиль». Продолжительность – 45 минут. Место проведения – пресс-центр в Корпусе на Кадашёвской набережной (Кадашёвская набережная, д. 12, 4 этаж).",
       "url": "https://www.tretyakovgallery.ru/events/o/zacharovannyy-slovom/",
@@ -85962,7 +86124,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-18-cf673211bf",
@@ -86014,7 +86185,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "В рамках выставки «Русский стиль» состоится показ балета. Программу завершит дискуссия. Продолжительность – 2 часа. Место проведения – пространство выставки, концертный зал «Кадашёвский» (Кадашёвская набережная, 12, 2 и 3 этаж). Билет даёт право бесплатного посещения выставки в день мероприятия.",
       "url": "https://www.tretyakovgallery.ru/events/o/art-vecher-russkiy-stil/",
@@ -86026,7 +86197,46 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-ai-international-2026-12-18-analog-trash-rewind",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2026-12-18",
+      "start_date": "",
+      "end_date": "",
+      "time": "18:00 EST (02:00 МСК 19 декабря)",
+      "title": "Open call: Analog Trash Zine — REWIND",
+      "venue": "Онлайн",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "price_type": "free",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "open-call"
+      ],
+      "description": "До трех работ вручную: рисунок, иллюстрация, комикс, коллаж. Прием со всего мира, печатный зин распространяется только в США. Без ИИ.",
+      "url": "https://analog-trash-indie-zine-for-the-art-scene.craftedcall.com/calls/open-call-for-submissions-rewind-theme",
+      "source": "Analog Trash Zine",
+      "checked_at": "2026-12-13",
+      "discovered_at": "2026-12-13",
+      "reviewed_at": "",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение"
     },
     {
       "id": "moscow-2026-12-18-834758f1e0",
@@ -87357,6 +87567,34 @@
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-19-67744b534b",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "title": "Молчи, грусть… молчи…: кинопоказ и лекция. 11-Й МЕКФ",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лектор — Наталья Рябчикова, историк кино, переводчик, доктор философии (PhD). Научный редактор «Киноартели 1895», преподаватель Московской школы кино, автор канала «(Бес)полезное киноведение». Соавтор книги (вместе с С.",
+      "url": "https://www.jewish-museum.ru/events/molchi-grust-molchi-kinopokaz-i-lektsiya/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-12",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -89204,7 +89442,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-51e45a90d2",

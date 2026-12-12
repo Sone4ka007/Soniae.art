@@ -1873,6 +1873,7 @@ function activateMode(mode, reset = false) {
     save();
   }
   renderShell(); renderGame();
+  saveActiveSession();
   if (state.interacted && mode==='duckPond') ChineseLabDuckGame.speakPrompt(state.game,lesson(),adventureAPI());
   if (state.interacted && ChineseLabAdventure.modes.includes(mode)) ChineseLabAdventure.speakPrompt(state.game,lesson(),adventureAPI());
   if (state.interacted && mode==='translate') autoSpeech(state.game.questions[state.game.index]?.hanzi);
@@ -1972,8 +1973,26 @@ document.addEventListener('pointerdown',event=>{if(state.mode==='wordSnake'&&eve
 document.addEventListener('pointerup',event=>{if(!snakeSwipe||snakeSwipe.id!==event.pointerId)return;const dx=event.clientX-snakeSwipe.x,dy=event.clientY-snakeSwipe.y;snakeSwipe=null;if(state.mode==='wordSnake'&&Math.max(Math.abs(dx),Math.abs(dy))>=15)wordArcAction('dir',Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'));});
 document.addEventListener('pointercancel',()=>{snakeSwipe=null;});
 document.addEventListener('keydown',event=>{const direction={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'}[event.key];if(state.mode==='wordSnake'&&direction&&!event.target.matches('input,textarea,select')){event.preventDefault();wordArcAction('dir',direction);}});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden||!state.game)return;if(state.mode==='wordSnake'&&!state.game.paused){state.game.paused=true;saveActiveSession();renderWordArcade();}if(state.mode==='hanziMatch'&&state.game.clockSince>0){ChineseLabWordArcade.stopMatchClock(state.game);state.game.clockPaused=true;saveActiveSession();renderWordArcade();}});
-window.addEventListener('pagehide',()=>{if(state.mode==='hanziMatch'&&state.game){ChineseLabWordArcade.stopMatchClock(state.game);saveActiveSession();}});
+// Backgrounding is not a manual pause: keep the board and selection visible.
+let backgroundMatch=null;
+function suspendExercise(){
+ const g=state.game;if(!g)return;
+ if(state.mode==='wordSnake'&&!g.paused){g.paused=true;renderWordArcade();}
+ if(state.mode==='hanziMatch'&&g.clockSince>0){
+  backgroundMatch=g;ChineseLabWordArcade.stopMatchClock(g);
+ }
+ saveActiveSession();
+}
+function resumeExercise(){
+ const g=state.game;
+ if(state.mode==='hanziMatch'&&g&&backgroundMatch===g&&!g.done&&!g.clockPaused&&!state.training?.paused){
+  g.clockSince=Date.now();
+ }
+ backgroundMatch=null;
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)suspendExercise();else resumeExercise();});
+window.addEventListener('pagehide',suspendExercise);
+window.addEventListener('pageshow',resumeExercise);
 let toneAdvanceTimer=null;
 function renderTones(){
  clearTimeout(toneAdvanceTimer);

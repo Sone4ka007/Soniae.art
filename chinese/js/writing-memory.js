@@ -47,7 +47,7 @@ function store(){const m=p().writingMemory||(p().writingMemory={});m.records||={
 function pool(){
  const m=store(), map=new Map(), gloss=new Map();
  for(const w of [...(ctx.state.contextWords||[]),...(ctx.state.extraWords||[]),...ctx.state.lessons.flatMap(l=>l.words||[])])if(w.ru)gloss.set(w.hanzi,w);
- function add(w,source){if(!w?.hanzi)return;for(const c of [...w.hanzi])if(han.test(c)){const old=map.get(c);if(!old||(!old.word.ru&&w.ru))map.set(c,{c,word:w,source:old?.source||source});}}
+ function add(w,source){if(!w?.hanzi)return;for(const c of [...w.hanzi])if(han.test(c)){const old=map.get(c);if(!old||(!old.word.ru&&w.ru)||(w.ru&&w.hanzi===c&&old.word.hanzi!==c))map.set(c,{c,word:w,source:old?.source||source});}}
  if(m.scope==='all'||m.scope==='base')for(const w of global.ChineseLabHSK3Base||[])add(gloss.get(w)||{hanzi:w},'HSK 1–3');
  if(m.scope==='all'||m.scope==='course')for(const l of ctx.state.lessons)if(l.id<=m.maxLesson)addLesson(l,'HSK 4');
  if(m.scope==='all'||m.scope==='personal'){for(const l of ctx.state.lessons)if(l.id===109)addLesson(l,'italki');for(const w of Object.values(p().saved||{}))add(w,'Мой словарь');}
@@ -57,9 +57,18 @@ function pool(){
 function parts(c){const info=manual[c]||data[c];const a=[...(info?.decomposition||'')], pos=positions[a[0]];if(!pos||a.length!==pos.length+1||a.slice(1).some(x=>x==='？'||x==='𰃮'||/[⿰-⿻]/u.test(x)))return null;return {pieces:a.slice(1),pos};}
 function group(c){return groups.find(([g])=>g.includes(c));}
 function rank(x,mode){const r=store().records[x.c]?.[mode];return !r?1:(r.due<=Date.now()?0:2);}
-function question(x,mode){
+const cues={'清':'Представь прозрачную воду сине-зелёного цвета.','情':'Сердце и чувства.','请':'Речь и вежливая просьба.','晴':'Солнце и ясное небо.','睛':'Глаз и знакомый звуковой компонент.','休':'Человек отдыхает у дерева.','明':'Солнце и луна — два источника света.','林':'Два дерева образуют рощу.','森':'Три дерева — густой лес.','好':'Женщина и ребёнок — образ для запоминания формы.','问':'Рот внутри ворот: кто-то задаёт вопрос.','间':'Солнце между створками ворот.','闻':'Ухо у ворот: прислушайся.','妈':'Женщина + лошадь как звуковая подсказка.','吗':'Рот + лошадь как звуковая подсказка.','忘':'Сердце и исчезновение: забыть.','安':'Женщина под крышей — образ спокойствия.','字':'Ребёнок под крышей — образ для запоминания знака.','男':'Поле и сила — мнемоника формы.','跑':'Нога и свёрток: бежишь с пакетом.','抱':'Рука и свёрток: обнять, держать.','泡':'Вода и свёрток: пузырьки.','饱':'Пища и свёрток: наесться досыта.','喝':'Рот — пить.','渴':'Вода — испытывать жажду.','看':'Рука над глазом: всматриваешься вдаль.'};
+const names={'氵':'вода','忄':'сердце / чувства','讠':'речь','扌':'рука','亻':'человек','女':'женщина','木':'дерево','日':'солнце / день','月':'луна / месяц','口':'рот','目':'глаз','饣':'пища','宀':'крыша','辶':'движение','纟':'нить','犭':'животное','艹':'растения','心':'сердце','门':'ворота','⻊':'нога','禾':'злаки'};
+function association(q){return cues[q.c]||q.pieces.map((c,i)=>names[c]?q.pos[i]+': '+names[c]:null).filter(Boolean).join('; ');}
+function question(x,mode,variantIndex=0){
  const {c,word,source}=x, prompt={c,word,source};
- if(mode==='components'){const a=parts(c);if(!a)return null;const wrong=shuffle(['亻','氵','忄','讠','扌','木','日','月','口','女','土','目','青','心','子','门','艮','马'].filter(k=>!a.pieces.includes(k))).slice(0,4);return {...prompt,...a,options:shuffle([...a.pieces,...wrong]),picked:[]};}
+ if(mode==='components'){const a=parts(c);if(!a)return null;const related=[...(group(c)?.[0]||'')].filter(k=>k!==c).map(k=>({c:k,p:parts(k)})).filter(k=>k.p);
+ const wrong=[...new Set([...shuffle(related.flatMap(k=>k.p.pieces)),...shuffle(['亻','氵','忄','讠','扌','木','日','月','口','女','土','目','青','心','子','门','艮','马'])])].filter(k=>!a.pieces.includes(k)).slice(0,6);
+ const q={...prompt,...a,options:shuffle([...a.pieces,...wrong]),picked:[],variant:'meaning'};
+ const near=related.find(k=>k.p.pos.join()===a.pos.join()&&k.p.pieces.filter((v,i)=>v!==a.pieces[i]).length===1);
+ const variants=['meaning','audio'];if(word.hanzi.length>1)variants.push('context');if(association(q))variants.push('association');if(near)variants.push('repair');
+ q.variant=variants[variantIndex%variants.length];if(q.variant==='repair')q.decoy=near.c;
+ return q;}
  if(mode==='similar'){const g=group(c);if(!g)return null;return {...prompt,options:shuffle([...g[0]]),hint:g[1]};}
  return prompt;
 }
@@ -67,13 +76,21 @@ function start(){const m=store(), mode=m.mode;let candidates=pool().filter(x=>mo
 // Random within priority bands; do not advance future reviews ahead of due ones.
  candidates=shuffle(candidates).sort((a,b)=>rank(a,mode)-rank(b,mode));
  const ready=candidates.filter(x=>rank(x,mode)<2);if(ready.length)candidates=ready;else candidates=[];
- const queue=candidates.slice(0,10).map(x=>question(x,mode)).filter(Boolean);
+ const queue=candidates.slice(0,10).map((x,i)=>question(x,mode,i+(m.records[x.c]?.[mode]?.streak||0))).filter(Boolean);
  m.session={mode,queue,index:0,correct:0};ctx.save();render();}
 const e=x=>ctx.esc(x??'');
 const btn=(label,act,val='',on=false)=>'<button type="button" class="writing-choice'+(on?' is-on':'')+'" data-action="writing-memory-'+act+'" data-value="'+e(val)+'">'+e(label)+'</button>';
 function tabs(m){return '<div class="writing-choices">'+[['components','Конструктор'],['similar','Похожие'],['memory','По памяти'],['copy','Прописи']].map(([k,v])=>btn(v,'mode',k,m.mode===k)).join('')+'</div>';}
 function home(m){const a=pool(),n=a.filter(x=>m.mode==='components'?parts(x.c):m.mode==='similar'?group(x.c):true).length;return '<h3>Письменная память</h3><p>Выбери источник. Пройденные уроки можно указать вручную.</p><div class="writing-choices">'+[['all','Все изученные'],['base','HSK 1–3'],['course','HSK 4'],['personal','italki / словарь']].map(([k,v])=>btn(v,'scope',k,m.scope===k)).join('')+'</div><p>HSK 4: уроки 1–'+m.maxLesson+' '+btn('−','lesson',-1)+btn('+','lesson',1)+'</p><p>Доступно в этом режиме: '+n+' знаков из '+a.length+'.</p>'+btn('Начать · 10 заданий','start');}
-function prompt(q,mode){const word=q.word||{},mask=[...(word.hanzi||q.c)].map(c=>c===q.c?'□':c).join('');if(mode==='components')return '<div class="writing-large-word">'+e(q.c)+'</div><p>Разбери знак на части. '+e(word.ru||'')+'</p>';return '<p>'+e(word.ru||'Прослушай слово')+' · '+e(word.pinyin||'')+'</p><div class="writing-large-word">'+e(mask)+'</div>'+btn('Прослушать','speak');}
+function prompt(q,mode){const word=q.word||{},mask=[...(word.hanzi||q.c)].map(c=>c===q.c?'□':c).join('');if(mode==='components'){
+ const v=q.variant||'meaning', meaning=e(word.ru||'Прослушай слово'), py=e(word.pinyin||'');
+ const listen=btn('Прослушать','speak');
+ const target=word.hanzi?.length>1?'<div class="writing-large-word">'+e(mask)+'</div>':'';
+ if(v==='audio')return '<h3>Собери на слух</h3>'+target+listen;
+ if(v==='association')return '<h3>Собери по ассоциации</h3><p>'+e(association(q))+'</p><p>'+meaning+'</p>'+target+listen;
+ if(v==='repair'&&q.decoy)return '<h3>Исправь знак</h3><div class="writing-large-word">'+e(q.decoy)+'</div><p>'+meaning+' · '+py+'</p>'+target+listen;
+ return '<h3>'+(v==='context'?'Восстанови знак в слове':'Вспомни форму')+'</h3><p>'+meaning+' · '+py+'</p>'+target+listen;
+ }return '<p>'+e(word.ru||'Прослушай слово')+' · '+e(word.pinyin||'')+'</p><div class="writing-large-word">'+e(mask)+'</div>'+btn('Прослушать','speak');}
 function render(){if(!ctx||ctx.state.mode!=='writing')return;const m=store(),s=m.session;let body='';
  if(!s||s.mode!==m.mode)body=home(m);
  else if(s.index>=s.queue.length)body=s.queue.length?'<h3>Раунд завершён</h3><p>Без ошибки: '+s.correct+' / '+s.queue.length+'</p>'+btn('Новый раунд','start')+btn('Настройки','exit'):'<h3>На сегодня всё</h3><p>Нет доступных заданий к повторению.</p>'+btn('Настройки','exit');
@@ -81,8 +98,8 @@ function render(){if(!ctx||ctx.state.mode!=='writing')return;const m=store(),s=m
  if(s.mode==='components'){body+='<div class="writing-choices">'+q.pos.map((v,i)=>'<div style="text-align:center;min-width:72px"><small>'+e(v)+'</small><div class="writing-large-word" style="font-size:36px">'+e(q.picked[i]??'□')+'</div></div>').join('')+'</div>';if(!done)body+='<div class="writing-choices">'+q.options.map((x,i)=>btn(x,'pick',i,q.used?.includes(i))).join('')+'</div>'+btn('Очистить','clear')+btn('Проверить','check');}
  if(s.mode==='similar'&&!done)body+='<div class="writing-choices">'+q.options.map(x=>btn(x,'similar',x)).join('')+'</div>';
  if(s.mode==='memory'&&!done)body+='<p>Напиши знак на бумаге, не глядя на образец. Затем сравни.</p>'+(!q.reveal?btn('Показать ответ','reveal'):'<div class="writing-large-word">'+e(q.c)+'</div>'+btn('Написала верно','rate',1)+btn('Ошибка / не вспомнила','rate',0));
- if(done)body+='<div class="writing-feedback">'+(q.result?'Верно':'Повтори')+' · '+e(q.c)+(q.pieces?' = '+e(q.pieces.join(' + ')):'')+'</div>'+(q.hint?'<p>'+e(q.hint)+'</p>':'')+btn('Дальше','next');
- else if(s.mode!=='memory')body+=btn('Не знаю','skip');
+ if(done)body+='<div class="writing-feedback">'+(q.result?'Верно':'Повтори')+' · '+e(q.c)+(q.pieces?' = '+e(q.pieces.join(' + ')):'')+'</div>'+(q.hint?'<p>'+e(q.hint)+'</p>':'')+(s.mode==='components'&&association(q)?'<p>Подсказка для памяти (не этимология): '+e(association(q))+'</p>':'')+btn('Дальше','next');
+ else if(s.mode!=='memory')body+=(s.mode==='components'?btn('Ассоциация / подсказка','hint')+(q.help?'<p>'+e(association(q)||'Посмотри на расположение частей.')+'</p>':''):'')+btn('Не знаю','skip');
  body+=btn('Выйти из раунда','exit');
  }
  document.getElementById('game-panel').innerHTML='<div class="writing-root">'+tabs(m)+body+'</div>';
@@ -100,8 +117,9 @@ function action(a,b){const m=store(),s=m.session,q=s?.queue[s.index],v=b.dataset
  else if(q.result===undefined){
  if(a==='pick'){q.used||=[];const i=Number(v);if(!q.used.includes(i)&&q.picked.length<q.pieces.length){q.used.push(i);q.picked.push(q.options[i]);}}
  if(a==='clear'){q.picked=[];q.used=[];}
- if(a==='check'&&q.picked.length===q.pieces.length)grade(q,q.picked.every((x,i)=>x===q.pieces[i]));
+ if(a==='check'&&q.picked.length===q.pieces.length)grade(q,!q.help&&q.picked.every((x,i)=>x===q.pieces[i]));
  if(a==='similar')grade(q,v===q.c);
+ if(a==='hint')q.help=true;
  if(a==='skip')grade(q,false);
  if(a==='reveal')q.reveal=true;
  if(a==='rate'&&q.reveal)grade(q,v==='1');

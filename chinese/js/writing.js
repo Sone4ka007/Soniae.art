@@ -203,8 +203,9 @@
     if (!ctx || ctx.state.mode !== 'writing') return;
     ++renderToken;
     clearWriter();
+    if (global.ChineseLabWritingMemory && global.ChineseLabWritingMemory.mode(ctx) !== 'copy') return global.ChineseLabWritingMemory.mount(ctx, characterData);
     const s = current();
-    if (!s) return drawSettings();
+    if (!s) { drawSettings(); if(global.ChineseLabWritingMemory) byId('game-panel').querySelector('.writing-root').insertAdjacentHTML('afterbegin',global.ChineseLabWritingMemory.tabs(ctx)); return; }
     if (s.stage === 'study') return drawStudy(s);
     if (s.stage === 'roundEnd') return drawRoundEnd(s);
     drawPractice(s);
@@ -468,6 +469,7 @@
   }
   function act(action, button) {
     if (!ctx || ctx.state.mode !== 'writing') return false;
+    if (action.startsWith('writing-memory-') && global.ChineseLabWritingMemory) { global.ChineseLabWritingMemory.action(action.slice('writing-memory-'.length),button); if(action==='writing-memory-mode') render(); return true; }
     const w = settings(), s = current(), value = button.dataset.value;
     if (action === 'writing-lesson') {
       const id = Number(value);
@@ -528,6 +530,7 @@
     render();
     if (!characterData) loadCharacterData().then(data => {
       if (!data || ctx?.state.mode !== 'writing') return;
+      if(global.ChineseLabWritingMemory && global.ChineseLabWritingMemory.mode(ctx)!=='copy'){render();return;}
       const active = current();
       // Never erase a partly written character when the background glossary finishes loading.
       if (!active || active.stage === 'study' || active.stage === 'roundEnd') render();

@@ -98,13 +98,13 @@ function render(){if(!ctx||ctx.state.mode!=='writing')return;const m=store(),s=m
  if(s.mode==='components'){body+='<div class="writing-choices">'+q.pos.map((v,i)=>'<div style="text-align:center;min-width:72px"><small>'+e(v)+'</small><div class="writing-large-word" style="font-size:36px">'+e(q.picked[i]??'□')+'</div></div>').join('')+'</div>';if(!done)body+='<div class="writing-choices">'+q.options.map((x,i)=>btn(x,'pick',i,q.used?.includes(i))).join('')+'</div>'+btn('Очистить','clear')+btn('Проверить','check');}
  if(s.mode==='similar'&&!done)body+='<div class="writing-choices">'+q.options.map(x=>btn(x,'similar',x)).join('')+'</div>';
  if(s.mode==='memory'&&!done)body+='<p>Напиши знак на бумаге, не глядя на образец. Затем сравни.</p>'+(!q.reveal?btn('Показать ответ','reveal'):'<div class="writing-large-word">'+e(q.c)+'</div>'+btn('Написала верно','rate',1)+btn('Ошибка / не вспомнила','rate',0));
- if(done)body+='<div class="writing-feedback">'+(q.result?'Верно':'Повтори')+' · '+e(q.c)+(q.pieces?' = '+e(q.pieces.join(' + ')):'')+'</div>'+(q.hint?'<p>'+e(q.hint)+'</p>':'')+(s.mode==='components'&&association(q)?'<p>Подсказка для памяти (не этимология): '+e(association(q))+'</p>':'')+btn('Дальше','next');
+ if(done)body+='<div class="writing-feedback">'+(q.result?(q.help?'Верно с подсказкой':'Верно'):'Повтори')+' · '+e(q.c)+(q.pieces?' = '+e(q.pieces.join(' + ')):'')+'</div>'+(q.hint?'<p>'+e(q.hint)+'</p>':'')+(s.mode==='components'&&association(q)?'<p>Подсказка для памяти (не этимология): '+e(association(q))+'</p>':'')+btn('Дальше','next');
  else if(s.mode!=='memory')body+=(s.mode==='components'?btn('Ассоциация / подсказка','hint')+(q.help?'<p>'+e(association(q)||'Посмотри на расположение частей.')+'</p>':''):'')+btn('Не знаю','skip');
  body+=btn('Выйти из раунда','exit');
  }
  document.getElementById('game-panel').innerHTML='<div class="writing-root">'+tabs(m)+body+'</div>';
 }
-function grade(q,ok){const m=store(),s=m.session;if(q.result!==undefined)return;q.result=ok;s.correct+=Number(ok);const r=(m.records[q.c]||={}),old=r[s.mode]||{},streak=ok?(old.streak||0)+1:0;r[s.mode]={streak,due:Date.now()+day*(ok?[1,3,7,14,30][Math.min(streak-1,4)]:0),last:Date.now(),errors:(old.errors||0)+Number(!ok)};}
+function grade(q,ok){const m=store(),s=m.session;if(q.result!==undefined)return;q.result=ok;s.correct+=Number(ok&&!q.help);const r=(m.records[q.c]||={}),old=r[s.mode]||{},streak=ok&&!q.help?(old.streak||0)+1:0;r[s.mode]={streak,due:Date.now()+day*(ok&&!q.help?[1,3,7,14,30][Math.min(streak-1,4)]:0),last:Date.now(),errors:(old.errors||0)+Number(!ok)};}
 function action(a,b){const m=store(),s=m.session,q=s?.queue[s.index],v=b.dataset.value;
  if(a==='mode'){m.mode=v;ctx.save();return;}
  if(a==='scope'){m.scope=v;delete m.session;}
@@ -117,7 +117,7 @@ function action(a,b){const m=store(),s=m.session,q=s?.queue[s.index],v=b.dataset
  else if(q.result===undefined){
  if(a==='pick'){q.used||=[];const i=Number(v);if(!q.used.includes(i)&&q.picked.length<q.pieces.length){q.used.push(i);q.picked.push(q.options[i]);}}
  if(a==='clear'){q.picked=[];q.used=[];}
- if(a==='check'&&q.picked.length===q.pieces.length)grade(q,!q.help&&q.picked.every((x,i)=>x===q.pieces[i]));
+ if(a==='check'&&q.picked.length===q.pieces.length)grade(q,q.picked.every((x,i)=>x===q.pieces[i]));
  if(a==='similar')grade(q,v===q.c);
  if(a==='hint')q.help=true;
  if(a==='skip')grade(q,false);

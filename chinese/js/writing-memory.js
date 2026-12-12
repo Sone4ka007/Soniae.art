@@ -20,7 +20,7 @@ const groups=[
 ['抱跑泡饱','包 — общая часть; слева рука, нога, вода или пища.'],
 ['住往注','主 — общая часть; слева 亻, 彳 или 氵.'],
 ['河何可','可 — общая часть; 氵 или 亻 слева.'],
-['时诗寺','寺 встречается в 时? Нет: 时 = 日 + 寸, 诗 = 讠 + 寺.'],
+['时诗寺','时 = 日 + 寸, 诗 = 讠 + 寺. Сравни правые части.'],
 ['站战','Общая часть 占; сравни 立 и 戈.'],
 ['做作','做 = 亻 + 故; 作 = 亻 + 乍.'],
 ['在再','Сравни структуру: 在 — место, 再 — снова.'],
@@ -29,7 +29,7 @@ const groups=[
 ['认让','Слева 讠; справа 人 или 上.'],
 ['渴喝','曷 — общая часть; 氵 или 口 слева.'],
 ['找我','Сравни левую часть и пересекающиеся черты.'],
-['牛午','У 牛 вертикальная черта выступает вверх.'],
+['牛午','У 牛 вертикальная черта выступает выше верхней горизонтальной.'],
 ['千干','Сравни верхнюю черту: наклонная или горизонтальная.'],
 ['明朋','Слева 日 или 月.'],
 ['林森','Два или три 木.'],
@@ -54,9 +54,9 @@ function pool(){
  function addLesson(l,source){for(const w of l.words||[])add(w,source);}
  return [...map.values()];
 }
-function parts(c){const info=data[c]||manual[c];const a=[...(info?.decomposition||'')], pos=positions[a[0]];if(!pos||a.length!==pos.length+1||a.slice(1).some(x=>x==='？'||/[⿰-⿻]/u.test(x)))return null;return {pieces:a.slice(1),pos};}
+function parts(c){const info=manual[c]||data[c];const a=[...(info?.decomposition||'')], pos=positions[a[0]];if(!pos||a.length!==pos.length+1||a.slice(1).some(x=>x==='？'||x==='𰃮'||/[⿰-⿻]/u.test(x)))return null;return {pieces:a.slice(1),pos};}
 function group(c){return groups.find(([g])=>g.includes(c));}
-function rank(x,mode){const r=store().records[x.c]?.[mode];return !r?0:(r.due<=Date.now()?1:2);}
+function rank(x,mode){const r=store().records[x.c]?.[mode];return !r?1:(r.due<=Date.now()?0:2);}
 function question(x,mode){
  const {c,word,source}=x, prompt={c,word,source};
  if(mode==='components'){const a=parts(c);if(!a)return null;const wrong=shuffle(['亻','氵','忄','讠','扌','木','日','月','口','女','土','目','青','心','子','门','艮','马'].filter(k=>!a.pieces.includes(k))).slice(0,4);return {...prompt,...a,options:shuffle([...a.pieces,...wrong]),picked:[]};}
@@ -66,6 +66,7 @@ function question(x,mode){
 function start(){const m=store(), mode=m.mode;let candidates=pool().filter(x=>mode==='memory'||(mode==='components'?parts(x.c):group(x.c)));
 // Random within priority bands; do not advance future reviews ahead of due ones.
  candidates=shuffle(candidates).sort((a,b)=>rank(a,mode)-rank(b,mode));
+ const ready=candidates.filter(x=>rank(x,mode)<2);if(ready.length)candidates=ready;else candidates=[];
  const queue=candidates.slice(0,10).map(x=>question(x,mode)).filter(Boolean);
  m.session={mode,queue,index:0,correct:0};ctx.save();render();}
 const e=x=>ctx.esc(x??'');
@@ -75,7 +76,7 @@ function home(m){const a=pool(),n=a.filter(x=>m.mode==='components'?parts(x.c):m
 function prompt(q,mode){const word=q.word||{},mask=[...(word.hanzi||q.c)].map(c=>c===q.c?'□':c).join('');if(mode==='components')return '<div class="writing-large-word">'+e(q.c)+'</div><p>Разбери знак на части. '+e(word.ru||'')+'</p>';return '<p>'+e(word.ru||'Прослушай слово')+' · '+e(word.pinyin||'')+'</p><div class="writing-large-word">'+e(mask)+'</div>'+btn('Прослушать','speak');}
 function render(){if(!ctx||ctx.state.mode!=='writing')return;const m=store(),s=m.session;let body='';
  if(!s||s.mode!==m.mode)body=home(m);
- else if(s.index>=s.queue.length)body='<h3>Раунд завершён</h3><p>Без ошибки: '+s.correct+' / '+s.queue.length+'</p>'+btn('Новый раунд','start');
+ else if(s.index>=s.queue.length)body=s.queue.length?'<h3>Раунд завершён</h3><p>Без ошибки: '+s.correct+' / '+s.queue.length+'</p>'+btn('Новый раунд','start')+btn('Настройки','exit'):'<h3>На сегодня всё</h3><p>Нет доступных заданий к повторению.</p>'+btn('Настройки','exit');
  else{const q=s.queue[s.index],done=q.result!==undefined;body='<p>'+e(q.source)+' · '+(s.index+1)+' / '+s.queue.length+'</p>'+prompt(q,s.mode);
  if(s.mode==='components'){body+='<div class="writing-choices">'+q.pos.map((v,i)=>'<div style="text-align:center;min-width:72px"><small>'+e(v)+'</small><div class="writing-large-word" style="font-size:36px">'+e(q.picked[i]??'□')+'</div></div>').join('')+'</div>';if(!done)body+='<div class="writing-choices">'+q.options.map((x,i)=>btn(x,'pick',i,q.used?.includes(i))).join('')+'</div>'+btn('Очистить','clear')+btn('Проверить','check');}
  if(s.mode==='similar'&&!done)body+='<div class="writing-choices">'+q.options.map(x=>btn(x,'similar',x)).join('')+'</div>';

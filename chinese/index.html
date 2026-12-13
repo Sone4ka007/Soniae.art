@@ -19,7 +19,13 @@ window.dataLayer=window.dataLayer||[];
 function gtag(){window.dataLayer.push(arguments);}
 gtag('js',new Date());
 gtag('config','G-M807Y0M95C',{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});
-gtag('event','page_view',{page_location:location.origin+location.pathname,page_referrer:document.referrer.split(/[?#]/)[0]});
+const campaignUrl = new URL(location.origin+location.pathname);
+const incoming = new URLSearchParams(location.search);
+for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id']) {
+  const value = incoming.get(key);
+  if (value && /^[a-zA-Z0-9_ .-]{1,100}$/.test(value)) campaignUrl.searchParams.set(key,value);
+}
+gtag('event','page_view',{page_location:campaignUrl.href,page_referrer:document.referrer.split(/[?#]/)[0]});
 </script>
 
   <link rel="icon" type="image/svg+xml" href="./icons/duck.svg">

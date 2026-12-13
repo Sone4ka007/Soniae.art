@@ -2352,7 +2352,7 @@ function renderStory(){
      8:{name:'ОТДЫХ ПОСЛЕ РАБОТЫ',title:'ВЫХОДНЫЕ БЕЗ НОВОЙ ГОНКИ',
        description:'После исследования рынка Анна всю неделю перерабатывала и спала слишком мало. На выходные у неё снова масса планов. Сяолинь предлагает выбраться на природу. Объясни, что с тобой происходит, и реши, как отдыхать.',
        question:'小林：安娜，你最近怎么这么累呀？',
-       button:'ПОГОВОРИТЬ С СЯОЛИНЕМ →'},
+       button:'ПОГОВОРИТЬ С СЯОЛИНЬ →'},
      9:{name:'ВЫСТАВКА И ПУБЛИКАЦИЯ',title:'ЧЬЯ ЭТО КАРТИНА?',
        description:'На студенческой художественной встрече Анна неожиданно видит Сяо Чэнь, которая раньше помогла ей. Девушки разговаривают о картинах и семейных историях. Но кто-то выложил рисунок Сяо Чэнь в интернет без согласия. Прежде всего поговори с самой художницей.',
        question:'小陈：安娜！真幸运！今天又见面了。',
@@ -2376,7 +2376,7 @@ function renderStory(){
   if(lesson().id===5||lesson().id===6){
    const scenario=lesson().id===5?{
      name:'УЖИН С ДРУЗЬЯМИ',title:'ЗАКАЖИ ТО, ЧТО ТЕБЕ ПОДХОДИТ',
-     description:'Сяолинь пригласил Анну на ужин с друзьями. В прошлый раз от слишком острой еды у неё болел живот. Сегодня нужно выбрать блюда, изучить меню, а позднее помочь хозяину вечера разобраться с карточками мест. Это дружеская встреча, но важно уважать пожелания друг друга.',
+     description:'Сяолинь пригласила Анну на ужин с друзьями. В прошлый раз от слишком острой еды у неё болел живот. Сегодня нужно выбрать блюда, изучить меню, а позднее помочь хозяину вечера разобраться с карточками мест. Это дружеская встреча, но важно уважать пожелания друг друга.',
      question:'服务员：你好！你想点什么？',button:'ПОГОВОРИТЬ С ОФИЦИАНТОМ →',
      footer:'После разговора проверь значки остроты на меню, карточки мест и способ оплаты.'}:
      {name:'ПЕРВЫЙ ПРИЁМ В БОЛЬНИЦЕ',title:'ОБЪЯСНИ СИМПТОМЫ НА КИТАЙСКОМ',
@@ -2419,7 +2419,7 @@ function renderStory(){
       'Ты разговариваешь с хозяйкой по-китайски, затем проверяешь квартиру и район.',
       'УРОК 02 / ЖИВАЯ ПРАКТИКА')+
       '<div class="quest-rp-start"><div class="quest-rp-start-label">02 / СМОТРИМ КВАРТИРУ</div><h4>ТЫ — АННА. НАЧНИ РАЗГОВОР</h4>'+
-      '<p>После оформления документов на стипендию Анна ищет квартиру возле университета. Сяолинь нашёл объявление: светлая гостиная, аренда 3000 юаней. Анна учится, не получает зарплату и обычно занимается вечером. Она пришла на просмотр к госпоже Чэнь. Пока она не знает, тихо ли здесь вечером и когда можно заселиться.</p>'+
+      '<p>После оформления документов на стипендию Анна ищет квартиру возле университета. Сяолинь нашла объявление: светлая гостиная, аренда 3000 юаней. Анна учится, не получает зарплату и обычно занимается вечером. Она пришла на просмотр к госпоже Чэнь. Пока она не знает, тихо ли здесь вечером и когда можно заселиться.</p>'+
       '<div class="quest-rp-start-question" lang="zh-CN">陈阿姨：你好！你来看房子吗？ '+speakButton('你好！你来看房子吗？')+'</div>'+
       '<p>Отвечай своими китайскими фразами. Если не получается, открой блоки-подсказки. Затем исследуй изображения и выбери, как действовать.</p>'+
       '<button type="button" data-action="quest-start" class="action-btn">ОТВЕТИТЬ ХОЗЯЙКЕ →</button>'+
@@ -2877,9 +2877,37 @@ function completedBlock(title,subtitle,mode){return `<div class="complete"><div 
 const DAY = 86400000;
 const HAN_RE = /[\u3400-\u9fff]/u;
 const moment = () => Date.now();
+function dictionaryPinyin(text) {
+  if (!text || typeof state === 'undefined') return '';
+  const lists = [];
+  for (const lesson of state.lessons || []) if (lesson && lesson.words) lists.push(lesson.words);
+  if (typeof italkiWords !== 'undefined') lists.push(italkiWords);
+  if (state.extraWords) lists.push(state.extraWords);
+  if (state.contextWords) lists.push(state.contextWords);
+  for (const list of lists) for (const word of list) {
+    if (word && word.hanzi === text && String(word.pinyin || '').trim()) return String(word.pinyin).trim();
+  }
+  return '';
+}
 function guessPinyin(zh) {
-  const chars=window.ChineseLabPinyinChars||{};
-  return [...String(zh||'')].map(c=>chars[c]||'').filter(Boolean).join(' ');
+  const text = String(zh || '').trim();
+  if (!text) return '';
+  const known = dictionaryPinyin(text);
+  if (known) return known;
+  const phrases = window.ChineseLabPinyinPhrases || {};
+  if (phrases[text]) return phrases[text];
+  const chars = window.ChineseLabPinyinChars || {};
+  const units = [...text];
+  const keys = Object.keys(phrases).filter(key => [...key].length > 1).sort((a, b) => [...b].length - [...a].length);
+  const out = [];
+  for (let i = 0; i < units.length; ) {
+    const rest = units.slice(i).join('');
+    const key = keys.find(item => rest.startsWith(item));
+    if (key) { out.push(phrases[key]); i += [...key].length; continue; }
+    if (chars[units[i]]) out.push(chars[units[i]]);
+    i += 1;
+  }
+  return out.join(' ');
 }
 function allVocabulary() {
   const map = new Map();

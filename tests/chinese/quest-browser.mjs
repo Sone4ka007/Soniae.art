@@ -231,8 +231,10 @@ try {
   await page.locator('.quest-choice').first().click();
   assert.match(await page.locator('.quest-feedback').innerText(),/小陈/,'The document is returned through dialogue, not offscreen');
   await page.locator('.quest-feedback [data-action="quest-next"]').click();
-  assert.match(await page.locator('.quest-canvas img').getAttribute('src'),/campus-submit/,'Submitting documents must be illustrated');
-  assert.ok(await page.locator('.quest-canvas img').evaluate(el=>el.complete&&el.naturalWidth>0),'Submission artwork must load');
+  const submission=page.locator('.quest-canvas img');
+  assert.match(await submission.getAttribute('src'),/campus-submit/,'Submitting documents must be illustrated');
+  await submission.evaluate(img=>img.decode());
+  assert.ok(await submission.evaluate(el=>el.complete&&el.naturalWidth>0),'Submission artwork must load');
   for(const id of ['notice','form','clock'])await page.locator('.quest-hotspot[data-id="'+id+'"]').click();
   await page.locator('.quest-ready [data-action="quest-next"]').click();
   await page.locator('.quest-choice').first().click();

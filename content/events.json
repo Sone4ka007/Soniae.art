@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "events": [
     {
       "id": "moscow-2025-09-03-6b54dbdbf3",
@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -78258,7 +78260,7 @@
       "title": "Коллективная выставка Хотелки под лапником",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 1800,
+      "price": 0,
       "price_text": "Бесплатно",
       "registration": null,
       "categories": [
@@ -79992,34 +79994,6 @@
       "reviewed_at": "2026-12-08"
     },
     {
-      "id": "spb-2026-12-12-5995f84169",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "",
-      "title": "Государственный Эрмитаж",
-      "venue": "Государственный Эрмитаж",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
-      "source": "Государственный Эрмитаж — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-12",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "spb-2026-12-12-4330fc0079",
       "status": "rejected",
       "kind": "event",
@@ -80048,36 +80022,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "moscow-2026-12-12-714aee2dae",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "",
-      "title": "Кураторская экскурсия по выставке «Яузская Москва: культура повседневности»",
-      "venue": "РГБМ",
-      "address": "",
-      "price": 1500,
-      "price_text": "1500 ₽",
-      "registration": null,
-      "categories": [
-        "экскурсия"
-      ],
-      "description": "Кураторская экскурсия по выставке «Яузская Москва: культура повседневности» 12+ 12 декабря 2026 (суббота) 13:00 Особняк Носова Стоимость: 1500 руб. Завершающая кураторская экскурсия с кандидатом исторических наук Александром Бугровым Перед вами предстанут детали быта москвичей конца XIX — начала XX века. Редкие и необычные экспонаты из частных коллекций расскажут о досуге москвичей XIX — начала ХХ веков, о традициях чаепития, об аптеках и магазинах, театрах и спортивных состязаниях и о многом другом... А со старинных фотографий, сделанных в фотоателье Немецкой слободы, Сокольников, Лефортова и Преображенского предстанут герои тех будней: от гимназистов, кадетов и юнкеров до старообрядцев и обычных мещан, создававших своеобразие этих замечательных мест. Стоимость — 1500 рублей Билеты проданы",
-      "url": "https://rgub.ru/schedule/item.php?new_id=50206",
-      "source": "Российская государственная библиотека для молодёжи — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-01",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "spb-2026-12-12-94108f9818",
       "status": "rejected",
       "kind": "event",
@@ -80104,131 +80048,6 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-12-b5d37c796a",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "",
-      "title": "Основы моделирования в Blender",
-      "venue": "РГБМ",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "Основы моделирования в Blender 16+ 12 декабря 2026 (суббота) 15:30 МедиаЛАБ Запись по электронной почте medialab@rgub.ru Осваиваем создание компьютерной 3D-графики Познакомимся с программой для творчества и объёмного моделирования и вместе создадим простую модель. По желанию, после мастер-класса её можно будет распечатать на 3D-принтере. Важно: для работы в Blender на компьютерах зала МедиаЛАБ вам понадобится читательский билет. Вы можете использовать и собственные ноутбуки с установленной актуальной версии программы Blender. Чтобы принять участие в мастер-классе, пришлите запрос на почту medialab@rgub.ru в свободной форме, указав название мастер-класса, имя участника и номер телефона. Количество мест ограничено. Ведущий: Александр Севрюгин, сотрудник зала МедиаЛАБ",
-      "url": "https://rgub.ru/schedule/item.php?new_id=50207",
-      "source": "Российская государственная библиотека для молодёжи — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-01",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-12-1c8a0caafe",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "",
-      "title": "Пинг-понг турнир",
-      "venue": "Фонд Ruarts",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "диалог"
-      ],
-      "description": "12 декабря в Фонде Ruarts состоится любительский пинг-понг турнир. Совместно с проектом Ping Tablet в Фонде Ruarts пройдёт открытый любительский турнир по пинг-понгу, который начнётся с погружения в искусство. Перед тем как взять в руки ракетки, у участников и гостей будет возможность познакомиться с текущей выставкой фонда — «Торжество меланхолии».",
-      "url": "https://ruarts.foundation/ru/events/meeting/128",
-      "source": "Фонд Ruarts — события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-08",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-12-be2c35c4fa",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "",
-      "title": "Презентация книги «Рассказанные песни»",
-      "venue": "Пушкинская-10",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "презентация"
-      ],
-      "description": "«А проведу-ка я 12 декабря, в субботу, у себя в Музее презентацию новой книги. К книге прилагается си-ди. Приходи, Амиго, и получи счастье!» (с) Владимир Рекшан",
-      "url": "https://p-10.ru/events/prezentaciya-knigi-rasskazannye-pesni/",
-      "source": "Пушкинская-10 — события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-12",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false
-    },
-    {
-      "id": "spb-2026-12-12-883f64a212",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "05:01",
-      "title": "Новый год",
-      "venue": "Новая Голландия",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "программа"
-      ],
-      "description": "",
-      "url": "https://www.newhollandsp.ru/events/new-year/",
-      "source": "Новая Голландия — Сообщество и образование",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-07",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-12-91c3c05e64",
@@ -80268,36 +80087,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-19"
-    },
-    {
-      "id": "moscow-2026-12-12-74db57d7de",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "12:00",
-      "title": "Встреча языкового клуба",
-      "venue": "Фонд Ruarts",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "встреча"
-      ],
-      "description": "Фонд Ruarts совместно с разговорным клубом Topic Drop запускает новый формат встреч, объединяющий знакомство с современным искусством и практику английского языка. Первые две встречи состоятся 12 и 16 декабря и будут посвящены персональной выставке Насти Криулиной «Процессы выздоровления».",
-      "url": "https://ruarts.foundation/ru/events/lecture/136",
-      "source": "Фонд Ruarts — события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-08",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-12-2903e7ff1f",
@@ -80377,32 +80166,6 @@
       "reviewed_at": "2026-11-13"
     },
     {
-      "id": "moscow-2026-12-12-6393daa0ab",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "12:00",
-      "title": "Ярмарка современного русского стиля «Светлица»",
-      "venue": "Улица Малая Ордынка, 14, стр. 1",
-      "address": "",
-      "price": 0,
-      "price_text": "1350 ₽",
-      "registration": true,
-      "categories": [],
-      "description": "В событии примут участие более 100 локальных брендов, которые работают с культурным наследием и его духовными смыслами и воплощают их в современных изделиях. Гости смогут познакомиться с авторскими изделиями и приобрести керамику, одежду, предметы интерьера и, конечно, новогодние и рождественские украшения.",
-      "url": "https://design-mate.ru/go/events/yarmarka-sovremennogo-russkogo-stilya-svetlica",
-      "source": "Design Mate — календарь",
-      "checked_at": "",
-      "review_reason": "discovery_source_needs_primary_verification",
-      "discovered_at": "2026-12-12",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "spb-2026-12-12-902351d8e5",
       "status": "rejected",
       "kind": "event",
@@ -80438,36 +80201,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
-    },
-    {
-      "id": "spb-2026-12-12-c79f518cdc",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "title": "Авторская экскурсия Елены Ильиной «Обаяние видимого искусства» по выставке «Остров Траугот»",
-      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
-      "address": "",
-      "price": 600,
-      "price_text": "600 ₽",
-      "registration": null,
-      "categories": [
-        "экскурсия"
-      ],
-      "description": "",
-      "url": "https://mispxx-xxi.ru/about/afisha/22709/",
-      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-11-30",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-12-874cf58c70-1300",
@@ -80572,36 +80305,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-13"
-    },
-    {
-      "id": "spb-2026-12-12-020d3b2f98",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "13:12",
-      "title": "Мероприятия",
-      "venue": "Музей «Полторы комнаты» Иосифа Бродского",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "Оставляя свои контакты, вы даёте согласие на обработку персональных данных",
-      "url": "https://brodsky.online/events/",
-      "source": "Полторы комнаты — музей Иосифа Бродского",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-11-20",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-12-38ff5b71c2",
@@ -80747,36 +80450,6 @@
       "reviewed_at": "2026-12-11"
     },
     {
-      "id": "spb-2026-12-12-fd07c9c320",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "title": "Название требует проверки",
-      "venue": "Библиотека Маяковского",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "встреча"
-      ],
-      "description": "Виниловая барахолка в Маяковке Только напоминаем: покупка и продажа пластинок не предусмотрены — у нас исключительно обмен. Невский пр., 20, 1-й этаж, Нижний зал Вход свободный, регистрация не требуется!",
-      "url": "https://t.me/mayakovka/2215",
-      "source": "Библиотека Маяковского — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source, invalid_title_from_description",
-      "discovered_at": "2026-12-08",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-12-00c85a88e1",
       "status": "rejected",
       "kind": "event",
@@ -80814,34 +80487,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
-    },
-    {
-      "id": "spb-2026-12-12-1def9110d3",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "15:00",
-      "title": "Куллерво: Эуропеус, Лённрот, Толкин",
-      "venue": "Библиотека Маяковского",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "Как история героя карело-финского эпоса прошла путь от ижорских деревень до библиотек Оксфорда и повлияла на творчество Джона Толкина? На лекции проследим удивительную судьбу сюжета о Куллерво — одного из самых мрачных образов северного фольклора. История Куллерво была записана Давидом Эммануэлем Даниэлем Эуропеусом во время экспедиции в Ингерманландию. Именно собранные им у ижор руны по настоянию собирателя вошли в «Калевалу». Элиас Лённрот, работая над эпосом, объединил собственные записи с материалами других исследователей и создал единое повествование, которое впоследствии получило мировую",
-      "url": "https://pl.spb.ru/events/detail.php?ELEMENT_ID=8ccf201e7d9f0b723ca3c4d564cfb1ff",
-      "source": "Библиотека Маяковского — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-06",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-12-143d281f75",
@@ -80994,36 +80639,6 @@
       "reviewed_at": "2026-12-11"
     },
     {
-      "id": "spb-2026-12-12-d4dde72d5a",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "16:00",
-      "title": "Встреча для начинающих пройдёт с 16:00 до 17:00, для продолжающих(уже обладающих разговорными навыками) — с 17:00 до 18:00. При желании можно присутствовать все два часа.",
-      "venue": "Открытая гостиная",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "встреча"
-      ],
-      "description": "Темой для обсуждения на второй встрече станет Рождество и праздник света Люсия. Ведущая и инициатор встреч — Кристина Штегман, музыкант и носитель русского и шведского языков, живущий более 20 лет в Скандинавии. На встрече будут рады как начинающим изучать скандинавские языки, так и продолжающим. Начинающие смогут больше узнать о зимних традициях в Скандинавии, а продолжающие — попрактиковать свои разговорные навыки.",
-      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4325725/",
-      "source": "Открытая гостиная — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-03",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-12-903ed84809",
       "status": "rejected",
       "kind": "event",
@@ -81061,36 +80676,6 @@
       "editor_note": ""
     },
     {
-      "id": "moscow-2026-12-12-4f8ad480e4",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-12",
-      "time": "16:00",
-      "title": "лекция",
-      "venue": "Музей Москвы",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://t.me/mosmuseum/7727",
-      "source": "Музей Москвы — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "official_telegram_fallback_needs_primary_event_link",
-      "discovered_at": "2026-12-07",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "spb-2026-12-12-d49178cd77",
       "status": "rejected",
       "kind": "event",
@@ -81117,34 +80702,6 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
-    },
-    {
-      "id": "spb-2026-12-12-5910b15a71",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-12",
-      "time": "18:00",
-      "title": "Долой тоску: как Бразилия изменила музыку XX века",
-      "venue": "Библиотека Маяковского",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [],
-      "description": "Многие знают Антонио Карлоса Жобима как автора «Девушки из Ипанемы», но его вклад в музыку гораздо шире. Жобим — один из создателей босса-новы, жанра, который объединил самбу и джаз и стал важной частью музыкальной культуры XX века. На лекции проследим историю босса-новы через биографию Жобима: от музыкальной жизни Рио-де-Жанейро 1960-х годов до мировой известности. Поговорим о «Святой Троице» босса-новы — стеснительном пианисте, поэте-дипломате и гитаристе с уникальной техникой игры, — и о том, как их сотрудничество изменило звучание популярной музыки.",
-      "url": "https://t.me/mayakovka/2206",
-      "source": "Библиотека Маяковского — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-06",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-12-46b5f9d897",
@@ -81413,6 +80970,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": "spb-2026-12-13-5995f84169",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-13",
+      "time": "",
+      "title": "Государственный Эрмитаж",
+      "venue": "Государственный Эрмитаж",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
+      "source": "Государственный Эрмитаж — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "russia-2026-12-13-3ae468ef6a",
@@ -81799,7 +81382,7 @@
       "categories": [
         "игра"
       ],
-      "description": "Турнир по го на тактильных досках 16+ 13 декабря 2026 (воскресенье) 10:30 Малый зал (Вход № 2) Необходима регистрация 2026-12-13 10:30 2026-12-13 10:30 Europe/Moscow Турнир по го на тактильных досках Первый в стране турнир по игре го для незрячих и слабовидящих людей РГБМ, Малый зал (Вход № 2) РГБМ info@rgub.ru Первый в стране турнир по игре го для незрячих и слабовидящих людей Игре го уже более 2000 лет — но гобаны с выпуклой разметкой появились лишь в эру высоких технологий. Благодаря возможностям 3D-печати на таких наборах могут играть спортсмены с особенностями зрения — и, конечно, зрячие тоже. Клуб Школы Вадима Филиппова в РГБМ — единственный в России, который оборудован рельефными комплектами. Приглашаем побороться на досках 9х9 за медали и призы! Турнир пройдёт в один день — 13 декабря — в 5 туров с контролем 30 минут для каждого игрока. Всем участникам будут вручены дипломы. Соревнования не рейтинговые. Условие участия — уверенное знание правил го и умение самостоятельно завершить партию. Регистрируйтесь здесь . Количество мест ограничено.",
+      "description": "Турнир по го на тактильных досках 16+ 13 декабря 2026 (воскресенье) 10:30 Малый зал (Вход № 2) Необходима регистрация Первый в стране турнир по игре го для незрячих и слабовидящих людей Игре го уже более 2000 лет — но гобаны с выпуклой разметкой появились лишь в эру высоких технологий. Благодаря возможностям 3D-печати на таких наборах могут играть спортсмены с особенностями зрения — и, конечно, зрячие тоже. Клуб Школы Вадима Филиппова в РГБМ — единственный в России, который оборудован рельефными комплектами. Приглашаем побороться на досках 9х9 за медали и призы! Турнир пройдёт в один день — 13 декабря — в 5 туров с контролем 30 минут для каждого игрока. Всем участникам будут вручены дипломы. Соревнования не рейтинговые. Условие участия — уверенное знание правил го и умение самостоятельно завершить партию. Регистрируйтесь здесь . Количество мест ограничено.",
       "url": "https://rgub.ru/schedule/item.php?new_id=50208",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -83416,7 +82999,7 @@
     },
     {
       "id": "manual-weekly-ai-international-2026-12-15-bindle-winter",
-      "status": "check",
+      "status": "approved",
       "kind": "open_call",
       "city": "international",
       "date": "2026-12-15",
@@ -83445,10 +83028,13 @@
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "international-2026-12-15-cfcda89dea",
@@ -83829,7 +83415,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-12"
+      "availability_checked_at": "2026-12-13"
     },
     {
       "id": "moscow-2026-12-15-98f4534d25",
@@ -83971,7 +83557,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-12",
+      "availability_checked_at": "2026-12-13",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -84445,7 +84031,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-12"
+      "availability_checked_at": "2026-12-13"
     },
     {
       "id": "moscow-2026-12-16-98f4534d25",
@@ -84548,7 +84134,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-12",
+      "availability_checked_at": "2026-12-13",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -84578,7 +84164,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-12",
+      "availability_checked_at": "2026-12-13",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -85363,7 +84949,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-12"
+      "availability_checked_at": "2026-12-13"
     },
     {
       "id": "moscow-2026-12-17-422be2d050",
@@ -85636,7 +85222,7 @@
     },
     {
       "id": "manual-weekly-ai-moscow-2026-12-18-art-ostozhenka",
-      "status": "check",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-18",
@@ -85666,10 +85252,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "spb-2026-12-18-e95336d249",
@@ -86030,7 +85619,7 @@
     },
     {
       "id": "manual-weekly-ai-moscow-2026-12-18-kucha-fabrika",
-      "status": "check",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-18",
@@ -86061,10 +85650,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "moscow-2026-12-18-422be2d050",
@@ -86245,7 +85837,7 @@
     },
     {
       "id": "manual-weekly-ai-international-2026-12-18-analog-trash-rewind",
-      "status": "check",
+      "status": "approved",
       "kind": "open_call",
       "city": "international",
       "date": "2026-12-18",
@@ -86274,10 +85866,13 @@
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "moscow-2026-12-18-834758f1e0",
@@ -87615,7 +87210,7 @@
     },
     {
       "id": "moscow-2026-12-19-67744b534b",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-19",
@@ -87643,10 +87238,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": "2026-12-13",
+      "editor_note": ""
     },
     {
       "id": "spb-2026-12-19-99eca228d3",
@@ -89118,6 +88716,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-22-d840639c9f",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "title": "Шахматный клуб в «Сообществе»",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": true,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "В рамках шахматного клуба проводятся лекции, мастер-классы, и, конечно, открытые турниры в разных форматах. Встречи проходят совместно со Школой Сергея Мкртычанца. Встречи проходят в пространстве «Сообщество» .",
+      "url": "https://www.newhollandsp.ru/events/education/chess-club-2026/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-22-b57d697c0d",
       "status": "approved",
       "kind": "event",
@@ -89497,6 +89123,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-23-40e7a49677",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-23",
+      "time": "19:30",
+      "title": "Музыкальный лекторий. Ольга Зубова. Границы музыки: что такое саунд-арт и чему он нас учит",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": null,
+      "categories": [],
+      "description": "Композиторы и музыкальные теоретики веками пытались нащупать и осмыслить границы музыки. В XX веке работа со звуком постепенно вышла за пределы музыкального искусства, сформировав отдельное направление — саунд-арт, или звуковое искусство. Это совокупность художественных практик, которые работают со звучащим и различными формами слушания.",
+      "url": "https://www.newhollandsp.ru/events/concerts/music-lecture-zubova/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-24-51e45a90d2",
@@ -90646,6 +90298,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-26-d517d7bfd3",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "16:00",
+      "title": "«КоЛаб Простые числа». «Вам и не снилось»: пересматриваем и разговариваем о подростках, доверии и школе",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Это заключительная встреча в «Учительской» в 2026 году, и мы хотим провести её вместе: пересмотреть «Вам и не снилось» Ильи Фрэза, поговорить о том, что задевает нас в этом фильме, — и поздравить друг друга с наступающим Новым годом. «Вам и не снилось» — не просто знакомая советская классика.",
+      "url": "https://www.newhollandsp.ru/events/education/colab-snilos/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-26-44a6c1ef47",
       "status": "check",
       "kind": "event",
@@ -91045,6 +90725,32 @@
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-27-e4cb45c21d",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Разговорный клуб на русском жестовом языке в «Сообществе»",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": null,
+      "categories": [],
+      "description": "В «Сообществе» начинаются регулярные встречи разговорного клуба на русском жестовом языке. На них участники будут оттачивать навык общения на РЖЯ, ближе знакомиться с культурой глухих и, конечно, узнавать новые жесты. Общение проходит в полной тишине — единственным звуком будет только ваш смех во время игр!",
+      "url": "https://www.newhollandsp.ru/events/education/rsl-speaking-club/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -93177,6 +92883,35 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "russia-2027-01-20-8d72df4418",
+      "status": "check",
+      "kind": "open_call",
+      "city": "russia",
+      "date": "2027-01-20",
+      "time": "",
+      "title": "Опен-колл выставки «Сказ о земле»",
+      "venue": "Ewert",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "КВЦ «Рында» приглашает художников от 18 лет предложить работы по мотивам сказок Магаданской области, Камчатки и Чукотки.",
+      "url": "https://a69171.webask.io/kbbndmgaa",
+      "source": "Ewert — возможности для художников",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-13",
+      "audience_text": "Опен-колл выставки «Сказ о земле» — конкурс | Эверт Перейти к содержимому Эверт Афиша Журнал Конкурсы Эверт Конкурсы Опен-колл выставки «Сказ о земле» конкурс Опен-колл выставки «Сказ о земле» Приём заявок до 20 января 2027 ↓ КВЦ «Рында» приглашает художников от 18 лет предложить работы по мотивам сказок Магаданской области, Камчатки и Чукотки. О конкурсе Кто может участвовать Культурно-выставочный центр «Рында» в Магадане принимает заявки от художников, которым исполнилось 18 лет. Требования к работам Организаторы предлагают прочитать подборку сказок и выразить свой отклик на одну из историй в художественной работе. Подать можно готовую работу или проект, который можно реализовать до 5 февраля 2027 года. Что получает участник Отобранные работы покажут на выставке в КВЦ «Рында» в Магадане. Открытие запланировано на 12 марта 2027 года. В объявлении и анкете нет сведений о взносе, оплате производства и доставки работ. Что подготовить В анкете просят указать ФИО, город проживания, электронную почту, телефон или имя пользователя в Telegram и дать ссылки на проект и портфолио. При подаче нужно подтвердить возраст, соблюдение авторских прав и согласия на обработку и публикацию персональных данных на условиях анкеты. Для кого художники Что дают выставка Как подать заявку Приём заявок до 20 января 2027 Перейти к конкурсу → Все конкурсы Афиша на почту Раз в неделю, без спама. Сайт Email Подписаться Согласен на обработку персональных данных и получение писем. Эверт Афиша, карта и журнал современного искусства. О проекте Институции Художники и кураторы Контакты Политика конфиденциальности",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-21-54ec379b37",

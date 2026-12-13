@@ -1762,7 +1762,14 @@ def main():
         for e in current_events if e.get("id") and e.get("url") and e.get("title")
     }
     found=0
-    for src in cfg.get("sources",[]):
+    for configured_src in cfg.get("sources",[]):
+        src = dict(configured_src)
+        if src.get("adapter") == "rnb":
+            today = date.today()
+            src["url"] = re.sub(r"date_from=\d{4}-\d{2}-\d{2}", "date_from=" + today.isoformat(), src["url"])
+            src["url"] = re.sub(r"date_to=\d{4}-\d{2}-\d{2}", "date_to=" + (today + timedelta(days=90)).isoformat(), src["url"])
+        if "pushkinmuseum.art" in src["url"]:
+            src["href_contains"] = ["/events/archive/" if re.fullmatch(r"/events/archive/\d{4}/", p) else p for p in src.get("href_contains", [])]
         adapter=src.get("adapter","")
         candidates=[]
         if adapter=="ges2":
@@ -1772,7 +1779,16 @@ def main():
                 html=fetch(src["url"])
             except Exception as e:
                 print(f"WARN {src['name']}: {e}",file=sys.stderr)
-                continue
+                html = None
+                for fallback_url in src.get("fallback_urls", []):
+                    try:
+                        html = fetch(fallback_url)
+                        src["url"] = fallback_url
+                        break
+                    except Exception as fallback_exc:
+                        print(f"WARN {src['name']} fallback {fallback_url}: {fallback_exc}", file=sys.stderr)
+                if html is None:
+                    continue
             candidates.extend(extract_jsonld(html,src))
             if adapter.startswith("sketch_"):
                 from sketch_sources import extract as extract_sketch
@@ -1785,7 +1801,8 @@ def main():
                         try:
                             candidates = extract_sketch(fetch(fallback_url), src, make_event, parse_price)
                             print(f"FALLBACK {src['name']}: {fallback_url} candidates={len(candidates)}")
-                            break
+                            if candidates:
+                                break
                         except Exception as fallback_exc:
                             print(f"WARN {src['name']} fallback {fallback_url}: {fallback_exc}", file=sys.stderr)
             elif adapter=="hse":
@@ -1796,6 +1813,8 @@ def main():
                 candidates.extend(extract_rnb(html,src))
             elif adapter=="event_links":
                 candidates.extend(extract_event_links(html,src))
+            elif adapter=="single_event_page":
+                candidates.extend(extract_single_event_page(html,src))
             elif adapter=="zotov":
                 candidates.extend(extract_zotov(html,src))
             elif adapter=="mamm":

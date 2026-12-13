@@ -26,7 +26,7 @@ const properNouns = new Map([
   [10, '广州 哈尔滨'.split(' ')],
 ]);
 const textbookPinyin = new Map([
-  ['2:嗯', 'ng'], ['2:就是', 'jiùshi'],
+  ['2:嗯', 'ǹg / èn'], ['2:就是', 'jiùshi'],
   ['3:熟悉', 'shúxi'], ['3:十字路口', 'shízì lùkǒu'],
   ['4:啊', 'ā'],
   ['5:熟', 'shú / shóu'], ['5:不够', 'bùgòu'],

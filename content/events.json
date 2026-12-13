@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -85464,6 +85466,47 @@
       "availability_checked_at": ""
     },
     {
+      "id": "manual-weekly-ai-moscow-2026-12-18-kucha-fabrika",
+      "status": "approved",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "time": "",
+      "title": "Куча в кубе — ярмарка независимого искусства и книгоиздания",
+      "venue": "ЦТИ Фабрика",
+      "address": "Переведеновский переулок, 18",
+      "price": null,
+      "price_text": "Уточняется",
+      "price_type": "unknown",
+      "registration": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "фестиваль",
+        "выставка"
+      ],
+      "description": "Независимые издательства и художественные образовательные инициативы. 18–20 декабря, 12:00–22:00.",
+      "url": "https://fabrikacci.com/exhibitions/other-spaces/yarmarka-nezavisimogo-iskusstva-i-knigoizdaniya-kucha-v-kube.html",
+      "source": "ЦТИ Фабрика",
+      "checked_at": "2026-12-13",
+      "discovered_at": "2026-12-13",
+      "reviewed_at": "",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "approved"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "moscow-2026-12-18-dc8c730d62",
       "status": "approved",
       "kind": "event",
@@ -85614,47 +85657,6 @@
       "instagram_include": false,
       "reviewed_at": "2026-12-11",
       "editor_note": ""
-    },
-    {
-      "id": "manual-weekly-ai-moscow-2026-12-18-kucha-fabrika",
-      "status": "approved",
-      "kind": "exhibition",
-      "city": "moscow",
-      "date": "2026-12-18",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "time": "12:00–22:00",
-      "title": "Куча в кубе — ярмарка независимого искусства и книгоиздания",
-      "venue": "ЦТИ Фабрика",
-      "address": "Переведеновский переулок, 18",
-      "price": null,
-      "price_text": "Уточняется",
-      "price_type": "unknown",
-      "registration": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "categories": [
-        "фестиваль",
-        "выставка"
-      ],
-      "description": "Независимые издательства и художественные образовательные инициативы. 18–20 декабря, 12:00–22:00.",
-      "url": "https://fabrikacci.com/exhibitions/other-spaces/yarmarka-nezavisimogo-iskusstva-i-knigoizdaniya-kucha-v-kube.html",
-      "source": "ЦТИ Фабрика",
-      "checked_at": "2026-12-13",
-      "discovered_at": "2026-12-13",
-      "reviewed_at": "",
-      "review_reason": "ai_discovery",
-      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "approved"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "availability_evidence": "",
-      "ticket_required": false
     },
     {
       "id": "moscow-2026-12-18-422be2d050",
@@ -88714,34 +88716,6 @@
       "reviewed_at": ""
     },
     {
-      "id": "spb-2026-12-22-d840639c9f",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-22",
-      "time": "19:00",
-      "title": "Шахматный клуб в «Сообществе»",
-      "venue": "Новая Голландия",
-      "address": "",
-      "price": 300,
-      "price_text": "300 ₽",
-      "registration": true,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "В рамках шахматного клуба проводятся лекции, мастер-классы, и, конечно, открытые турниры в разных форматах. Встречи проходят совместно со Школой Сергея Мкртычанца. Встречи проходят в пространстве «Сообщество» .",
-      "url": "https://www.newhollandsp.ru/events/education/chess-club-2026/",
-      "source": "Новая Голландия — Сообщество и образование",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-13",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "moscow-2026-12-22-b57d697c0d",
       "status": "approved",
       "kind": "event",
@@ -89121,32 +89095,6 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-23-40e7a49677",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-23",
-      "time": "19:30",
-      "title": "Музыкальный лекторий. Ольга Зубова. Границы музыки: что такое саунд-арт и чему он нас учит",
-      "venue": "Новая Голландия",
-      "address": "",
-      "price": 300,
-      "price_text": "300 ₽",
-      "registration": null,
-      "categories": [],
-      "description": "Композиторы и музыкальные теоретики веками пытались нащупать и осмыслить границы музыки. В XX веке работа со звуком постепенно вышла за пределы музыкального искусства, сформировав отдельное направление — саунд-арт, или звуковое искусство. Это совокупность художественных практик, которые работают со звучащим и различными формами слушания.",
-      "url": "https://www.newhollandsp.ru/events/concerts/music-lecture-zubova/",
-      "source": "Новая Голландия — Сообщество и образование",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-13",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-24-51e45a90d2",
@@ -90296,34 +90244,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "spb-2026-12-26-d517d7bfd3",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-26",
-      "time": "16:00",
-      "title": "«КоЛаб Простые числа». «Вам и не снилось»: пересматриваем и разговариваем о подростках, доверии и школе",
-      "venue": "Новая Голландия",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": true,
-      "categories": [
-        "лекция"
-      ],
-      "description": "Это заключительная встреча в «Учительской» в 2026 году, и мы хотим провести её вместе: пересмотреть «Вам и не снилось» Ильи Фрэза, поговорить о том, что задевает нас в этом фильме, — и поздравить друг друга с наступающим Новым годом. «Вам и не снилось» — не просто знакомая советская классика.",
-      "url": "https://www.newhollandsp.ru/events/education/colab-snilos/",
-      "source": "Новая Голландия — Сообщество и образование",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-13",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "spb-2026-12-26-44a6c1ef47",
       "status": "check",
       "kind": "event",
@@ -90723,32 +90643,6 @@
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "spb-2026-12-27-e4cb45c21d",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-27",
-      "time": "19:00",
-      "title": "Разговорный клуб на русском жестовом языке в «Сообществе»",
-      "venue": "Новая Голландия",
-      "address": "",
-      "price": 300,
-      "price_text": "300 ₽",
-      "registration": null,
-      "categories": [],
-      "description": "В «Сообществе» начинаются регулярные встречи разговорного клуба на русском жестовом языке. На них участники будут оттачивать навык общения на РЖЯ, ближе знакомиться с культурой глухих и, конечно, узнавать новые жесты. Общение проходит в полной тишине — единственным звуком будет только ваш смех во время игр!",
-      "url": "https://www.newhollandsp.ru/events/education/rsl-speaking-club/",
-      "source": "Новая Голландия — Сообщество и образование",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-13",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },

@@ -63,10 +63,10 @@ function availableModes(words,ids,lessons,readings,p,run){
  const modes=['pairs','wordSnake','tones',readMode,'recall','hanziMatch','build','rogue'].filter(Boolean).filter(mode=>mode==='input'||mode==='restoreStory'||words.some(w=>eligible(w,mode)));
  return modes;
 }
-function plan(minutes,ids,lessons,readings,p){
+function plan(minutes,ids,lessons,readings,p,selectedModes=null){
  const length=durations.includes(Number(minutes))?Number(minutes):15;
  const words=pool(lessons,ids),all=availableModes(words,ids,lessons,readings,p,null),count=length===5?4:length===10?5:length===15?6:length===20?7:8;
- const modes=all.slice(0,count);
+ const modes=Array.isArray(selectedModes)?all.filter(mode=>selectedModes.includes(mode)):all.slice(0,count);
  if(!words.length||!modes.length)return [];
  let left=length*60;
  const result=modes.map((mode,i)=>{
@@ -83,12 +83,13 @@ function budget(run){
 }
 function extend(run,lessons,readings,p){
  const all=availableModes(run.words,run.ids,lessons,readings,p,run);
+ const allowed=Array.isArray(run.selectedModes)?all.filter(mode=>run.selectedModes.includes(mode)):all;
  const previous=run.plan.at(-1)?.mode;
- const ranked=all.filter(m=>m!==previous).sort((a,b)=>{
+ const ranked=allowed.filter(m=>m!==previous).sort((a,b)=>{
   const score=m=>run.words.filter(w=>eligible(w,m)).reduce((sum,w)=>sum+Math.max(0,priority(w,p,run,m)),0)/Math.max(1,run.words.length)-(run.completed.filter(s=>s.mode===m).length*6);
   return score(b)-score(a);
  });
- const mode=ranked[0]||all[0];if(!mode)return false;
+ const mode=ranked[0]||allowed[0];if(!mode)return false;
  run.plan.push({mode,label:labels[mode],weight:weights[mode],seconds:Math.ceil(run.remainingMs/1000)});return true;
 }
 function record(p,run,mode,hanzi,correct,now=Date.now()){

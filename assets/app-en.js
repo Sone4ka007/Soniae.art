@@ -36,6 +36,7 @@ const translateMaterials=value=>{
     'тонированная бумага, белый карандаш, мел':'toned paper, white pencil, chalk',
     'смешанная техника':'mixed media',
     'гуашь, карандаш':'gouache, pencil',
+    'гуашь, карандаши':'gouache and colored pencils on paper',
     'аппликация, акриловый маркер, карандаш, линер':'collage, acrylic marker, pencil, fineliner'
   };
   return translations[value]||value;
@@ -62,7 +63,7 @@ const setOrientation=img=>{
   img.closest('.work').classList.add(img.naturalWidth>img.naturalHeight?'landscape':'portrait');
 };
 
-fetch('../content/series.json?v=20261020-books-hidden',{cache:'no-cache'})
+fetch('../content/series.json?v=20261213-portfolio',{cache:'no-cache'})
   .then(r=>r.json())
   .then(series=>{
     const visibleSeries=series.filter(s=>!s.hidden).map(s=>({...s,works:s.works.filter(w=>w.id!=='market-03'&&Boolean(s.archived||w.archived)===archiveView)})).filter(s=>s.works.length);

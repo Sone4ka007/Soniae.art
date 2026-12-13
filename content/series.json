@@ -236,7 +236,7 @@
   },
   {
     "id": "artist-books",
-    "hidden": true,
+    "hidden": false,
     "number": "02",
     "title": "Книги и зины",
     "titleEn": "Artist Books and Zines",
@@ -300,6 +300,22 @@
     "description": "Дом, привычные вещи и рисунки из поездок к родителям.",
     "descriptionEn": "Home, familiar objects and drawings made during visits to my parents.",
     "works": [
+      {
+        "id": "sonya-grandma-fence",
+        "title": "Соня рисует, как маленькая Соня и бабушка красят забор в разные цвета",
+        "titleEn": "Sonya Drawing Little Sonya and Grandma Painting the Fence in Different Colors",
+        "series": "У родителей",
+        "seriesId": "parents",
+        "year": "2026",
+        "materials": "гуашь, карандаши",
+        "size": "А3",
+        "image": "assets/works/2026-autumn/sonya-grandma-fence.jpg",
+        "featured": true,
+        "status": "not_for_sale",
+        "price": "",
+        "description": "",
+        "materialsEn": "gouache and colored pencils on paper"
+      },
       {
         "id": "parents-armchair",
         "title": "Ася спит",

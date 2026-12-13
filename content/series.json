@@ -1,5 +1,64 @@
 [
   {
+    "id": "artist-body",
+    "number": "00",
+    "title": "Тело художника",
+    "titleEn": "The Artist’s Body",
+    "year": "2026",
+    "description": "Серия рисунков о теле художницы — моём теле. Работы сделаны по плохим фотографиям и снимку МРТ: попытка вернуть себе своё и превратить в пейзаж то, что изначально им не было.",
+    "descriptionEn": "This series is about the artist’s body: my body. The drawings were made from poor photographs and from an MRI scan — an attempt to take back what is mine and make a landscape out of something that was never a landscape to begin with.",
+    "works": [
+      {
+        "id": "artist-body-teeth",
+        "title": "Зубы",
+        "titleEn": "Teeth",
+        "series": "Тело художника",
+        "seriesId": "artist-body",
+        "year": "2026",
+        "materials": "карандаш, А1 (59,4 × 84,1 см)",
+        "materialsEn": "pencil, A1 (59.4 × 84.1 cm)",
+        "size": "",
+        "image": "assets/works/2026-autumn/artist-body-teeth.jpg",
+        "featured": true,
+        "status": "not_for_sale",
+        "price": "",
+        "description": ""
+      },
+      {
+        "id": "artist-body-fist",
+        "title": "Кулак",
+        "titleEn": "Fist",
+        "series": "Тело художника",
+        "seriesId": "artist-body",
+        "year": "2026",
+        "materials": "карандаш, тушь, А2 (42 × 59,4 см)",
+        "materialsEn": "pencil and ink, A2 (42 × 59.4 cm)",
+        "size": "",
+        "image": "assets/works/2026-autumn/artist-body-fist.jpg",
+        "featured": false,
+        "status": "not_for_sale",
+        "price": "",
+        "description": ""
+      },
+      {
+        "id": "artist-body-heart",
+        "title": "Сердце",
+        "titleEn": "Heart",
+        "series": "Тело художника",
+        "seriesId": "artist-body",
+        "year": "2026",
+        "materials": "карандаш, А1 (59,4 × 84,1 см)",
+        "materialsEn": "pencil, A1 (59.4 × 84.1 cm)",
+        "size": "",
+        "image": "assets/works/2026-autumn/artist-body-heart.jpg",
+        "featured": false,
+        "status": "not_for_sale",
+        "price": "",
+        "description": ""
+      }
+    ]
+  },
+  {
     "id": "duck-stories",
     "number": "00",
     "title": "Утиные истории",

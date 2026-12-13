@@ -309,7 +309,7 @@
               : `С ${formatDateRu(e.start_date || e.date)}`;
           }
           return `
-          <article class="event-card ${kind === 'exhibition' ? 'event-card-exhibition' : ''}">
+          <article data-event-id="${esc(e.id)}" class="event-card ${kind === 'exhibition' ? 'event-card-exhibition' : ''}">
             <div class="event-time">${kind === 'open_call' ? 'ДЕДЛАЙН' :
               kind === 'exhibition' ? 'ВЫСТАВКА' : esc(e.time || 'ВРЕМЯ УТОЧНЯЕТСЯ')}</div>
             <div class="event-main">
@@ -329,13 +329,58 @@
               <p>${availabilityLabel(e)}</p>
               ${e.availability_checked_at ? `<div class="event-check">МЕСТА ПРОВЕРЕНЫ: ${esc(e.availability_checked_at)}</div>` : ''}
             </div>
-            <a class="event-link" href="${esc(e.url)}" target="_blank" rel="noopener">ИСТОЧНИК ↗</a>
+            <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-start"><a class="event-link" href="${esc(e.url)}" target="_blank" rel="noopener">ИСТОЧНИК ↗</a><button type="button" class="filter" data-share-event="${esc(e.id)}">ПОДЕЛИТЬСЯ</button>${calendarUrl(e) ? `<a class="event-link" href="${esc(calendarUrl(e))}" target="_blank" rel="noopener">В КАЛЕНДАРЬ ↗</a>` : ""}</div>
           </article>`;
         }).join('')}
       `;
       list.appendChild(section);
     });
     renderSketchPlaces();
+  }
+
+  function eventShareUrl(e) {
+    const url = new URL('/events/', location.origin);
+    url.searchParams.set('event', String(e.id));
+    return url.href;
+  }
+  function calendarUrl(e) {
+    const start = e.start_date || e.date;
+    const end = e.end_date || start;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(start || '') || !/^\d{4}-\d{2}-\d{2}$/.test(end || '')) return '';
+    const next = localDate(end);
+    next.setDate(next.getDate()+1);
+    const dates = start.replace(/-/g,'') + '/' + isoFromDate(next).replace(/-/g,'');
+    const params = new URLSearchParams({action:'TEMPLATE',text:e.title,dates,details:[e.time ? 'Время: '+e.time+' (уточните у организатора)' : '',e.url,eventShareUrl(e)].filter(Boolean).join('\n'),location:[e.venue,e.address].filter(Boolean).join(', ')});
+    return 'https://calendar.google.com/calendar/render?'+params;
+  }
+  list.addEventListener('click', async event => {
+    const btn = event.target.closest('[data-share-event]');
+    if (!btn) return;
+    const e = events.find(x => String(x.id) === btn.dataset.shareEvent && x.status === 'approved');
+    if (!e) return;
+    const url = eventShareUrl(e);
+    try {
+      if (navigator.share) await navigator.share({title:e.title,url});
+      else if (navigator.clipboard) { await navigator.clipboard.writeText(url); btn.textContent='ССЫЛКА СКОПИРОВАНА'; }
+      else window.prompt('Скопируйте ссылку',url);
+    } catch (error) {
+      if (error.name !== 'AbortError') window.prompt('Скопируйте ссылку',url);
+    }
+  });
+  function showSharedEvent() {
+    const id = new URLSearchParams(location.search).get('event');
+    if (!id) return;
+    const e = events.find(x => String(x.id) === id && x.status === 'approved');
+    if (!e) return;
+    state.kinds = new Set([kindOf(e)]);
+    state.city = 'all';
+    syncKindButtons();
+    cityButtons.forEach(btn => btn.classList.toggle('active',btn.dataset.city === 'all'));
+    const date = e.start_date || e.date;
+    if (date) setDateRange(date,e.end_date || date);
+    render();
+    const card = [...list.querySelectorAll('[data-event-id]')].find(el => el.dataset.eventId === id);
+    if (card) {card.style.outline='2px solid currentColor';card.scrollIntoView({block:'center'});}
   }
 
   function activate(buttons, clicked) {
@@ -469,6 +514,7 @@
         return normalizeLegacyEvent(e);
       });
       render();
+      showSharedEvent();
     })
     .catch(() => {
       if (state.kinds.has('sketch') && sketchPlaces.length) return;

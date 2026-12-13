@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -78055,6 +78057,38 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-09-1949ad1741",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-09",
+      "time": "",
+      "title": "Глобальный город Коллективная выставка",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "«Глобальный город» обращается к феномену современной урбанизации, при которой город перестаёт быть исключительно географической территорией и становится универсальной формой организации жизни. Сегодня город — это сложная система взаимосвязанных процессов, объединяющая архитектуру, технологии, инфраструктуру, социальные отношения и индивидуальный опыт.",
+      "url": "https://www.winzavod.ru/calendar/exhibitions/globalnyy-gorod/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-08",
+      "start_date": "2026-12-09",
+      "end_date": "2027-01-19",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
       "id": "moscow-2026-12-09-ad5480ce53",
       "status": "rejected",
       "kind": "event",
@@ -78151,134 +78185,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-08"
-    },
-    {
-      "id": "moscow-2026-12-09-1949ad1741",
-      "status": "new",
-      "kind": "exhibition",
-      "city": "moscow",
-      "date": "2026-12-09",
-      "time": "",
-      "title": "Коллективная выставка Глобальный город",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "выставка"
-      ],
-      "description": "«Глобальный город» обращается к феномену современной урбанизации, при которой город перестаёт быть исключительно географической территорией и становится универсальной формой организации жизни. Сегодня город — это сложная система взаимосвязанных процессов, объединяющая архитектуру, технологии, инфраструктуру, социальные отношения и индивидуальный опыт.",
-      "url": "https://www.winzavod.ru/calendar/exhibitions/globalnyy-gorod/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-08",
-      "start_date": "2026-12-09",
-      "end_date": "2027-01-19",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-09-4fc38400e2",
-      "status": "new",
-      "kind": "exhibition",
-      "city": "moscow",
-      "date": "2026-12-09",
-      "time": "",
-      "title": "Коллективная выставка Область контакта",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "выставка"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/exhibitions/oblast-kontakta/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-08",
-      "start_date": "2026-12-09",
-      "end_date": "2027-01-10",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-09-11719257d8",
-      "status": "new",
-      "kind": "exhibition",
-      "city": "moscow",
-      "date": "2026-12-09",
-      "time": "",
-      "title": "Коллективная выставка То, что мы унесем с собой, унесет нас",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "выставка"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/exhibitions/to-chto-my-unesem-s-soboy-uneset-nas/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-10",
-      "start_date": "2026-12-09",
-      "end_date": "2027-01-24",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-09-9c586962d4",
-      "status": "new",
-      "kind": "exhibition",
-      "city": "moscow",
-      "date": "2026-12-09",
-      "time": "",
-      "title": "Коллективная выставка Хотелки под лапником",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "выставка"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/exhibitions/khotelki-pod-lapnikom/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-10",
-      "start_date": "2026-12-09",
-      "end_date": "2027-01-24",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-09-e0b925668b",
@@ -78389,6 +78295,38 @@
       "instagram_include": false,
       "reviewed_at": "2026-11-09",
       "editor_note": ""
+    },
+    {
+      "id": "moscow-2026-12-09-4fc38400e2",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-09",
+      "time": "",
+      "title": "Область контакта Коллективная выставка",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/exhibitions/oblast-kontakta/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-08",
+      "start_date": "2026-12-09",
+      "end_date": "2027-01-10",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-09-869f39b7f5",
@@ -78605,6 +78543,70 @@
       ],
       "description": "",
       "url": "https://www.winzavod.ru/calendar/exhibitions/eto-chto-to/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-10",
+      "start_date": "2026-12-09",
+      "end_date": "2027-01-24",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-09-11719257d8",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-09",
+      "time": "",
+      "title": "То, что мы унесем с собой, унесет нас Коллективная выставка",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/exhibitions/to-chto-my-unesem-s-soboy-uneset-nas/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-10",
+      "start_date": "2026-12-09",
+      "end_date": "2027-01-24",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-09-9c586962d4",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-09",
+      "time": "",
+      "title": "Хотелки под лапником Коллективная выставка",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/exhibitions/khotelki-pod-lapnikom/",
       "source": "ЦСИ Винзавод",
       "checked_at": "",
       "review_reason": "",
@@ -80854,6 +80856,34 @@
       "instagram_include": false
     },
     {
+      "id": "spb-2026-12-13-e0e6d21294",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-13",
+      "time": "",
+      "title": "Circiut bending: воркшоп по созданию сенсорного синтезатора",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 3800,
+      "price_text": "3800 ₽",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Лаборатория импровизационной и экспериментальной музыки (LIEM) В это воскресенье мы проводим воркшоп по созданию шумового синтезатора, вдохновленного культовым Cracklebox Мишеля Вайшвица.",
+      "url": "https://p-10.ru/events/circiut-bending-vorkshop-po-sozdaniju-sensornogo-sintezatora/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "international-2026-12-13-9159523e94",
       "status": "rejected",
       "kind": "open_call",
@@ -81810,6 +81840,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "spb-2026-12-13-5920084eb3",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "Игротека РНБ",
+      "venue": "Российская национальная библиотека",
+      "address": "пл. Островского, д. 1-3",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Универсальное просветительское игровое пространство",
+      "url": "https://nlr.ru/nlr_visit/event/3797",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-13-422be2d050",
@@ -82786,6 +82842,34 @@
       "editor_note": ""
     },
     {
+      "id": "spb-2026-12-14-81f3247d7c",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-14",
+      "time": "18:30",
+      "title": "Лекция «Разум и тело: как наши переживания становятся симптомами»",
+      "venue": "Российская национальная библиотека",
+      "address": "Московский пр., д. 165, корп. 2",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекторы: доцент, старший научный сотрудник лаборатории психофизиологии эмоций НИУ ВШЭ А. Жирков , стажер-исследователь лаборатории психофизиологии эмоций НИУ ВШЭ Е. Гвоздь Дата начала регистрации — 30 ноября",
+      "url": "https://nlr.ru/nlr_visit/event/3788",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-14-963a3e5e70",
       "status": "check",
       "kind": "event",
@@ -83451,7 +83535,37 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
+      "id": "spb-2026-12-15-f3a9fb2e5c",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "title": "Баталический семинар «Последняя дуэль Пушкина в произведениях изобразительного искусства»",
+      "venue": "Российская национальная библиотека",
+      "address": "пл. Островского, д. 1-3",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "семинар"
+      ],
+      "description": "В Отделе эстампов и фотографий состоится очередной Баталический семинар. Лектор — ведущий научный сотрудник Государственного Эрмитажа Виктор Файбисович .",
+      "url": "https://nlr.ru/nlr_visit/event/3804",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "kind": "event",
@@ -83487,7 +83601,35 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
+      "id": "spb-2026-12-15-acf4788a25",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "title": "Практика коллажа «Сад посреди зимы»",
+      "venue": "Российская национальная библиотека",
+      "address": "пл. Островского, д. 1-3",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Пространство безопасного творческого самовыражения, где бумажные обрезки, фактуры и ваши чувства соединяются в искусство, в котором обязательно все склеится. Автор и ведущий — коллажист А.Д. Кочнева.",
+      "url": "https://nlr.ru/nlr_visit/event/3801",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-15-98f4534d25",
@@ -84269,6 +84411,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-16-07f386afaf",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "18:30",
+      "title": "Лекция «Шахматы в советской литературе»",
+      "venue": "Российская национальная библиотека",
+      "address": "пл. Островского, д. 1-3",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лектор — Татьяна Ивановская , историк, гид, автор проекта «Шахматный Петербург»",
+      "url": "https://nlr.ru/nlr_visit/event/3792",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-16-6beceb807c",
       "status": "check",
       "kind": "event",
@@ -84404,6 +84574,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-12"
+    },
+    {
+      "id": "spb-2026-12-16-75da7af44b",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "title": "Спектакль «Кроткая»",
+      "venue": "Российская национальная библиотека",
+      "address": "Московский пр., д. 165, корп. 2",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "В ролях — Е. Сидихин, А. Подосинникова, Д. Перова Продолжительность: 1 час 40 минут",
+      "url": "https://nlr.ru/nlr_visit/event/3775",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-16-d49178cd77",
@@ -85110,6 +85306,32 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-17-b54dc0ff66",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "title": "Вечер камерной музыки «Созвездие ансамблей»",
+      "venue": "Российская национальная библиотека",
+      "address": "наб. р. Фонтанки, д. 36",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [],
+      "description": "Исполнители — студенты класса камерного ансамбля доцента Т. В. Брижаневой.",
+      "url": "https://nlr.ru/nlr_visit/event/3761",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-17-e0e4257d9d",
       "status": "approved",
       "kind": "event",
@@ -85148,6 +85370,32 @@
       "reviewed_at": "2026-12-12"
     },
     {
+      "id": "spb-2026-12-17-a589e564b1",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "title": "Х/ф «Нежный полицейский » (Франция, 1978; криминальная комедия)",
+      "venue": "Российская национальная библиотека",
+      "address": "Московский пр., д. 165, корп. 2",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Режиссер — Ф. де Брока В гл. ролях: А. Жирардо, Ф. Нуаре, Г. Маршан, С. Ренан, П. Дюбо Автор и ведущий цикла — киновед Ф. Ю. Коркин. Дата начала регистрации — 10 декабря",
+      "url": "https://nlr.ru/nlr_visit/event/3778",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-17-93971ab962",
       "status": "approved",
       "kind": "event",
@@ -85184,6 +85432,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-12"
+    },
+    {
+      "id": "spb-2026-12-17-dc770ae245",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "title": "Лекция «Сокровища Российской империи в XX веке: продажи, утраты и новые владельцы»",
+      "venue": "Российская национальная библиотека",
+      "address": "Садовая ул., д. 18",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Что произошло с драгоценностями самых богатых людей Российской империи после революции 1917 года и где сегодня можно увидеть некогда принадлежавшие им сокровища? Лектор : Екатерина Савищенко — искусствовед, соавтор научно-популярного блога delicate fancy",
+      "url": "https://nlr.ru/nlr_visit/event/3703",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-17-bf0efaa3c3",
@@ -85255,7 +85531,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": true
     },
     {
       "id": "moscow-2026-12-17-8cec522b70",
@@ -85607,7 +85885,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "manual-weekly-ai-moscow-2026-12-18-kucha-fabrika",
@@ -86170,6 +86450,34 @@
       "reviewed_at": "2026-11-19"
     },
     {
+      "id": "moscow-2026-12-18-d936b58976",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "Лекция «Придворная мода XVIII века»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №16 «Какой он, XVIII век: от философии до моды». 27 ноября 2026 – 25 декабря 2026 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-pridvornaya-moda-xviii-veka/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-18-093f921943",
       "status": "new",
       "kind": "event",
@@ -86196,6 +86504,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-18-d380274b62",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "Презентация книги Александра Моисеева «Северный код. Непридуманная Россия за пределами дорог»",
+      "venue": "Российская национальная библиотека",
+      "address": "пл. Островского, д. 1-3",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "презентация"
+      ],
+      "description": "Александр Моисеев — фотограф, публицист, спикер. Автор книги «Исчезающий Север». Автор блогов о Русском Севере в соцсетях. Эксперт фестиваля геобрендов «Земля Открытий» (Национальная премия «Серебряный Лучник»), член Ассоциации «Народные блогеры добра». Организатор путешествий по России со смыслом и за красотой.",
+      "url": "https://nlr.ru/nlr_visit/event/3802",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-18-43226f114c",
@@ -86815,6 +87151,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-19-21046acbe4",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-19",
+      "time": "13:00",
+      "title": "Лекция «Ольга Розанова»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №17 «Амазонки авангарда». 28 ноября 2026 — 19 декабря 2026 Лекция будет проходить в Малом зале Новой Третьяковки (Крымский Вал, 10) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 мин.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-olga-rozanova-12-2026/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-19-0745347de9",
       "status": "rejected",
       "kind": "event",
@@ -87152,7 +87516,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-19-fd1c65c4fd",
@@ -87221,6 +87587,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "spb-2026-12-19-6b6b19dd3c",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "title": "Х/ф «31 июня» (1978 г.)",
+      "venue": "Российская национальная библиотека",
+      "address": "Московский пр., д. 165, корп. 2",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [],
+      "description": "Режиссер — Л. Квинихидзе",
+      "url": "https://nlr.ru/nlr_visit/event/3790",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-19-00c85a88e1",
@@ -88012,6 +88404,32 @@
       "instagram_include": false
     },
     {
+      "id": "spb-2026-12-20-5920084eb3",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "title": "Игротека РНБ",
+      "venue": "Российская национальная библиотека",
+      "address": "пл. Островского, д. 1-3",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Универсальное просветительское игровое пространство",
+      "url": "https://nlr.ru/nlr_visit/event/3798",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-20-422be2d050",
       "status": "rejected",
       "kind": "event",
@@ -88097,6 +88515,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-20-1ee89be137",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-20",
+      "time": "17:00",
+      "title": "Лекция « Настоящий мужик. Как менялось представление о маскулинности »",
+      "venue": "Российская национальная библиотека",
+      "address": "Московский пр., д. 165, корп. 2",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лектор — С. В. Дробышевский Антрополог, кандидат биологических наук, доцент кафедры антропологии биологического факультета МГУ им. Ломоносова. Научный редактор научно-просветительского портала antropogenez.ru . Один из самых известных популяризаторов науки и фронтмен российской антропологии.",
+      "url": "https://nlr.ru/nlr_visit/event/3725",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-20-d49178cd77",
@@ -88858,6 +89304,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-22-ac549b63f4",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "title": "Лекция «Марлен Дитрих — свет и тени актерской судьбы»",
+      "venue": "Российская национальная библиотека",
+      "address": "Садовая ул., д. 18",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Автор и ведущий — киновед Ф. Ю. Коркин. Дата начала регистрации — 15 декабря",
+      "url": "https://nlr.ru/nlr_visit/event/3779",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-22-a150f3ec3c",
       "status": "check",
       "kind": "event",
@@ -88919,7 +89393,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-22-b57d697c0d",
@@ -89273,6 +89749,32 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-23-5920084eb3",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "title": "Игротека РНБ",
+      "venue": "Российская национальная библиотека",
+      "address": "пл. Островского, д. 1-3",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Универсальное просветительское игровое пространство",
+      "url": "https://nlr.ru/nlr_visit/event/3799",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-23-b818ed44e8",
       "status": "check",
       "kind": "event",
@@ -89333,7 +89835,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-51e45a90d2",
@@ -89702,6 +90206,34 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-24-e5a940f4ea",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "title": "Лекция «Как звери и птицы встречают Новый год»",
+      "venue": "Российская национальная библиотека",
+      "address": "Московский пр., д. 165, корп. 2",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Встреча с Павлом Глазковым , биологом и ведущим телеканала «Санкт-Петербург»",
+      "url": "https://nlr.ru/nlr_visit/event/3805",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -90514,7 +91046,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-26-44a6c1ef47",
@@ -90950,7 +91484,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-28-ae451b2ff0",
@@ -91207,6 +91743,32 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-28-9b24156626",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-28",
+      "time": "19:00",
+      "title": "Иммерсивное шоу «Орган и Дудук»",
+      "venue": "Российская национальная библиотека",
+      "address": "наб. р. Фонтанки, д. 36",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Исполнители: Н. Бронзов (орган), А. Сергеев (дудук)",
+      "url": "https://nlr.ru/nlr_visit/event/3773",
+      "source": "Российская национальная библиотека — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-13",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -92104,7 +92666,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "availability_evidence": "",
+      "ticket_required": true
     },
     {
       "id": "moscow-2027-01-07-13cdf00567",

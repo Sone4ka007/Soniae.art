@@ -84,6 +84,10 @@ jobs:
             git commit -m "Update events database"
             git push
           fi
+      - name: Report source coverage
+        run: |
+          python scripts/events/report_source_coverage.py | tee /tmp/events-coverage.txt
+          cat /tmp/events-coverage.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Push database to moderation Sheet
         env:
           EVENTS_SHEET_ID: ${{ vars.EVENTS_SHEET_ID }}

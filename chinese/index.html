@@ -3527,9 +3527,7 @@ document.addEventListener('click', event => {
   case 'today-lesson':activateMode('words');break;
   case 'today-progress':activateMode('progress');break;
  case 'exercise-restart':
-   if (ChineseLabSessions.modes.has(state.mode) &&
-     window.confirm('Начать этот режим заново? Текущая серия заданий будет сброшена, но XP и общий прогресс сохранятся.'))
-     activateMode(state.mode, true);
+   if (ChineseLabSessions.modes.has(state.mode)) activateMode(state.mode, true);
    break;
  case 'quest-memory':case 'quest-memory-test':case 'quest-memory-answer':case 'quest-memory-back':case 'quest-roleplay-topic':case 'quest-roleplay-next':case 'quest-roleplay-hint':case 'quest-roleplay-example':case 'quest-roleplay-clear':case 'quest-roleplay-tile':case 'quest-roleplay-send':case 'quest-roleplay-translate':case 'quest-gloss':case 'quest-analyze':case 'quest-mission-toggle':case 'quest-mission-select':case 'quest-mission-pick':case 'quest-mission-next':case 'quest-mission-translate':case 'quest-spot':case 'quest-choice':case 'quest-token':case 'quest-token-remove':case 'quest-pick':case 'quest-check':case 'quest-clear':case 'quest-hint':case 'quest-skip':case 'quest-translation':case 'quest-zoom':case 'quest-start':case 'quest-next':case 'quest-restart':questAction(action,btn);break;
  case 'sentence-suggest':case 'sentence-add':case 'sentence-remove':case 'sentence-clear':case 'sentence-hint':case 'sentence-reveal':case 'sentence-skip':case 'sentence-check':case 'sentence-next':sentenceAction(action,btn.dataset.id);break;

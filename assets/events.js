@@ -369,6 +369,13 @@
     syncKindButtons();
     render();
   });
+  const initialKind = document.body.dataset.initialKind;
+  const initialCity = document.body.dataset.initialCity;
+  if (allKinds.includes(initialKind)) state.kinds = new Set([initialKind]);
+  if (cityButtons.some(btn => btn.dataset.city === initialCity)) {
+    state.city = initialCity;
+    cityButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.city === initialCity));
+  }
   syncKindButtons();
   cityButtons.forEach(btn => btn.addEventListener('click', () => {
     state.city = btn.dataset.city; activate(cityButtons, btn); render();

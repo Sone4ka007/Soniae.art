@@ -85,15 +85,18 @@
       const old = String(p.reviewScope || 'all');
       p.reviewSelect = old === 'saved'
         ? { kind: 'saved', lessonIds: [] }
-        : /^lesson:\d+$/.test(old)
+        : old === 'italki'
+          ? { kind: 'lessons', lessonIds: [ITALKI_ID] }
+          : /^lesson:\d+$/.test(old)
           ? { kind: 'lessons', lessonIds: [Number(old.slice(7))] }
           : { kind: 'all', lessonIds: [] };
     }
     const s = p.reviewSelect;
     if (!['all', 'lessons', 'saved', 'italki'].includes(s.kind)) s.kind = 'all';
     if (!Array.isArray(s.lessonIds)) s.lessonIds = [];
+    if (s.kind === 'italki') { s.kind = 'lessons'; s.lessonIds = [ITALKI_ID]; }
     s.lessonIds = [...new Set(s.lessonIds.map(Number).filter(n =>
-      Number.isInteger(n) && state.lessons.some(l => l.id === n)))];
+      Number.isInteger(n) && (n === ITALKI_ID || state.lessons.some(l => l.id === n))))];
     if (s.kind === 'lessons' && !s.lessonIds.length) s.kind = 'all';
     if (!['minutes', 'words'].includes(p.reviewGoal)) p.reviewGoal = 'words';
     if (![5, 10, 15].includes(p.reviewMinutes)) p.reviewMinutes = 10;
@@ -119,15 +122,16 @@
   getReviewItems = function () {
     const selected = reviewPrefs();
     if (selected.kind === 'all') return dedupe(coreVocabulary());
-    if (selected.kind === 'italki') return dedupe(italkiVocabulary());
     const glossary = allVocabulary();
     if (selected.kind === 'saved') {
       return dedupe(Object.keys(state.progress.saved || {})
         .map(zh => glossary.get(zh) || state.progress.saved[zh]));
     }
-    return dedupe(state.lessons
-      .filter(l => selected.lessonIds.includes(l.id))
-      .flatMap(l => l.words.map(w => glossary.get(w.hanzi) || w)));
+    const words = state.lessons
+      .filter(l => l.id !== ITALKI_ID && selected.lessonIds.includes(l.id))
+      .flatMap(l => l.words.map(w => glossary.get(w.hanzi) || w));
+    if (selected.lessonIds.includes(ITALKI_ID)) words.push(...italkiVocabulary());
+    return dedupe(words);
   };
 
   function controlButton(action, value, title, active, extra = '') {
@@ -138,17 +142,17 @@
     const s = reviewPrefs();
     const p = state.progress;
     return `<section class="review-session-settings" aria-label="Настройки интервального повторения">
-      <h4>ВЫБЕРИ УРОКИ</h4>
+      <h4>ВЫБЕРИ ИСТОЧНИКИ</h4>
       <div class="review-option-buttons">
         ${controlButton('review-all', 'all', 'ВСЕ СЛОВА', s.kind === 'all')}
-        ${controlButton('review-italki', 'italki', 'СЛОВА С ITALKI', s.kind === 'italki')}
         ${controlButton('review-saved', 'saved', 'МОИ СЛОВА', s.kind === 'saved')}
       </div>
-      <div class="review-lesson-options" role="group" aria-label="Можно выбрать несколько уроков">
+      <div class="review-lesson-options" role="group" aria-label="Можно выбрать несколько уроков и italki">
+        ${controlButton('review-lesson-toggle', String(ITALKI_ID), 'СЛОВА С ITALKI', s.kind === 'lessons' && s.lessonIds.includes(ITALKI_ID))}
         ${state.lessons.filter(l => l.id !== ITALKI_ID).map(l => controlButton('review-lesson-toggle', String(l.id),
           `УРОК ${lessonNumber(l)}`, s.kind === 'lessons' && s.lessonIds.includes(l.id))).join('')}
       </div>
-      <p class="review-config-note">Нажми на несколько уроков подряд, чтобы объединить их слова. Повторяющиеся слова появятся только один раз.</p>
+      <p class="review-config-note">Отметь любые уроки и слова с italki одновременно. Повторяющиеся слова появятся только один раз.</p>
       <h4>СКОЛЬКО ПОВТОРЯТЬ?</h4>
       <div class="review-option-buttons">
         ${controlButton('review-goal', 'minutes', 'ПО ВРЕМЕНИ', p.reviewGoal === 'minutes')}
@@ -197,8 +201,9 @@
     const due = items.filter(w => reviewRecord(w.hanzi)?.due <= now)
       .sort((a, b) => reviewRecord(a.hanzi).due - reviewRecord(b.hanzi).due);
     let unseen = items.filter(w => !reviewRecord(w.hanzi));
-    if (reviewPrefs().kind === 'all') {
-      const italkiSet = new Set(italkiWords.map(w => w.hanzi));
+    const selected = reviewPrefs();
+    if (selected.kind === 'all' || (selected.kind === 'lessons' && selected.lessonIds.includes(ITALKI_ID))) {
+      const italkiSet = new Set(italkiVocabulary().map(w => w.hanzi));
       const extra = unseen.filter(w => italkiSet.has(w.hanzi));
       const regular = unseen.filter(w => !italkiSet.has(w.hanzi));
       unseen = [];
@@ -234,7 +239,7 @@
     if (!g?.isReview) { initReview(); return renderReview(); }
     const explanations = '<p class="audio-note">FSRS-6 рассчитывает следующий интервал по сложности слова, устойчивости памяти и результатам повторений. Цель сохранения — 90%. Прежние даты не меняются до следующей оценки.</p>';
     const head = header('ИНТЕРВАЛЬНОЕ ПОВТОРЕНИЕ',
-      'Выбирай несколько уроков и удобный объём практики.', 'FSRS-6 / СЛОВА');
+      'Объединяй уроки и слова с italki в одной сессии.', 'FSRS-6 / СЛОВА');
     const stats = statsMarkup();
     if (!g.started) {
       const available = getReviewItems().length;
@@ -325,10 +330,9 @@
     if (state.mode !== 'review') return;
     if (act === 'review-all') { prefs.kind = 'all'; prefs.lessonIds = []; }
     else if (act === 'review-saved') { prefs.kind = 'saved'; prefs.lessonIds = []; }
-    else if (act === 'review-italki') { prefs.kind = 'italki'; prefs.lessonIds = []; }
-    else if (act === 'review-lesson-toggle') {
-      const id = Number(button.dataset.value);
-      if (!state.lessons.some(l => l.id === id)) return;
+    else if (act === 'review-lesson-toggle' || act === 'review-italki') {
+      const id = act === 'review-italki' ? ITALKI_ID : Number(button.dataset.value);
+      if (id !== ITALKI_ID && !state.lessons.some(l => l.id === id)) return;
       if (prefs.kind !== 'lessons') { prefs.kind = 'lessons'; prefs.lessonIds = [id]; }
       else if (prefs.lessonIds.includes(id) && prefs.lessonIds.length === 1) return;
       else if (prefs.lessonIds.includes(id)) prefs.lessonIds = prefs.lessonIds.filter(n => n !== id);

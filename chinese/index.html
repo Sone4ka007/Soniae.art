@@ -3553,7 +3553,7 @@ document.addEventListener('click', event => {
  case 'rate':state.progress.rate=Number(btn.dataset.rate);save();renderWords();break;
  case 'dictionary-tab':state.wordsSection=btn.dataset.id;renderWords();break;
  case 'italki-games':if(!isItalkiLesson())activateLesson(ITALKI_ID);activateMode('pairs');break;
- case 'italki-review':if(!isItalkiLesson())activateLesson(ITALKI_ID);state.progress.reviewScope='italki';state.progress.reviewSelect={kind:'italki',lessonIds:[]};save();activateMode('review');break;
+ case 'italki-review':if(!isItalkiLesson())activateLesson(ITALKI_ID);state.progress.reviewScope='italki';state.progress.reviewSelect={kind:'lessons',lessonIds:[ITALKI_ID]};save();activateMode('review');break;
  case 'load-video':loadVideo();break;
  case 'inspect':{const zh=btn.dataset.zh;state.highlightedWords.add(zh);document.querySelectorAll('.word-tap').forEach(b=>{if(b.dataset.zh===zh)b.classList.add('word-highlight');});inspectWord(zh,btn.dataset.parent||'');break;}
  case 'word-reveal':{const card=btn.closest('.word-card');const translation=card?.querySelector('.translation');if(translation){translation.hidden=false;translation.style.display='block';}btn.hidden=true;btn.style.display='none';break;}
@@ -3656,7 +3656,7 @@ async function bootstrap(){try{
 bootstrap();
 
 </script>
-<script src="./js/review-fsrs.js?v=20261209-2"></script>
+<script src="./js/review-fsrs.js?v=20261214-1"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

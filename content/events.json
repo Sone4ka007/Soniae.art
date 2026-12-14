@@ -86348,7 +86348,7 @@
       "address": "",
       "price": 4000,
       "price_text": "4000 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "В предновогодние дни в Музей «Гараж» вернется «Арт-эксперимент» — флагманский проект публичной программы, в котором главная роль отведена посетителям. Каждый «Арт-эксперимент» обращается к новой теме — от фотографии до ольфакторного искусства, но всегда остается пространством для игры, совместного творчества и семейного досуга.",
       "url": "https://garagemca.org/event/art-experiment-forms",
@@ -86360,7 +86360,14 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-19-d263f2499f",

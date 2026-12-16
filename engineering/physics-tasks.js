@@ -91,3 +91,15 @@ for(const [id,variant] of Object.entries(physicsAdvancedVariants)){
  const previous=physicsAppliedGenerators[id];
  physicsAppliedGenerators[id]=()=>rand(0,2)===0?variant():previous();
 }
+
+
+ // Original bridge exercises for olympiad preparation, without source attribution.
+const physicsOlympiadBridge={
+ speed:()=>{let u=rand(2,5),v=rand(1,3),t=rand(2,6);return [`Лодка движется поперёк реки со скоростью ${u} м/с относительно воды. Течение ${v} м/с, ширина реки ${u*t} м. На сколько метров лодку снесёт вниз по течению?`,v*t,`Поперечная компонента скорости определяет время переправы: t=${u*t}/${u}=${t} с. Продольное смещение равно скорости течения, умноженной на это время.`]},
+ heat:()=>{let m=rand(1,4),n=rand(1,3);return [`В теплоизолированный сосуд с ${m} кг воды при 0 °C добавили ${n} кг льда при 0 °C. Нагреватель передал содержимому ${334*n+42*(m+n)} кДж. Удельная теплота плавления льда 334 кДж/кг, теплоёмкость воды 4,2 кДж/(кг·К). Найди конечную температуру, °C.`,10,`Сначала плавится весь лёд: Q₁=${334*n} кДж. Остаток ${42*(m+n)} кДж нагревает всю воду массой ${m+n} кг. ΔT=Q₂/(cm)=10 °C.`]},
+ circular:()=>{let r=rand(2,6),n=rand(2,4);return [`Автомобиль движется по горизонтальной окружности радиуса ${r*n*n} м. Коэффициент трения покоя шин о дорогу 0,4. g=10 м/с². Найди максимальную скорость без бокового скольжения, м/с, округли до сотых.`,Number((2*n*Math.sqrt(r)).toFixed(2)),`Трение обеспечивает центростремительное ускорение. Из mv²/R≤μmg получаем vмакс=√(μgR). Масса сокращается.`]}
+};
+for(const [id,variant] of Object.entries(physicsOlympiadBridge)){
+ const previous=physicsAppliedGenerators[id];
+ physicsAppliedGenerators[id]=()=>rand(0,2)===0?variant():previous();
+}

@@ -468,6 +468,59 @@ function investigationModel(m,values){
  let [a,b,d]=values,t=d/(a+b),end=t*1.3;
  return {lines:[{name:'Первая тележка',pts:Array.from({length:51},(_,i)=>[end*i/50,a*end*i/50])},{name:'Вторая тележка',pts:Array.from({length:51},(_,i)=>[end*i/50,d-b*end*i/50])}],metrics:[['Время встречи, с',Number(t.toFixed(2))],['Координата встречи, м',Number((a*t).toFixed(2))]],mark:[t,a*t]};
 }
+
+/* Expanded investigation lessons, preserving the original four saved stage IDs. */
+const investigationDetails={
+motion:{
+scene:'<path d="M25 92H335" stroke="#586760" stroke-width="2"/><rect x="30" y="58" width="48" height="23" rx="4" fill="#284ed4"/><rect x="282" y="58" width="48" height="23" rx="4" fill="#a94e22"/><g fill="#192525"><circle cx="40" cy="86" r="6"/><circle cx="68" cy="86" r="6"/><circle cx="292" cy="86" r="6"/><circle cx="320" cy="86" r="6"/></g><path d="M80 48H140l-8 -5m8 5-8 5M280 48H200l8 -5m-8 5 8 5" stroke="#192525" stroke-width="2" fill="none"/><g font-size="12" fill="#192525"><text x="85" y="35">2 м/с</text><text x="230" y="35">3 м/с</text><text x="25" y="110">0</text><text x="305" y="110">30 м</text><text x="145" y="110">ось x</text></g>',
+prediction:'Тележки стартуют одновременно. Где они встретятся?',options:['Посередине пути','Ближе к первой (медленной) тележке','Ближе ко второй тележке'],correct:1,why:'За одно и то же время более быстрая тележка проходит большее расстояние. Проверим это графиком и расчётом.',
+math:['Линейная функция y=kx+b задаёт прямую. Коэффициент k показывает, насколько изменяется y при увеличении x на единицу; b — значение y при x=0.','В физике вместо абстрактных x и y используем время t и координату x(t). Наклон прямой имеет единицы м/с. Отрицательный наклон означает движение против выбранной оси.','Для первой тележки x₁=2t. Для второй x₂=30−3t. В момент t=0 их координаты 0 и 30 м; спустя одну секунду — 2 и 27 м.'],
+physics:['Выбираем начало координат в точке старта первой тележки и положительное направление вправо. Скорости постоянны, тележки считаем точечными.','Встреча означает равные координаты в один момент: 2t=30−3t. Переносим −3t влево, получаем 5t=30, значит t=6 с.','Подстановка: x₁=2·6=12 м; x₂=30−3·6=12 м. Обе координаты совпадают — это проверка решения.'],
+observe:['Установи скорости 2 и 3 м/с и расстояние 30 м. Найди пересечение прямых.','Запиши измерение, увеличь вторую скорость до 4 м/с и сравни.','На графике нисходящая линия становится круче, встреча происходит раньше и ближе к началу оси.'],
+conclusion:'Пересечение двух графиков координаты означает совпадение положения в один момент. Сумма модулей скоростей даёт скорость сближения только при встречном движении.',
+compare:'Время встречи и координата',table:[['t, с','x₁, м','x₂, м'],['0','0','30'],['2','4','24'],['4','8','18'],['6','12','12']],
+extra:[['Связь','Тележки находятся на расстоянии 42 м и движутся навстречу со скоростями 3 и 4 м/с. Найди время встречи, с.',6,'42/(3+4)=6.'],['Математика','Найди координату пересечения прямых x=3t и x=42−4t, в метрах.',18,'t=6, x=3·6=18.']]
+},
+braking:{
+scene:'<path d="M18 98H342" stroke="#586760" stroke-width="2"/><rect x="24" y="56" width="58" height="25" rx="5" fill="#284ed4"/><path d="M35 56L45 44H65L75 56" fill="#284ed4"/><circle cx="37" cy="86" r="7" fill="#192525"/><circle cx="70" cy="86" r="7" fill="#192525"/><path d="M90 42H147l-8 -5m8 5-8 5" stroke="#284ed4" stroke-width="2" fill="none"/><rect x="321" y="48" width="12" height="50" fill="#a94e22"/><path d="M24 113H125M125 113H315" stroke="#192525" stroke-width="2"/><path d="M24 108v10M125 108v10M315 108v10" stroke="#192525"/><g font-size="11" fill="#192525"><text x="95" y="30">v₀</text><text x="25" y="132">реакция</text><text x="158" y="132">торможение</text><text x="279" y="40">препятствие</text></g>',
+prediction:'При одинаковом сцеплении начальную скорость удвоили. Во сколько раз увеличится именно тормозной путь?',options:['В 2 раза','В 3 раза','В 4 раза'],correct:2,why:'Тормозной путь пропорционален квадрату скорости. Путь реакции — отдельная линейная зависимость.',
+math:['В функции y=kx² коэффициент k при фиксированных условиях постоянен. Если x заменить на 2x, получим k(2x)²=4kx².','Поэтому одинаковая прибавка скорости даёт всё большую прибавку тормозного пути. График — ветвь параболы, а не прямая.','Например, при a=5 м/с² скорости 5, 10 и 20 м/с дают тормозные пути 2,5; 10 и 40 м.'],
+physics:['В идеализированной модели горизонтальной дороги сила торможения постоянна: F=μmg. По второму закону Ньютона модуль замедления a=F/m=μg.','Из формулы кинематики v²=v₀²−2aS при остановке v=0 следует S=v₀²/(2a)=v₀²/(2μg). Здесь μ — безразмерный коэффициент, g=9,81 м/с².','До начала торможения за время реакции tᵣ автомобиль проходит v₀tᵣ. Полный остановочный путь — сумма двух путей. Переводи км/ч в м/с делением на 3,6. Модель не предназначена для оценки безопасной дистанции в реальном движении.'],
+observe:['Установи 30 км/ч, μ=0,7, время реакции 1 с. Запиши измерение.','Удвой скорость до 60 км/ч, остальные параметры не меняй. Сравни отдельно тормозной путь и путь реакции.','Уменьши μ при той же скорости: тормозной путь вырастет, а путь реакции останется прежним.'],
+conclusion:'Тормозной путь квадратичен по скорости, а путь реакции линеен. Поэтому полный остановочный путь не обязан увеличиваться ровно в четыре раза при удвоении скорости.',
+compare:'Сравнение путей',table:[['v, м/с','S торм., м (a=5)'],['5','2,5'],['10','10'],['20','40']],
+extra:[['Связь','Скорость 72 км/ч, время реакции 1 с, замедление 5 м/с². Найди полный остановочный путь, м.',60,'72/3,6=20; 20·1+400/10=60.'],['Физика','При скорости 20 м/с замедление уменьшилось с 5 до 2,5 м/с². Найди тормозной путь, м.',80,'400/(2·2,5)=80.']]
+}};
+for(const m of investigations){const d=investigationDetails[m.id];if(d)m.questions.push(...d.extra)}
+function investigationEnrich(id,stage,card,p){
+ const d=investigationDetails[id];if(!d||!card)return;
+ const add=(tag,txt,parent=card)=>{let e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;parent.append(e);return e};
+ const block=(title,paragraphs)=>{let section=document.createElement('section');section.className='investigationDetail';add('h3',title,section);for(let t of paragraphs)add('p',t,section);return section};
+ const primary=card.querySelector('button.primary');
+ const before=e=>card.insertBefore(e,primary||card.querySelector('.investigationLinks'));
+ if(stage===0){
+ let figure=document.createElement('figure');figure.className='investigationDetail';figure.innerHTML='<svg viewBox="0 0 360 145" role="img" aria-label="Схема исходной ситуации">'+d.scene+'</svg>';add('figcaption','Схема модели, не в масштабе.',figure);
+ const first=card.querySelector('h3');card.insertBefore(figure,first||primary);
+ let predict=block('Сначала предположи',[d.prediction]);let feedback=add('p','',predict);feedback.setAttribute('aria-live','polite');let choices=[];
+ d.options.forEach((v,i)=>{let b=add('button',v,predict);choices.push(b);b.setAttribute('aria-pressed',String(p.prediction===i));b.onclick=()=>{p.prediction=i;save();choices.forEach((x,j)=>x.setAttribute('aria-pressed',String(i===j)));feedback.textContent='Гипотеза записана. Проверь её в эксперименте.'}});
+ if(Number.isInteger(p.prediction))feedback.textContent='Гипотеза записана. Проверь её в эксперименте.';
+ card.insertBefore(predict,first||primary);
+ before(block('Математика: разберём по шагам',d.math));
+ let table=document.createElement('table');table.className='investigationTable';d.table.forEach((row,i)=>{let tr=add('tr',undefined,table);row.forEach(v=>add(i?'td':'th',v,tr))});before(table);
+ }
+ if(stage===1)before(block('От условий к формуле',d.physics));
+ if(stage===2){
+ let guidance=block('Что наблюдать',d.observe);before(guidance);
+ let comparison=block('Журнал: '+d.compare,[]);let rows=add('div',undefined,comparison);
+ let record=add('button','Записать текущее измерение',comparison);
+ let clear=add('button','Очистить журнал',comparison);
+ const render=()=>{rows.replaceChildren();for(const [i,row] of (p.measurements||[]).entries())add('p',(i+1)+'. '+row.join(' · '),rows)};
+ record.onclick=()=>{let m=investigations.find(x=>x.id===id);let vals=[...card.querySelectorAll('input[type=range]')].map(e=>Number(e.value));let data=investigationModel(m,vals);let labels=id==='motion'?m.params:freeExperiments.find(e=>e[0]===m.model)[6];let row=labels.map((v,i)=>v[0]+': '+vals[i]);if(id==='braking'){let v=vals[0]/3.6;row.push('Путь реакции: '+(v*vals[2]).toFixed(2)+' м','Тормозной путь: '+(v*v/(2*vals[1]*9.81)).toFixed(2)+' м')}else row.push(...data.metrics.map(([n,v])=>n+': '+v));p.measurements=[...(p.measurements||[]),row].slice(-5);save();render()};
+ clear.onclick=()=>{p.measurements=[];save();render()};render();before(comparison);
+ }
+ if(stage===3&&!p.complete){let result=block('Вывод исследования',[d.conclusion]);if(Number.isInteger(p.prediction))add('p','Твой прогноз: '+d.options[p.prediction]+'. '+(p.prediction===d.correct?'Подтвердился. ':'Не подтвердился. ')+d.why,result);card.insertBefore(result,card.querySelector('form')||primary||card.querySelector('.investigationLinks'))}
+}
+
 function investigationOpen(id,requested){
  let m=investigations.find(x=>x.id===id);if(!m)return;
  let p=state.investigationProgress[id]||(state.investigationProgress[id]={stage:0,answers:[]});
@@ -489,7 +542,7 @@ function investigationOpen(id,requested){
  else if(i>=m.questions.length){p.complete=true;p.stage=3;save();el('h3','Исследование завершено');el('p',p.answers.filter(a=>a.first).length+' из '+m.questions.length+' с первой попытки.');btn('Вернуться к маршруту',home,true)}
  else{let q=m.questions[i];el('small',q[0]+' · '+(i+1)+' / '+m.questions.length);el('h3',q[1]);let form=el('form'),input=el('input',undefined,'',form);input.type='text';input.inputMode='decimal';input.required=true;input.placeholder='Числовой ответ';input.setAttribute('aria-label','Числовой ответ');let check=el('button','Проверить','primary routeMain',form);check.type='submit';let feedback=el('p',undefined,'feedback');feedback.setAttribute('aria-live','polite');let attempts=0;form.onsubmit=e=>{e.preventDefault();let raw=input.value.trim().replace(',','.');if(!raw||!Number.isFinite(Number(raw))){feedback.textContent='Введи число.';return}attempts++;if(Math.abs(Number(raw)-q[2])>1e-6){feedback.textContent='Пока неверно. '+q[3];return}p.answers.push({first:attempts===1});save();feedback.textContent='Верно. '+q[3];check.disabled=true;input.disabled=true;btn(i+1===m.questions.length?'Завершить исследование':'Следующий вопрос',()=>investigationOpen(id,3),true)}}}
  let footer=el('div',undefined,'investigationLinks');btn('Математика: теория',()=>lesson(m.math),false,footer);btn('Физика: теория',()=>lesson(m.physics),false,footer);btn('Практика по обоим предметам',()=>startMixed(15,[topics.find(t=>t.id===m.math),topics.find(t=>t.id===m.physics)],Object.keys(mixedKinds)),false,footer);
- if(stage>0)btn('← Предыдущий этап',()=>investigationOpen(id,stage-1));btn('Все исследования',investigationCatalog);
+ if(stage>0)btn('← Предыдущий этап',()=>investigationOpen(id,stage-1));btn('Все исследования',investigationCatalog);investigationEnrich(id,stage,card,p);
 }
 for(let name of ['investigationCatalog','investigationOpen']){let fn=window[name];window[name]=function(...args){let outer=navDepth===0;if(outer&&!navRestoring){rememberBeforeLeaving();recordNav(name,args)}navDepth++;try{return fn(...args)}finally{navDepth--;if(outer)updateBack()}}}
 const subjectHome=home;

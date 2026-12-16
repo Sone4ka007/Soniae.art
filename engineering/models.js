@@ -119,6 +119,25 @@ function labOscillator(parent,values){
  labTimeButtons(lab);lab.setDuration(2*T);lab.reset();
 }
 
+
+function labCircuit(parent,u,r){
+ const old=parent.querySelector('.labCircuitPanel');if(old)old.remove();
+ let closed=true,parallel=false,r2=6;
+ const lab=labExperiment(parent,'Собери электрическую цепь','Замкни ключ, подключи второй резистор последовательно или параллельно. Сравни ток и мощность идеального источника.',({t,scene,readout,graph,fmt})=>{
+ const R=parallel?r*r2/(r+r2):r+r2,I=closed?u/R:0,I1=parallel?(closed?u/r:0):I,I2=parallel?(closed?u/r2:0):I;
+ const resistor=(x,y,n)=>'<rect x="'+(x-25)+'" y="'+(y-10)+'" width="50" height="20" fill="#dbe6f8" stroke="#3260ce"/><text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" font-size="11" fill="#233332">'+fmt(n)+' Ом</text>';
+ scene.innerHTML='<g fill="none" stroke="#718a79" stroke-width="2"><path d="M35 55H90 M120 55H325V155H35V115 M35 85V55 M23 85H47 M29 115H41"/><path d="M90 55L120 '+(closed?55:33)+'" stroke="#215c49" stroke-width="3"/>'+(parallel?'<path d="M155 55V105H295V55"/>':'')+'</g>'+resistor(190,55,r)+resistor(parallel?225:270,parallel?105:55,r2)+'<circle cx="90" cy="55" r="3" fill="#215c49"/><circle cx="120" cy="55" r="3" fill="#215c49"/><text x="54" y="103" font-size="12" fill="currentColor">'+fmt(u)+' В</text><text x="180" y="181" text-anchor="middle" font-size="12" fill="currentColor">'+(closed?'Замкнуто':'Разомкнуто')+' · '+(parallel?'параллельно':'последовательно')+'</text>';
+ readout.textContent='Rобщ = '+fmt(R)+' Ом; Iобщ = '+fmt(I)+' А; I₁ = '+fmt(I1)+' А; I₂ = '+fmt(I2)+' А; P = '+fmt(u*I)+' Вт. '+(parallel?'I = I₁ + I₂.':'I₁ = I₂ = I.');
+ grade10Graph(graph,[Array.from({length:61},(_,i)=>{let v=i/5;return[v,closed?v/R:0]})],'U, В','I, А',[u,I]);
+ });
+ lab.panel.className='labCircuitPanel';
+ lab.button('Разомкнуть / замкнуть ключ',()=>{closed=!closed;lab.paint()});
+ lab.button('Последовательно',()=>{parallel=false;lab.paint()});
+ lab.button('Параллельно',()=>{parallel=true;lab.paint()});
+ labNumber(lab,'Второй резистор, Ом',1,12,1,r2,n=>{r2=n;lab.paint()});
+ lab.paint();
+}
+
 function grade10Graph(root,lines,xlabel,ylabel,mark){let svg=root.querySelector('svg');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');root.append(svg)}svg.setAttribute('aria-label',ylabel+' от '+xlabel);drawFreeGraph(svg,{lines:lines.map(pts=>({pts})),mark:mark||null,bars:false,equal:false},['','','','','','','',xlabel,ylabel])}
 function grade10Model(parent,kind){let box=document.createElement('div');box.className='mechanicsModel';parent.append(box);let controls=document.createElement('div'),visual=document.createElement('div'),result=document.createElement('p');result.className='formula';box.append(controls,visual,result);let params=[],render=()=>{},fmt=x=>String(Number(x.toFixed(3))).replace('.',',');function add(label,min,max,step,value){let l=document.createElement('label'),o=document.createElement('strong'),inp=document.createElement('input');l.textContent=label+' ';l.append(o);inp.type='range';inp.min=min;inp.max=max;inp.step=step;inp.value=value;controls.append(l,inp);params.push({inp,o});inp.oninput=update}function update(){let v=params.map(p=>{p.o.textContent=fmt(Number(p.inp.value));return Number(p.inp.value)});render(...v)}function curve(f,min,max){return Array.from({length:81},(_,i)=>{let x=min+(max-min)*i/80;return [x,f(x)]})}function graph(f,min,max,x,y,at,extra=[]){grade10Graph(visual,[curve(f,min,max),...extra],x,y,[at,f(at)]);result.textContent=y+' = '+fmt(f(at))}
 function diagram(markup){visual.innerHTML='<svg viewBox="0 0 340 190" role="img" width="100%">'+markup+'</svg>'}
@@ -142,7 +161,7 @@ case'stats':add('Последнее наблюдение',4,40,1,18);render=x=>{
 case'gas':add('Температура, К',200,600,10,300);add('Объём, л',5,20,1,10);render=(t,v)=>graph(x=>8.314*t/x,5,20,'V, л','p, кПа',v);break;
 case'heat':add('Масса воды, кг',.5,3,.5,1);add('Нагрев, К',0,40,1,10);render=(m,t)=>graph(x=>4.2*m*x,0,40,'ΔT, К','Q, кДж',t);break;
 case'coulomb':add('Множитель заряда',1,4,1,1);add('Расстояние, условные ед.',1,5,.25,2);render=(q,r)=>graph(x=>q/(x*x),1,5,'r','F/F₀',r);break;
-case'circuit':add('Напряжение, В',2,12,1,6);add('Сопротивление, Ом',1,12,1,3);render=(u,r)=>graph(x=>u/x,1,12,'R, Ом','I, А',r);break;
+case'circuit':add('Напряжение, В',2,12,1,6);add('Сопротивление, Ом',1,12,1,3);render=(u,r)=>{graph(x=>u/x,1,12,'R, Ом','I, А',r);labCircuit(box,u,r)};break;
 case'osc':add('Масса, кг',1,4,.5,1);add('Жёсткость, Н/м',10,40,5,20);render=(m,k)=>{let t=2*Math.PI*Math.sqrt(m/k);grade10Graph(visual,[curve(x=>Math.cos(x*Math.sqrt(k/m)),0,6)],'t, с','x/A',null);result.textContent='Период '+fmt(t)+' с';labOscillator(box,[m,k])};break;
 }
 update()}

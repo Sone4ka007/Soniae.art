@@ -66,3 +66,15 @@ const physicsDisplacementVariant=()=>{
 };
 const physicsPressureBeforeDisplacement=physicsAppliedGenerators.pressure;
 physicsAppliedGenerators.pressure=()=>rand(0,2)===0?physicsDisplacementVariant():physicsPressureBeforeDisplacement();
+
+
+ // Original preparatory exercises inspired by BMSTU Step into the Future,
+ // physics grade 10, 2024 variant 2 (stacked blocks and changing applied force).
+ // https://olymp.bmstu.ru/ru/arkhiv-zadaniy-proshlykh-let-po-fizike
+const physicsStackedBlocks=()=>{
+ let m=rand(1,5),n=rand(2,4),j=rand(2,5),rate=rand(2,5);
+ let mu=j/10,limit=(m+n*m)*j;
+ return [`На гладком столе лежит брусок массой ${n*m} кг, на нём второй массой ${m} кг. Коэффициент трения покоя между ними ${mu}. К нижнему бруску приложена горизонтальная сила F, растущая от нуля по закону F=${rate}t (Н). g=10 м/с². Через сколько секунд начнётся скольжение верхнего бруска? Округли до сотых.`,Number((limit/rate).toFixed(2)),`До скольжения ускорение общее: a=F/(${(n+1)*m}). Верхний брусок разгоняет только трение. Его предел μmg, поэтому aмакс=μg=${j} м/с². Предельная сила ${limit} Н, время ${limit}/${rate} с. Авторская подготовительная задача по мотивам олимпиады МГТУ «Шаг в будущее», физика, 10 класс, 2024, вариант 2.`];
+};
+const physicsForceBeforeStack=physicsAppliedGenerators.force;
+physicsAppliedGenerators.force=()=>rand(0,2)===0?physicsStackedBlocks():physicsForceBeforeStack();

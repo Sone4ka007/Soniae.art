@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -59578,7 +59580,7 @@
       "end_date": "2026-12-16",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -78258,7 +78260,7 @@
       "title": "Коллективная выставка Хотелки под лапником",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 0,
+      "price": 12000,
       "price_text": "Бесплатно",
       "registration": null,
       "categories": [
@@ -83054,7 +83056,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-16-33c048cb51",
@@ -83086,6 +83090,34 @@
       "start_date": "2026-12-16",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-16-2eeae66d70",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "Биеннале «Архитектура Петербурга» продлевает работу выставки «АРХИграфика»",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "диалог"
+      ],
+      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
+      "url": "https://spbcult.ru/news/anonsy/biennale-arkhitektura-peterburga-prodlevaet-rabotu-vystavki-arkhigrafika/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-16-e70c02ff9f",
@@ -83143,7 +83175,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-16-b715ab8e2f",
@@ -83377,7 +83411,7 @@
       "categories": [
         "диалог"
       ],
-      "description": "Коммуникационный апгрейд. Разблокируй общение 18+ 16 декабря 2026 (среда) 19:00 Малый зал (Вход № 2) Вход свободный 2026-12-16 19:00 2026-12-16 19:00 Europe/Moscow Коммуникационный апгрейд. Разблокируй общение Цикл тренингов по развитию коммуникации. 10-я, заключительная встреча РГБМ, Малый зал (Вход № 2) РГБМ info@rgub.ru Цикл тренингов по развитию коммуникации. 10-я, заключительная встреча Новый практический цикл — это 10 встреч, которые помогут развить ключевые навыки общения в профессиональной и личной среде. Пойдём от простого к сложному: от формирования доверия и умения слушать — к трудным разговорам, к работе с эмоциями, аргументацией, влиянием и управлением групповыми обсуждениями. Будем учится не только говорить, но и слушать, замечать невербальные сигналы, задавать точные вопросы, ясно формулировать мысли и сохранять контакт даже в напряжённых ситуациях. Формат цикла — практико-ориентированный: каждое занятие включает упражнения, ролевые разборы, тренировки реальных диалогов и обратную связь. Так можно безопасно исследовать сложные сценарии общения и перенести навыки в рабочие встречи или повседневные разговоры. Особое внимание уделим экологичной коммуникации: влиянию без манипуляций, уважению границ, снижению конфликтности и восстановлению взаимопонимания. По итогам каждый сможет получить не только набор инструментов, но и персональный план развития навыков общения, который помогает закрепить результат и сделать изменения устойчивыми. Ведущая: Мария Ефимова, психолог РГБМ, психоаналитик, основатель психологического клуба #ВгостяхУдядюшкиЮнга",
+      "description": "Коммуникационный апгрейд. Разблокируй общение 18+ 16 декабря 2026 (среда) 19:00 Малый зал (Вход № 2) Вход свободный Цикл тренингов по развитию коммуникации. 10-я, заключительная встреча Новый практический цикл — это 10 встреч, которые помогут развить ключевые навыки общения в профессиональной и личной среде. Пойдём от простого к сложному: от формирования доверия и умения слушать — к трудным разговорам, к работе с эмоциями, аргументацией, влиянием и управлением групповыми обсуждениями. Будем учится не только говорить, но и слушать, замечать невербальные сигналы, задавать точные вопросы, ясно формулировать мысли и сохранять контакт даже в напряжённых ситуациях. Формат цикла — практико-ориентированный: каждое занятие включает упражнения, ролевые разборы, тренировки реальных диалогов и обратную связь. Так можно безопасно исследовать сложные сценарии общения и перенести навыки в рабочие встречи или повседневные разговоры. Особое внимание уделим экологичной коммуникации: влиянию без манипуляций, уважению границ, снижению конфликтности и восстановлению взаимопонимания. По итогам каждый сможет получить не только набор инструментов, но и персональный план развития навыков общения, который помогает закрепить результат и сделать изменения устойчивыми. Ведущая: Мария Ефимова, психолог РГБМ, психоаналитик, основатель психологического клуба #ВгостяхУдядюшкиЮнга",
       "url": "https://rgub.ru/schedule/item.php?new_id=50219",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -83491,7 +83525,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-16-5e09537407",
@@ -83507,7 +83543,7 @@
       "price_text": "Бесплатно",
       "registration": null,
       "categories": [],
-      "description": "Лингвистические итоги 2026 года с Владимиром Пахомовым 16+ 16 декабря 2026 (среда) 19:00 Конференц-зал (Вход № 2) Вход свободный 2026-12-16 19:00 2026-12-16 19:00 Europe/Moscow Лингвистические итоги 2026 года с Владимиром Пахомовым Известный лингвист расскажет о новых книгах и выберет «слово года» РГБМ, Конференц-зал (Вход № 2) РГБМ info@rgub.ru Известный лингвист расскажет о новых книгах и выберет «слово года» Также вспомним, о каких словах мы спорили в уходящем году, и узнаем, какие новые варианты появились в словарях. Попробуем немного заглянуть в будущее, а главное — поздравим друг друга с наступающим Новым годом. Ведущий: Владимир Пахомов, кандидат филологических наук, научный сотрудник Института русского языка им. В. В. Виноградова РАН, ученый секретарь Орфографической комиссии РАН, председатель Филологического совета Тотального диктанта",
+      "description": "Лингвистические итоги 2026 года с Владимиром Пахомовым 16+ 16 декабря 2026 (среда) 19:00 Конференц-зал (Вход № 2) Вход свободный Известный лингвист расскажет о новых книгах и выберет «слово года» Также вспомним, о каких словах мы спорили в уходящем году, и узнаем, какие новые варианты появились в словарях. Попробуем немного заглянуть в будущее, а главное — поздравим друг друга с наступающим Новым годом. Ведущий: Владимир Пахомов, кандидат филологических наук, научный сотрудник Института русского языка им. В. В. Виноградова РАН, ученый секретарь Орфографической комиссии РАН, председатель Филологического совета Тотального диктанта",
       "url": "https://rgub.ru/schedule/item.php?new_id=50218",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -83545,7 +83581,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-16-b639d27106",
@@ -83667,7 +83705,7 @@
       "categories": [
         "мастер-класс"
       ],
-      "description": "Новогодняя маска 12+ 16 декабря 2026 (среда) 18:30 Особняк Носова Стоимость: 900 руб. 2026-12-16 18:30 2026-12-16 18:30 Europe/Moscow Новогодняя маска Предновогодний мастер-класс РГБМ, Особняк Носова РГБМ info@rgub.ru Предновогодний мастер-класс Новый год — время, когда хочется хоть ненадолго стать кем-то другим: загадочным незнакомцем или героем Серебряного века. На нашем предновогоднем мастер-классе вы сможете сделать такой образ своими руками — и забрать его с собой. Из бумаги, картона, блёсток и тесьмы мы создадим настоящую карнавальную маску. А затем распишем её красками и дополним деталями, чтобы получился неповторимый, только ваш образ. У кого-то выйдет загадочная дама в перьях, у кого-то — дерзкий арлекин или таинственный незнакомец. Ограничений нет: только фантазия и материалы на столе. Художественные навыки не требуются. Всё, что вам нужно, — это хорошее настроение и желание погрузиться в волшебный мир маскарада Серебряного века. Приходите, мы поможем с идеей и подскажем с техникой, а уйдете вы будете с маской и ощущением, что праздник уже начался! Стоимость — 900 рублей Билеты проданы",
+      "description": "Новогодняя маска 12+ 16 декабря 2026 (среда) 18:30 Особняк Носова Стоимость: 900 руб. Предновогодний мастер-класс Новый год — время, когда хочется хоть ненадолго стать кем-то другим: загадочным незнакомцем или героем Серебряного века. На нашем предновогоднем мастер-классе вы сможете сделать такой образ своими руками — и забрать его с собой. Из бумаги, картона, блёсток и тесьмы мы создадим настоящую карнавальную маску. А затем распишем её красками и дополним деталями, чтобы получился неповторимый, только ваш образ. У кого-то выйдет загадочная дама в перьях, у кого-то — дерзкий арлекин или таинственный незнакомец. Ограничений нет: только фантазия и материалы на столе. Художественные навыки не требуются. Всё, что вам нужно, — это хорошее настроение и желание погрузиться в волшебный мир маскарада Серебряного века. Приходите, мы поможем с идеей и подскажем с техникой, а уйдете вы будете с маской и ощущением, что праздник уже начался! Стоимость — 900 рублей Билеты проданы",
       "url": "https://rgub.ru/schedule/item.php?new_id=50217",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -83680,6 +83718,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-16-253e4917bb",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "Отреставрированные казематы Екатерининской куртины откроются выставкой",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "21 декабря Государственный музей истории Санкт-Петербурга торжественно открывает отреставрированные казематы Екатерининской куртины и представляет в этом новом музейном пространстве выставочный проект «Большие… и не только. Живопись и скульптура 1920–2000-х годов из собрания Государственного музея истории Санкт-Петербурга».",
+      "url": "https://spbcult.ru/news/anonsy/otrestavrirovannye-kazematy-ekaterininskoy-kurtiny-otkroyutsya-vystavkoy/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-16-5bf07ed54b",
@@ -83707,7 +83771,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-16-9ebd3e4e0f",
@@ -83746,82 +83812,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-08"
-    },
-    {
-      "id": "moscow-2026-10-25-c40e7952b7",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-16",
-      "time": "10:00",
-      "title": "Воркшопы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/workshops/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
-    },
-    {
-      "id": "moscow-2026-10-25-fefbfbd35d",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-16",
-      "time": "10:00",
-      "title": "Курсы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/course/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
     },
     {
       "id": "moscow-2026-12-16-b2f389d79e",
@@ -84418,6 +84408,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-12"
+    },
+    {
+      "id": "spb-2026-12-16-a0ff2b5474",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "title": "Молодым талантам Петербурга вручат премию в области художественного творчества",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "игра"
+      ],
+      "description": "21 декабря в Театре на Садовой состоится торжественная церемония вручения Молодёжной премии Санкт-Петербурга в области художественного творчества. Премия присуждается деятелям культуры и искусства в возрасте от 18 до 35 лет и творческим коллективам, все участники которых моложе 35 лет.",
+      "url": "https://spbcult.ru/news/anonsy/molodye-talanty-peterburga-poluchat-premiyu-v-oblasti-khudozhestvennogo-tvorchestva/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-16-bea3e77bb7",
@@ -85017,6 +85035,82 @@
       "reviewed_at": "2026-12-11"
     },
     {
+      "id": "moscow-2026-10-25-c40e7952b7",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-17",
+      "time": "10:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "moscow-2026-10-25-fefbfbd35d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-17",
+      "time": "10:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
       "id": "spb-2026-12-17-8c517adada",
       "status": "rejected",
       "kind": "event",
@@ -85292,6 +85386,32 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-17-c3bb7b434d",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-17",
+      "time": "16:00",
+      "title": "И это самый многообещающий тандем сезона! Дом Радио становится петербургской резиденцией",
+      "venue": "Дом Радио",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "под руководством режиссера Антона Фёдорова. Первый совместный показ — «Шинель». В версии Фёдорова гоголевский текст распадется на прибаутки, цитаты, аллюзии, словесный мусор и междометия. Грим окажется масочным, пластика — утрированной, а каждый актер сыграет множество фантомных существ. Из знакомого зрителю останутся только основная сюжетная коллизия, главный герой Акакий Акакиевич и Петербург. «[Антон Фёдоров создал] вместе с артистами смешную, страшную, нежную и беспощадную словесно-звуковую партитуру спектакля. Там мало слов, но много шепотов-топотов-шорохов-вскриков-вздохов-стонов, переме",
+      "url": "https://t.me/domradio_online/2343",
+      "source": "Дом Радио — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -86164,7 +86284,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-18-dc8c730d62",
@@ -86448,6 +86570,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-12"
+    },
+    {
+      "id": "spb-2026-12-18-972c69e981",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "title": "Название требует проверки",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Еженедельные экскурсии возвращаются Приглашаем всех, кто впервые пришёл в современный музей, и для давних друзей арт-центра. По всем вопросам обращайтесь к экскурсоводу Регистрация не требуется, стоимость билета с экскурсией — 600 рублей.",
+      "url": "https://t.me/pushkinskaya10/1656",
+      "source": "Пушкинская-10 — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-16",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-18-cf673211bf",
@@ -87987,6 +88137,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-19-91913a51c9",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "title": "Лекция «Борис Поплавский — рок-звезда русского зарубежья»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "19 декабря 2026 года в 16 часов приглашаем на лекцию «Б.Ю.Поплавский — рок-звезда русского зарубежья». Лекция-экскурсия посвящена жизни и творчеству одного из самых талантливых поэтов российской эмиграции.",
+      "url": "https://www.domrz.ru/event/71473_lektsiya_boris_poplavskiy_rok_zvezda_russkogo_zarubezhya_/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-16"
+    },
+    {
       "id": "spb-2026-12-19-fd1c65c4fd",
       "status": "check",
       "kind": "event",
@@ -88178,6 +88356,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-19-950141b5fa",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "title": "ÐÑÐ¾Ð²ÐµÑÐºÐ° Ð±ÑÐ°ÑÐ·ÐµÑÐ° Ð¿ÐµÑÐµÐ´ Ð¿ÐµÑÐµÑ Ð¾Ð´Ð¾Ð¼ Ð½Ð° sevkabel-port.timepad.ru",
+      "venue": "Лекторий’порт",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "Уже в эти выходные на фестивале «Разворот» обсудим одну из героинь недавней философской новинки — книги об истоках французской критической теории, найденных автором на просторах Африки. Наряду с другими философами, о которых идет речь на страницах «Южной школы», Элен Сиксу осмысляла колониальную дилемму, но параллельно с этим — женское письмо. Именно о нем мы и составили подборку книг из нашего каталога. В карточках — выбор Ани Захаровой, редактора Ad Marginem и автора канала Читайте о книгах и приходите на обсуждение «Южной школы»! Поговорим об алжирском прошлом Элен Сиксу, ее диалоге с Жаком",
+      "url": "https://sevkabel-port.timepad.ru/event/4349409/",
+      "source": "Лекторий’порт — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-19-4f8ad480e4",
@@ -88860,6 +89064,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-20-01f2330b90",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "title": "Акция «Московская музейная неделя»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "20 декабря 2026 года приглашаем посетить Музей русского зарубежья бесплатно в рамках акции «Московская музейная неделя». Для посещения Музея необходимо приобрести бесплатный билет на сайте mos.ru : - единый входной билет на постоянную экспозицию Музея русского зарубежья и временные выставки ( оформить билет );",
+      "url": "https://www.domrz.ru/event/71704_aktsiya_moskovskaya_muzeynaya_nedelya/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-16"
     },
     {
       "id": "moscow-2026-12-20-91c3c05e64",
@@ -90086,34 +90318,32 @@
       "availability_checked_at": ""
     },
     {
-      "id": "spb-2026-12-22-48f6b75505",
-      "status": "new",
+      "id": "moscow-2026-12-22-b8a52d622c",
+      "status": "rejected",
       "kind": "event",
-      "city": "spb",
+      "city": "moscow",
       "date": "2026-12-22",
-      "time": "16:01",
-      "title": "Презентация сборника «Вслух читая Аронзона...»",
-      "venue": "Музей «Полторы комнаты» Иосифа Бродского",
+      "time": "16:00",
+      "title": "Лекция-экскурсия «“Русская акция” Томаша Масарика и Карела Крамаржа»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
       "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": true,
       "categories": [
         "лекция"
       ],
-      "description": "Сборник статей и материалов составлен на основе докладов, прозвучавших на первых «Аронзоновских чтениях» (СПб., 21.03.2026). Творчество Леонида Аронзона (1939–1970) продолжает привлекать новых и новых читателей, и презентуемая книга может способствовать поиску неожиданных подходов и к его творчеству, и к ленинградской «второй культуре».",
-      "url": "https://brodsky.online/events/prezentatsiya-sbornika-vslukh-chitaya-aronzona-/",
-      "source": "Полторы комнаты — музей Иосифа Бродского",
+      "description": "17 ноября 2026 года в 17 часов приглашаем на лекцию-экскурсию «“Русская акция” Томаша Масарика и Карела Крамаржа». Чехословацкая республика, получив независимость по итогам Первой мировой войны, стала прибежищем для нескольких десятков тысяч русских беженцев.",
+      "url": "https://www.domrz.ru/event/70707_lektsiya_ekskursiya_russkaya_aktsiya_tomasha_masarika_i_karela_kramarzha/",
+      "source": "Дом русского зарубежья — афиша",
       "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-10",
-      "price_type": "unknown",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-11-13",
+      "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-16"
     },
     {
       "id": "spb-2026-12-22-14734cb6da",
@@ -90240,7 +90470,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-22-d0912a7308",
@@ -90344,6 +90576,36 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "spb-2026-12-22-48f6b75505",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-22",
+      "time": "20:12",
+      "title": "Презентация сборника «Вслух читая Аронзона...»",
+      "venue": "Музей «Полторы комнаты» Иосифа Бродского",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Сборник статей и материалов составлен на основе докладов, прозвучавших на первых «Аронзоновских чтениях» (СПб., 21.03.2026). Творчество Леонида Аронзона (1939–1970) продолжает привлекать новых и новых читателей, и презентуемая книга может способствовать поиску неожиданных подходов и к его творчеству, и к ленинградской «второй культуре».",
+      "url": "https://brodsky.online/events/prezentatsiya-sbornika-vslukh-chitaya-aronzona-/",
+      "source": "Полторы комнаты — музей Иосифа Бродского",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-10",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-23-5ac9744ef4",
@@ -90662,6 +90924,34 @@
       "checked_at": "",
       "review_reason": "excluded_tour_mediation",
       "discovered_at": "2026-11-30",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-23-e3f865b4e6",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-23",
+      "time": "16:00",
+      "title": "Спектакль «Щелкунчик» от Театра в Чемодане, 5+",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 1000,
+      "price_text": "1000 ₽",
+      "registration": null,
+      "categories": [
+        "программа"
+      ],
+      "description": "Приглашаем детей и взрослых провести Семейные Зимние Встречи вместе с Детским центром! Сказочник зажжет огни на импровизированной сцене и расскажет трогательную сказку о «Щелкунчике». Узнаем, как знаменитая сказка Гофмана переплетается с традициями зимних праздников.",
+      "url": "https://www.jewish-museum.ru/events/spektakl-shchelkunchik-ot-teatra-v-chemodane-5-/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
@@ -91221,6 +91511,34 @@
       "instagram_include": false
     },
     {
+      "id": "spb-2026-12-24-244e13d131",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "title": "Экскурсия по выставке «Остров Траугот» в рамках проекта «Ракурс» с японистом Стефанией Логиновой",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "",
+      "url": "https://mispxx-xxi.ru/about/afisha/22820/",
+      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-16",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-24-59f12677f9",
       "status": "rejected",
       "kind": "event",
@@ -91606,7 +91924,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-25-422be2d050",
@@ -91700,7 +92020,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-a43f6e243f",
@@ -91953,7 +92275,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-fd86a3686b",
@@ -93203,6 +93527,72 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-29-786f055235",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "14:00",
+      "title": "Экскурсия по выставке «Посвященная музам. Современная мозаика» для посетителей серебряного возраста",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "",
+      "price": 400,
+      "price_text": "400 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "",
+      "url": "https://mispxx-xxi.ru/about/afisha/22821/",
+      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-16",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-29-4f5cb4bff0",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "title": "Новогодний мастер-класс «Зимняя сказка Траугот»",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": false,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "",
+      "url": "https://mispxx-xxi.ru/about/afisha/22761/",
+      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-04",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-12-11"
+    },
+    {
       "id": "spb-2026-12-30-8b565ea911",
       "status": "check",
       "kind": "exhibition",
@@ -93772,7 +94162,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-05-8449789f61",
@@ -93928,6 +94320,35 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "international-2027-01-05-537c702395",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-05",
+      "time": "",
+      "title": "Winter - Open Call",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/winter--open-call/11458",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-16",
+      "audience_text": "Opportunity details | Winter - Open Call | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Winter - Open Call Deadline: 05/01/2027 City: Halifax | Region: West Yorkshire | Country: United Kingdom | Alina Savko Report this? Description Make a submission Contact curator Call for Artists: ‘Winter' Exhibition – January/February 2027. Open Gallery is inviting submissions of original artworks on the theme ‘Winter’ for a vibrant Winter exhibition in January/February 2027. This is a fantastic opportunity for UK-based artists to showcase their work at the Open Gallery in Halifax and connect with a new audience. Open Gallery, Halifax, invites artists to take part in our Winter Open Call for the Winter exhibition. We’re seeking imaginative 2D and 3D artworks that highlight the rich variety and creativity found in the winter theme. All artistic styles, concepts, and approaches are welcome—showcase your unique work! Artists may submit original works in painting, sculpture, photography, textiles, jewellery, artists’ books, and other media and formats. Key Dates Deadline to apply: Tuesday, 5 January 2027 Notification of selection: Wednesday, 6 January 2027 Delivery of artwork: Between 7 – 15 January 2027 Exhibition dates: 23 January - 12 February 2027 Opening event: Saturday, 23 January, 5–7 pm Who Can Apply We welcome submissions from any UK-based artist working in 2D or 3D media who can arrange delivery and collection of their work to/from the gallery in Halifax. Accepted Media Mixed media, painting, sculpture, photography, textiles, jewellery, artists’ books, etc. Submission Guidelines Submit up to three artworks Provide a short description (max. 150 words) of your work. This will be included in the exhibition catalogue. Include price (or mark NFS if not for sale) Include dimensions in cm (including frame if applicable) Fees & Sales Free to apply If selected, a £40 participation fee per artist applies A 20% commission will be taken on sales to cover administrative and exhibition costs The participation fee helps support the exhibition and directly benefits participating artists by increasing their exposure, through inclusion in a professionally printed catalogue, features on our website and on our Instagram account (with over 2,700 followers), and the opportunity to connect with fellow artists during the exhibition and opening event. The fee also helps us keep the gallery running as an accessible space for artists and the local community. Selected works will be Exhibited in Open Gallery, Halifax (4a Broad St Plaza, Halifax HX1 1UX), a new location in a prime spot to attract visitors. Featured on our website and social media Included in a printed exhibition catalogue By submitting, you agree that your images may be used in promotional materials (social media, flyers, posters, etc.). About Us Open Gallery, founded in 2022, is a local, independent art space in Halifax dedicated to showcasing contemporary visual art across a wide range of media. Run by a small, passionate team, the gallery aims to support emerging and established artists by providing inclusive opportunities to exhibit work and connect with new audiences. Our newly relocated space at Broad Street Plaza offers a vibrant, accessible setting in the heart of Halifax, designed to engage the local community and attract art lovers from across the region. The gallery is open Wednesday–Saturday, 11 am–4 pm. Open Gallery CIC Make a submission Contact the curator You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2027-01-05-0f29c2fadd",
@@ -94633,6 +95054,35 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "international-2027-01-10-944b22871d",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-10",
+      "time": "",
+      "title": "TOP ART of the year",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/top-art-of-the-year/11460",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-16",
+      "audience_text": "Opportunity details | TOP ART of the year | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. TOP ART of the year Deadline: 10/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator TOP ART OF THE YEAR is an international virtual group exhibition organised by DiversaMente Arte, running for one month, with three solo exhibitions awarded as prizes and special mentions. Application deadline: 10 January 2027. Participation fee: €30 for one artwork, €45 for two artworks. The initiative offers artists the opportunity to present their work to an international audience through DiversaMente Arte's exhibition and promotional channels, with over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. PRIZES AND RECOGNITION First Prize: a one-month solo exhibition featuring up to 30 artworks and a dedicated video on DiversaMente Arte's YouTube channel. Second Prize: a one-month solo exhibition featuring 10 artworks. Third Prize: a one-month solo exhibition featuring 10 artworks. Special Mentions. FOR ALL PARTICIPATING ARTISTS One-month virtual group exhibition on the Kunstmatrix platform. Exhibition video permanently available on DiversaMente Arte's YouTube channel. Bilingual digital catalogue, available to browse online and download in PDF format. Certificate of participation. Exhibition poster featuring the artists' names, published on the opening day. PARTICIPATION FEES One artwork: €30 Two artworks: €45 KEY DATES Application deadline: 10 January 2027. Announcement of winners: 13 January 2027. Exhibition opening: 15 January 2027. Exhibition closing: 15 February 2027. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? The open call is open to artists of all nationalities. All artistic techniques suitable for display in a virtual gallery are accepted. When is the deadline? 10 January 2027. How many works can I submit? One or two artworks How much does it cost? Applications are free. Only selected artists pay the participation fee of €30 for one artwork or €45 for two artworks. Are there payments to artists? No. The opportunity includes exhibition prizes and special mentions, with no monetary awards. Is there a private view / opening? The virtual group exhibition will open on Kunstmatrix on 15 January 2027 What are the exhibition opening hours? The exhibition will be accessible online 24 hours a day, from 15 January to 15 February 2027. What publicity will be provided as part of the opportunity? DiversaMente Arte has over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. All participating artists will benefit from a one-month virtual group exhibition on Kunstmatrix, a permanent exhibition video on YouTube, a bilingual digital catalogue available online and downloadable in PDF format, a certificate of participation and inclusion of their names on the exhibition opening poster. Do I need to be present? No. Participation is entirely online. Where will my venue be listed? The group exhibition will be hosted online on Kunstmatrix. How do you decide on proposals? DiversaMente Arte evaluates the artworks and supporting information submitted through CuratorSpace. What happens if my proposal is chosen? Selected artists will receive confirmation through CuratorSpace, together with instructions for paying the participation fee. What kind of proposals are you looking for? We welcome submissions from artists worldwide working in artistic media suitable for virtual exhibitions. What are the selection criteria? Selection is based on the submitted artworks and supporting information. Artworks must be suitable for display in a virtual gallery. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-10-042334d45f",
@@ -95424,6 +95874,35 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "international-2027-01-17-9b15831301",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-17",
+      "time": "",
+      "title": "‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027",
+      "venue": "CuratorSpace",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year.",
+      "url": "https://www.curatorspace.com/opportunities/detail/the-nature-of-things-cgs-exhibition-at-craft-in-the-bay/11378",
+      "source": "CuratorSpace — opportunities",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-16",
+      "audience_text": "Opportunity details | ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 Deadline: 17/01/2027 City: Cardiff, Wales | Country: United Kingdom | Helen Stokes Report this? Description Opportunity FAQs Make a submission Contact curator CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. 2027 promises to be a truly special and celebratory year for the Contemporary Glass Society . From its humble beginnings 30 years ago, CGS has grown into a thriving, dynamic, and proactive organisation, proudly supporting a vibrant international membership of over 1,300 artists, makers, collectors, and enthusiasts. As part of our 30th Anniversary celebrations, CGS is delighted to be partnering with The Makers Guild Wales for this exciting exhibition opportunity. The exhibition is open to all CGS members. CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’ . This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. Artists may submit images of up to three artworks as part of their application. And we recommend applying with a range of works to suit the average selling price point of this gallery. (Average is £550, we are looking for beautifully made pieces with a variety of prices, from editions, one offs and small batch production.) The exhibition will take place at Craft in the Bay, a stunning gallery space with expansive windows that showcase glass beautifully in natural light. The gallery is able to accommodate a wide range of work, including wall-based pieces, plinth works, suspended installations, and cabinet-displayed artworks, offering exciting possibilities for presentation and display. Selection Process Selection will take place late January 2027, with all applicants being notified of the outcome by 7th February 2027. The selection panel will consist of representatives from the Contemporary Glass Society Board and the Makers Guild of Wales. The panel will be looking for: A strong and imaginative individual interpretation of the exhibition theme, ‘The Nature of Things’ Originality and creativity in concept and presentation A high level of technical skill and craftsmanship in the use of glass Professional presentation and suitability for exhibition within the gallery space Artists may submit: Up to three individual artworks, or a small related group of works as a single submission. Artworks must be at least 50% glass. Please note that all work should be professionally finished and ready for display. Artists are responsible for ensuring that suspended, wall-mounted, or complex installations can be safely installed within the gallery environment. Exhibition Opening & Closing : The Exhibition Opening will take place on Saturday 10th April from 2pm, when there will be a short meet the makers session. We would love to see you there - exhibiting artists are encouraged to attend. The show closes on Sunday the 6th June. Any unsold work must be collected week commencing 7th June 2027. We will confirm exact dates with you. Fees to submit: £15 Fees to participate To help with Private View and Marketing costs, we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2 pm on the 10th April; we hope you can join us. The gallery takes a 40% commission plus VAT on sales. Submission fees The following submission fees apply to this opportunity. Application Fee - 15.00 GBP The appropriate fee will be payable using a debit or credit card after the first submission has been completed. If the submission fee allows you to submit more than once, you will be able to make further submissions after the first. Contact the curator if you have any questions about the opportunity or the submission fee, or email help@curatorspace.com if you have any questions about the payment process. Make a submission Contact the curator Who is eligible for this opportunity? You need to be a Contemporary Glass Society Member, and include your membership number in the application form. If you aren't a member, you can join via our website, then apply for the exhibition. When is the deadline? 17th January 2027. How many works can I submit? Up to three individual artworks, or a small related group of works as a single submission. When is the delivery date? The week leading upto the 20th March 2027 by arrangement. When do I need to collect my work? The week of 7th June by arrangement How much does it cost? To help with Private View and Marketing costs we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2pm on the 10th April, we hope you can join us. Are there payments to artists? The gallery takes a commission of 40% plus VAT for sales - we hope you'll get payments through selling your work in the show! Is there a private view / opening? Show opening is on the Saturday 10th April from 2pm. We would love to see you there - exhibiting artists are encourage to attend. We would like to invite those exhibiting to share a little bit about their work in the show. Is there anything else I need to know? There is the opportunity to run a workshop whilst the exhibition is open, so please do let us know in the application if you would like to be considered for this. Can you explain the theme a little more? The exhibition title is ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-19-4d15b95664",

@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -78258,7 +78260,7 @@
       "title": "Коллективная выставка Хотелки под лапником",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 12000,
+      "price": 0,
       "price_text": "Бесплатно",
       "registration": null,
       "categories": [
@@ -83029,6 +83031,172 @@
       "editor_note": ""
     },
     {
+      "id": "spb-2026-12-16-33c048cb51",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "«Увидеть древний Петербург» можно на выставке фоторабот Алексея Тихонова",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "18 декабря в Обществе «А–Я» открывается выставка Алексей Тихонов. «Ровно двадцать лет назад». Ровно двадцать лет назад были сделаны изображения, которые сейчас можно увидеть на одноименной выставке в Обществе «А–Я».",
+      "url": "https://spbcult.ru/news/anonsy/uvidet-drevniy-peterburg-mozhno-na-vystavke-alekseya-tikhonova-rovno-dvadtsat-let-nazad/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-16"
+    },
+    {
+      "id": "spb-2026-12-16-e70c02ff9f",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "В Русском музее не обойдётся без новогодних фокусов",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "С 16 декабря 2026 года по 10 января 2027 года в роскошном Белом зале Мраморного дворца пройдут новогодние ёлки «Щелкунчик. Волшебство начинается!» для детей от 3 до 12 лет и их родителей . Такой масштабный праздник Русский музей устраивает впервые.",
+      "url": "https://spbcult.ru/news/anonsy/russkiy-muzey-yelka-shchelkunchik-volshebstvo-nachinaetsya-/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-16-b715ab8e2f",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "В старинном особняке «Пальма» исполнят «Танец Луны»",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "перформанс"
+      ],
+      "description": "27 декабря в старинном особняке «Пальма» состоится «Танец Луны» — иммерсивный авторский бал-мистерия, где гости станут не просто зрителями, а частью единого художественного произведения и создадут вместе с артистами буквально живое кино.",
+      "url": "https://spbcult.ru/news/anonsy/v-starinnom-osobnyake-palma-ispolnyat-tanets-luny-/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-16-65864ce42b",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "В фойе Эрмитажного театра откроется выставка детских работ",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "Правообладатель: Институт культурных программ. Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами!",
+      "url": "https://spbcult.ru/news/anonsy/v-foye-ermitazhnogo-teatra-otkroetsya-vystavka-detskikh-rabot-/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-16"
+    },
+    {
+      "id": "spb-2026-12-16-5995f84169",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "Государственный Эрмитаж",
+      "venue": "Государственный Эрмитаж",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
+      "source": "Государственный Эрмитаж — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-16-07fe286bb4",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "Искусству риторики научат в Институте культурных программ",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
+      "url": "https://spbcult.ru/news/anonsy/iskusstvu-ritoriki-nauchat-v-institute-kulturnykh-programm/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-12-16",
@@ -83093,7 +83261,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-16-93c9532bcf",
@@ -83226,6 +83396,62 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-16-b639d27106",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "На сайте «Скороход Лофт-квартала» вышла статья о концепции выпускницы МШД Любови Поляковой",
+      "venue": "Международная школа дизайна — Петербург",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Девелопер «Охта Групп» опубликовал проект Любови Поляковой, преподавателя Международной Школы Дизайна (СПб). Концепцию «Наследие мастерства» подробно разобрали на сайте лофт-квартала «Скороход» в материале о кейс-чемпионате «Эстетика и дизайн будущего».",
+      "url": "https://spb.designschool.ru/2026/12/16/na-sajte-skoroxod-loft-kvartala-vyshla-statya-o-koncepcii-vypusknicy-mshd-lyubovi-polyakovoj/",
+      "source": "Международная школа дизайна — Петербург",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-16-39e247098d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "Наши события",
+      "venue": "Международная школа дизайна — Петербург",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Девелопер «Охта Групп» опубликовал проект Любови Поляковой, преподавателя Международной Школы Дизайна (СПб). Концепцию «Наследие мастерства» подробно разобрали на сайте лофт-квартала «Скороход» в материале о кейс-чемпионате «Эстетика и дизайн будущего».",
+      "url": "https://spb.designschool.ru/category/lifeschool/",
+      "source": "Международная школа дизайна — Петербург",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "kind": "exhibition",
@@ -83409,6 +83635,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "moscow-2026-12-16-b2f389d79e",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-16",
+      "time": "11:00",
+      "title": "Маршрут по истории наземного и подземного транспорта",
+      "venue": "Музей Транспорта Москвы",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "",
+      "url": "https://mtmuseum.ru/affiche/ekskursii/",
+      "source": "Музей транспорта Москвы — афиша",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-16-9dfc8f92b3",
@@ -84011,7 +84265,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-16-75da7af44b",
@@ -84435,6 +84691,67 @@
       "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-17-5bf68881ae",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-17",
+      "time": "",
+      "title": "Сокровища и чудовища древнего мира",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 1100,
+      "price_text": "1100 ₽",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "1 100 ₽ - разовое занятие 4 000 ₽ - абонемент на четыре занятия Сентябрь посвятим таинственной Египетской цивилизации: три занятия с мастер-классами для детей 5 — 7 лет, где дети познакомятся с древней историей Египта!",
+      "url": "https://www.jewish-museum.ru/events/sokrovishcha-i-chudovishcha-drevnego-mira/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-16",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-17",
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-17",
+      "time": "",
+      "title": "Станковая графика Москвы и скульптура малых форм",
+      "venue": "Галерея «Беляево»",
+      "address": "Профсоюзная улица, 100",
+      "price": 0,
+      "price_text": "Вход на вернисаж свободный",
+      "price_type": "free",
+      "registration": false,
+      "availability": "available",
+      "availability_checked_at": "2026-12-16",
+      "categories": [
+        "выставка",
+        "графика",
+        "офорт",
+        "литография"
+      ],
+      "description": "Вернисаж 17 декабря в 18:00. Секционный проект Московского союза художников объединяет станковую и печатную графику, включая офорт и литографию, и скульптуру малых форм. Экспозиция открыта до 17 января. Цена посещения в другие дни не подтверждена.",
+      "url": "https://artanum.ru/full.php?id=8710",
+      "source": "Московский союз художников",
+      "id": "manual-weekly-ai-74fdee34fd7a76ec",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-16",
+      "discovered_at": "2026-12-16",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-17-734741274c",
@@ -85171,6 +85488,39 @@
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "start_date": "2026-12-18",
+      "end_date": "2027-02-05",
+      "time": "",
+      "title": "«Завет». Выставка Дениса Мациевского",
+      "venue": "Vincent Art Gallery",
+      "address": "Садовническая улица, 57, стр. 1, ап. 17",
+      "price": 0,
+      "price_text": "Вернисаж бесплатный, наличие мест не подтверждено",
+      "price_type": "free",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "выставка",
+        "графика",
+        "офорт",
+        "акварель"
+      ],
+      "description": "Вернисаж 18 декабря в 19:00. Библейские сюжеты в офортах, акварелях и живописи Дениса Мациевского. Галерея указывает, что выставка работает до 5 февраля. Наличие мест на вернисаж не подтверждено.",
+      "url": "https://artvincent.ru/zavet/",
+      "source": "Vincent Art Gallery",
+      "id": "manual-weekly-ai-305bbec0454438af",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-16",
+      "discovered_at": "2026-12-16",
       "reviewed_at": ""
     },
     {
@@ -86085,6 +86435,37 @@
       "reviewed_at": "2026-12-11"
     },
     {
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "«Рисовать может каждый». Интенсив по иллюстрации с Айгуль Нигметовой",
+      "venue": "Некрасовка на Рижской",
+      "address": "Трифоновская улица, 61, корп. 1",
+      "price": 5300,
+      "price_text": "5 300 ₽ за две встречи",
+      "price_type": "paid",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "иллюстрация",
+        "наброски",
+        "анимация",
+        "воркшоп"
+      ],
+      "description": "Две очные встречи 18 и 25 декабря. На первой участники соберут GIF из набросков движения, на второй сделают музыкальный плакат в технике коллажа. Материалы предоставляет библиотека. Наличие мест не подтверждено.",
+      "url": "https://nekrasovka.ru/afisha/18-12-2026/9236",
+      "source": "Библиотека имени Н. А. Некрасова",
+      "id": "manual-weekly-ai-0ac2e8da4a6a9e02",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-16",
+      "discovered_at": "2026-12-16",
+      "reviewed_at": ""
+    },
+    {
       "id": "moscow-2026-12-18-9f9366aa84",
       "status": "rejected",
       "kind": "event",
@@ -86633,7 +87014,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-19-afd90e0387",
@@ -87675,6 +88058,36 @@
       "editor_note": ""
     },
     {
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-19",
+      "time": "19:30–21:00",
+      "title": "Цикл лекций «История графики» в арт-клубе «Агапа»",
+      "venue": "Арт-клуб «Агапа»",
+      "address": "Невский проспект, 51Г, второй двор",
+      "price": 1700,
+      "price_text": "1 700 ₽ за лекцию",
+      "price_type": "paid",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "графика",
+        "книжная графика",
+        "лекция"
+      ],
+      "description": "Две оставшиеся лекции цикла в 19:30. 19 декабря — «Мир искусства», журнальная графика, плакат и футуристическая книга. 26 декабря — советская графика. Наличие мест не подтверждено.",
+      "url": "https://art-klub-agapa.timepad.ru/event/4283396/",
+      "source": "Арт-клуб «Агапа»",
+      "id": "manual-weekly-ai-5dc27e56e14f3c35",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-16",
+      "discovered_at": "2026-12-16",
+      "reviewed_at": ""
+    },
+    {
       "id": "spb-2026-12-19-99eca228d3",
       "status": "approved",
       "kind": "event",
@@ -88060,7 +88473,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-20-85d2021640",
@@ -88469,7 +88884,7 @@
       "discovered_at": "2026-11-20",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -88718,7 +89133,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-21-e67cd97edb",
@@ -89441,6 +89858,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-22-14734cb6da",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "title": "«В бочке, в бутылке, на столе». О традициях винного этикета и подачи вина",
+      "venue": "Библиотека Маяковского",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [],
+      "description": "Как менялась культура подачи вина и почему со временем она стала частью гастрономического искусства? На лекции узнаем, какие вина предпочитали при дворе Людовика XIV и что подавали к столу русские аристократы XIX века. Поговорим о винном этикете, истории винных коллекций и разнообразии способов подачи. Разберёмся, как правила обращения с вином отражали представления об изяществе, гостеприимстве и принадлежности к определённому кругу. Лектор — Наталья Зайцева, историк, искусствовед и культуролог.",
+      "url": "https://t.me/mayakovka/2226",
+      "source": "Библиотека Маяковского — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-16",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-22-ac549b63f4",
       "status": "new",
       "kind": "event",
@@ -89530,7 +89973,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-22-d840639c9f",
@@ -89759,7 +90204,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-23-4bf73af348",
@@ -92427,6 +92874,36 @@
       "availability_checked_at": "2026-12-08"
     },
     {
+      "kind": "open_call",
+      "city": "russia",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "Опен-колл «Начало»",
+      "venue": "Онлайн",
+      "address": "",
+      "price": 0,
+      "price_text": "Подача и участие после отбора бесплатны",
+      "price_type": "free",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "open-call",
+        "иллюстрация",
+        "графика"
+      ],
+      "description": "Для онлайн-выставки в январе 2027 года принимают до трёх работ об истоках и первых шагах. Подходят иллюстрации, графика, живопись, цифровое искусство и фотография. Заявки по 30 декабря через альбом ВКонтакте. Альбом напрямую проверить не удалось.",
+      "url": "https://opencalls.ru/start",
+      "source": "OpenCalls.ru",
+      "id": "manual-weekly-ai-99b1c0d61333db58",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-16",
+      "discovered_at": "2026-12-16",
+      "reviewed_at": ""
+    },
+    {
       "id": "moscow-2026-12-30-422be2d050",
       "status": "rejected",
       "kind": "event",
@@ -92983,7 +93460,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-07",
-      "audience_text": "Opportunity details | The Hepworth Wakefield Ceramics Fair 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hepworth Wakefield Ceramics Fair 2027 Deadline: 05/01/2027 City: Wakefield | Region: West Yorkshire | Country: United Kingdom | The Hepworth Wakefield Report this? Description Opportunity FAQs Make a submission Contact curator We are delighted to announce that our popular Ceramics Fair returns on Saturday 20 and Sunday 21 March 2027. The fair will host over 70 tabletop stalls, featuring a wide variety of ceramic artists and potters. The Ceramics Fair brings together work by ceramic artists and potters working across the UK and provides an opportunity for you to have your work exhibited for sale in front of 3000 people over one weekend*. Applications are welcomed from emerging and established UK based ceramic artists. Whether you make contemporary or traditional ceramics, homeware, sculpture or jewellery, we’d love to hear from you. The weekend will also feature family activities, events and discounted exhibition entry to ensure a well-attended, vibrant event. We welcome and encourage applications from candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. Applications close at midday on Tuesday 5 January 2027 Stall details Standard stall: £220 (including VAT) Please see FAQs and images for further stall information. *Based on 2025 Ceramics Fair visitor figures. Make a submission Contact the curator Who is eligible for this opportunity? We welcome and encourage applications from all UK-based ceramic artists, especially candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. When is the deadline? Midday on Tuesday 5 January 2027. How many works can I submit? Up to 6 examples of your work. Photos of your stall set up would be helpful. How much does it cost? Standard table: £220 (including VAT) A standard offers an ideal space to showcase your designs, you can use display techniques such as tabletop racks, or rails. Includes: Trestle table (H760 W755 L1800) and a chair. Tabletop space only What are the Ceramics Fair opening hours? Saturday 20 & Sunday 21 March 2027, 10am - 5pm both days. Where is the fair taking place? And does the location have disabled access? The Ceramics Fair will take place in the converted mill space adjacent to the gallery, part of the Tileyard North development. Access for set up will be from 1pm on Friday 19 March. The space is fully indoors with access to toilets, WIFI and electricity. Full details regarding set up and take down will be sent in advance of the event. The space has ground floor access with disabled toilet facilities. If you have any concerns about your stall or have access requirements, please let the market organisers know in your application. Will visitors pay to visit for the market? Yes, visitors do pay entry to the Ceramics Fair. Prices are £2.50 in advance / £3.50 on the day. Market entrance is free for those who purchase a full price ticket to the exhibitions at The Hepworth Wakefield as well as for Members and under 18s Do I need insurance? Yes, all stallholders must have Public Liability insurance to the value of £5 million. How much time do I have to set up my stall? Stallholders will have access on Friday19 March and the morning of Saturday 21 March prior to opening at 10am. Further details will be sent to successful stallholders. How are stallholders selected? Exhibitors are selected by a panel comprising The Hepworth Wakefield team members with comprehensive experience in curating, exhibiting, promoting, commissioning, and retailing work by artists and makers at all levels of experience. Exhibitors are selected to ensure that the fair presents a range of styles and approaches to printmaking, working at a range of levels and from all professional and educational backgrounds. We encourage applications from independent artists, collectives and galleries. What press and marketing will The Hepworth Wakefield undertake? Exhibitors will be prominently listed on The Hepworth Wakefield’s website and promoted through a variety of content on the gallery’s sector-leading social media platforms as well as in regular e-newsletters sent to our Members, Patrons and subscribers. The Hepworth Wakefield has a strong track record of securing media coverage for its fairs and markets, offering a further opportunity to profile participants. Media coverage received for previous fairs included Crafts Council, Elle Decoration, The Guardian, Wallpaper* and Yorkshire Post. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open call for Artists Open call for artists \"Architecture of Silence\" Physical work 2D and 3D The Horton, Epsom - February 2027 Marketplace Calling all Artists and Makers! We are planning our next curated arts and craft market, which... Photography Open Call — Independent Luxury House We are a new independent luxury fragrance and skincare house launching in 2027, invites... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | The Hepworth Wakefield Ceramics Fair 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hepworth Wakefield Ceramics Fair 2027 Deadline: 05/01/2027 City: Wakefield | Region: West Yorkshire | Country: United Kingdom | The Hepworth Wakefield Report this? Description Opportunity FAQs Make a submission Contact curator We are delighted to announce that our popular Ceramics Fair returns on Saturday 20 and Sunday 21 March 2027. The fair will host over 70 tabletop stalls, featuring a wide variety of ceramic artists and potters. The Ceramics Fair brings together work by ceramic artists and potters working across the UK and provides an opportunity for you to have your work exhibited for sale in front of 3000 people over one weekend*. Applications are welcomed from emerging and established UK based ceramic artists. Whether you make contemporary or traditional ceramics, homeware, sculpture or jewellery, we’d love to hear from you. The weekend will also feature family activities, events and discounted exhibition entry to ensure a well-attended, vibrant event. We welcome and encourage applications from candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. Applications close at midday on Tuesday 5 January 2027 Stall details Standard stall: £220 (including VAT) Please see FAQs and images for further stall information. *Based on 2025 Ceramics Fair visitor figures. Make a submission Contact the curator Who is eligible for this opportunity? We welcome and encourage applications from all UK-based ceramic artists, especially candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. When is the deadline? Midday on Tuesday 5 January 2027. How many works can I submit? Up to 6 examples of your work. Photos of your stall set up would be helpful. How much does it cost? Standard table: £220 (including VAT) A standard offers an ideal space to showcase your designs, you can use display techniques such as tabletop racks, or rails. Includes: Trestle table (H760 W755 L1800) and a chair. Tabletop space only What are the Ceramics Fair opening hours? Saturday 20 & Sunday 21 March 2027, 10am - 5pm both days. Where is the fair taking place? And does the location have disabled access? The Ceramics Fair will take place in the converted mill space adjacent to the gallery, part of the Tileyard North development. Access for set up will be from 1pm on Friday 19 March. The space is fully indoors with access to toilets, WIFI and electricity. Full details regarding set up and take down will be sent in advance of the event. The space has ground floor access with disabled toilet facilities. If you have any concerns about your stall or have access requirements, please let the market organisers know in your application. Will visitors pay to visit for the market? Yes, visitors do pay entry to the Ceramics Fair. Prices are £2.50 in advance / £3.50 on the day. Market entrance is free for those who purchase a full price ticket to the exhibitions at The Hepworth Wakefield as well as for Members and under 18s Do I need insurance? Yes, all stallholders must have Public Liability insurance to the value of £5 million. How much time do I have to set up my stall? Stallholders will have access on Friday19 March and the morning of Saturday 21 March prior to opening at 10am. Further details will be sent to successful stallholders. How are stallholders selected? Exhibitors are selected by a panel comprising The Hepworth Wakefield team members with comprehensive experience in curating, exhibiting, promoting, commissioning, and retailing work by artists and makers at all levels of experience. Exhibitors are selected to ensure that the fair presents a range of styles and approaches to printmaking, working at a range of levels and from all professional and educational backgrounds. We encourage applications from independent artists, collectives and galleries. What press and marketing will The Hepworth Wakefield undertake? Exhibitors will be prominently listed on The Hepworth Wakefield’s website and promoted through a variety of content on the gallery’s sector-leading social media platforms as well as in regular e-newsletters sent to our Members, Patrons and subscribers. The Hepworth Wakefield has a strong track record of securing media coverage for its fairs and markets, offering a further opportunity to profile participants. Media coverage received for previous fairs included Crafts Council, Elle Decoration, The Guardian, Wallpaper* and Yorkshire Post. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -93014,7 +93491,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-07",
-      "audience_text": "Opportunity details | The Hepworth Wakefield: Rhubarb Festival 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hepworth Wakefield: Rhubarb Festival 2027 Deadline: 05/01/2027 City: Wakefield | Region: West Yorkshire | Country: United Kingdom | The Hepworth Wakefield Report this? Description Opportunity FAQs Make a submission Contact curator In celebration of Wakefield’s most famous vegetable - and to coincide with the city’s annual Rhubarb Festival - The Hepworth Wakefield hosts a large-scale makers market with up to 60 stalls at our neighbouring venue Tileyard North. The three-day market will take place at Tileyard North on Friday 20, Saturday 20 and Sunday 21 February 2027 and will feature up to 60 stalls curated by The Hepworth Wakefield. Tileyard North will organise live demonstrations and talks from makers, artisans and local chefs during the weekend to celebrate the arrival of rhubarb in Wakefield. Applications are welcomed from independent artists, designers, makers and producers who make and/or sell artisan food and drink, ceramics, homeware, jewellery, plants, prints and textiles. We are keen to hear from makers who are inspired by the arrival of spring and the rhubarb season. From seasonal colour palettes, botanical motifs and nature-inspired designs, locally sourced ingredients and, of course, anything and everything green and pink! Inside the market will be the opportunity for makers to run demonstrations of their processes and techniques on our Pink Stage run by the team at Tileyard North. If you are interested in being selected for a demonstration during the event please do let us know in your submission form. The weekend will also feature a rhubarb-themed menu in The Hepworth Wakefield café, family activities, street food and live music at Tileyard North to ensure a well-attended, vibrant event. Why rhubarb? The Hepworth Wakefield sits at the heart of the Rhubarb Triangle, the nine square miles between Wakefield, Morley and Rothwell that is famous for producing early forced rhubarb! We welcome and encourage applications from candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. Applications close at midday on Tuesday 5 January 2027 Stalls will be notified of a confirmed place w/c 11 January 2027 Stall details Standard stall: £200 (including VAT) Please see FAQs and images for further stall information. Make a submission Contact the curator Who is eligible for this opportunity? We welcome and encourage applications from all UK-based ceramic artists, especially candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. When is the deadline? Midday on Tuesday 5 January 2027. How many works can I submit? Up to 6 examples of your work. Photos of your stall set up would be helpful. How much does it cost? Standard Table: £200 (including VAT) This fee is for 3 days trading at our Rhubarb themed market, Friday - Sunday in line with the wider programming for Wakefield Rhubarb Festival across the city. A standard offers an ideal space to showcase your designs, you can use display techniques such as tabletop racks, or rails. Includes: Trestle table (H760 W755 L1800) and a chair. Tabletop space only What are the Rhubarb Market opening hours? Friday 19, Saturday 20 & Sunday 21 February, 10 am - 5 pm both days. Where is the fair taking place? And does the location have disabled access? The fair will take place in the converted mill space adjacent to the gallery, part of the Tileyard North development. The space is fully indoors with access to toilets, WIFI and electricity. Full details regarding set up and take down will be sent in advance of the event. The space has ground floor access with disabled toilet facilities. If you have any concerns about your stall or have access requirements, please let the market organisers know in your application. Will visitors pay to visit for the market? Yes, visitors do pay entry to the fair, the prices are £2.50 in advance / £3.50 on the day. Market entrance is free for those who purchase a full price ticket to the exhibitions at The Hepworth Wakefield and for Members and under 18s Do I need insurance? Yes, all stallholders must have Public Liability insurance to the value of £5 million. How are stallholders selected? Exhibitors are selected by a panel comprising The Hepworth Wakefield team members with comprehensive experience in curating, exhibiting, promoting, commissioning, and retailing work by artists and makers at all levels of experience. Exhibitors are selected to ensure that the fair presents a range of styles and approaches to printmaking, working at a range of levels and from all professional and educational backgrounds. We encourage applications from independent artists, collectives and galleries. What press and marketing will The Hepworth Wakefield undertake? Exhibitors will be prominently listed on The Hepworth Wakefield’s website and promoted through a variety of content on the gallery’s sector-leading social media platforms, as well as in regular e-newsletters sent to our Members, Patrons and subscribers. The Hepworth Wakefield has a strong track record of securing media coverage for its fairs and markets, offering a further opportunity to profile participants. Media coverage received for previous fairs included Crafts Council, Elle Decoration, The Guardian, Wallpaper* and Yorkshire Post. Do I need to make Rhubarb Specific products for this event? The event will showcase makers and businesses whose branding and products fit the theme of celebrating seasonal and local produce including the region's famous Rhubarb, the Rhubarb Triangle or the arrival of early spring. We encourage stallholders to theme your stall with rhubarb-inspired colours (pinks and greens) however we do not require makers to create new stock specifically for this event. How to get involved in a talk or demo? The team from Tileyard North will be arranging live talks and demonstrations during the event. If you are interested in offering a demo please do let us know in your application and if selected the team from Tileyard will be in touch to liaise with you after you receive your stall offer. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open call for Artists Open call for artists \"Architecture of Silence\" Physical work 2D and 3D The Horton, Epsom - February 2027 Marketplace Calling all Artists and Makers! We are planning our next curated arts and craft market, which... Photography Open Call — Independent Luxury House We are a new independent luxury fragrance and skincare house launching in 2027, invites... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | The Hepworth Wakefield: Rhubarb Festival 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hepworth Wakefield: Rhubarb Festival 2027 Deadline: 05/01/2027 City: Wakefield | Region: West Yorkshire | Country: United Kingdom | The Hepworth Wakefield Report this? Description Opportunity FAQs Make a submission Contact curator In celebration of Wakefield’s most famous vegetable - and to coincide with the city’s annual Rhubarb Festival - The Hepworth Wakefield hosts a large-scale makers market with up to 60 stalls at our neighbouring venue Tileyard North. The three-day market will take place at Tileyard North on Friday 20, Saturday 20 and Sunday 21 February 2027 and will feature up to 60 stalls curated by The Hepworth Wakefield. Tileyard North will organise live demonstrations and talks from makers, artisans and local chefs during the weekend to celebrate the arrival of rhubarb in Wakefield. Applications are welcomed from independent artists, designers, makers and producers who make and/or sell artisan food and drink, ceramics, homeware, jewellery, plants, prints and textiles. We are keen to hear from makers who are inspired by the arrival of spring and the rhubarb season. From seasonal colour palettes, botanical motifs and nature-inspired designs, locally sourced ingredients and, of course, anything and everything green and pink! Inside the market will be the opportunity for makers to run demonstrations of their processes and techniques on our Pink Stage run by the team at Tileyard North. If you are interested in being selected for a demonstration during the event please do let us know in your submission form. The weekend will also feature a rhubarb-themed menu in The Hepworth Wakefield café, family activities, street food and live music at Tileyard North to ensure a well-attended, vibrant event. Why rhubarb? The Hepworth Wakefield sits at the heart of the Rhubarb Triangle, the nine square miles between Wakefield, Morley and Rothwell that is famous for producing early forced rhubarb! We welcome and encourage applications from candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. Applications close at midday on Tuesday 5 January 2027 Stalls will be notified of a confirmed place w/c 11 January 2027 Stall details Standard stall: £200 (including VAT) Please see FAQs and images for further stall information. Make a submission Contact the curator Who is eligible for this opportunity? We welcome and encourage applications from all UK-based ceramic artists, especially candidates who are underrepresented within the arts sector. The Hepworth Wakefield is Disability Confident Committed and we have pledged to ensure that disabled people have the opportunities to fulfil their potential and realise their aspirations within our organisation. When is the deadline? Midday on Tuesday 5 January 2027. How many works can I submit? Up to 6 examples of your work. Photos of your stall set up would be helpful. How much does it cost? Standard Table: £200 (including VAT) This fee is for 3 days trading at our Rhubarb themed market, Friday - Sunday in line with the wider programming for Wakefield Rhubarb Festival across the city. A standard offers an ideal space to showcase your designs, you can use display techniques such as tabletop racks, or rails. Includes: Trestle table (H760 W755 L1800) and a chair. Tabletop space only What are the Rhubarb Market opening hours? Friday 19, Saturday 20 & Sunday 21 February, 10 am - 5 pm both days. Where is the fair taking place? And does the location have disabled access? The fair will take place in the converted mill space adjacent to the gallery, part of the Tileyard North development. The space is fully indoors with access to toilets, WIFI and electricity. Full details regarding set up and take down will be sent in advance of the event. The space has ground floor access with disabled toilet facilities. If you have any concerns about your stall or have access requirements, please let the market organisers know in your application. Will visitors pay to visit for the market? Yes, visitors do pay entry to the fair, the prices are £2.50 in advance / £3.50 on the day. Market entrance is free for those who purchase a full price ticket to the exhibitions at The Hepworth Wakefield and for Members and under 18s Do I need insurance? Yes, all stallholders must have Public Liability insurance to the value of £5 million. How are stallholders selected? Exhibitors are selected by a panel comprising The Hepworth Wakefield team members with comprehensive experience in curating, exhibiting, promoting, commissioning, and retailing work by artists and makers at all levels of experience. Exhibitors are selected to ensure that the fair presents a range of styles and approaches to printmaking, working at a range of levels and from all professional and educational backgrounds. We encourage applications from independent artists, collectives and galleries. What press and marketing will The Hepworth Wakefield undertake? Exhibitors will be prominently listed on The Hepworth Wakefield’s website and promoted through a variety of content on the gallery’s sector-leading social media platforms, as well as in regular e-newsletters sent to our Members, Patrons and subscribers. The Hepworth Wakefield has a strong track record of securing media coverage for its fairs and markets, offering a further opportunity to profile participants. Media coverage received for previous fairs included Crafts Council, Elle Decoration, The Guardian, Wallpaper* and Yorkshire Post. Do I need to make Rhubarb Specific products for this event? The event will showcase makers and businesses whose branding and products fit the theme of celebrating seasonal and local produce including the region's famous Rhubarb, the Rhubarb Triangle or the arrival of early spring. We encourage stallholders to theme your stall with rhubarb-inspired colours (pinks and greens) however we do not require makers to create new stock specifically for this event. How to get involved in a talk or demo? The team from Tileyard North will be arranging live talks and demonstrations during the event. If you are interested in offering a demo please do let us know in your application and if selected the team from Tileyard will be in touch to liaise with you after you receive your stall offer. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -93750,7 +94227,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-11",
-      "audience_text": "Opportunity details | The Familiar and the Strange | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Familiar and the Strange Deadline: 10/01/2027 Region: London | Country: United Kingdom | Cista Arts Report this? Description Opportunity FAQs Make a submission Contact curator What happens when the familiar becomes strange, or the strange becomes familiar? CISTA ARTS invites artists worldwide to submit work for The Familiar and the Strange, its 56th international online group exhibition, taking place from 1–28 February 2027. Open to all visual art disciplines, the exhibition explores how artistic practice can transform everyday experiences, challenge established perceptions and reveal the unexpected within the familiar. The Familiar and the Strange Exhibition Theme: What happens when the familiar becomes strange, or the strange becomes familiar? The things we encounter every day — objects, faces, places and routines — often become so familiar that we stop looking at them closely. Yet a subtle shift in perspective, context or experience can transform the ordinary into something unexpected. Equally, what initially appears strange or unfamiliar may gradually become recognisable, intimate or meaningful. For its 56th international group exhibition, CISTA ARTS invites artists to explore the relationship between the familiar and the strange, questioning how we perceive, interpret and experience the world around us. The exhibition welcomes diverse interpretations of this theme, from the transformation of everyday objects and environments to explorations of identity, memory, cultural encounters, imagined worlds and the uncanny. Artists may investigate how familiar forms acquire new meanings, how unexpected encounters challenge established perceptions, or how the boundaries between recognition and unfamiliarity shift through artistic practice. Rather than defining the strange as something entirely separate from everyday life, the exhibition considers how familiarity and unfamiliarity can coexist within the same image, object, place or experience. We welcome submissions from artists worldwide, working across all visual art disciplines, including painting, drawing, sculpture, photography, printmaking, collage, textiles, installation, digital art and mixed media. Existing artworks that resonate with the exhibition’s theme are welcome. Who can apply? The call is open to artists internationally and at all stages of their careers. We welcome submissions across a broad range of media, including: Painting, drawing, photography, sculpture, ceramics, textiles, printmaking, collage, installation, moving image, digital art, sound, performance, mixed media and interdisciplinary practices. Both existing and newly created works are welcome, provided they engage meaningfully with the exhibition theme. Dates: Submission Deadline: 10 January 2027 Exhibition Dates: 1–28 February 2027 Submission Guidelines: We are keen to learn about you! Please submit the following: Contact information (full name, email, mobile) Details of the artworks (title, size, medium, year, price) Artist statement (max 100 words on how your work relates to the theme) Short biography (max 100 words, third-person) Up to 4 sample images of your work Please note: Only two artworks per artist will be selected for exhibition. Selected Participants Will Receive: Exhibition of your work on the CISTA ARTS online platform (1-28 February 2026) Inclusion in a limited edition, professionally produced paperback catalogue (UK-based) + complimentary PDF copy No commission taken on sales Daily social media features in our Meet the Artist series Exhibition placement on our homepage + archived access after close Direct links to your website or social media in all features Certificate of participation Participation Fee: £30 for one accepted artwork | £50 for two accepted artworks Applying to this exhibition opportunity is free. Participation Fee Benefits: Selected artists will have their work exhibited online for the full month on our homepage, included in a professionally produced printed and digital exhibition catalogue, featured in daily social media promotion under our ‘Meet the Artist’ series, and receive a certificate of participation. CISTA ARTS takes no commission on sales. Digital Exposure and Reach: We currently have over 12.3K followers on Instagram, in addition to a Facebook audience and a mailing list of over 2K subscribers. Our online exhibitions attract between 1,200–1,800 unique visitors, and our website receives more than 4,000 visits per month. Each participating artist will be permanently featured on our Past Exhibitions page, with direct links to their own website or social media for continued exposure. Exhibition Access: The exhibition is fully accessible to the public via our official website, with no login or fee required. Exhibition History: Since our founding in 2018, CISTA ARTS has organised over 50 solo and group exhibitions, both online and in hybrid formats. Our platform is designed to support emerging and mid-career artists across borders, particularly those facing visa and mobility restrictions. Artist Feedback: We have received consistently positive reviews from artists who have worked with us, with many praising our professionalism, communication, and the quality of our exhibitions. These testimonials can be viewed on our Google Reviews page. About Us: Based in London, CISTA ARTS is an independent, artist-led curatorial platform dedicated to inclusive programming, cross-cultural dialogue, and supporting underrepresented voices in contemporary visual art. Make a submission Contact the curator Who is eligible for this opportunity? Artists of all mediums and from all countries are welcome to apply, including painters, sculptors, photographers, designers, and video artists. When is the deadline? 10 January 2027. How many works can I submit? The sample of your work should be up to 4 images. Please note only two artworks from each artist will be exhibited. When is the delivery date? This is an online exhibition, there is no delivery date. How much does it cost? Applying to this exhibition opportunity is free; if your work is accepted, there will be a £30 fee for one accepted artwork and a £50 fee for two accepted artworks. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open call for Artists Open call for artists \"Architecture of Silence\" Physical work 2D and 3D The Horton, Epsom - February 2027 Marketplace Calling all Artists and Makers! We are planning our next curated arts and craft market, which... Photography Open Call — Independent Luxury House We are a new independent luxury fragrance and skincare house launching in 2027, invites... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | The Familiar and the Strange | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Familiar and the Strange Deadline: 10/01/2027 Region: London | Country: United Kingdom | Cista Arts Report this? Description Opportunity FAQs Make a submission Contact curator What happens when the familiar becomes strange, or the strange becomes familiar? CISTA ARTS invites artists worldwide to submit work for The Familiar and the Strange, its 56th international online group exhibition, taking place from 1–28 February 2027. Open to all visual art disciplines, the exhibition explores how artistic practice can transform everyday experiences, challenge established perceptions and reveal the unexpected within the familiar. The Familiar and the Strange Exhibition Theme: What happens when the familiar becomes strange, or the strange becomes familiar? The things we encounter every day — objects, faces, places and routines — often become so familiar that we stop looking at them closely. Yet a subtle shift in perspective, context or experience can transform the ordinary into something unexpected. Equally, what initially appears strange or unfamiliar may gradually become recognisable, intimate or meaningful. For its 56th international group exhibition, CISTA ARTS invites artists to explore the relationship between the familiar and the strange, questioning how we perceive, interpret and experience the world around us. The exhibition welcomes diverse interpretations of this theme, from the transformation of everyday objects and environments to explorations of identity, memory, cultural encounters, imagined worlds and the uncanny. Artists may investigate how familiar forms acquire new meanings, how unexpected encounters challenge established perceptions, or how the boundaries between recognition and unfamiliarity shift through artistic practice. Rather than defining the strange as something entirely separate from everyday life, the exhibition considers how familiarity and unfamiliarity can coexist within the same image, object, place or experience. We welcome submissions from artists worldwide, working across all visual art disciplines, including painting, drawing, sculpture, photography, printmaking, collage, textiles, installation, digital art and mixed media. Existing artworks that resonate with the exhibition’s theme are welcome. Who can apply? The call is open to artists internationally and at all stages of their careers. We welcome submissions across a broad range of media, including: Painting, drawing, photography, sculpture, ceramics, textiles, printmaking, collage, installation, moving image, digital art, sound, performance, mixed media and interdisciplinary practices. Both existing and newly created works are welcome, provided they engage meaningfully with the exhibition theme. Dates: Submission Deadline: 10 January 2027 Exhibition Dates: 1–28 February 2027 Submission Guidelines: We are keen to learn about you! Please submit the following: Contact information (full name, email, mobile) Details of the artworks (title, size, medium, year, price) Artist statement (max 100 words on how your work relates to the theme) Short biography (max 100 words, third-person) Up to 4 sample images of your work Please note: Only two artworks per artist will be selected for exhibition. Selected Participants Will Receive: Exhibition of your work on the CISTA ARTS online platform (1-28 February 2026) Inclusion in a limited edition, professionally produced paperback catalogue (UK-based) + complimentary PDF copy No commission taken on sales Daily social media features in our Meet the Artist series Exhibition placement on our homepage + archived access after close Direct links to your website or social media in all features Certificate of participation Participation Fee: £30 for one accepted artwork | £50 for two accepted artworks Applying to this exhibition opportunity is free. Participation Fee Benefits: Selected artists will have their work exhibited online for the full month on our homepage, included in a professionally produced printed and digital exhibition catalogue, featured in daily social media promotion under our ‘Meet the Artist’ series, and receive a certificate of participation. CISTA ARTS takes no commission on sales. Digital Exposure and Reach: We currently have over 12.3K followers on Instagram, in addition to a Facebook audience and a mailing list of over 2K subscribers. Our online exhibitions attract between 1,200–1,800 unique visitors, and our website receives more than 4,000 visits per month. Each participating artist will be permanently featured on our Past Exhibitions page, with direct links to their own website or social media for continued exposure. Exhibition Access: The exhibition is fully accessible to the public via our official website, with no login or fee required. Exhibition History: Since our founding in 2018, CISTA ARTS has organised over 50 solo and group exhibitions, both online and in hybrid formats. Our platform is designed to support emerging and mid-career artists across borders, particularly those facing visa and mobility restrictions. Artist Feedback: We have received consistently positive reviews from artists who have worked with us, with many praising our professionalism, communication, and the quality of our exhibitions. These testimonials can be viewed on our Google Reviews page. About Us: Based in London, CISTA ARTS is an independent, artist-led curatorial platform dedicated to inclusive programming, cross-cultural dialogue, and supporting underrepresented voices in contemporary visual art. Make a submission Contact the curator Who is eligible for this opportunity? Artists of all mediums and from all countries are welcome to apply, including painters, sculptors, photographers, designers, and video artists. When is the deadline? 10 January 2027. How many works can I submit? The sample of your work should be up to 4 images. Please note only two artworks from each artist will be exhibited. When is the delivery date? This is an online exhibition, there is no delivery date. How much does it cost? Applying to this exhibition opportunity is free; if your work is accepted, there will be a £30 fee for one accepted artwork and a £50 fee for two accepted artworks. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -93785,7 +94262,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "russia-2027-01-10-c72d7265f1",
@@ -94007,7 +94486,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-11-beb6d7fb4b",
@@ -94322,7 +94803,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-08",
-      "audience_text": "Opportunity details | The Poetry of Color - Virtual 3D Exhibition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Poetry of Color - Virtual 3D Exhibition Deadline: 15/01/2027 Country: Germany | Lana-Chiara G. Report this? Description Opportunity FAQs Make a submission Contact curator Light Bear Gallery invites artists from around the world to share their personal perspectives on the theme \"The Poetry of Color\". The subject may be approached through portraiture, figurative art, abstraction, symbolism, or experimental forms. Artists from all backgrounds and at all stages of their careers are welcome to apply. We accept works in a wide range of media and techniques, including painting, drawing, collage, digital art, photography, and sculpture. Worldwide Artist OPEN CALL DEADLINE FOR SUBMISSIONS: January 15, 2027 The POETRY of COLOR - Virtual 3D Exhibition Color is a powerful language of artistic expression — evoking emotions, shaping perceptions, and transforming the way we experience the world. This exhibition explores the endless possibilities of color in contemporary art: its moods, contrasts, harmonies, symbolism, and expressive power, as well as the ways artists use color to communicate ideas, tell stories, challenge conventions, and create new visual worlds. ​ We are now accepting submissions for „The Poetry of Color“, our virtual 3D group exhibition. We invite artists from around the world to share their personal perspectives on the theme COLOR. The subject may be approached through portraiture, figurative art, abstraction, symbolism, or experimental forms. Artists from all backgrounds and at all stages of their careers are welcome to apply. We accept works in a wide range of media and techniques, including painting, drawing, collage, digital art, photography, and sculpture. We are looking for diverse artistic voices, individual interpretations, and distinctive approaches to the theme.​ There is no application fee. Please feel free to submit your work for consideration. If selected, a €35 processing fee per artist will apply to cover the costs of preparing and presenting the work in the virtual exhibition. Our team and curator will review all submissions, and selected artists will be notified after the selection process.​ Awards​ Five prizes will be awarded at the conclusion of the exhibition. The winners will receive certificates and will be prominently featured in the exhibition's video guide. ​ Social Media Bonus​ All artists selected for the exhibition will be featured on our Instagram account which currently has 10,200+ followers.​ Virtual Exhibition​ „The Poetry of Color“ is a virtual 3D exhibition, so no physical artworks are required. Selected works will be presented digitally within the virtual exhibition space. Artists are welcome to sell their works during and after the exhibition. We charge 0% commission on sales. Any inquiries regarding the purchase of an artwork will be forwarded directly to the respective artist.​ ​DEADLINE FOR SUBMISSIONS: January 15, 2027 EXHIBITION DATES : March 01 - March 31, 2027​ How to Apply​ Please send us: Up to 3 artwork images in high-quality JPEG format. We will select one or two works for the exhibition. Please name each file with the title of the corresponding artwork (e.g. Untitled.jpg). Artwork details: title, dimensions, medium/technique, and price (e.g. Untitled, 50 × 70 cm, oil on canvas, €500). A brief artist bio (maximum 100 words, preferably written in the third person). Your website and social media links, if applicable. Please note: Political, pornographic, or hate-related artworks will not be accepted. Applications must be submitted in English. Selection​ All submitted works will be reviewed by our team and curator. The selection will take into consideration the work's creativity, originality, artistic quality, and relevance to the exhibition theme. If You Are Selected​ ​Selected artists will receive a confirmation email with a link to pay the €35 processing fee. Payment can also be made by bank transfer. We will also ask selected artists to provide a statement confirming that they are the author of the submitted artwork and that the work does not infringe the rights of any third party.​ Copyright​ Artists retain full copyright and ownership of their artworks and submitted images. About Light Bear Gallery We are the creative team behind Light Bear Gallery. ​Previously, we worked in collaboration with the non-profit organization ZMO-Regionalverband Dresden e.V., with whom we developed and presented virtual 3D exhibitions through the online Gallery Omnibus in 2023 and 2024. ​ Today, we are continuing this project independently, guided by a clear vision: to create a high-quality, atmospheric platform for contemporary artists from around the world. Our 3D virtual exhibitions bring the gallery experience to your home, showcasing creativity and innovation. Make a submission Contact the curator Who is eligible for this opportunity? Internationel artists from all backgrounds and at all stages of their careers are welcome to apply. We accept works in a wide range of media and techniques, including painting, drawing, collage, digital art, photography, textil, ceramic and sculpture. When is the deadline? January 15, 2027 How many works can I submit? Up to 3 artworks. How much does it cost? There is no application fee. Please feel free to submit your work for consideration. If selected, there is a €35 processing fee per artist. Are there payments to artists? No. What happens if my proposal is chosen? If selected, each artist will be required to sign an agreement with the gallery. A €35 processing fee per artist will apply to cover the costs of preparing and presenting the work in the virtual exhibition. Selected artists will be notified after the selection process. Awards: Five prizes will be awarded at the conclusion of the exhibition. The winners will receive certificates and will be prominently featured in the exhibition's video guide. How do you decide on proposals? All submitted works will be reviewed by Light Bear Gallery team and curator. What are the selection criteria? The selection will take into consideration the work's creativity, originality, artistic quality, and relevance to the exhibition theme. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open call for Artists Open call for artists \"Architecture of Silence\" Physical work 2D and 3D The Horton, Epsom - February 2027 Marketplace Calling all Artists and Makers! We are planning our next curated arts and craft market, which... Photography Open Call — Independent Luxury House We are a new independent luxury fragrance and skincare house launching in 2027, invites... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | The Poetry of Color - Virtual 3D Exhibition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Poetry of Color - Virtual 3D Exhibition Deadline: 15/01/2027 Country: Germany | Lana-Chiara G. Report this? Description Opportunity FAQs Make a submission Contact curator Light Bear Gallery invites artists from around the world to share their personal perspectives on the theme \"The Poetry of Color\". The subject may be approached through portraiture, figurative art, abstraction, symbolism, or experimental forms. Artists from all backgrounds and at all stages of their careers are welcome to apply. We accept works in a wide range of media and techniques, including painting, drawing, collage, digital art, photography, and sculpture. Worldwide Artist OPEN CALL DEADLINE FOR SUBMISSIONS: January 15, 2027 The POETRY of COLOR - Virtual 3D Exhibition Color is a powerful language of artistic expression — evoking emotions, shaping perceptions, and transforming the way we experience the world. This exhibition explores the endless possibilities of color in contemporary art: its moods, contrasts, harmonies, symbolism, and expressive power, as well as the ways artists use color to communicate ideas, tell stories, challenge conventions, and create new visual worlds. ​ We are now accepting submissions for „The Poetry of Color“, our virtual 3D group exhibition. We invite artists from around the world to share their personal perspectives on the theme COLOR. The subject may be approached through portraiture, figurative art, abstraction, symbolism, or experimental forms. Artists from all backgrounds and at all stages of their careers are welcome to apply. We accept works in a wide range of media and techniques, including painting, drawing, collage, digital art, photography, and sculpture. We are looking for diverse artistic voices, individual interpretations, and distinctive approaches to the theme.​ There is no application fee. Please feel free to submit your work for consideration. If selected, a €35 processing fee per artist will apply to cover the costs of preparing and presenting the work in the virtual exhibition. Our team and curator will review all submissions, and selected artists will be notified after the selection process.​ Awards​ Five prizes will be awarded at the conclusion of the exhibition. The winners will receive certificates and will be prominently featured in the exhibition's video guide. ​ Social Media Bonus​ All artists selected for the exhibition will be featured on our Instagram account which currently has 10,200+ followers.​ Virtual Exhibition​ „The Poetry of Color“ is a virtual 3D exhibition, so no physical artworks are required. Selected works will be presented digitally within the virtual exhibition space. Artists are welcome to sell their works during and after the exhibition. We charge 0% commission on sales. Any inquiries regarding the purchase of an artwork will be forwarded directly to the respective artist.​ ​DEADLINE FOR SUBMISSIONS: January 15, 2027 EXHIBITION DATES : March 01 - March 31, 2027​ How to Apply​ Please send us: Up to 3 artwork images in high-quality JPEG format. We will select one or two works for the exhibition. Please name each file with the title of the corresponding artwork (e.g. Untitled.jpg). Artwork details: title, dimensions, medium/technique, and price (e.g. Untitled, 50 × 70 cm, oil on canvas, €500). A brief artist bio (maximum 100 words, preferably written in the third person). Your website and social media links, if applicable. Please note: Political, pornographic, or hate-related artworks will not be accepted. Applications must be submitted in English. Selection​ All submitted works will be reviewed by our team and curator. The selection will take into consideration the work's creativity, originality, artistic quality, and relevance to the exhibition theme. If You Are Selected​ ​Selected artists will receive a confirmation email with a link to pay the €35 processing fee. Payment can also be made by bank transfer. We will also ask selected artists to provide a statement confirming that they are the author of the submitted artwork and that the work does not infringe the rights of any third party.​ Copyright​ Artists retain full copyright and ownership of their artworks and submitted images. About Light Bear Gallery We are the creative team behind Light Bear Gallery. ​Previously, we worked in collaboration with the non-profit organization ZMO-Regionalverband Dresden e.V., with whom we developed and presented virtual 3D exhibitions through the online Gallery Omnibus in 2023 and 2024. ​ Today, we are continuing this project independently, guided by a clear vision: to create a high-quality, atmospheric platform for contemporary artists from around the world. Our 3D virtual exhibitions bring the gallery experience to your home, showcasing creativity and innovation. Make a submission Contact the curator Who is eligible for this opportunity? Internationel artists from all backgrounds and at all stages of their careers are welcome to apply. We accept works in a wide range of media and techniques, including painting, drawing, collage, digital art, photography, textil, ceramic and sculpture. When is the deadline? January 15, 2027 How many works can I submit? Up to 3 artworks. How much does it cost? There is no application fee. Please feel free to submit your work for consideration. If selected, there is a €35 processing fee per artist. Are there payments to artists? No. What happens if my proposal is chosen? If selected, each artist will be required to sign an agreement with the gallery. A €35 processing fee per artist will apply to cover the costs of preparing and presenting the work in the virtual exhibition. Selected artists will be notified after the selection process. Awards: Five prizes will be awarded at the conclusion of the exhibition. The winners will receive certificates and will be prominently featured in the exhibition's video guide. How do you decide on proposals? All submitted works will be reviewed by Light Bear Gallery team and curator. What are the selection criteria? The selection will take into consideration the work's creativity, originality, artistic quality, and relevance to the exhibition theme. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -94408,6 +94889,35 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-12"
+    },
+    {
+      "id": "russia-2027-01-15-969fc70d9d",
+      "status": "check",
+      "kind": "open_call",
+      "city": "russia",
+      "date": "2027-01-15",
+      "time": "",
+      "title": "Шестой опен-колл Зверевского центра для кураторов",
+      "venue": "Ewert",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "open-call"
+      ],
+      "description": "Кураторы могут предложить выставочный или экспериментальный проект для показа в московском зале у Бауманской.",
+      "url": "https://t.me/zverevcenter/2637",
+      "source": "Ewert — возможности для художников",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-16",
+      "audience_text": "Шестой опен-колл Зверевского центра для кураторов | Эверт Перейти к содержимому Эверт Афиша Журнал Конкурсы Эверт Конкурсы Шестой опен-колл Зверевского центра для кураторов конкурс Шестой опен-колл Зверевского центра для кураторов Приём заявок до 15 января 2027 ↓ Кураторы могут предложить выставочный или экспериментальный проект для показа в московском зале у Бауманской. О конкурсе Кто может участвовать Зверевский центр свободного искусства приглашает кураторов предложить выставку на сезон 2027 года. Центр открыт к экспериментальным проектам и принимает заявки без заданной темы или перечня медиумов. Что получает участник Для отобранных выставок центр предоставляет зал в Москве у метро «Бауманская», помогает с анонсированием, монтажом и техническими вопросами. Бюджет на реализацию проекта центр не выделяет. Он печатает афиши и при необходимости помогает с фуршетом. В зале есть один проектор. Остальное оборудование для показа цифровых работ команда проекта ищет самостоятельно. Она также обеспечивает особый уход за хрупкими или ценными работами, если он необходим. Во время выставки в зале могут проходить литературные и другие мероприятия центра. Что подготовить Заполненную анкету . В имени файла укажите фамилию, телефон и название проекта. В той же папке есть план зала. Презентацию проекта в PDF до 10 МБ с описанием идеи и визуальными материалами: эскизами, набросками или примерами работ. Оба файла отправьте на zverevgallery@gmail.com с темой письма «open call 2027». Для кого кураторы Что дают выставка Как подать заявку Приём заявок до 15 января 2027 Перейти к конкурсу → Все конкурсы Афиша на почту Раз в неделю, без спама. Сайт Email Подписаться Согласен на обработку персональных данных и получение писем. Эверт Афиша, карта и журнал современного искусства. О проекте Институции Художники и кураторы Контакты Политика конфиденциальности",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-17-5ea67f5e11",
@@ -94992,6 +95502,35 @@
       "reviewed_at": "2026-11-03"
     },
     {
+      "id": "russia-2027-02-01-c41e110b40",
+      "status": "check",
+      "kind": "open_call",
+      "city": "russia",
+      "date": "2027-02-01",
+      "time": "",
+      "title": "Резиденция MaxArt в Перми. 14-й и 15-й сезоны",
+      "venue": "Ewert",
+      "address": "",
+      "price": 60000,
+      "price_text": "60000 ₽",
+      "registration": true,
+      "categories": [
+        "open-call"
+      ],
+      "description": "Художники из России и стран СНГ могут предложить проект о Перми и получить мастерскую, жильё и грант на работу в городе.",
+      "url": "https://maxart-residence.tilda.ws/",
+      "source": "Ewert — возможности для художников",
+      "checked_at": "",
+      "review_reason": "primary_source_required",
+      "discovered_at": "2026-12-16",
+      "audience_text": "Резиденция MaxArt в Перми. 14-й и 15-й сезоны | Эверт Перейти к содержимому Эверт Афиша Журнал Конкурсы Эверт Конкурсы Резиденция MaxArt в Перми. 14-й и 15-й сезоны грант Резиденция MaxArt в Перми. 14-й и 15-й сезоны Приём заявок до 1 февраля 2027 ↓ Художники из России и стран СНГ могут предложить проект о Перми и получить мастерскую, жильё и грант на работу в городе. О конкурсе Кто может участвовать Фонд современного искусства MaxArt приглашает художников из России и стран СНГ от 21 года. Подать заявку можно самостоятельно или вдвоём. Фонд принимает проекты в разных медиумах и уделяет особое внимание работе с природной, культурной или социальной средой Перми. При отборе экспертный совет учитывает портфолио, CV и возможность реализовать проект за время резиденции. Когда проходит резиденция Приём заявок открылся 14 декабря 2026 года. Результаты объявят 9 февраля. 14-й сезон пройдёт с 15 февраля по 1 апреля, 15-й — с 15 апреля по 1 июня 2027 года. Что получает участник Фонд предоставляет отдельную комнату, мастерскую и кураторское сопровождение. В программу входят поездки по Пермскому краю, связанные с темами проектов резидентов. Грант составляет 60 000 рублей и включает расходы на производство. Материалы резидент закупает самостоятельно. Фонд возмещает до 10 000 рублей за проезд в каждую сторону по подтверждающим документам и покрывает до 5 000 рублей на отправку созданных в резиденции работ. Резидент проводит приветственное мероприятие и представляет проект публике к завершению сезона. Формат показа обсуждают с командой фонда. Это может быть выставка, открытая мастерская или интервенция. Что подготовить В форме на платформе INTUMAN нужно указать ФИО и телефон, приложить описание проекта с эскизами, актуальное портфолио и CV. Все три файла подаются в PDF. Вопросы можно направить на info@maxart-foundation.com . Для кого художники Что дают грант, резиденция Как подать заявку Приём заявок до 1 февраля 2027 Перейти к конкурсу → Все конкурсы Афиша на почту Раз в неделю, без спама. Сайт Email Подписаться Согласен на обработку персональных данных и получение писем. Эверт Афиша, карта и журнал современного искусства. О проекте Институции Художники и кураторы Контакты Политика конфиденциальности",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2027-02-05-05d514db04",
       "status": "approved",
       "kind": "exhibition",
@@ -95052,7 +95591,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-08",
-      "audience_text": "Opportunity details | Art For All! A gallery takeover | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Art For All! A gallery takeover Deadline: 07/02/2027 City: Leicester | Region: Leicestershire | Country: United Kingdom | Attenborough Arts Centre Report this? Description Opportunity FAQs Make a submission Contact curator In celebration of Attenborough Arts Centre's 30th Anniversary in May 2027, we are inviting midlands based artists the opportunity to take over a 1m squared or 1m cubed space in the gallery, in response to the theme \"what art would you share to reflect on the past, the present or imagine for the future?\" In May 2027 we will be celebrating the 30th anniversary of the opening of Attenborough Arts Centre and we are inviting artists from across the Midlands to make their mark on the galleries for a special exhibition. Art For All! will also launch our newly refurbished venue, following 6 months of building work. During the lead up to our refurbishment, we have been reflecting back over the previous 30 years; around the original inspirations for the founding of the centre, the key people who were involved, the learning and exhibitions programmes developed in collaboration with our diverse communities, and our hopes for the continuing future development of the centre. We would like our launch exhibition to reflect the artistic ideas and vision of everyone who is familiar with Attenborough Arts Centre. Artist's proposals could include: Presenting existing or new work in response to the space and theme. Artwork could cover the whole 1m²/1m³ space or create a mini exhibition within the space. Working individually or as part of a collective to paint/draw directly onto the walls. Themes/ideas you have returned to as an artist over the years you have been making work Using archives to connect with the past Are there ways in which AAC has inspired, mentored or motivated you to make or develop your work? Is there a future vision you would like to see for AAC or the wider community? Artists are welcome to apply as an individual and/or as a group Can I Submit? This opportunity is open to any artist over the age of 18 years who lives, works or studies in the Midlands: Derbyshire, Herefordshire, Leicestershire, Lincolnshire, Northamptonshire, Nottinghamshire, Rutland, Shropshire, Staffordshire, Warwickshire, West Midlands and Worcestershire. Young artists are encouraged to apply through their schools/colleges as a group. Please enter the name of the school as the Artist/Group Name. Please note that individuals must be 18 or older to register on CuratorSpace. If you are under 18, a parent or guardian will need to complete the registration on your behalf. We are looking for any visual artform that can be presented within a 1m²/1m³ space, which could include ceramics, drawing, new media, painting, performance, photography, print, projection, sculpture, textiles. However, due to the shared nature of the space, we are not looking for sound works. We are interested in showing work by artists and are therefore not looking for AI-generated proposals; all artwork needs to be original work that has been produced by the exhibiting artist, or is part of an archive. Artists are invited to submit existing work or new work, and also propose work that could be created directly on the gallery walls. Key Dates Deadline for Proposals midnight, Sunday 7 Feb 2027 Artists notified week commencing 8 March 2027 Existing work delivered 8-10 May 2027 (dates may change due to refurbishment) New work installed 11-13 May 2027 (dates may change due to refurbishment) Exhibition Launch event Thursday 27 May 2027 Exhibition Period 28 May – 22 August 2027 Work to be collected 27 - 29 August 2027 Make a submission Contact the curator When is the deadline for proposals? Midnight, Sunday 7 Feb 2027 How many works can I submit? For your proposal you should consider how your work would be presented in the 1m²/1m³ space. Would you prefer to show one large work in the centre of the space, several works hung side by side, or many small works hung on a grid or 'collaged'. Work will be installed in line with usual gallery practice - i.e. hung on a central height within each space - unless you let us know otherwise. When are the delivery dates? Existing work delivery dates: 8-10 May 2027 (dates may change due to building refurbishment work) New work to be created in situ: 11-13 May 2027 (dates may change due to building refurbishment work) When do I need to collect my work? Friday 27 - Sunday 29 August 2027 How much does it cost? This opportunity free to enter. No work will be for sale during the exhibition, but we will share websites/social media handles so artists can be contacted. Selected artists will need to bring their work to Attenborough Arts Centre and collect it at the end of the exhibition. The curatorial and technical team will install artwork delivered to AAC, and support artists to create their work onsite. Any artist installing their work will be required to have public liability insurance and pay for their transport and material costs. Is there a private view / opening? Exhibition launch event will be on Thursday 27 May 2027 What are your exhibition opening hours? We are open everyday. Monday to Friday; 12noon to 5 pm Saturday and Sunday; 12noon to 4 pm Does the location have disabled access? Our venue is fully accessible, with wheelchair access throughout the building, including a changing places facility and power-assisted doors. Please see our website for full details: https://attenborougharts.com/accessibility/ What publicity will be provided as part of the opportunity? This exhibition forms a significant part of our 30th Anniversary celebrations, and will be promoted through our printed brochure, through a press release, on our website and social media. Do I need to be present? Artists are welcome to propose existing artwork that can be delivered to AAC, or they can propose to create new work directly onto the gallery walls. How do you decide on proposals? The jury panel of artists will be announced in the new year. They will select approx 150 proposals that are original and inventive in the way they respond to the theme, and represent a high standard of concept and making. All proposals will need to be in line with the University of Leicester's freedom of speech policy, which can be found here: https://le.ac.uk/policies/codes-practice/freedom-speech What happens if my proposal is selected? If your proposal is selected, you will be emailed by the exhibition curator, to confirm your participation and with further details about the exhibition process, when you will have an opportunity to ask any further questions. If your proposal is selected you will have approx 2 months to produce/frame your work in time for delivery to AAC. Artwork will need to be delivered ready to be installed, so framed if required, or with install equipment such as magnets/pins packaged with the work. If you have proposed to make new work in the gallery, you will be assigned an appropriate location. Who can I contact with any queries? If you still have questions, please contact our curator, Yasmin Canvin through the 'Contact curator' tab. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open call for Artists Open call for artists \"Architecture of Silence\" Physical work 2D and 3D The Horton, Epsom - February 2027 Marketplace Calling all Artists and Makers! We are planning our next curated arts and craft market, which... Photography Open Call — Independent Luxury House We are a new independent luxury fragrance and skincare house launching in 2027, invites... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Art For All! A gallery takeover | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Art For All! A gallery takeover Deadline: 07/02/2027 City: Leicester | Region: Leicestershire | Country: United Kingdom | Attenborough Arts Centre Report this? Description Opportunity FAQs Make a submission Contact curator In celebration of Attenborough Arts Centre's 30th Anniversary in May 2027, we are inviting midlands based artists the opportunity to take over a 1m squared or 1m cubed space in the gallery, in response to the theme \"what art would you share to reflect on the past, the present or imagine for the future?\" In May 2027 we will be celebrating the 30th anniversary of the opening of Attenborough Arts Centre and we are inviting artists from across the Midlands to make their mark on the galleries for a special exhibition. Art For All! will also launch our newly refurbished venue, following 6 months of building work. During the lead up to our refurbishment, we have been reflecting back over the previous 30 years; around the original inspirations for the founding of the centre, the key people who were involved, the learning and exhibitions programmes developed in collaboration with our diverse communities, and our hopes for the continuing future development of the centre. We would like our launch exhibition to reflect the artistic ideas and vision of everyone who is familiar with Attenborough Arts Centre. Artist's proposals could include: Presenting existing or new work in response to the space and theme. Artwork could cover the whole 1m²/1m³ space or create a mini exhibition within the space. Working individually or as part of a collective to paint/draw directly onto the walls. Themes/ideas you have returned to as an artist over the years you have been making work Using archives to connect with the past Are there ways in which AAC has inspired, mentored or motivated you to make or develop your work? Is there a future vision you would like to see for AAC or the wider community? Artists are welcome to apply as an individual and/or as a group Can I Submit? This opportunity is open to any artist over the age of 18 years who lives, works or studies in the Midlands: Derbyshire, Herefordshire, Leicestershire, Lincolnshire, Northamptonshire, Nottinghamshire, Rutland, Shropshire, Staffordshire, Warwickshire, West Midlands and Worcestershire. Young artists are encouraged to apply through their schools/colleges as a group. Please enter the name of the school as the Artist/Group Name. Please note that individuals must be 18 or older to register on CuratorSpace. If you are under 18, a parent or guardian will need to complete the registration on your behalf. We are looking for any visual artform that can be presented within a 1m²/1m³ space, which could include ceramics, drawing, new media, painting, performance, photography, print, projection, sculpture, textiles. However, due to the shared nature of the space, we are not looking for sound works. We are interested in showing work by artists and are therefore not looking for AI-generated proposals; all artwork needs to be original work that has been produced by the exhibiting artist, or is part of an archive. Artists are invited to submit existing work or new work, and also propose work that could be created directly on the gallery walls. Key Dates Deadline for Proposals midnight, Sunday 7 Feb 2027 Artists notified week commencing 8 March 2027 Existing work delivered 8-10 May 2027 (dates may change due to refurbishment) New work installed 11-13 May 2027 (dates may change due to refurbishment) Exhibition Launch event Thursday 27 May 2027 Exhibition Period 28 May – 22 August 2027 Work to be collected 27 - 29 August 2027 Make a submission Contact the curator When is the deadline for proposals? Midnight, Sunday 7 Feb 2027 How many works can I submit? For your proposal you should consider how your work would be presented in the 1m²/1m³ space. Would you prefer to show one large work in the centre of the space, several works hung side by side, or many small works hung on a grid or 'collaged'. Work will be installed in line with usual gallery practice - i.e. hung on a central height within each space - unless you let us know otherwise. When are the delivery dates? Existing work delivery dates: 8-10 May 2027 (dates may change due to building refurbishment work) New work to be created in situ: 11-13 May 2027 (dates may change due to building refurbishment work) When do I need to collect my work? Friday 27 - Sunday 29 August 2027 How much does it cost? This opportunity free to enter. No work will be for sale during the exhibition, but we will share websites/social media handles so artists can be contacted. Selected artists will need to bring their work to Attenborough Arts Centre and collect it at the end of the exhibition. The curatorial and technical team will install artwork delivered to AAC, and support artists to create their work onsite. Any artist installing their work will be required to have public liability insurance and pay for their transport and material costs. Is there a private view / opening? Exhibition launch event will be on Thursday 27 May 2027 What are your exhibition opening hours? We are open everyday. Monday to Friday; 12noon to 5 pm Saturday and Sunday; 12noon to 4 pm Does the location have disabled access? Our venue is fully accessible, with wheelchair access throughout the building, including a changing places facility and power-assisted doors. Please see our website for full details: https://attenborougharts.com/accessibility/ What publicity will be provided as part of the opportunity? This exhibition forms a significant part of our 30th Anniversary celebrations, and will be promoted through our printed brochure, through a press release, on our website and social media. Do I need to be present? Artists are welcome to propose existing artwork that can be delivered to AAC, or they can propose to create new work directly onto the gallery walls. How do you decide on proposals? The jury panel of artists will be announced in the new year. They will select approx 150 proposals that are original and inventive in the way they respond to the theme, and represent a high standard of concept and making. All proposals will need to be in line with the University of Leicester's freedom of speech policy, which can be found here: https://le.ac.uk/policies/codes-practice/freedom-speech What happens if my proposal is selected? If your proposal is selected, you will be emailed by the exhibition curator, to confirm your participation and with further details about the exhibition process, when you will have an opportunity to ask any further questions. If your proposal is selected you will have approx 2 months to produce/frame your work in time for delivery to AAC. Artwork will need to be delivered ready to be installed, so framed if required, or with install equipment such as magnets/pins packaged with the work. If you have proposed to make new work in the gallery, you will be assigned an appropriate location. Who can I contact with any queries? If you still have questions, please contact our curator, Yasmin Canvin through the 'Contact curator' tab. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -95291,7 +95830,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-10",
-      "audience_text": "Opportunity details | Abbey House Museum: Transformation | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Abbey House Museum: Transformation Deadline: 28/02/2027 City: Leeds | Country: United Kingdom | Leanne Hogg Paid opportunity Report this? Description Opportunity FAQs Make a submission Contact curator Leeds Museums & Galleries seek an artist, collective, or interdisciplinary team to develop a bold new commission exploring the theme of “Transformation” through the lens of Abbey House Museum as part of the Centenary celebrations in 2027 with the finished output being available for display between September 2027 and July 2028. Kirkstall Art Trail, a longstanding community-led arts organisation that supports local artists across Kirkstall through the annual Kirkstall Art Trail, will be a key partner in this project. Kirkstall Art Trail will work with Leeds Museums & Galleries to select and support the successful practitioner, and work in progress will be showcased as part of the 2027 Kirkstall Art Trail. About Leeds Museums and Galleries Established in 1821, Leeds Museums & Galleries (LMG) is the largest local authority-run museum service in England and has one of the largest and most significant multidisciplinary collections in the UK. We care for 1.3 million objects which we use to inspire, educate, entertain and challenge the people of Leeds and visitors to our city. We run nine historic sites and visitor attractions, to which we welcome over one million visitors each year, approximately 25% of all museum visits across Yorkshire. Our sites include: Leeds City Museum Leeds Art Gallery Temple Newsam Kirkstall Abbey Abbey House Museum Leeds Industrial Museum Lotherton Hall Leeds Discovery Centre Artist Brief: Transformation Explore the past, present and future of Abbey House Museum as part of the centenary celebration. Turning 100 is by no means the end of the story of this unique Kirkstall attraction. Historic spaces often change and move the use depending on the space, time, political and social needs of the surrounding communities. We are seeking an artist, collective, or interdisciplinary team to develop a bold new commission exploring transformation through the lens of Abbey House Museum. The response must: Be reflective of Abbey House Museum either through its sense of place, an object, story, person, memory or experience Be ambitious in its approach Reflect the theme of transition and transformation Have an element which is on active display between September 2027 and July 2028 Be led by an artist or practitioner with a significant link to Leeds Be suitable for a public space with high numbers of family visitors We are particularly interested in proposals that: Have an interactive or participatory element Consider how museum visitors will engage with the work Are presented by artists who live, work in or have strong roots in Kirkstall Cross disciplines and explore innovative approaches Bring together multiple practitioners, partners or communities We welcome proposals in any medium and from artists at any stage of their career. As part of the legacy of the project we are interested in work which can be documented, collected or retained as part of the future of Abbey House Museum. Residency Opportunity Abbey House Museum will provide a space for an artist in residence between June 2027 and August 2027 to support the development of the piece and to include our visitors in the stages of development and to coincide with Kirkstall Art Trail 2027. The residency space is expected to maintain an active presence and have works in progress available for public view. Frequency of artist occupancy to be discussed and agreed with the successful practitioners. Some limitations to the type of work which can take place on site will be disclosed following the first phase of application. Working within the site will provide the artist/s with access to curatorial staff and the collection. A short history of Abbey House Museum. Abbey House celebrates 100 years as a museum in July 2027, but the story starts much earlier than that. Originally the inner gatehouse of Kirkstall Abbey it was repurposed as a permanent residence and farmhouse in 1539. Since then the house has been though a continuous transformation. From gateway, to a house and now to a museum. With social history and Leeds collections being key to the ethos of the museum, it has become a staple in the local landscape. Most recently, Abbey House Museum faced an uncertain future. In response, local residents rallied to protect this much-loved place, demonstrating the deep connection between the museum and its community. As Abbey House Museum enters its second century, we invite artists to help imagine what comes next. This is an opportunity to create new work that responds to a site shaped by nearly 900 years of change and adaptation. Artist Payment We are offering artist space as part of the residency and a payment of £1000.00 as a total fee for a design concept and final piece. This fee includes all prep work, materials and time to create a design concept. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. When is the deadline? 28/02/2027, 11 pm. How many works can I submit? As many as you wish so long as it is within the brief. When is the delivery date? The residency takes place between June and August 2027 with the work being displayed September 2027-July 2028. When do I need to collect my work? By December 2028 unless an agreement has been made for Leeds Museums and Galleries to acquire the work. How much does it cost? There is a payment to the artist of £1000 to deliver this project but all other costs and expenses are not covered. Are there payments to artists? Yes, £1000 payment is available to undertake this work. Is there a private view / opening? No What are the exhibition opening hours? Tuesdays- Fridays: 10:00 - 17:00 Saturdays - 12:00 - 17:00 Sundays - 10:00 - 17:00 Does the location have disabled access? Yes What publicity will be provided as part of the opportunity? There will be visibility on the Leeds Museums and Galleries website, a presence on Abbey House Museums social media platforms and likely press release when the work is complete. The piece will be highlighted as part of the Kirkstall Art Trail both in 2027 and 2028. The residency and subsequent work will be included within the wider publicicty for the centenary celebrations at Abbey House Museum Do I need to be present? Yes, there is an expectation to be present at the venue during June - September to make use of the residency. Dates and times can be discussed with the successful artist. How do you decide on proposals? Once the deadline has passed, a Leeds Museums and Galleries representative and Kirkstall Art Trail representative will shortlist the submissions against a matrix of how well the proposal fits the brief and the strength of the proposed output. At this point, there may be a call with the panel and shortlisted artists to make a final decision. We expect to make a decision by the end of March. What happens if my proposal is chosen? If your proposal is selected, we will be in touch to arrange the next steps and invite you to the musuem for an induction. We will introduce you to your point of contact and agree regular check in points and the dates and times you will be available during the residency. We may ask at this stage for a detailed Bio and images so that we can introduce you on the website and signpost to your work. What kind of proposals are you looking for? We are open to all kinds of proposals that reflect the theme and audience of abbey house. There is no set medium that this work needs to be delivered in. What are the selection criteria? - Connection to the brief - Audience focus - Collection links - Approach and suitability for the venue You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open call for Artists Open call for artists \"Architecture of Silence\" Physical work 2D and 3D The Horton, Epsom - February 2027 Marketplace Calling all Artists and Makers! We are planning our next curated arts and craft market, which... Photography Open Call — Independent Luxury House We are a new independent luxury fragrance and skincare house launching in 2027, invites... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Abbey House Museum: Transformation | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Abbey House Museum: Transformation Deadline: 28/02/2027 City: Leeds | Country: United Kingdom | Leanne Hogg Paid opportunity Report this? Description Opportunity FAQs Make a submission Contact curator Leeds Museums & Galleries seek an artist, collective, or interdisciplinary team to develop a bold new commission exploring the theme of “Transformation” through the lens of Abbey House Museum as part of the Centenary celebrations in 2027 with the finished output being available for display between September 2027 and July 2028. Kirkstall Art Trail, a longstanding community-led arts organisation that supports local artists across Kirkstall through the annual Kirkstall Art Trail, will be a key partner in this project. Kirkstall Art Trail will work with Leeds Museums & Galleries to select and support the successful practitioner, and work in progress will be showcased as part of the 2027 Kirkstall Art Trail. About Leeds Museums and Galleries Established in 1821, Leeds Museums & Galleries (LMG) is the largest local authority-run museum service in England and has one of the largest and most significant multidisciplinary collections in the UK. We care for 1.3 million objects which we use to inspire, educate, entertain and challenge the people of Leeds and visitors to our city. We run nine historic sites and visitor attractions, to which we welcome over one million visitors each year, approximately 25% of all museum visits across Yorkshire. Our sites include: Leeds City Museum Leeds Art Gallery Temple Newsam Kirkstall Abbey Abbey House Museum Leeds Industrial Museum Lotherton Hall Leeds Discovery Centre Artist Brief: Transformation Explore the past, present and future of Abbey House Museum as part of the centenary celebration. Turning 100 is by no means the end of the story of this unique Kirkstall attraction. Historic spaces often change and move the use depending on the space, time, political and social needs of the surrounding communities. We are seeking an artist, collective, or interdisciplinary team to develop a bold new commission exploring transformation through the lens of Abbey House Museum. The response must: Be reflective of Abbey House Museum either through its sense of place, an object, story, person, memory or experience Be ambitious in its approach Reflect the theme of transition and transformation Have an element which is on active display between September 2027 and July 2028 Be led by an artist or practitioner with a significant link to Leeds Be suitable for a public space with high numbers of family visitors We are particularly interested in proposals that: Have an interactive or participatory element Consider how museum visitors will engage with the work Are presented by artists who live, work in or have strong roots in Kirkstall Cross disciplines and explore innovative approaches Bring together multiple practitioners, partners or communities We welcome proposals in any medium and from artists at any stage of their career. As part of the legacy of the project we are interested in work which can be documented, collected or retained as part of the future of Abbey House Museum. Residency Opportunity Abbey House Museum will provide a space for an artist in residence between June 2027 and August 2027 to support the development of the piece and to include our visitors in the stages of development and to coincide with Kirkstall Art Trail 2027. The residency space is expected to maintain an active presence and have works in progress available for public view. Frequency of artist occupancy to be discussed and agreed with the successful practitioners. Some limitations to the type of work which can take place on site will be disclosed following the first phase of application. Working within the site will provide the artist/s with access to curatorial staff and the collection. A short history of Abbey House Museum. Abbey House celebrates 100 years as a museum in July 2027, but the story starts much earlier than that. Originally the inner gatehouse of Kirkstall Abbey it was repurposed as a permanent residence and farmhouse in 1539. Since then the house has been though a continuous transformation. From gateway, to a house and now to a museum. With social history and Leeds collections being key to the ethos of the museum, it has become a staple in the local landscape. Most recently, Abbey House Museum faced an uncertain future. In response, local residents rallied to protect this much-loved place, demonstrating the deep connection between the museum and its community. As Abbey House Museum enters its second century, we invite artists to help imagine what comes next. This is an opportunity to create new work that responds to a site shaped by nearly 900 years of change and adaptation. Artist Payment We are offering artist space as part of the residency and a payment of £1000.00 as a total fee for a design concept and final piece. This fee includes all prep work, materials and time to create a design concept. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. When is the deadline? 28/02/2027, 11 pm. How many works can I submit? As many as you wish so long as it is within the brief. When is the delivery date? The residency takes place between June and August 2027 with the work being displayed September 2027-July 2028. When do I need to collect my work? By December 2028 unless an agreement has been made for Leeds Museums and Galleries to acquire the work. How much does it cost? There is a payment to the artist of £1000 to deliver this project but all other costs and expenses are not covered. Are there payments to artists? Yes, £1000 payment is available to undertake this work. Is there a private view / opening? No What are the exhibition opening hours? Tuesdays- Fridays: 10:00 - 17:00 Saturdays - 12:00 - 17:00 Sundays - 10:00 - 17:00 Does the location have disabled access? Yes What publicity will be provided as part of the opportunity? There will be visibility on the Leeds Museums and Galleries website, a presence on Abbey House Museums social media platforms and likely press release when the work is complete. The piece will be highlighted as part of the Kirkstall Art Trail both in 2027 and 2028. The residency and subsequent work will be included within the wider publicicty for the centenary celebrations at Abbey House Museum Do I need to be present? Yes, there is an expectation to be present at the venue during June - September to make use of the residency. Dates and times can be discussed with the successful artist. How do you decide on proposals? Once the deadline has passed, a Leeds Museums and Galleries representative and Kirkstall Art Trail representative will shortlist the submissions against a matrix of how well the proposal fits the brief and the strength of the proposed output. At this point, there may be a call with the panel and shortlisted artists to make a final decision. We expect to make a decision by the end of March. What happens if my proposal is chosen? If your proposal is selected, we will be in touch to arrange the next steps and invite you to the musuem for an induction. We will introduce you to your point of contact and agree regular check in points and the dates and times you will be available during the residency. We may ask at this stage for a detailed Bio and images so that we can introduce you on the website and signpost to your work. What kind of proposals are you looking for? We are open to all kinds of proposals that reflect the theme and audience of abbey house. There is no set medium that this work needs to be delivered in. What are the selection criteria? - Connection to the brief - Audience focus - Collection links - Approach and suitability for the venue You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Call for curators or curator/artists to create a short group show as part of our 2027 programme Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Artist Voices International Open Call Galerie KAO invites visual artists from around the world to apply for KAO Artist Voices, an... Festive Season 2026 - 2027 FESTIVE SEASON is DiversaMente Arte’s international open call for a virtual group exhibition... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,

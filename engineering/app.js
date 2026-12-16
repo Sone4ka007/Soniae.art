@@ -551,4 +551,31 @@ for(let t of topics){let gen=t.gen;t.gen=function(l){let q=gen.call(t,l);q[0]=q[
 const appliedGenerators={...mathAppliedGenerators,...physicsAppliedGenerators};
 for(let t of topics){let gen=t.gen;if(!appliedGenerators[t.id])continue;t.gen=function(level){if(level===3&&rand(0,3)!==0)return appliedGenerators[t.id]();return gen.call(t,level)}}
 
+
+/* Integrator bridge: topic-specific written practice, no numeric grading or storage changes. */
+function appendMathResearch(parent,id){
+ const source=mathSourcePractice.filter(q=>q.topic===id), written=mathWrittenPractice.filter(q=>q.topic===id);
+ if(!source.length&&!written.length)return;
+ const root=document.createElement('section');root.className='card';parent.append(root);
+ const add=(tag,txt,p=root)=>{let e=document.createElement(tag);e.textContent=txt;p.append(e);return e};
+ add('h3','Исследовательские и письменные задачи');
+ add('p','Реши самостоятельно, затем сравни ход рассуждений с решением. Самопроверка не влияет на баллы числовой тренировки.');
+ for(const [label,bank] of [['Перельман и университеты',source],['Письменная часть ЕГЭ',written]]){
+ if(!bank.length)continue;
+ const group=add('details','');add('summary',label+' · '+bank.length,group);
+ for(const q of bank){
+ const item=add('article','',group);item.className='card';
+ add('h4',q.source?q.source.author:'Задание №'+q.number,item);
+ add('p',q.question,item);
+ if(q.source){add('small',q.source.locator+' · адаптация',item);if(q.source.url){let a=add('a','Первоисточник',item);a.href=q.source.url;a.target='_blank';a.rel='noopener noreferrer';}}
+ const reveal=add('details','',item);add('summary','Открыть решение и самопроверку',reveal);add('p',q.solution,reveal);
+ for(const criterion of q.rubric){let label=add('label','',reveal);let cb=document.createElement('input');cb.type='checkbox';label.append(cb,document.createTextNode(' '+criterion));add('div','',reveal);}
+ }
+ }
+}
+const mathResearchLesson=grade10Lesson;
+grade10Lesson=function(id){mathResearchLesson(id);if(grade10MathContent[id])appendMathResearch(app,id)};
+const mathResearchLanding=trainingLanding34;
+trainingLanding34=function(){mathResearchLanding();let c=document.createElement('details');c.className='card';let s=document.createElement('summary');s.textContent='Письменные и университетские задачи по темам';c.append(s);for(let t of mathTopics){if(!mathSourcePractice.some(q=>q.topic===t.id)&&!mathWrittenPractice.some(q=>q.topic===t.id))continue;let b=document.createElement('button');b.className='bookRow';b.textContent=t.name;b.onclick=()=>lesson(t.id);c.append(b)}app.append(c)};
+
 home();

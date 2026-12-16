@@ -718,3 +718,13 @@ const universitySchoolTasks={
  probability:[()=>{let n=rand(3,8);return ['Из '+n+' одинаковых на вид деталей одна бракованная. Выбирают две без возвращения. Какова вероятность обнаружить брак?',2/n,'Бракованная деталь равновероятно занимает любое из n мест случайного порядка. Подходят первые два места.']}]
 };
 for(let [id,variants] of Object.entries(universitySchoolTasks)){let bank=literaryTasks[id]||(literaryTasks[id]=[]);for(let fn of variants)bank.push(['Авторская задача по тематике программ ЗФТШ МФТИ и олимпиад МГТУ; не оригинальное задание вуза',fn])}
+
+/* Original analogues of two problem types in BMSTU 2024/25 grade 10 qualifier, variant 1. */
+const bmstuSource='МГТУ, «Шаг в будущее», 2024/25, математика, 10 класс, отборочный этап, вариант 1';
+const bmstuUrl='https://olymp.bmstu.ru/sites/default/files/olymp2024-25/zadania/math/otbor/Matematika_Otborochnyy_etap_10_klass_1_variant_Resheniya_i_kriterii.pdf';
+const challengeAnalogues={
+ quadratic:[()=>{let k=rand(1,6);return ['Датчик выдаёт сигнал f(x)=x²−'+2*k+'x+c на отрезке [0; '+2*k+']. Подбери c так, чтобы максимальная абсолютная ошибка |f(x)| была минимальной. Найди c.',k*k/2,'Квадратный трёхчлен равен (x−'+k+')²+c−'+k*k+'. Его минимум c−'+k*k+', максимум c. Наименьшая максимальная абсолютная ошибка достигается, когда крайние значения противоположны: c= '+k*k+'/2.']}],
+ circular:[()=>{let t=rand(2,8)*10,k=rand(2,5);return ['Два робота равномерно движутся по кольцевой трассе. При движении в одном направлении обгон происходит каждые '+(2*k+1)*t+' с, при встречном движении встреча каждые '+t+' с. Найди период полного круга медленного робота, с. Ответ округли до сотых.',Math.round((2*k+1)*t/k*100)/100,'В единицах кругов в секунду сумма скоростей равна 1/'+t+', разность — 1/'+((2*k+1)*t)+'. Вычитаем второе равенство из первого и делим на 2. Период медленного робота — обратная величина его скорости.']}]
+};
+for(let [id,variants] of Object.entries(challengeAnalogues)){let bank=literaryTasks[id]||(literaryTasks[id]=[]);for(let fn of variants)bank.push(['Авторский аналог типа задачи: '+bmstuSource,fn])}
+universitySources.push(['МГТУ — вариант 1, 10 класс, 2024/25, ответы и критерии',bmstuUrl],['МГТУ — полный архив олимпиадных вариантов','https://olymp.bmstu.ru/ru/variants']);

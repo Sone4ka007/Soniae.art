@@ -56,3 +56,13 @@ for(const [id,variant] of Object.entries(physicsGrade10Variants)){
  const original=physicsAppliedGenerators[id];
  physicsAppliedGenerators[id]=()=>rand(0,1)===0?original():variant();
 }
+
+
+ // Author-created numerical adaptation of Perelman's chapter "На воде и под водой",
+ // section "Что такое «водоизмещение»?" (project EPUB).
+const physicsDisplacementVariant=()=>{
+ let area=rand(2,8)*10,depth=rand(2,9);
+ return [`Баржа с вертикальными бортами имеет площадь ватерлинии ${area} м². После погрузки осадка увеличилась на ${depth} см. Плотность воды 1000 кг/м³. Найди массу груза, кг.`,10*area*depth,`Переведи осадку в метры. Дополнительный объём равен SΔh, а масса груза — массе дополнительно вытесненной воды: ρSΔh=${10*area*depth} кг. Авторская задача по мотивам Я. И. Перельмана, «Физика», глава «На воде и под водой», раздел о водоизмещении.`];
+};
+const physicsPressureBeforeDisplacement=physicsAppliedGenerators.pressure;
+physicsAppliedGenerators.pressure=()=>rand(0,2)===0?physicsDisplacementVariant():physicsPressureBeforeDisplacement();

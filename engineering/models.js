@@ -8,6 +8,7 @@ if(!fn)return;
 let currentX=({v:1,d:2,x:4,a:2,s:b,fall:b,net:b,force:b,reaction:a,weight:b,spring:b,friction:a,trig:b,incline:b,linked:b,momentum:b,power:b,energy:b,circle:a,torque:b,hydraulic:b,float:a})[k];
 marker=[currentX,fn(currentX)];
 engineeringMotion(k,values,container);
+if(k==='momentum')labCollision(container,values);
 let minX=['force','power'].includes(k)?1:k==='weight'?-5:0;let points=Array.from({length:61},(_,i)=>{let x=minX+(maxX-minX)*i/60;return [x,fn(x)]});let svg=container.querySelector('.liveMechanicsGraph');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','liveMechanicsGraph');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');svg.setAttribute('aria-label','График зависимости '+yLabel+' от '+xLabel);container.append(svg)}drawFreeGraph(svg,{lines:[{name:'Зависимость',pts:points}],metrics:[],mark:null,bars:false,equal:false},['','','','','','','',xLabel,yLabel]);let xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(0,...ys),ymax=Math.max(0,...ys);if(ymin===ymax)ymax=ymin+1;let px=48+(marker[0]-xmin)/(xmax-xmin)*298,py=217-(marker[1]-ymin)/(ymax-ymin)*201;let ns='http://www.w3.org/2000/svg';let guides=document.createElementNS(ns,'path');guides.setAttribute('d','M48 '+py+'H'+px+'V217');guides.setAttribute('stroke','#e18122');guides.setAttribute('stroke-width','2');guides.setAttribute('stroke-dasharray','5 3');guides.setAttribute('fill','none');let dot=document.createElementNS(ns,'circle');dot.setAttribute('cx',px);dot.setAttribute('cy',py);dot.setAttribute('r','6');dot.setAttribute('fill','#e18122');dot.setAttribute('stroke','#fff');dot.setAttribute('stroke-width','2');svg.append(guides,dot);let caption=container.querySelector('.graphCurrent');if(!caption){caption=document.createElement('p');caption.className='graphCurrent';container.append(caption)}let fmt=n=>String(Number(n.toFixed(3))).replace('.',',');caption.textContent='● Текущая точка: '+xLabel+' = '+fmt(marker[0])+'; '+yLabel+' = '+fmt(marker[1])+'. '+(k==='incline'?'Масса не влияет на ускорение без трения. При изменении угла точка движется по той же кривой.':k==='fall'?'Масса не влияет на путь свободного падения. Точка показывает выбранное время.':k==='reaction'?'Масса не влияет на модуль ответной силы.':k==='a'?'Точка показывает конечную скорость через 2 с. Ускорение определяется наклоном линии.':k==='d'?'Точка показывает конечную координату, а индикатор выше — модуль перемещения.':'Точка показывает выбранные параметры; форма кривой меняется только при изменении коэффициентов зависимости.')}
 
 /* Animated experiments share the existing lesson parameters; no changes to app.js. */
@@ -54,6 +55,70 @@ function engineeringMotion(kind, values, container) {
   state.draw();
 }
 
+
+/* Additional experiments embedded in existing lessons. */
+function labExperiment(parent,title,description,draw) {
+  const panel=document.createElement('section'), heading=document.createElement('h4'), intro=document.createElement('p'), controls=document.createElement('div'), scene=document.createElementNS('http://www.w3.org/2000/svg','svg'), readout=document.createElement('p'), graph=document.createElement('div');
+  heading.textContent=title;intro.textContent=description;scene.setAttribute('viewBox','0 0 360 200');scene.setAttribute('width','100%');scene.setAttribute('role','img');scene.setAttribute('aria-label',title);
+  panel.append(heading,intro,controls,scene,readout,graph);parent.append(panel);
+  const fmt=x=>Number(x.toFixed(2)).toLocaleString('ru-RU');
+  let t=0,last=null,raf=0,duration=4;
+  function paint(){draw({t,scene,readout,graph,fmt})}
+  function pause(){cancelAnimationFrame(raf);raf=0;last=null}
+  function tick(now){if(!panel.isConnected){pause();return}if(last!==null)t=Math.min(duration,t+Math.min(.1,(now-last)/1000));last=now;paint();if(t<duration)raf=requestAnimationFrame(tick);else pause()}
+  function button(label,fn){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;controls.append(b);return b}
+  function reset(){pause();t=0;paint()}
+  return {panel,scene,controls,button,reset,paint,pause,setDuration:d=>{duration=d},play:()=>{if(raf)return;if(t>=duration)t=0;raf=requestAnimationFrame(tick)},step:()=>{pause();t=Math.min(duration,t+.25);paint()}};
+}
+function labTimeButtons(lab){lab.button('Пуск',lab.play);lab.button('Пауза',lab.pause);lab.button('Шаг 0,25 с',lab.step);lab.button('Сброс',lab.reset)}
+function labNumber(lab,label,min,max,step,value,change){
+ const l=document.createElement('label'),i=document.createElement('input');l.textContent=label+' ';i.type='number';i.min=min;i.max=max;i.step=step;i.value=value;l.append(i);lab.controls.append(l);
+ i.addEventListener('change',()=>{let n=i.valueAsNumber;if(!Number.isFinite(n))n=value;n=Math.max(min,Math.min(max,n));i.value=n;value=n;change(n)});return i;
+}
+function labProjectile(parent){
+ let speed=10,angle=45,previous=null;
+ const g=10, calc=()=>{let a=angle*Math.PI/180,u=speed*Math.cos(a),v=speed*Math.sin(a),T=2*v/g;return{u,v,T,R:u*T,H:v*v/(2*g)}};
+ const lab=labExperiment(parent,'Бросок мяча: от синуса к параболе','Измени направление броска, сохрани первую траекторию и сравни дальность. Сопротивлением воздуха пренебрегаем; старт и финиш на одной высоте.',({t,scene,readout,graph,fmt})=>{
+ const q=calc(),X=x=>25+x*1.95,Y=y=>173-y*1.95, point=(p,s)=>[p.u*s,Math.max(0,p.v*s-g*s*s/2)],path=(p,end)=>Array.from({length:61},(_,i)=>point(p,end*i/60)).map(([x,y])=>X(x)+','+Y(y)).join(' ');
+ let [x,y]=point(q,Math.min(t,q.T)),vx=q.u,vy=q.v-g*Math.min(t,q.T);
+ scene.innerHTML='<path d="M25 14V173H340" fill="none" stroke="#718a79"/><text x="330" y="188" font-size="10" fill="currentColor">x, м</text><text x="8" y="12" font-size="10" fill="currentColor">y</text>'+ (previous?'<polyline points="'+path(previous,previous.T)+'" fill="none" stroke="#c58235" stroke-width="2" stroke-dasharray="5 4"/>':'')+'<polyline points="'+path(q,q.T)+'" fill="none" stroke="#9aafa0" stroke-dasharray="3 4"/><polyline points="'+path(q,Math.min(t,q.T))+'" fill="none" stroke="#215c49" stroke-width="2.5"/><circle cx="'+X(x)+'" cy="'+Y(y)+'" r="6" fill="#3260ce"/><path d="M'+X(x)+' '+Y(y)+'l'+vx*1.6+' '+(-vy*1.6)+'" stroke="#3260ce" stroke-width="2"/><text x="25" y="12" font-size="11" fill="currentColor">t = '+fmt(t)+' с</text>';
+ readout.textContent='vₓ = '+fmt(vx)+' м/с; vᵧ = '+fmt(vy)+' м/с; дальность = '+fmt(q.R)+' м; высота = '+fmt(q.H)+' м. '+(previous?'Предыдущая дальность: '+fmt(previous.R)+' м. ':'')+' R = v₀² sin(2α)/g.';
+ // Range against angle, independent of animation time.
+ const signature=speed+':'+angle;if(graph.dataset.signature!==signature){graph.dataset.signature=signature;grade10Graph(graph,[Array.from({length:91},(_,a)=>[a,speed*speed*Math.sin(2*a*Math.PI/180)/g])],'α, °','R, м',[angle,q.R])}
+ });
+ const refresh=()=>{lab.setDuration(calc().T);lab.reset()};
+ labNumber(lab,'Скорость, м/с',2,12,1,speed,n=>{speed=n;refresh()});const ai=labNumber(lab,'Угол, °',5,85,5,angle,n=>{angle=n;refresh()});
+ lab.button('Сохранить траекторию',()=>{previous=calc();lab.paint()});lab.button('Убрать сравнение',()=>{previous=null;lab.paint()});
+ // Touch or mouse chooses launch direction from the origin.
+ lab.scene.style.touchAction='none';lab.scene.addEventListener('pointerdown',e=>{const matrix=lab.scene.getScreenCTM();if(!matrix)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());if(p.x<=25||p.y>=173)return;angle=Math.max(5,Math.min(85,Math.round(Math.atan2(173-p.y,p.x-25)*180/Math.PI)));ai.value=angle;refresh()});
+ labTimeButtons(lab);refresh();
+}
+function labCollision(parent,values){
+ let old=parent.querySelector('.labCollisionPanel');if(old)old.remove();
+ let [m,u]=values,m2=2,elastic=true;
+ const outcome=()=>elastic?[(m-m2)*u/(m+m2),2*m*u/(m+m2)]:[m*u/(m+m2),m*u/(m+m2)];
+ const lab=labExperiment(parent,'Столкновение двух тележек','Выбери тип столкновения и массу второй тележки. Сравни суммарный импульс и кинетическую энергию до и после. Вторая тележка первоначально неподвижна.',({t,scene,readout,fmt})=>{
+ const [v1,v2]=outcome(),s=70/Math.max(1,Math.abs(u),Math.abs(v1),Math.abs(v2)),before=t<1,dir=u<0?-1:1,center=180,base=center-dir*18,x1=before?base-dir*70*(1-t):base+v1*s*(t-1),x2=before?center+dir*18:center+dir*18+v2*s*(t-1),p1=m*(before?u:v1),p2=m2*(before?0:v2);
+ const arrow=(x,p,y,color)=>{let end=x+p*48/Math.max(1,Math.abs(p1),Math.abs(p2));return '<path d="M'+x+' '+y+'H'+end+'" stroke="'+color+'" stroke-width="3"/>'+(p?'<path d="M'+(end-Math.sign(p)*6)+' '+(y-4)+'L'+end+' '+y+'L'+(end-Math.sign(p)*6)+' '+(y+4)+'" fill="none" stroke="'+color+'" stroke-width="2"/>':'')};
+ scene.innerHTML='<path d="M10 125H350" stroke="#718a79" stroke-width="2"/><rect x="'+(x1-18)+'" y="91" width="36" height="27" rx="4" fill="#3260ce"/><rect x="'+(x2-18)+'" y="91" width="36" height="27" rx="4" fill="#c58235"/>'+arrow(x1,p1,69,'#3260ce')+arrow(x2,p2,45,'#c58235')+'<text x="12" y="16" font-size="11" fill="currentColor">'+(before?'До столкновения':'После столкновения')+'</text><text x="12" y="153" font-size="11" fill="currentColor">p₁ = '+fmt(p1)+'; p₂ = '+fmt(p2)+' кг·м/с</text>';
+ readout.textContent='Σp до = '+fmt(m*u)+'; Σp после = '+fmt(m*v1+m2*v2)+' кг·м/с. Eₖ до = '+fmt(m*u*u/2)+' Дж; Eₖ после = '+fmt((m*v1*v1+m2*v2*v2)/2)+' Дж. Скорости после: '+fmt(v1)+' и '+fmt(v2)+' м/с.';
+ });
+ lab.panel.className='labCollisionPanel';labNumber(lab,'Масса второй, кг',1,8,1,m2,n=>{m2=n;lab.reset()});lab.button('Упругое',()=>{elastic=true;lab.reset()});lab.button('Неупругое (сцепление)',()=>{elastic=false;lab.reset()});labTimeButtons(lab);lab.setDuration(2);lab.reset();
+}
+function labOscillator(parent,values){
+ let old=parent.querySelector('.labOscillatorPanel');if(old)old.remove();const [m,k]=values,w=Math.sqrt(k/m),T=2*Math.PI/w;let A=0.1;
+ const lab=labExperiment(parent,'Пружинный маятник в движении','Оттяни груз на схеме или измени амплитуду. Сравни координату, скорость и обмен энергией.',({t,scene,readout,graph,fmt})=>{
+ const x=A*Math.cos(w*t),v=-A*w*Math.sin(w*t),px=180+x*300;
+ const spring=Array.from({length:17},(_,i)=>[25+(px-45)*i/16,95+(i===0||i===16?0:i%2?10:-10)]).map(p=>p.join(',')).join(' ');
+ scene.innerHTML='<path d="M25 55V135 M180 45V140" stroke="#718a79" stroke-dasharray="4 4"/><polyline points="'+spring+'" stroke="#215c49" stroke-width="2" fill="none"/><rect x="'+(px-20)+'" y="75" width="40" height="40" rx="4" fill="#3260ce"/><path d="M40 135H320" stroke="#718a79"/><text x="180" y="154" text-anchor="middle" font-size="11" fill="currentColor">x = 0</text><text x="12" y="15" font-size="11" fill="currentColor">t = '+fmt(t)+' с</text>';
+ readout.textContent='T = '+fmt(T)+' с; x = '+fmt(x)+' м; v = '+fmt(v)+' м/с; Eₖ = '+fmt(m*v*v/2)+' Дж; Eₚ = '+fmt(k*x*x/2)+' Дж. E = '+fmt(k*A*A/2)+' Дж.';
+ grade10Graph(graph,[Array.from({length:81},(_,i)=>[2*T*i/80,A*Math.cos(w*2*T*i/80)])],'t, с','x, м',[t,x]);
+ });lab.panel.className='labOscillatorPanel';
+ const amp=labNumber(lab,'Амплитуда, м',.05,.4,.05,A,n=>{A=n;lab.reset()});
+ lab.scene.style.touchAction='none';lab.scene.addEventListener('pointerdown',e=>{const matrix=lab.scene.getScreenCTM();if(!matrix)return;let p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());A=Math.max(.05,Math.min(.4,Math.round(Math.abs(p.x-180)/300*20)/20));amp.value=A;lab.reset()});
+ labTimeButtons(lab);lab.setDuration(2*T);lab.reset();
+}
+
 function grade10Graph(root,lines,xlabel,ylabel,mark){let svg=root.querySelector('svg');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');root.append(svg)}svg.setAttribute('aria-label',ylabel+' от '+xlabel);drawFreeGraph(svg,{lines:lines.map(pts=>({pts})),mark:mark||null,bars:false,equal:false},['','','','','','','',xlabel,ylabel])}
 function grade10Model(parent,kind){let box=document.createElement('div');box.className='mechanicsModel';parent.append(box);let controls=document.createElement('div'),visual=document.createElement('div'),result=document.createElement('p');result.className='formula';box.append(controls,visual,result);let params=[],render=()=>{},fmt=x=>String(Number(x.toFixed(3))).replace('.',',');function add(label,min,max,step,value){let l=document.createElement('label'),o=document.createElement('strong'),inp=document.createElement('input');l.textContent=label+' ';l.append(o);inp.type='range';inp.min=min;inp.max=max;inp.step=step;inp.value=value;controls.append(l,inp);params.push({inp,o});inp.oninput=update}function update(){let v=params.map(p=>{p.o.textContent=fmt(Number(p.inp.value));return Number(p.inp.value)});render(...v)}function curve(f,min,max){return Array.from({length:81},(_,i)=>{let x=min+(max-min)*i/80;return [x,f(x)]})}function graph(f,min,max,x,y,at,extra=[]){grade10Graph(visual,[curve(f,min,max),...extra],x,y,[at,f(at)]);result.textContent=y+' = '+fmt(f(at))}
 function diagram(markup){visual.innerHTML='<svg viewBox="0 0 340 190" role="img" width="100%">'+markup+'</svg>'}
@@ -64,7 +129,7 @@ case'balance':add('Масса детали, кг',0,8,.5,2);render=x=>{let dy=Ma
 case'inequality':add('Число ящиков',0,15,1,5);render=x=>{diagram('<path d="M20 95H320" stroke="currentColor"/><path d="M20 95H220" stroke="#3260ce" stroke-width="5"/>'+Array.from({length:16},(_,i)=>'<text x="'+(20+20*i)+'" y="120" text-anchor="middle" font-size="10" fill="currentColor">'+i+'</text>').join('')+'<circle cx="'+(20+20*x)+'" cy="95" r="7" fill="#c58235"/>');result.textContent='Нагрузка '+(100+30*x)+' кг. '+(x<=10?'Допустимо.':'Превышение!')};break;
 case'root':add('Аргумент',0,16,.25,4);render=x=>graph(Math.sqrt,0,16,'x','√x',x);break;
 case'linear':add('Наклон k',-3,3,.5,2);add('Начальное значение b',-4,4,.5,1);add('Аргумент x',-4,4,.5,2);render=(k,b,x)=>graph(t=>k*t+b,-4,4,'x','y',x);break;
-case'quadratic':add('Коэффициент a',-3,3,.5,1);add('Сдвиг c',-5,5,.5,-2);add('Аргумент x',-3,3,.25,1);render=(a,c,x)=>graph(t=>a*t*t+c,-3,3,'x','y',x);break;
+case'quadratic':labProjectile(box);add('Коэффициент a',-3,3,.5,1);add('Сдвиг c',-5,5,.5,-2);add('Аргумент x',-3,3,.25,1);render=(a,c,x)=>graph(t=>a*t*t+c,-3,3,'x','y',x);break;
 case'exponential':add('Основание',.25,3,.25,2);add('Показатель',-3,3,.25,2);render=(a,x)=>graph(t=>a**t,-3,3,'x','aˣ',x);break;
 case'log':add('Основание больше 1',1.25,4,.25,2);add('Аргумент',.25,16,.25,4);render=(a,x)=>graph(t=>Math.log(t)/Math.log(a),.25,16,'x','logₐx',x);break;
 case'trig':add('Угол, °',0,360,5,30);render=a=>{let rad=a*Math.PI/180,x=170+70*Math.cos(rad),y=95-70*Math.sin(rad);diagram('<circle cx="170" cy="95" r="70" fill="none" stroke="#9aafa0"/><path d="M90 95H250 M170 15V175" stroke="currentColor" opacity=".5"/><path d="M170 95L'+x+' '+y+'V95Z" fill="#dbe6f8" stroke="#3260ce"/><circle cx="'+x+'" cy="'+y+'" r="5" fill="#3260ce"/>');result.textContent='sin α = '+fmt(Math.sin(rad))+'; cos α = '+fmt(Math.cos(rad))};break;
@@ -78,6 +143,6 @@ case'gas':add('Температура, К',200,600,10,300);add('Объём, л',
 case'heat':add('Масса воды, кг',.5,3,.5,1);add('Нагрев, К',0,40,1,10);render=(m,t)=>graph(x=>4.2*m*x,0,40,'ΔT, К','Q, кДж',t);break;
 case'coulomb':add('Множитель заряда',1,4,1,1);add('Расстояние, условные ед.',1,5,.25,2);render=(q,r)=>graph(x=>q/(x*x),1,5,'r','F/F₀',r);break;
 case'circuit':add('Напряжение, В',2,12,1,6);add('Сопротивление, Ом',1,12,1,3);render=(u,r)=>graph(x=>u/x,1,12,'R, Ом','I, А',r);break;
-case'osc':add('Масса, кг',1,4,.5,1);add('Жёсткость, Н/м',10,40,5,20);render=(m,k)=>{let t=2*Math.PI*Math.sqrt(m/k);grade10Graph(visual,[curve(x=>Math.cos(x*Math.sqrt(k/m)),0,6)],'t, с','x/A',null);result.textContent='Период '+fmt(t)+' с'};break;
+case'osc':add('Масса, кг',1,4,.5,1);add('Жёсткость, Н/м',10,40,5,20);render=(m,k)=>{let t=2*Math.PI*Math.sqrt(m/k);grade10Graph(visual,[curve(x=>Math.cos(x*Math.sqrt(k/m)),0,6)],'t, с','x/A',null);result.textContent='Период '+fmt(t)+' с';labOscillator(box,[m,k])};break;
 }
 update()}

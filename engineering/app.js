@@ -686,3 +686,35 @@ const twoTraining=trainingLanding34;trainingLanding34=function(){twoTraining();l
 const twoMark=pageMark;pageMark=function(section,sub=''){twoMark(section,sub);let dest=section==='practice'?'practice':'learn';if(section==='home'&&app.querySelector('.mixedCard'))dest='practice';for(let b of document.querySelectorAll('#mainNav button')){let active=b.dataset.page===dest;b.classList.toggle('selected',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}let crumb=document.getElementById('breadcrumbs');let b=document.createElement('button');b.textContent=dest==='learn'?'Учебник':'Упражнения';b.onclick=dest==='learn'?routeResources:trainingLanding34;crumb.replaceChildren(b);if(sub)crumb.append(document.createTextNode(' / '+sub))};
 for(let b of document.querySelectorAll('#mainNav button')){if(!['learn','practice'].includes(b.dataset.page))b.remove();else{let glyph=b.querySelector('.navGlyph');b.replaceChildren();if(glyph)b.append(glyph);b.append(document.createTextNode(b.dataset.page==='learn'?'Учебник':'Упражнения'))}}
 routeResources();
+/* University bridge: original exercises aligned with public course themes. */
+const universitySources=[
+ ['ЗФТШ МФТИ — программы 7–11 классов','https://zftsh.online/page/programs'],
+ ['МГТУ — олимпиада, математика','https://olymp.bmstu.ru/ru/mathematics-olymp'],
+ ['МГТУ — олимпиада, физика','https://olymp.bmstu.ru/ru/arkhiv-zadaniy-proshlykh-let-po-fizike'],
+ ['МГТУ — задания первого курса','https://fn.bmstu.ru/sections/fn-77e8dbbfbe5cbc/']
+];
+const universityBridge=[
+ ['Математика','Пределы','При x → 3 найди предел (x²−9)/(x−3).',6,'При x≠3 сокращаем множитель x−3. Остаётся x+3, предел равен 6.'],
+ ['Математика','Линейная алгебра','Найди определитель матрицы с первой строкой (3, 2) и второй (5, 4).',2,'Определитель равен 3·4−2·5=2. Ненулевой определитель означает обратимость.'],
+ ['Математика','Аналитическая геометрия','Найди скалярное произведение векторов (2, −1, 3) и (4, 2, −2).',0,'2·4−1·2+3·(−2)=0. Ненулевые векторы ортогональны.'],
+ ['Математика','Математический анализ','Найди максимум функции f(x)=12x−x² на отрезке [0;12].',36,'f′=12−2x. Критическая точка x=6, значения на концах равны нулю, f(6)=36.'],
+ ['Математика','Интегралы','Вычисли определённый интеграл функции 3x²+2x от 0 до 2.',12,'Первообразная x³+x². Разность значений на концах: 8+4=12.'],
+ ['Математика','Дифференциальные уравнения','Функция y удовлетворяет y′=6t и y(0)=4. Найди y(3).',31,'Интегрируем: y=3t²+C. Из начального условия C=4.'],
+ ['Физика','Переменное ускорение','Координата тела x(t)=2t³−3t² (м). Найди ускорение в момент t=2 с, м/с².',18,'v=6t²−6t, a=12t−6. При t=2 получаем 18.'],
+ ['Физика','Работа переменной силы','Сила F(x)=4x Н направлена вдоль движения. Найди работу от x=0 до x=3 м, Дж.',18,'Работа равна интегралу 4x dx. Первообразная 2x², результат 18 Дж.'],
+ ['Физика','Импульс переменной силы','На тело действует сила F(t)=6t Н в одном направлении. Найди изменение импульса за первые 2 с, Н·с.',12,'Интеграл силы по времени: 3t² от 0 до 2, то есть 12.'],
+ ['Физика','Мощность','Тело движется вдоль силы F=5 Н со скоростью v(t)=2t м/с. Найди мгновенную мощность при t=4 с, Вт.',40,'P=Fv=5·8=40 Вт.']
+];
+function universityBridgeMenu(){sectionStart('practice','Первый курс');app.replaceChildren();let c=document.createElement('article');c.className='card';c.innerHTML='<h2>Первый курс · пробный модуль</h2><p>Авторские задачи по темам вузовских программ. Не входят в школьную тренировку и не влияют на её статистику.</p>';app.append(c);for(let [subject,title,q,a,ex] of universityBridge){let d=document.createElement('details');d.className='card';let h=document.createElement('summary');h.textContent=subject+' · '+title;let p=document.createElement('p');p.textContent=q;let input=document.createElement('input');input.type='text';input.inputMode='decimal';input.placeholder='Ответ';let b=document.createElement('button');b.textContent='Проверить';let out=document.createElement('p');out.setAttribute('aria-live','polite');b.onclick=()=>{let n=parseStudentNumber(input.value);out.textContent=(Number.isFinite(n)&&Math.abs(n-a)<1e-8?'Верно. ':'Ответ: '+a+'. ')+ex};d.append(h,p,input,b,out);app.append(d)}let links=document.createElement('article');links.className='card';links.innerHTML='<h3>Официальные учебные материалы</h3>';for(let [name,url] of universitySources){let a=document.createElement('a');a.href=url;a.textContent=name;a.target='_blank';a.rel='noopener noreferrer';let p=document.createElement('p');p.append(a);links.append(p)}app.append(links)}
+const universityTrainingLanding=trainingLanding34;trainingLanding34=function(){universityTrainingLanding();let c=document.createElement('article');c.className='card';c.innerHTML='<h3>За пределами ЕГЭ</h3><p>Переход к университетской математике и физике.</p>';let b=document.createElement('button');b.textContent='Первый курс · 10 задач';b.onclick=universityBridgeMenu;c.append(b);app.append(c)};
+for(let id of ['electrostatic','electric','magnetism'])if(!trainingGradeTopics['10'].includes(id))trainingGradeTopics['10'].push(id);
+
+const universitySchoolTasks={
+ equations:[()=>{let a=rand(2,8),b=rand(2,9);return ['Два насоса вместе наполняют бак за '+a+' ч. Первый отдельно — за '+2*a+' ч. За сколько часов наполнит бак второй?',2*a,'Скорости наполнения складываются: 1/a−1/(2a)=1/(2a).']}],
+ quadratic:[()=>{let n=rand(3,12);return ['Из проволоки длиной '+4*n+' см сделали прямоугольник. Какова максимальная площадь, см²?',n*n,'При фиксированном периметре S=x(2n−x)=n²−(x−n)². Максимум достигается при x=n.']}],
+ pressure:[()=>{let n=rand(2,8);return ['В сосуде с водой плавает деревянный куб плотностью '+100*n+' кг/м³. Какая доля объёма погружена в воду? Плотность воды 1000 кг/м³.',n/10,'Равновесие: вес равен силе Архимеда. Доля погружения равна отношению плотностей.']}],
+ electric:[()=>{let r=rand(2,9);return ['Два одинаковых резистора по '+r+' Ом сначала соединены последовательно, затем параллельно. Во сколько раз возрастёт общая мощность при неизменном напряжении?',4,'Rпосл=2R, Rпар=R/2. P=U²/Rэкв, поэтому мощность возрастает в четыре раза.']}],
+ momentum:[()=>{let v=rand(2,10);return ['Две одинаковые тележки движутся навстречу со скоростями '+3*v+' и '+v+' м/с. После сцепления найди модуль скорости, м/с.',v,'Импульсы противоположны. Общий импульс m(3v−v)=2mv; масса после сцепления 2m.']}],
+ probability:[()=>{let n=rand(3,8);return ['Из '+n+' одинаковых на вид деталей одна бракованная. Выбирают две без возвращения. Какова вероятность обнаружить брак?',2/n,'Бракованная деталь равновероятно занимает любое из n мест случайного порядка. Подходят первые два места.']}]
+};
+for(let [id,variants] of Object.entries(universitySchoolTasks)){let bank=literaryTasks[id]||(literaryTasks[id]=[]);for(let fn of variants)bank.push(['Авторская задача по тематике программ ЗФТШ МФТИ и олимпиад МГТУ; не оригинальное задание вуза',fn])}

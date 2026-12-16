@@ -192,6 +192,31 @@ function labForces(parent,kind,values){
  lab.paint();
 }
 
+
+function labGas(parent,T,V){
+ const old=parent.querySelector('.labGasPanel');if(old)old.remove();
+ let initial=parent.dataset.labGasPressure?Number(parent.dataset.labGasPressure):null;
+ const lab=labExperiment(parent,'Газ под поршнем','Сравни нагрев и сжатие одного моля идеального газа. Частицы показывают качественную модель движения, а давление вычисляется по уравнению состояния.',({t,scene,readout,fmt})=>{
+ const width=V*12,p=8.314*T/V,rate=Math.sqrt(T/300),bounce=(x,w)=>{let z=((x%(2*w))+2*w)%(2*w);return z>w?2*w-z:z};
+ let dots=Array.from({length:28},(_,i)=>{let x=35+bounce(i*37+t*rate*(19+i%7*5)*(i%2?1:-1),width-10),y=45+bounce(i*23+t*rate*(17+i%5*7)*(i%3?1:-1),100);return '<circle cx="'+x+'" cy="'+y+'" r="3" fill="#3260ce"/>'}).join('');
+ scene.innerHTML='<path d="M25 35H300 M25 35V155H300" stroke="#718a79" stroke-width="2" fill="none"/><rect x="'+(30+width)+'" y="35" width="12" height="120" fill="#829a88"/><path d="M'+(42+width)+' 95H335" stroke="#718a79" stroke-width="5"/>'+dots+'<text x="25" y="20" font-size="12" fill="currentColor">V = '+fmt(V)+' л</text><text x="25" y="180" font-size="12" fill="currentColor">T = '+fmt(T)+' К; p = '+fmt(p)+' кПа</text>';
+ readout.textContent='pV = '+fmt(p*V)+' Дж; νRT = '+fmt(8.314*T)+' Дж. '+(initial?'Отношение давлений p/p₀ = '+fmt(p/initial)+'.':'Сохрани давление для сравнения.');
+ });lab.panel.className='labGasPanel';labTimeButtons(lab);lab.setDuration(12);lab.button('Запомнить давление',()=>{initial=8.314*T/V;parent.dataset.labGasPressure=String(initial);lab.paint()});lab.paint();
+}
+function labHeat(parent,m,delta){
+ const old=parent.querySelector('.labHeatPanel');if(old)old.remove();
+ let material='water',c={water:4200,aluminium:900,iron:460};
+ const lab=labExperiment(parent,'Одинаковая энергия — разный нагрев','Выбери материал. Оба образца имеют одинаковую массу и получают одинаковую энергию без потерь и фазовых переходов.',({t,scene,readout,graph,fmt})=>{
+ const Q=4200*m*delta,energy=Q*t/4,dw=energy/(4200*m),dm=energy/(c[material]*m),max=Math.max(1,delta,Q/(c[material]*m));
+ const bar=(x,v,color,label)=>'<rect x="'+x+'" y="35" width="40" height="120" rx="8" fill="none" stroke="#718a79"/><rect x="'+(x+5)+'" y="'+(150-v/max*110)+'" width="30" height="'+v/max*110+'" fill="'+color+'"/><text x="'+(x+20)+'" y="24" text-anchor="middle" font-size="11" fill="currentColor">'+fmt(v)+' К</text><text x="'+(x+20)+'" y="174" text-anchor="middle" font-size="11" fill="currentColor">'+label+'</text>';
+ scene.innerHTML=bar(75,dw,'#3260ce','Вода')+bar(245,dm,'#c58235',({water:'Вода',aluminium:'Алюминий',iron:'Железо'})[material])+'<text x="180" y="195" text-anchor="middle" font-size="11" fill="currentColor">Q = '+fmt(energy/1000)+' кДж</text>';
+ readout.textContent='ΔT воды = '+fmt(dw)+' К; ΔT образца = '+fmt(dm)+' К. ΔT = Q/(cm). При больших изменениях температуры модель постоянной теплоёмкости приближённая.';
+ grade10Graph(graph,[[[0,0],[Q/1000,delta]],[[0,0],[Q/1000,Q/(c[material]*m)]]],'Q, кДж','ΔT, К',[energy/1000,dw]);
+ });lab.panel.className='labHeatPanel';
+ for(const [key,label] of [['water','Вода'],['aluminium','Алюминий'],['iron','Железо']])lab.button(label,()=>{material=key;lab.reset()});
+ labTimeButtons(lab);lab.setDuration(4);lab.paint();
+}
+
 function grade10Graph(root,lines,xlabel,ylabel,mark){let svg=root.querySelector('svg');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');root.append(svg)}svg.setAttribute('aria-label',ylabel+' от '+xlabel);drawFreeGraph(svg,{lines:lines.map(pts=>({pts})),mark:mark||null,bars:false,equal:false},['','','','','','','',xlabel,ylabel])}
 function grade10Model(parent,kind){let box=document.createElement('div');box.className='mechanicsModel';parent.append(box);let controls=document.createElement('div'),visual=document.createElement('div'),result=document.createElement('p');result.className='formula';box.append(controls,visual,result);let params=[],render=()=>{},fmt=x=>String(Number(x.toFixed(3))).replace('.',',');function add(label,min,max,step,value){let l=document.createElement('label'),o=document.createElement('strong'),inp=document.createElement('input');l.textContent=label+' ';l.append(o);inp.type='range';inp.min=min;inp.max=max;inp.step=step;inp.value=value;controls.append(l,inp);params.push({inp,o});inp.oninput=update}function update(){let v=params.map(p=>{p.o.textContent=fmt(Number(p.inp.value));return Number(p.inp.value)});render(...v)}function curve(f,min,max){return Array.from({length:81},(_,i)=>{let x=min+(max-min)*i/80;return [x,f(x)]})}function graph(f,min,max,x,y,at,extra=[]){grade10Graph(visual,[curve(f,min,max),...extra],x,y,[at,f(at)]);result.textContent=y+' = '+fmt(f(at))}
 function diagram(markup){visual.innerHTML='<svg viewBox="0 0 340 190" role="img" width="100%">'+markup+'</svg>'}
@@ -213,8 +238,8 @@ case'vector':add('Компонента x',-6,6,1,3);add('Компонента y'
 case'box':add('Высота',1,12,1,5);render=c=>{let y=150-c*9;diagram('<path d="M65 150H185L245 115H125Z M65 150V'+y+'H185V150 M185 '+y+'L245 '+(y-35)+'V115 M65 '+y+'L125 '+(y-35)+'H245 M125 '+(y-35)+'V115" fill="none" stroke="#3260ce" stroke-width="2"/><path d="M65 150L245 '+(y-35)+'" stroke="#c58235" stroke-width="2" stroke-dasharray="4 3"/>');result.textContent='Основание 3×4; V = '+12*c+'; d = '+fmt(Math.hypot(3,4,c))};break;
 case'coin':{let b=document.createElement('button');b.textContent='Бросить 20 раз';let reset=document.createElement('button');reset.textContent='Начать заново';controls.append(b,reset);let n=0,s=0,pts=[];function show(){if(!n){visual.replaceChildren();result.textContent='Пока нет бросков';return}grade10Graph(visual,[pts,[[1,.5],[n,.5]]],'Броски','Частота',[n,s/n]);result.textContent='Орлов '+s+' из '+n+'; частота '+fmt(s/n)}b.onclick=()=>{for(let i=0;i<20;i++){n++;s+=Math.random()<.5?1:0;pts.push([n,s/n])}show()};reset.onclick=()=>{n=0;s=0;pts=[];show()};show();return}
 case'stats':add('Последнее наблюдение',4,40,1,18);render=x=>{let vals=[2,3,3,4,x],mean=vals.reduce((s,v)=>s+v,0)/5;let max=Math.max(...vals);diagram(vals.map((v,i)=>'<rect x="'+(25+i*60)+'" y="'+(155-v/max*120)+'" width="38" height="'+v/max*120+'" fill="'+(i===4?'#c58235':'#3260ce')+'"/><text x="'+(44+i*60)+'" y="'+(148-v/max*120)+'" text-anchor="middle" font-size="12" fill="currentColor">'+v+'</text>').join(''));result.textContent='Среднее '+fmt(mean)+'; медиана 3'};break;
-case'gas':add('Температура, К',200,600,10,300);add('Объём, л',5,20,1,10);render=(t,v)=>graph(x=>8.314*t/x,5,20,'V, л','p, кПа',v);break;
-case'heat':add('Масса воды, кг',.5,3,.5,1);add('Нагрев, К',0,40,1,10);render=(m,t)=>graph(x=>4.2*m*x,0,40,'ΔT, К','Q, кДж',t);break;
+case'gas':add('Температура, К',200,600,10,300);add('Объём, л',5,20,1,10);render=(t,v)=>{graph(x=>8.314*t/x,5,20,'V, л','p, кПа',v);labGas(box,t,v)};break;
+case'heat':add('Масса воды, кг',.5,3,.5,1);add('Нагрев, К',0,40,1,10);render=(m,t)=>{graph(x=>4.2*m*x,0,40,'ΔT, К','Q, кДж',t);labHeat(box,m,t)};break;
 case'coulomb':add('Множитель заряда',1,4,1,1);add('Расстояние, условные ед.',1,5,.25,2);render=(q,r)=>graph(x=>q/(x*x),1,5,'r','F/F₀',r);break;
 case'circuit':add('Напряжение, В',2,12,1,6);add('Сопротивление, Ом',1,12,1,3);render=(u,r)=>{graph(x=>u/x,1,12,'R, Ом','I, А',r);labCircuit(box,u,r)};break;
 case'osc':add('Масса, кг',1,4,.5,1);add('Жёсткость, Н/м',10,40,5,20);render=(m,k)=>{let t=2*Math.PI*Math.sqrt(m/k);grade10Graph(visual,[curve(x=>Math.cos(x*Math.sqrt(k/m)),0,6)],'t, с','x/A',null);result.textContent='Период '+fmt(t)+' с';labOscillator(box,[m,k])};break;

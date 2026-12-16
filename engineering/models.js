@@ -7,7 +7,53 @@ switch(k){case'v':fn=x=>x*(a+b);xLabel='t, с';yLabel='x, м';maxX=4;break;case'
 if(!fn)return;
 let currentX=({v:1,d:2,x:4,a:2,s:b,fall:b,net:b,force:b,reaction:a,weight:b,spring:b,friction:a,trig:b,incline:b,linked:b,momentum:b,power:b,energy:b,circle:a,torque:b,hydraulic:b,float:a})[k];
 marker=[currentX,fn(currentX)];
+engineeringMotion(k,values,container);
 let minX=['force','power'].includes(k)?1:k==='weight'?-5:0;let points=Array.from({length:61},(_,i)=>{let x=minX+(maxX-minX)*i/60;return [x,fn(x)]});let svg=container.querySelector('.liveMechanicsGraph');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','liveMechanicsGraph');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');svg.setAttribute('aria-label','График зависимости '+yLabel+' от '+xLabel);container.append(svg)}drawFreeGraph(svg,{lines:[{name:'Зависимость',pts:points}],metrics:[],mark:null,bars:false,equal:false},['','','','','','','',xLabel,yLabel]);let xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(0,...ys),ymax=Math.max(0,...ys);if(ymin===ymax)ymax=ymin+1;let px=48+(marker[0]-xmin)/(xmax-xmin)*298,py=217-(marker[1]-ymin)/(ymax-ymin)*201;let ns='http://www.w3.org/2000/svg';let guides=document.createElementNS(ns,'path');guides.setAttribute('d','M48 '+py+'H'+px+'V217');guides.setAttribute('stroke','#e18122');guides.setAttribute('stroke-width','2');guides.setAttribute('stroke-dasharray','5 3');guides.setAttribute('fill','none');let dot=document.createElementNS(ns,'circle');dot.setAttribute('cx',px);dot.setAttribute('cy',py);dot.setAttribute('r','6');dot.setAttribute('fill','#e18122');dot.setAttribute('stroke','#fff');dot.setAttribute('stroke-width','2');svg.append(guides,dot);let caption=container.querySelector('.graphCurrent');if(!caption){caption=document.createElement('p');caption.className='graphCurrent';container.append(caption)}let fmt=n=>String(Number(n.toFixed(3))).replace('.',',');caption.textContent='● Текущая точка: '+xLabel+' = '+fmt(marker[0])+'; '+yLabel+' = '+fmt(marker[1])+'. '+(k==='incline'?'Масса не влияет на ускорение без трения. При изменении угла точка движется по той же кривой.':k==='fall'?'Масса не влияет на путь свободного падения. Точка показывает выбранное время.':k==='reaction'?'Масса не влияет на модуль ответной силы.':k==='a'?'Точка показывает конечную скорость через 2 с. Ускорение определяется наклоном линии.':k==='d'?'Точка показывает конечную координату, а индикатор выше — модуль перемещения.':'Точка показывает выбранные параметры; форма кривой меняется только при изменении коэффициентов зависимости.')}
+
+/* Animated experiments share the existing lesson parameters; no changes to app.js. */
+const engineeringRuns = new WeakMap();
+function engineeringMotion(kind, values, container) {
+  if (!['x','s','fall','a'].includes(kind)) return;
+  let state=engineeringRuns.get(container);
+  if (!state) {
+    const panel=document.createElement('section'), scene=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    panel.className='motionExperiment';
+    const prompt=document.createElement('p'), buttons=document.createElement('div'), readout=document.createElement('p');
+    prompt.textContent='Предскажи, как изменятся расстояния между отметками. Запусти опыт и сравни движение с графиком.';
+    scene.setAttribute('viewBox','0 0 360 150');scene.setAttribute('width','100%');scene.setAttribute('role','img');scene.setAttribute('aria-label','Движение тела и отметки равных промежутков времени');
+    const button=(label,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;buttons.append(b);return b};
+    state={panel,scene,readout,t:0,raf:0,last:null};
+    const stop=()=>{cancelAnimationFrame(state.raf);state.raf=0;state.last=null};
+    const tick=now=>{if(!panel.isConnected){stop();return}if(state.last!==null)state.t=Math.min(state.duration,state.t+Math.min(.1,(now-state.last)/1000));state.last=now;state.draw();if(state.t<state.duration)state.raf=requestAnimationFrame(tick);else stop()};
+    button('Пуск',()=>{if(state.raf)return;if(state.t>=state.duration)state.t=0;state.raf=requestAnimationFrame(tick)});
+    button('Пауза',stop);
+    button('Шаг',()=>{stop();state.t=Math.min(state.duration,state.t+.25);state.draw()});
+    button('Сброс',()=>{stop();state.t=0;state.draw()});
+    panel.append(prompt,scene,buttons,readout);container.append(panel);engineeringRuns.set(container,state);
+    state.stop=stop;
+  }
+  state.stop();state.t=0;
+  const [a,b]=values;
+  const duration=kind==='x'?4:kind==='a'?2:Math.max(.25,b);
+  const accel=kind==='fall'?10:kind==='s'?a:kind==='a'?(b-a)/2:0;
+  const v0=kind==='x'?b:kind==='a'?a:0, x0=kind==='x'?a:0;
+  const pos=t=>x0+v0*t+accel*t*t/2, vel=t=>v0+accel*t;
+  const samples=Array.from({length:101},(_,i)=>pos(duration*i/100));
+  if(accel && -v0/accel>0 && -v0/accel<duration)samples.push(pos(-v0/accel));
+  const lo=Math.min(...samples),hi=Math.max(...samples),range=Math.max(1,hi-lo);
+  const X=x=>30+300*(x-lo)/range;
+  const fmt=n=>Number(n.toFixed(2)).toLocaleString('ru-RU');
+  state.duration=duration;
+  state.draw=()=>{
+    const t=state.t, vertical=kind==='fall', Y=x=>25+100*(x-lo)/range;
+    let marks='';
+    for(let i=0;i<=8;i++){const tm=duration*i/8;if(tm>t+1e-8)break;const p=pos(tm);marks+=vertical?'<circle cx="180" cy="'+Y(p)+'" r="3" fill="#9aafa0"/>':'<circle cx="'+X(p)+'" cy="82" r="3" fill="#9aafa0"/>'}
+    state.scene.innerHTML=(vertical?'<path d="M180 20V135" stroke="#9aafa0" stroke-dasharray="4 4"/><path d="M130 135H230" stroke="#215c49" stroke-width="2"/>':'<path d="M20 95H340" stroke="#215c49" stroke-width="2"/><text x="30" y="115" font-size="10" fill="currentColor">'+fmt(lo)+' м</text><text x="330" y="115" text-anchor="end" font-size="10" fill="currentColor">'+fmt(hi)+' м</text>')+marks+(vertical?'<circle cx="180" cy="'+Y(pos(t))+'" r="8" fill="#3260ce"/>':'<rect x="'+(X(pos(t))-10)+'" y="60" width="20" height="16" rx="4" fill="#3260ce"/>')+'<text x="12" y="14" font-size="11" fill="currentColor">t = '+fmt(t)+' с</text>';
+    state.readout.textContent='t = '+fmt(t)+' с; '+(vertical?'h падения':'x')+' = '+fmt(pos(t))+' м; v = '+fmt(vel(t))+' м/с; a = '+fmt(accel)+' м/с². '+(accel===0?'Равные интервалы времени — равные перемещения.':'Скорость изменяется линейно, координата — по квадратному закону.');
+  };
+  state.draw();
+}
+
 function grade10Graph(root,lines,xlabel,ylabel,mark){let svg=root.querySelector('svg');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');root.append(svg)}svg.setAttribute('aria-label',ylabel+' от '+xlabel);drawFreeGraph(svg,{lines:lines.map(pts=>({pts})),mark:mark||null,bars:false,equal:false},['','','','','','','',xlabel,ylabel])}
 function grade10Model(parent,kind){let box=document.createElement('div');box.className='mechanicsModel';parent.append(box);let controls=document.createElement('div'),visual=document.createElement('div'),result=document.createElement('p');result.className='formula';box.append(controls,visual,result);let params=[],render=()=>{},fmt=x=>String(Number(x.toFixed(3))).replace('.',',');function add(label,min,max,step,value){let l=document.createElement('label'),o=document.createElement('strong'),inp=document.createElement('input');l.textContent=label+' ';l.append(o);inp.type='range';inp.min=min;inp.max=max;inp.step=step;inp.value=value;controls.append(l,inp);params.push({inp,o});inp.oninput=update}function update(){let v=params.map(p=>{p.o.textContent=fmt(Number(p.inp.value));return Number(p.inp.value)});render(...v)}function curve(f,min,max){return Array.from({length:81},(_,i)=>{let x=min+(max-min)*i/80;return [x,f(x)]})}function graph(f,min,max,x,y,at,extra=[]){grade10Graph(visual,[curve(f,min,max),...extra],x,y,[at,f(at)]);result.textContent=y+' = '+fmt(f(at))}
 function diagram(markup){visual.innerHTML='<svg viewBox="0 0 340 190" role="img" width="100%">'+markup+'</svg>'}

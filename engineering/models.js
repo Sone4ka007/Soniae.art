@@ -9,6 +9,7 @@ let currentX=({v:1,d:2,x:4,a:2,s:b,fall:b,net:b,force:b,reaction:a,weight:b,spri
 marker=[currentX,fn(currentX)];
 engineeringMotion(k,values,container);
 if(k==='momentum')labCollision(container,values);
+if(['trig','incline','torque','circle'].includes(k))labForces(container,k,values);
 let minX=['force','power'].includes(k)?1:k==='weight'?-5:0;minX=Math.min(minX,currentX);maxX=Math.max(maxX,currentX);let points=Array.from({length:61},(_,i)=>{let x=minX+(maxX-minX)*i/60;return [x,fn(x)]});let svg=container.querySelector('.liveMechanicsGraph');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','liveMechanicsGraph');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');svg.setAttribute('aria-label','График зависимости '+yLabel+' от '+xLabel);container.append(svg)}drawFreeGraph(svg,{lines:[{name:'Зависимость',pts:points}],metrics:[],mark:null,bars:false,equal:false},['','','','','','','',xLabel,yLabel]);let xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(0,...ys),ymax=Math.max(0,...ys);if(ymin===ymax)ymax=ymin+1;let px=48+(marker[0]-xmin)/(xmax-xmin)*298,py=217-(marker[1]-ymin)/(ymax-ymin)*201;let ns='http://www.w3.org/2000/svg';let guides=document.createElementNS(ns,'path');guides.setAttribute('d','M48 '+py+'H'+px+'V217');guides.setAttribute('stroke','#e18122');guides.setAttribute('stroke-width','2');guides.setAttribute('stroke-dasharray','5 3');guides.setAttribute('fill','none');let dot=document.createElementNS(ns,'circle');dot.setAttribute('cx',px);dot.setAttribute('cy',py);dot.setAttribute('r','6');dot.setAttribute('fill','#e18122');dot.setAttribute('stroke','#fff');dot.setAttribute('stroke-width','2');svg.append(guides,dot);let caption=container.querySelector('.graphCurrent');if(!caption){caption=document.createElement('p');caption.className='graphCurrent';container.append(caption)}let fmt=n=>String(Number(n.toFixed(3))).replace('.',',');caption.textContent='● Текущая точка: '+xLabel+' = '+fmt(marker[0])+'; '+yLabel+' = '+fmt(marker[1])+'. '+(k==='incline'?'Масса не влияет на ускорение без трения. При изменении угла точка движется по той же кривой.':k==='fall'?'Масса не влияет на путь свободного падения. Точка показывает выбранное время.':k==='reaction'?'Масса не влияет на модуль ответной силы.':k==='a'?'Точка показывает конечную скорость через 2 с. Ускорение определяется наклоном линии.':k==='d'?'Точка показывает конечную координату, а индикатор выше — модуль перемещения.':'Точка показывает выбранные параметры; форма кривой меняется только при изменении коэффициентов зависимости.')}
 
 /* Animated experiments share the existing lesson parameters; no changes to app.js. */
@@ -154,6 +155,41 @@ function labOptics(parent){
  const di=labNumber(lab,'Предмет — линза, см',2,50,1,d,n=>{d=n;lab.paint()});labNumber(lab,'Фокус, см',5,20,1,f,n=>{f=n;lab.paint()});
  lab.button('Предмет в фокусе',()=>{d=f;di.value=d;lab.paint()});lab.button('Предмет за двойным фокусом',()=>{d=2*f+5;di.value=d;lab.paint()});
  lab.scene.style.touchAction='none';lab.scene.addEventListener('pointerdown',e=>{const matrix=lab.scene.getScreenCTM();if(!matrix)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());if(p.x>=180)return;d=Math.max(2,Math.min(50,Math.round((180-p.x)/3)));di.value=d;lab.paint()});lab.paint();
+}
+
+
+function labForces(parent,kind,values){
+ const old=parent.querySelector('.labForcesPanel');if(old)old.remove();
+ const [a,b]=values;
+ const titles={trig:'Разложение силы',incline:'Тележка на наклонной плоскости',torque:'Рычаг и момент силы',circle:'Движение по окружности'};
+ const descriptions={trig:'Сравни горизонтальную и вертикальную составляющие одной силы.',incline:'Запусти тележку из покоя. Трения нет; g = 10 м/с².',torque:'Сравни моменты сил по обе стороны опоры. Правая сила равна 10 Н.',circle:'Запусти движение и наблюдай касательную скорость и ускорение к центру.'};
+ let right=.2;
+ const angle=b*Math.PI/180,acc=10*Math.sin(angle),duration=kind==='incline'?Math.sqrt(4/Math.max(acc,.001)):kind==='circle'?2*Math.PI*b/Math.max(a,.001):4;
+ const lab=labExperiment(parent,titles[kind],descriptions[kind],({t,scene,readout,fmt})=>{
+ const arrow=(x,y,dx,dy,color,label)=>{let l=Math.hypot(dx,dy),ex=x+dx,ey=y+dy;if(l<.01)return '';let ux=dx/l,uy=dy/l;return '<path d="M'+x+' '+y+'L'+ex+' '+ey+' M'+(ex-7*ux+4*uy)+' '+(ey-7*uy-4*ux)+'L'+ex+' '+ey+'L'+(ex-7*ux-4*uy)+' '+(ey-7*uy+4*ux)+'" stroke="'+color+'" stroke-width="2.5" fill="none"/><text x="'+(ex+5)+'" y="'+(ey-5)+'" font-size="11" fill="currentColor">'+label+'</text>'};
+ let s='';
+ if(kind==='trig'){
+ const x=125*Math.cos(angle),y=-125*Math.sin(angle);
+ s='<path d="M45 155H320 M65 165V15" stroke="#718a79"/><path d="M65 155L'+(65+x)+' 155L'+(65+x)+' '+(155+y)+'" stroke="#9aafa0" stroke-dasharray="4 3" fill="none"/>'+arrow(65,155,x,0,'#c58235','Fₓ')+arrow(65,155,0,y,'#215c49','Fᵧ')+arrow(65,155,x,y,'#3260ce','F');
+ readout.textContent='α = '+fmt(b)+'°; Fₓ = '+fmt(a*Math.cos(angle))+' Н; Fᵧ = '+fmt(a*Math.sin(angle))+' Н. F² = Fₓ² + Fᵧ².';
+ }else if(kind==='incline'){
+ const ux=Math.cos(angle),uy=Math.sin(angle),startX=55,startY=35,L=140,dist=Math.min(2,acc*t*t/2),x=startX+ux*L*dist/2,y=startY+uy*L*dist/2;
+ s='<path d="M'+startX+' '+startY+'L'+(startX+L*ux)+' '+(startY+L*uy)+'H'+startX+'Z" fill="#dce4de" stroke="#718a79"/><rect x="-12" y="-19" width="24" height="19" rx="3" fill="#3260ce" transform="translate('+x+' '+y+') rotate('+b+')"/>'+arrow(x,y-10,0,42,'#3260ce','mg')+arrow(x,y-10,42*uy*ux,42*uy*uy,'#c58235','mg sin α')+arrow(x,y-10,42*uy*ux,-42*ux*ux,'#215c49','N');
+ readout.textContent='a = g sin α = '+fmt(acc)+' м/с²; t = '+fmt(t)+' с; s = '+fmt(dist)+' м; v = '+fmt(acc*t)+' м/с. Масса сокращается в уравнении ma = mg sin α.';
+ }else if(kind==='torque'){
+ const M=a*b,N=10*right,scale=120/Math.max(b,right,.01),lx=180-b*scale,rx=180+right*scale;
+ s='<path d="M180 95L162 135H198Z" fill="#718a79"/><path d="M'+lx+' 95H'+rx+'" stroke="#3260ce" stroke-width="5"/>'+arrow(lx,45,0,45,'#c58235','F₁')+arrow(rx,45,0,45,'#215c49','10 Н');
+ readout.textContent='M₁ = '+fmt(M)+' Н·м; M₂ = '+fmt(N)+' Н·м; ΣM = '+fmt(M-N)+' Н·м. '+(Math.abs(M-N)<.001?'Моменты уравновешены.':'Преобладает '+(M>N?'левый':'правый')+' момент.')+' Схема показывает плечи, а не динамику вращения.';
+ }else{
+ const w=a/b,phi=w*t,x=180+65*Math.cos(phi),y=100-65*Math.sin(phi);
+ s='<circle cx="180" cy="100" r="65" fill="none" stroke="#718a79"/><path d="M180 100L'+x+' '+y+'" stroke="#9aafa0" stroke-dasharray="4 3"/><circle cx="'+x+'" cy="'+y+'" r="7" fill="#3260ce"/>'+arrow(x,y,-35*Math.sin(phi),-35*Math.cos(phi),'#3260ce','v')+arrow(x,y,-38*Math.cos(phi),38*Math.sin(phi),'#c58235','a');
+ readout.textContent='v = '+fmt(a)+' м/с; r = '+fmt(b)+' м; a = v²/r = '+fmt(a*a/b)+' м/с²; ω = '+fmt(w)+' рад/с. Длины стрелок условные.';
+ }
+ scene.innerHTML=s;
+ });lab.panel.className='labForcesPanel';
+ if(kind==='torque'){const ri=labNumber(lab,'Правое плечо, м',.05,Math.max(5,a*b/10),.05,right,n=>{right=n;lab.paint()});lab.button('Уравновесить',()=>{right=a*b/10;ri.value=right;lab.paint()});}
+ if(kind==='circle'||kind==='incline'){labTimeButtons(lab);lab.setDuration(kind==='incline'&&acc===0?4:duration);}
+ lab.paint();
 }
 
 function grade10Graph(root,lines,xlabel,ylabel,mark){let svg=root.querySelector('svg');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 360 260');svg.setAttribute('role','img');root.append(svg)}svg.setAttribute('aria-label',ylabel+' от '+xlabel);drawFreeGraph(svg,{lines:lines.map(pts=>({pts})),mark:mark||null,bars:false,equal:false},['','','','','','','',xlabel,ylabel])}

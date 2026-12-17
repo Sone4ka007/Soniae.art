@@ -3,6 +3,7 @@
  */
 (function (global) {
   'use strict';
+  const tr=(key,params)=>global.ChineseLabI18n.t(key,params);
   const HAN = /[\u3400-\u9fff]/u;
   const pure = text => String(text??'').replace(/[^\u3400-\u9fff]/gu,'');
   const normalize = parts => (Array.isArray(parts)?parts.join(''):String(parts??'')).replace(/[^\u3400-\u9fff]/gu,'');
@@ -154,21 +155,21 @@
       if(correct>prefix){prefix=correct;winner=expected;}
     }
     if(got.includes('会')&&got.includes('用')&&got.indexOf('会')>got.indexOf('用')&&winner.indexOf('会')<winner.indexOf('用'))
-      return 'Здесь 会 — модальный глагол. Он должен стоять перед действием 用: «会用…». Попробуй передвинуть 会.';
+      return tr('sentence.modal');
     const next=winner[Math.max(0,prefix)];
-    if(next) return (prefix?'Первые '+prefix+' слов(а) стоят верно. ':'')+
-      'На позиции '+(prefix+1)+' попробуй поставить «'+next+'» вместо «'+(got[prefix]||'…')+'».';
-    return 'Проверь порядок частей предложения. Можно открыть образец ответа или пропустить задание.';
+    if(next) return (prefix?tr('sentence.prefix',{count:prefix}):'')+
+      tr('sentence.position',{position:prefix+1,next,actual:got[prefix]||'…'});
+    return tr('sentence.order');
   }
   function hint(q,selected,level) {
     const expected=q.parts.map(pure);
     const first=expected[0], second=expected[1];
-    if(level===1)return 'Начни с «'+first+'». Затем «'+second+'». Не обязательно угадывать всё сразу.';
+    if(level===1)return tr('sentence.hint1',{first,second});
     if(level===2) {
       const n=Math.min(4,expected.length);
-      return 'Первые '+n+' блока: '+expected.slice(0,n).join(' → ')+'. Остальное попробуй собрать самостоятельно.';
+      return tr('sentence.hint2',{count:n,blocks:expected.slice(0,n).join(' → ')});
     }
-    return 'Один правильный вариант: '+q.zh+' Можно прослушать его и перейти к следующему заданию.';
+    return tr('sentence.answer',{answer:q.zh});
   }
   function noteCandidate(progress,lessonId,question,selected) {
     const answer=normalize(selected);

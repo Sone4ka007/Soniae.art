@@ -1,5 +1,5 @@
 /* HSK4 Chinese lab — scoped offline support. Network-first keeps course data fresh. */
-const CACHE_NAME = 'hsk4-chinese-lab-pwa-v71';
+const CACHE_NAME = 'hsk4-chinese-lab-pwa-v73';
 const CORE_URLS = [
   "/chinese/",
   "/chinese/index.html",
@@ -24,18 +24,18 @@ const CORE_URLS = [
   "/chinese/js/writing-memory.js?v=20261212-2",
   "/chinese/js/writing.js?v=20261212-1",
   "/chinese/js/scene-match.js?v=20261202-3",
-  "/chinese/js/learning-path.js?v=20261210-1",
+  "/chinese/js/learning-path.js?v=20261217-hide",
   "/chinese/js/adventure-games.js?v=20261209-2",
   "/chinese/js/duck-game.js?v=20261209-1",
   "/chinese/js/word-arcade.js?v=20261209-5",
-  "/chinese/js/tone-game.js?v=20261210-1",
-  "/chinese/js/training-planner.js?v=20261213-1",
+  "/chinese/js/tone-game.js?v=20261217-hide",
+  "/chinese/js/training-planner.js?v=20261217-hide",
   "/chinese/js/hsk3-base.js?v=20261112-1",
   "/chinese/js/sentence-coach.js?v=20261112-2",
   "/chinese/js/speech-engine.js?v=20261210-3",
   "/chinese/js/offline-bundle.js",
   "/chinese/js/progress-store.js",
-  "/chinese/js/streak.js?v=20261110-1",
+  "/chinese/js/streak.js?v=20261217-hide",
   "/chinese/config/supabase.js",
   "/chinese/js/google-auth.js",
   "/chinese/js/pinyin-chars.js",

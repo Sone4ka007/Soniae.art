@@ -1,6 +1,7 @@
 /* Chinese Lab — one vocabulary word, 10 progressive handwriting repetitions. */
 (function (global) {
   'use strict';
+const tr=(key,params)=>global.ChineseLabI18n.t(key,params);
   const VERSION = 2;
   const HAN = /[\u3400-\u9fff]/u;
   const LIBRARY = 'https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.3/dist/hanzi-writer.min.js';
@@ -85,62 +86,62 @@
 
   // Russian learning cues for selected common characters. These are NOT historical proof.
   const memoryCues = {
-    '签':'Сверху ⺮ «бамбук», снизу 佥 — фонетическая часть. В прошлом бамбуковые планки использовались для записей.',
-    '证':'讠 связан с речью, 正 — с правильностью. Запомни «подтвердить правильными словами». Это мнемоника.',
-    '入':'Форма помогает представить движение внутрь. Древнее происхождение знака сложнее, чем простая картинка.',
-    '学':'Снизу 子 «ребёнок», сверху элементы, связанные с местом обучения. Удобная мнемоника: ребёнок учится под крышей.',
-    '好':'В современной форме слева 女, справа 子. Для запоминания: «женщина и ребёнок»; культурные трактовки не следует выдавать за буквальное значение.',
-    '妈':'女 связана со значением, 马 служит звуковой подсказкой. Это один из типичных смысло-звуковых знаков.',
-    '休':'亻 «человек» + 木 «дерево»: человек прислонился к дереву, чтобы отдохнуть.',
-    '明':'日 «солнце» и 月 «луна»; обе части помогают запомнить понятие света.',
-    '林':'Два 木 «дерево»: несколько деревьев складываются в лес.',
-    '感':'Внизу 心 «сердце», сверху 咸. Сердце помогает вспомнить связь с чувствами.',
-    '未':'Сравни с 末: у 未 верхняя горизонтальная черта короче нижней. Это зрительная подсказка, не объяснение происхождения.',
-    '末':'木 «дерево» и верхняя длинная черта — условная отметка вершины.',
-    '材':'木 указывает на дерево/материал, 才 — звуковая часть.',
-    '校':'木 — смысловая часть, 交 — историческая звуковая подсказка; современное чтение изменилось.',
-    '料':'米 «рис» и 斗 «мера»: удобно представить измерение крупы.',
-    '减':'冫 «лёд/холод» — смысловая часть в источнике, 咸 — историческая звуковая.',
-    '轻':'车 «повозка», 工 в составе правой части связан с историческим звучанием.',
-    '通':'辶 «движение», 甬 — звуковой компонент.',
-    '识':'讠 «речь», 只 — историческая звуковая часть.',
-    '奖':'Смысловая и фонетическая роли исторически сложнее, чем современная видимая форма. Не разбирай знак лишь как набор современных значений.',
-    '知':'口 «рот/речь», 矢 — фонетическая часть по источнику. Сегодня чтение частей может не совпадать.',
-    '言':'Древний знак связан с речью; в упрощённых иероглифах часто встречается как 讠.',
-    '口':'Пиктограмма рта в сильно упрощённой квадратной форме.',
-    '日':'Пиктограмма солнца: первоначальная круглая форма стала прямоугольной.',
-    '月':'Пиктограмма луны; современные компоненты 月 в разных знаках могут иметь и другое историческое происхождение.',
-    '木':'Пиктограмма дерева с ветвями, стволом и корнями.',
-    '山':'Пиктограмма горных вершин.',
-    '人':'Пиктограмма человека. Нынешний знак очень схематичен.',
-    '女':'Упрощённый контур человека в древних формах; не пытайся объяснять отдельные современные черты буквально.',
-    '子':'В ранних формах изображает ребёнка.',
-    '上':'Горизонтальная черта отмечает опору, другая — положение над ней.',
-    '下':'Горизонтальная черта отмечает опору, другая — положение под ней.'
+    '签':tr('writing.1'),
+    '证':tr('writing.2'),
+    '入':tr('writing.3'),
+    '学':tr('writing.4'),
+    '好':tr('writing.5'),
+    '妈':tr('writing.6'),
+    '休':tr('writing.7'),
+    '明':tr('writing.8'),
+    '林':tr('writing.9'),
+    '感':tr('writing.10'),
+    '未':tr('writing.11'),
+    '末':tr('writing.12'),
+    '材':tr('writing.13'),
+    '校':tr('writing.14'),
+    '料':tr('writing.15'),
+    '减':tr('writing.16'),
+    '轻':tr('writing.17'),
+    '通':tr('writing.18'),
+    '识':tr('writing.19'),
+    '奖':tr('writing.20'),
+    '知':tr('writing.21'),
+    '言':tr('writing.22'),
+    '口':tr('writing.23'),
+    '日':tr('writing.24'),
+    '月':tr('writing.25'),
+    '木':tr('writing.26'),
+    '山':tr('writing.27'),
+    '人':tr('writing.28'),
+    '女':tr('writing.29'),
+    '子':tr('writing.30'),
+    '上':tr('writing.31'),
+    '下':tr('writing.32')
   };
   const componentNames = {
-    '⺮':'бамбук','竹':'бамбук','讠':'речь / слова','言':'речь','辶':'движение',
-    '忄':'чувства / сердце','心':'сердце','扌':'рука','手':'рука','木':'дерево',
-    '氵':'вода','水':'вода','灬':'огонь','火':'огонь','艹':'трава / растения',
-    '亻':'человек','人':'человек','女':'женщина','子':'ребёнок',
-    '口':'рот / речь','贝':'раковина / деньги','车':'повозка','日':'солнце / день',
-    '月':'луна / месяц','纟':'нить / шёлк','冫':'лёд / холод','土':'земля',
-    '石':'камень','米':'рис','力':'сила','山':'гора','刂':'нож',
-    '目':'глаз','金':'металл / золото','钅':'металл','雨':'дождь','足':'нога',
-    '⺍':'часть верхнего компонента','冖':'крышка','田':'поле','刀':'нож'
+    '⺮':tr('writing.33'),'竹':tr('writing.34'),'讠':tr('writing.35'),'言':tr('writing.36'),'辶':tr('writing.37'),
+    '忄':tr('writing.38'),'心':tr('writing.39'),'扌':tr('writing.40'),'手':tr('writing.41'),'木':tr('writing.42'),
+    '氵':tr('writing.43'),'水':tr('writing.44'),'灬':tr('writing.45'),'火':tr('writing.46'),'艹':tr('writing.47'),
+    '亻':tr('writing.48'),'人':tr('writing.49'),'女':tr('writing.50'),'子':tr('writing.51'),
+    '口':tr('writing.52'),'贝':tr('writing.53'),'车':tr('writing.54'),'日':tr('writing.55'),
+    '月':tr('writing.56'),'纟':tr('writing.57'),'冫':tr('writing.58'),'土':tr('writing.59'),
+    '石':tr('writing.60'),'米':tr('writing.61'),'力':tr('writing.62'),'山':tr('writing.63'),'刂':tr('writing.64'),
+    '目':tr('writing.65'),'金':tr('writing.66'),'钅':tr('writing.67'),'雨':tr('writing.68'),'足':tr('writing.69'),
+    '⺍':tr('writing.70'),'冖':tr('writing.71'),'田':tr('writing.72'),'刀':tr('writing.73')
   };
   const compositionNames = {
-    '⿰':'слева направо','⿱':'сверху вниз','⿲':'три части по горизонтали',
-    '⿳':'три части по вертикали','⿴':'внутри рамки','⿵':'окружение сверху',
-    '⿶':'окружение снизу','⿷':'окружение слева','⿸':'окружение сверху слева',
-    '⿹':'окружение сверху справа','⿺':'окружение снизу слева','⿻':'перекрывающиеся элементы'
+    '⿰':tr('writing.74'),'⿱':tr('writing.75'),'⿲':tr('writing.76'),
+    '⿳':tr('writing.77'),'⿴':tr('writing.78'),'⿵':tr('writing.79'),
+    '⿶':tr('writing.80'),'⿷':tr('writing.81'),'⿸':tr('writing.82'),
+    '⿹':tr('writing.83'),'⿺':tr('writing.84'),'⿻':tr('writing.85')
   };
 
   function loadCharacterData() {
     if (characterData) return Promise.resolve(characterData);
     if (!dataPromise) {
       dataPromise = fetch('./data/character-components.json?v=20261202-4')
-        .then(response => { if (!response.ok) throw new Error('Не удалось загрузить разбор'); return response.json(); })
+        .then(response => { if (!response.ok) throw new Error(tr('writing.86')); return response.json(); })
         .then(data => { characterData = data.characters || {}; return characterData; })
         .catch(error => {
           console.warn('Chinese Lab character etymology unavailable', error);
@@ -154,7 +155,7 @@
 
   function characterGuide(u) {
     const info = characterData?.[u.char];
-    if (!global.ChineseLabWritingGuideRU) return '<p class="writing-guide-note">Словарь пока недоступен. Попробуй обновить страницу.</p>';
+    if (!global.ChineseLabWritingGuideRU) return '<p class="writing-guide-note">'+tr('writing.87')+'</p>';
     const currentWord = current()?.word;
     return global.ChineseLabWritingGuideRU.render(u.char, info || null, {
       lessons: ctx.state.lessons, lessonId: currentWord?.lesson || ctx.state.lessonId
@@ -168,17 +169,17 @@
       const script = document.createElement('script');
       script.src = LIBRARY;
       script.async = true;
-      script.onload = () => global.HanziWriter ? resolve(global.HanziWriter) : reject(new Error('Библиотека недоступна'));
-      script.onerror = () => reject(new Error('Не удалось загрузить Hanzi Writer'));
+      script.onload = () => global.HanziWriter ? resolve(global.HanziWriter) : reject(new Error(tr('writing.88')));
+      script.onerror = () => reject(new Error(tr('writing.89')));
       document.head.appendChild(script);
     }).catch(error => { libraryPromise = null; throw error; });
     return libraryPromise;
   }
   function loadStrokes(library, char) {
     if (strokeData.has(char)) return Promise.resolve(strokeData.get(char));
-    if (typeof library.loadCharacterData !== 'function') return Promise.reject(new Error('Hanzi Writer не поддерживает данные черт'));
+    if (typeof library.loadCharacterData !== 'function') return Promise.reject(new Error(tr('writing.90')));
     return library.loadCharacterData(char).then(data => {
-      if (!data || !Array.isArray(data.strokes) || !data.strokes.length) throw new Error('Нет черт для ' + char);
+      if (!data || !Array.isArray(data.strokes) || !data.strokes.length) throw new Error(tr('writing.91') + char);
       strokeData.set(char, data);
       return data;
     });
@@ -216,64 +217,64 @@
     const chosen = chosenWord(pool);
     const due = pool.filter(word => word.chars.some(ch => w.srs[ch] && Number(w.srs[ch].due) <= Date.now())).length;
     byId('game-panel').innerHTML = '<div class="writing-root">' +
-      '<div class="panel-head"><div><div class="eyebrow">写汉字 / НАПИСАНИЕ</div><h3>ОДНО СЛОВО · 10 РАЗ</h3>' +
-      '<p class="panel-desc">Разбери состав одного слова, затем пропиши его несколько раз. ' +
-      'Первые черты постепенно исчезают — к концу пишешь самостоятельно.</p></div></div>' +
-      '<div class="writing-stats"><span>СЛОВ В УРОКАХ: <b>' + pool.length + '</b></span>' +
-      '<span>К ПОВТОРЕНИЮ: <b>' + due + '</b></span>' +
-      '<span>ОСВОЕНО ЗА ЗАНЯТИЯ: <b>' + w.completedWords + '</b></span></div>' +
-      '<div class="writing-setting"><h4>01 / ВЫБЕРИ УРОКИ</h4><div class="writing-lessons">' +
-      ctx.state.lessons.map(l => choice('Урок ' + String(l.id).padStart(2, '0'),
+      '<div class="panel-head"><div><div class="eyebrow">写汉字 / '+tr('writing.92')+'</div><h3>'+tr('writing.93')+'</h3>' +
+      '<p class="panel-desc">'+tr('writing.94')+'' +
+      ''+tr('writing.95')+'</p></div></div>' +
+      '<div class="writing-stats"><span>'+tr('writing.96')+'<b>' + pool.length + '</b></span>' +
+      '<span>'+tr('writing.97')+'<b>' + due + '</b></span>' +
+      '<span>'+tr('writing.98')+'<b>' + w.completedWords + '</b></span></div>' +
+      '<div class="writing-setting"><h4>01 / '+tr('writing.99')+'</h4><div class="writing-lessons">' +
+      ctx.state.lessons.map(l => choice(tr('writing.100') + String(l.id).padStart(2, '0'),
         'writing-lesson', l.id, w.lessonIds.includes(l.id))).join('') + '</div></div>' +
-      '<div class="writing-setting"><h4>02 / ОДНО СЛОВО</h4>' +
-      '<label class="writing-label" for="writing-word-select">Выбери слово или оставь первое из очереди повторения</label>' +
+      '<div class="writing-setting"><h4>02 / '+tr('writing.101')+'</h4>' +
+      '<label class="writing-label" for="writing-word-select">'+tr('writing.102')+'</label>' +
       '<select id="writing-word-select" class="writing-select">' +
-      '<option value="">Следующее к повторению' + (pool.length ? ': ' + safe(pool[0].hanzi) : '') + '</option>' +
+      '<option value="">'+tr('writing.103')+'' + (pool.length ? ': ' + safe(pool[0].hanzi) : '') + '</option>' +
       pool.map(item => '<option value="' + safe(item.hanzi) + '"' +
         (w.selectedWord === item.hanzi ? ' selected' : '') + '>' +
         safe(item.hanzi + ' · ' + item.pinyin + ' · ' + item.ru) + '</option>').join('') +
-      '</select><p class="writing-note">В многознаковом слове ты пропишешь каждый иероглиф по порядку.</p></div>' +
-      '<div class="writing-setting"><h4>03 / СКОЛЬКО РАЗ?</h4><div class="writing-choices">' +
-      choice('5 раз', 'writing-repetitions', 5, w.repetitions === 5) +
-      choice('10 раз', 'writing-repetitions', 10, w.repetitions === 10) + '</div></div>' +
-      '<div class="writing-setting"><h4>04 / ПОДСКАЗКИ И ЗВУК</h4><div class="writing-choices">' +
-      choice('Постепенно убирать черты', 'writing-prefill-auto', 'auto', w.prefillMode === 'auto') +
-      choice('Выбирать число черт вручную', 'writing-prefill-manual', 'manual', w.prefillMode === 'manual') +
+      '</select><p class="writing-note">'+tr('writing.104')+'</p></div>' +
+      '<div class="writing-setting"><h4>03 / '+tr('writing.105')+'</h4><div class="writing-choices">' +
+      choice(tr('writing.106'), 'writing-repetitions', 5, w.repetitions === 5) +
+      choice(tr('writing.107'), 'writing-repetitions', 10, w.repetitions === 10) + '</div></div>' +
+      '<div class="writing-setting"><h4>04 / '+tr('writing.108')+'</h4><div class="writing-choices">' +
+      choice(tr('writing.109'), 'writing-prefill-auto', 'auto', w.prefillMode === 'auto') +
+      choice(tr('writing.110'), 'writing-prefill-manual', 'manual', w.prefillMode === 'manual') +
       '</div><div class="writing-choices writing-sound-row">' +
-      choice('Озвучивать слово: ' + (w.autoSound ? 'ВКЛ' : 'ВЫКЛ'),
+      choice(tr('writing.111') + (w.autoSound ? tr('writing.112') : tr('writing.113')),
         'writing-sound-toggle', 'sound', w.autoSound) + '</div></div>' +
       '<button type="button" data-action="writing-start" class="writing-primary" ' +
-      (!chosen ? 'disabled' : '') + '>ИЗУЧИТЬ И НАЧАТЬ →</button>' +
-      '<p class="writing-note">Проверка черт и порядок написания работают через Hanzi Writer. ' +
-      'Текущий подход сохраняется; незаконченный знак после перезагрузки начинается заново.</p>' +
-      (ctx.state.progress.writingLastResult ? '<p class="writing-note">Последняя практика: ' +
+      (!chosen ? 'disabled' : '') + '>'+tr('writing.114')+'</button>' +
+      '<p class="writing-note">'+tr('writing.115')+'' +
+      ''+tr('writing.116')+'</p>' +
+      (ctx.state.progress.writingLastResult ? '<p class="writing-note">'+tr('writing.117')+'' +
        safe(ctx.state.progress.writingLastResult.word || '') + ', ' +
-       safe(ctx.state.progress.writingLastResult.done) + ' прописываний.</p>' : '') + '</div>';
+       safe(ctx.state.progress.writingLastResult.done) + ' '+tr('writing.118')+'</p>' : '') + '</div>';
   }
   function wordHeader(s, heading) {
-    return '<div class="writing-progress-head"><b>ПИСЬМО · ' + safe(heading) + '</b>' +
-      '<span>' + (s.stage === 'study' ? 'ПОДГОТОВКА' : (s.attempt + 1) + ' / ' + s.rounds) + '</span></div>' +
+    return '<div class="writing-progress-head"><b>'+tr('writing.119')+'' + safe(heading) + '</b>' +
+      '<span>' + (s.stage === 'study' ? tr('writing.120') : (s.attempt + 1) + ' / ' + s.rounds) + '</span></div>' +
       '<div class="writing-progress-track"><span style="width:' +
       Math.round(100 * s.completedRounds / s.rounds) + '%"></span></div>';
   }
   function drawStudy(s) {
     const w = s.word;
     const chars = w.chars;
-    byId('game-panel').innerHTML = '<div class="writing-root">' + wordHeader(s, 'ИЗУЧИ СЛОВО') +
+    byId('game-panel').innerHTML = '<div class="writing-root">' + wordHeader(s, tr('writing.121')) +
       '<div class="writing-prompt"><div class="writing-large-word" lang="zh-CN">' + safe(w.hanzi) + '</div>' +
       '<div class="writing-meaning">' + safe(w.ru) + '</div>' +
-      '<div class="writing-pronunciation">' + safe(w.pinyin) + ' · Урок ' + safe(w.lesson) + '</div>' +
-      '<p>Нажми на звук, посмотри компоненты и порядок черт. Затем пропиши слово ' +
-      s.rounds + ' раз.</p></div>' +
-      '<div class="writing-actions"><button type="button" class="writing-secondary" data-action="writing-speak">◖)) ПРОИЗНЕСТИ</button>' +
-      '<button type="button" class="writing-primary" data-action="writing-begin">НАЧАТЬ ПРОПИСЫВАТЬ →</button></div>' +
+      '<div class="writing-pronunciation">' + safe(w.pinyin) + tr('writing.122') + safe(w.lesson) + '</div>' +
+      '<p>'+tr('writing.123')+'' +
+      s.rounds + ' '+tr('writing.124')+'</p></div>' +
+      '<div class="writing-actions"><button type="button" class="writing-secondary" data-action="writing-speak">◖)) '+tr('writing.125')+'</button>' +
+      '<button type="button" class="writing-primary" data-action="writing-begin">'+tr('writing.126')+'</button></div>' +
       (global.ChineseLabWordContext?.render(w.hanzi, safe) || '') +
       '<div class="writing-breakdowns">' + chars.map((ch, i) => '<section class="writing-breakdown">' +
         '<h3 class="writing-breakdown-char" lang="zh-CN">' + safe(ch) + ' <small>' + (i + 1) +
         '/' + chars.length + '</small></h3>' + characterGuide({char: ch}) +
         '<button type="button" class="writing-secondary writing-demo-btn" data-action="writing-demo" data-value="' +
-        i + '">▶ ПОРЯДОК ЧЕРТ</button><div class="writing-demo-canvas" id="writing-demo-' + i + '"></div></section>').join('') + '</div>' +
-      '<button type="button" class="writing-stop" data-action="writing-stop">ЗАКОНЧИТЬ ЗАНЯТИЕ</button></div>';
+        i + '">▶ '+tr('writing.127')+'</button><div class="writing-demo-canvas" id="writing-demo-' + i + '"></div></section>').join('') + '</div>' +
+      '<button type="button" class="writing-stop" data-action="writing-stop">'+tr('writing.128')+'</button></div>';
   }
   async function demoStrokes(s, index) {
     if (s.stage !== 'study' || !Number.isInteger(index) || index < 0 || index >= s.word.chars.length) return;
@@ -293,7 +294,7 @@
       writer.animateCharacter();
     } catch (error) {
       const el = byId('writing-demo-' + index);
-      if (el && token === renderToken) el.textContent = 'Порядок черт недоступен. Попробуй позже.';
+      if (el && token === renderToken) el.textContent = tr('writing.129');
     }
   }
   function prefillCount(s, strokes) {
@@ -304,26 +305,26 @@
   }
   function drawPractice(s) {
     const char = s.word.chars[s.charIndex];
-    byId('game-panel').innerHTML = '<div class="writing-root">' + wordHeader(s, 'ПРОПИСЫВАНИЕ') +
+    byId('game-panel').innerHTML = '<div class="writing-root">' + wordHeader(s, tr('writing.130')) +
       '<div class="writing-prompt"><div class="writing-meaning">' + safe(s.word.ru) + '</div>' +
       '<div class="writing-pronunciation">' + safe(s.word.pinyin) +
-      ' · Знак ' + (s.charIndex + 1) + ' из ' + s.word.chars.length + '</div>' +
-      '<p>Допиши недостающие черты в правильном порядке. Произношение — по кнопке или в начале каждого повтора.</p></div>' +
+      tr('writing.131') + (s.charIndex + 1) + tr('writing.132') + s.word.chars.length + '</div>' +
+      '<p>'+tr('writing.133')+'</p></div>' +
       '<div class="writing-paper"><div class="writing-grid"><div id="writing-canvas" class="writing-canvas" ' +
       'role="img" aria-label="Напиши черты иероглифа пальцем или мышью"></div></div></div>' +
       '<div id="writing-prefill-controls" class="writing-prefill-controls" aria-live="polite">' +
-      'Загружаем данные черт…</div>' +
-      '<div class="writing-actions"><button type="button" class="writing-secondary" data-action="writing-speak">◖)) ПРОИЗНЕСТИ</button>' +
-      '<button type="button" class="writing-secondary" data-action="writing-structure">СОСТАВ И ПОДСКАЗКА</button>' +
-      '<button type="button" class="writing-secondary" data-action="writing-hint">ПОКАЗАТЬ КОНТУР</button>' +
-      '<button type="button" class="writing-minor" data-action="writing-restart">СТЕРЕТЬ И ПОВТОРИТЬ</button>' +
-      '<button type="button" class="writing-minor" data-action="writing-reveal">ПОСМОТРЕТЬ ОБРАЗЕЦ</button>' +
-      '<button type="button" class="writing-minor" data-action="writing-skip">ПРОПУСТИТЬ ЗНАК</button></div>' +
+      ''+tr('writing.134')+'</div>' +
+      '<div class="writing-actions"><button type="button" class="writing-secondary" data-action="writing-speak">◖)) '+tr('writing.135')+'</button>' +
+      '<button type="button" class="writing-secondary" data-action="writing-structure">'+tr('writing.136')+'</button>' +
+      '<button type="button" class="writing-secondary" data-action="writing-hint">'+tr('writing.137')+'</button>' +
+      '<button type="button" class="writing-minor" data-action="writing-restart">'+tr('writing.138')+'</button>' +
+      '<button type="button" class="writing-minor" data-action="writing-reveal">'+tr('writing.139')+'</button>' +
+      '<button type="button" class="writing-minor" data-action="writing-skip">'+tr('writing.140')+'</button></div>' +
       '<section id="writing-breakdown" class="writing-breakdown"' + (s.showStructure ? '' : ' hidden') + '>' +
       (s.showAnswer ? '<div class="writing-large-word" lang="zh-CN">' + safe(char) + '</div>' : '') +
       characterGuide({char}) + '</section>' +
       '<div id="writing-status" class="writing-note" aria-live="polite"></div>' +
-      '<button type="button" class="writing-stop" data-action="writing-stop">ЗАКОНЧИТЬ ЗАНЯТИЕ</button></div>';
+      '<button type="button" class="writing-stop" data-action="writing-stop">'+tr('writing.141')+'</button></div>';
     initCanvas(s, char, renderToken);
   }
   function setPrefillControls(s, total, count) {
@@ -331,23 +332,23 @@
     if (!el) return;
     const w = settings();
     const max = Math.max(0, total - 1);
-    el.innerHTML = '<div class="writing-prefill-label"><strong>НАПИСАНО ЗАРАНЕЕ: ' +
-      count + ' ИЗ ' + total + ' ЧЕРТ</strong>' +
-      '<span>Тебе осталось ' + (total - count) + '</span></div>' +
+    el.innerHTML = '<div class="writing-prefill-label"><strong>'+tr('writing.142')+'' +
+      count + tr('writing.143') + total + ' '+tr('writing.144')+'</strong>' +
+      '<span>'+tr('writing.145')+'' + (total - count) + '</span></div>' +
       '<div class="writing-prefill-input">' +
       '<button type="button" class="writing-choice' + (w.prefillMode === 'auto' ? ' is-on' : '') +
       '" data-action="writing-prefill-auto" aria-pressed="' + (w.prefillMode === 'auto') +
-      '">АВТОМАТИЧЕСКИ</button>' +
-      '<label for="writing-prefill-range">СВОЙ ВАРИАНТ</label>' +
+      '">'+tr('writing.146')+'</button>' +
+      '<label for="writing-prefill-range">'+tr('writing.147')+'</label>' +
       '<input type="range" id="writing-prefill-range" min="0" max="' + max +
       '" value="' + count + '" step="1" aria-label="Сколько первых черт показать заранее">' +
       '<output>' + count + '</output></div>' +
-      '<p class="writing-note">0 — чистый лист; ' + max +
-      ' — почти готовый иероглиф. В автоматическом режиме подсказка уменьшается при каждом повторе.</p>';
+      '<p class="writing-note">0 — '+tr('writing.148')+'' + max +
+      ' — '+tr('writing.149')+'</p>';
   }
   async function initCanvas(s, char, token) {
     const el = byId('writing-status');
-    if (el) el.textContent = 'Загружаем иероглиф…';
+    if (el) el.textContent = tr('writing.150');
     try {
       const library = await loadLibrary();
       const data = await loadStrokes(library, char);
@@ -364,14 +365,14 @@
         highlightColor: '#a9d600', showHintAfterMisses: 3,
         charDataLoader: (_character, onLoad) => onLoad(data),
         onLoadCharDataSuccess: () => { if (token === renderToken && byId('writing-status')) byId('writing-status').textContent = ''; },
-        onLoadCharDataError: () => showError(token, 'Нет данных черт. Проверь интернет.')
+        onLoadCharDataError: () => showError(token, tr('writing.151'))
       });
       writer.quiz({
         quizStartStrokeNum: count,
         showHintAfterMisses: 3,
         onMistake: details => {
           if (token === renderToken && byId('writing-status')) byId('writing-status').textContent =
-            'Неточная черта. Ошибок: ' + (details.totalMistakes || 0);
+            tr('writing.152') + (details.totalMistakes || 0);
         },
         onComplete: details => {
           if (token !== renderToken || ctx.state.mode !== 'writing' || current() !== s ||
@@ -379,7 +380,7 @@
           completeCharacter(s, Math.max(0, integer(details.totalMistakes, 0)), count, false);
         }
       });
-    } catch (error) { showError(token, 'Не удалось загрузить черты этого знака. Повтори попытку или пропусти его.'); }
+    } catch (error) { showError(token, tr('writing.153')); }
   }
   function showError(token, message) {
     if (token !== renderToken) return;
@@ -408,18 +409,18 @@
   function drawRoundEnd(s) {
     const finished = s.completedRounds >= s.rounds;
     const last = s.recent[s.recent.length - 1] || {};
-    byId('game-panel').innerHTML = '<div class="writing-root">' + wordHeader(s, 'ПОВТОР ЗАВЕРШЁН') +
+    byId('game-panel').innerHTML = '<div class="writing-root">' + wordHeader(s, tr('writing.154')) +
       '<div class="writing-prompt"><div class="writing-large-word" lang="zh-CN">' + safe(s.word.hanzi) + '</div>' +
       '<div class="writing-meaning">' + safe(s.word.ru) + '</div>' +
       '<div class="writing-pronunciation">' + safe(s.word.pinyin) + '</div></div>' +
-      '<div class="writing-feedback">' + s.completedRounds + ' ИЗ ' + s.rounds + ' ПРОПИСЫВАНИЙ · ' +
-      (last.mistakes || 0) + ' ОШИБОК · ' + (last.prefilled || 0) + ' ГОТОВЫХ ЧЕРТ</div>' +
+      '<div class="writing-feedback">' + s.completedRounds + tr('writing.155') + s.rounds + tr('writing.156') +
+      (last.mistakes || 0) + tr('writing.157') + (last.prefilled || 0) + ' '+tr('writing.158')+'</div>' +
       '<div class="writing-actions">' +
-      '<button type="button" class="writing-secondary" data-action="writing-speak">◖)) ПРОИЗНЕСТИ</button>' +
+      '<button type="button" class="writing-secondary" data-action="writing-speak">◖)) '+tr('writing.159')+'</button>' +
       '<button type="button" class="writing-primary" data-action="' +
       (finished ? 'writing-finish' : 'writing-next-round') + '">' +
-      (finished ? 'ЗАВЕРШИТЬ ЗАНЯТИЕ →' : 'ПРОПИСАТЬ ЕЩЁ РАЗ →') + '</button>' +
-      '</div><button type="button" class="writing-stop" data-action="writing-stop">ЗАКОНЧИТЬ ЗАНЯТИЕ</button></div>';
+      (finished ? tr('writing.160') : tr('writing.161')) + '</button>' +
+      '</div><button type="button" class="writing-stop" data-action="writing-stop">'+tr('writing.162')+'</button></div>';
   }
   function startPractice(s) {
     if (!s) return;
@@ -449,7 +450,7 @@
       w.completedWords++;
       w.history[s.word.hanzi] = {last: now, rounds: s.completedRounds,
         clean: s.cleanRounds, grade, mistakes: s.mistakes};
-      if (grade >= 3) ctx.award(5, 'СЛОВО ПРОПИСАНО');
+      if (grade >= 3) ctx.award(5, tr('writing.163'));
     }
     ctx.state.progress.writingLastResult = {word: s.word.hanzi,
       done: s.completedRounds, clean: s.cleanRounds, endedAt: Date.now()};

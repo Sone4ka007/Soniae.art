@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6f2">
-  <title>Чтение · Chinese Lab</title>
+  <title data-i18n="reading.pageTitle"></title>
   <style>
     :root { color-scheme: light; --paper:#f7f6f2; --ink:#222628; --blue:#28558e; --pale:#edf2f8; }
     * { box-sizing:border-box; }
@@ -39,20 +39,23 @@
 <body class="reading-page">
   <main>
     <a href="../">Chinese Lab</a>
-    <h1>Чтение</h1>
-    <p>Нажми на китайское слово, чтобы увидеть его перевод в тексте.</p>
-    <label for="reading-select">Материал</label>
+    <h1 data-i18n="reading.heading"></h1>
+    <p data-i18n="reading.intro"></p>
+    <label for="reading-select" data-i18n="reading.material"></label>
     <select id="reading-select"></select>
     <article id="reading-material" aria-labelledby="reading-title"></article>
-    <aside class="gloss" id="reading-gloss" hidden aria-label="Перевод слова">
+    <aside class="gloss" id="reading-gloss" hidden data-i18n-aria="reading.gloss">
       <div class="gloss-row">
         <strong class="gloss-word" lang="zh-CN" id="gloss-word"></strong>
-        <div><button id="speak-word" type="button">Озвучить</button> <button id="close-gloss" type="button" aria-label="Закрыть перевод">×</button></div>
+        <div><button id="speak-word" type="button" data-i18n="reading.speak"></button> <button id="close-gloss" type="button" data-i18n-aria="reading.close">×</button></div>
       </div>
       <p id="gloss-meaning" aria-live="polite"></p>
     </aside>
   </main>
   <script src="../js/speech-engine.js?v=20261210-3"></script>
-  <script src="./reading.js?v=20261210-1"></script>
+  <script src="../js/i18n.js?v=1"></script>
+  <script src="../locales/ru.js?v=20261217-i18n5"></script>
+  <script src="../locales/reading-ru.js?v=1"></script>
+  <script src="./reading.js?v=20261217-i18n5"></script>
 </body>
 </html>

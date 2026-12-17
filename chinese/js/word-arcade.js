@@ -1,5 +1,6 @@
 (function wordArcade(global){
 'use strict';
+const tr=(key,params)=>global.ChineseLabI18n.t(key,params);
 const modes=['hanziMatch','wordSnake'], N=6,S=11;
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 const bank=l=>[...new Map((l.words||[]).filter(w=>/^[\u3400-\u9fff]+$/u.test(w.hanzi)&&w.ru).map(w=>[w.hanzi,w])).values()];
@@ -62,7 +63,7 @@ if(g.result){resumeMatch(g,l);return g;}
 if(act==='clear'){g.selected=[];g.feedback='';g.fall=[];return g;}
 if(act==='hint'){
 g.fall=[];
-const p=pathFor(g.board,w.hanzi,g.selected)||pathFor(g.board,w.hanzi)||[];g.hints++;g.selected=p.slice(0,Math.min(Math.max(0,p.length-1),Math.max(g.selected.length+1,g.hints)));g.feedback='Подсказка: выбери следующий иероглиф.';return g;
+const p=pathFor(g.board,w.hanzi,g.selected)||pathFor(g.board,w.hanzi)||[];g.hints++;g.selected=p.slice(0,Math.min(Math.max(0,p.length-1),Math.max(g.selected.length+1,g.hints)));g.feedback=tr('match.hintFeedback');return g;
 }
 if(act==='shuffle'){g.board=shuffle(g.board);seedPath(g.board,w.hanzi);g.selected=[];g.fall=Array.from({length:N*N},(_,i)=>i);return g;}
 if(act==='tile'){
@@ -76,10 +77,10 @@ else if(word&&str===w.hanzi){
 const path=[...g.selected],hinted=g.hints>0;if(!g.found.includes(str))g.found.push(str);
 g.points+=char(str).length*5;collapse(g,l,path);
 g.lastWord={hanzi:word.hanzi,pinyin:word.pinyin,ru:word.ru,bonus:false};
-if(!hinted){g.combo++;g.best=Math.max(g.best,g.combo);g.points+=10+Math.min(5,g.combo)*3;a.award(10,'СЛОВО СОБРАНО');}
+if(!hinted){g.combo++;g.best=Math.max(g.best,g.combo);g.points+=10+Math.min(5,g.combo)*3;a.award(10,tr('match.award'));}
 else{g.combo=0;a.miss(str);if(g.queue.filter(x=>x===str).length<3)g.queue.splice(Math.min(g.queue.length,g.index+3),0,str);}
 nextMatch(g,l);a.speech(str,false);
-}else if(!w.hanzi.startsWith(str)){g.feedback='Не то слово. Нажми выбранную плитку ещё раз или сбрось выбор.';}
+}else if(!w.hanzi.startsWith(str)){g.feedback=tr('match.wrong');}
 else g.feedback='';
 }
 return g;
@@ -140,7 +141,7 @@ function snakeAction(g,l,act,value,a){
    if(g.part>=char(w.hanzi).length){
     if(!g.found.includes(w.hanzi))g.found.push(w.hanzi);g.combo++;g.best=Math.max(g.best,g.combo);g.points+=10+Math.min(5,g.combo)*3;
     g.lastWord={hanzi:w.hanzi,pinyin:w.pinyin,ru:w.ru};
-    a.award(12,'СЛОВО СОБРАНО');a.speech(w.hanzi,false);nextSnake(g,l);return g;
+    a.award(12,tr('match.award'));a.speech(w.hanzi,false);nextSnake(g,l);return g;
    }
    a.speech(hit.c,false);
   }else{g.combo=0;g.feedback='Не тот иероглиф. Попробуй снова.';a.miss(w.hanzi);if(g.queue.filter(x=>x===w.hanzi).length<3)g.queue.splice(Math.min(g.queue.length,g.index+3),0,w.hanzi);}
@@ -153,22 +154,22 @@ function action(g,l,act,value,a){return g.mode==='hanziMatch'?matchAction(g,l,ac
 function render(g,l,a){
 const e=a.esc,w=get(g,l);
 const btn=(act,label,value='',cls='')=>`<button type="button" class="action-btn ${cls}" data-action="wordarc-${act}" data-value="${e(value)}">${e(label)}</button>`;
-const say=(zh,label='ПОСЛУШАТЬ')=>`<button type="button" class="quest-reveal" data-speak="${e(zh)}">◖)) ${label}</button>`;
-const title=g.mode==='hanziMatch'?'Иероглифы · Word Match':'Китайская змейка';
-let out=a.header(title,g.mode==='hanziMatch'?'Выбирай нужные иероглифы в правильном порядке — они могут быть в любой части поля. После сборки слова плитки падают.':'Собирай иероглифы слова по порядку. Свайп или стрелка задаёт направление. Края поля соединены.','АРКАДА / СО ЗВУКОМ');
-out+=`<div class="wordarc-hud"><span>ОЧКИ <b>${g.points}</b></span><span>КОМБО <b>×${g.combo}</b></span><span>СЛОВА <b>${g.found.length}/${bank(l).length}</b></span>${g.mode==='wordSnake'?`<span>СКОРОСТЬ <b class="snake-speed">${g.slow?'×1':'×1.6'}</b></span>`:`<span>ВРЕМЯ <b class="match-clock" aria-label="Время игры">${clockText(matchTime(g))}</b></span>`}</div>`;
-if(g.done)return out+`<div class="complete"><div class="mega">${g.mode==='wordSnake'&&!g.hearts?'再试一次':'完成'}</div><h4>${g.mode==='wordSnake'&&!g.hearts?'Змейка отдохнёт':'Все слова пройдены!'}</h4><p>Собрано: ${g.found.length}/${bank(l).length} · Лучшее комбо: ${g.best} · Очки: ${g.points}${g.mode==='hanziMatch'?' · Время: '+clockText(matchTime(g)):''}</p>${btn('restart','НОВАЯ ИГРА')}</div>`;
+const say=(zh,label=tr('match.listen'))=>`<button type="button" class="quest-reveal" data-speak="${e(zh)}">◖)) ${label}</button>`;
+const title=g.mode==='hanziMatch'?tr('match.title'):'Китайская змейка';
+let out=a.header(title,g.mode==='hanziMatch'?tr('match.intro'):'Собирай иероглифы слова по порядку. Свайп или стрелка задаёт направление. Края поля соединены.',tr('match.kicker'));
+out+=`<div class="wordarc-hud"><span>${e(tr('match.points'))} <b>${g.points}</b></span><span>${e(tr('match.combo'))} <b>×${g.combo}</b></span><span>${e(tr('match.words'))} <b>${g.found.length}/${bank(l).length}</b></span>${g.mode==='wordSnake'?`<span>СКОРОСТЬ <b class="snake-speed">${g.slow?'×1':'×1.6'}</b></span>`:`<span>${e(tr('match.time'))} <b class="match-clock" aria-label="${e(tr('match.timeAria'))}">${clockText(matchTime(g))}</b></span>`}</div>`;
+if(g.done)return out+`<div class="complete"><div class="mega">${g.mode==='wordSnake'&&!g.hearts?'再试一次':'完成'}</div><h4>${g.mode==='wordSnake'&&!g.hearts?'Змейка отдохнёт':tr('match.done')}</h4><p>${e(tr('match.stats',{found:g.found.length,total:bank(l).length,best:g.best,points:g.points}))}${g.mode==='hanziMatch'?tr('match.elapsed',{time:clockText(matchTime(g))}):''}</p>${btn('restart',tr('match.restart'))}</div>`;
 if(!w)return out;
 const audio=g.index%3===2;
-out+=`<div class="wordarc-prompt ${g.mode==='wordSnake'&&g.previewUntil>Date.now()?'snake-preview':''}"><span>${audio?'ЗАДАНИЕ НА СЛУХ':'СОБЕРИ СЛОВО'}</span><strong>${audio?'Что прозвучало?':e(w.ru)}</strong>${say(w.hanzi)}<small>${char(w.hanzi).length} иерогл.</small></div>`;
+out+=`<div class="wordarc-prompt ${g.mode==='wordSnake'&&g.previewUntil>Date.now()?'snake-preview':''}"><span>${audio?tr('match.audio'):tr('match.assemble')}</span><strong>${audio?tr('match.heard'):e(w.ru)}</strong>${say(w.hanzi)}<small>${e(tr('match.characters',{count:char(w.hanzi).length}))}</small></div>`;
 if(g.mode==='hanziMatch'){
-out+=`<div class="wordarc-selection" aria-live="polite">${g.selected.length?e(g.selected.map(i=>g.board[i]).join('')):'Выбери иероглифы по порядку'}</div><div class="wordarc-match ${g.clockPaused?'match-paused':''}" role="group" aria-label="Поле иероглифов">${g.board.map((c,i)=>`<button type="button" class="wordarc-tile ${g.selected.includes(i)?'picked':''} ${g.fall.includes(i)?'fall':''}" data-action="wordarc-tile" data-value="${i}" ${g.clockPaused?'disabled':''} style="--delay:${i%N*12}ms">${e(c)}</button>`).join('')}</div>`;
-out+=`<div class="match-last-word" role="status">${g.lastWord?`<span class="match-last-label">${g.lastWord.bonus?'БОНУСНОЕ СЛОВО':'СОБРАНО'}</span><div class="match-last-main"><strong lang="zh-CN">${e(g.lastWord.hanzi)}</strong><span>${e(g.lastWord.pinyin||'')}</span>${say(g.lastWord.hanzi,'◖')}</div><p>${e(g.lastWord.ru)}</p>`:'<span class="match-last-label">Здесь появится последнее собранное слово.</span>'}</div>`;
-out+=`<div class="wordarc-controls match-controls">${btn('pause',g.clockPaused?'ПРОДОЛЖИТЬ':'ПАУЗА','','secondary')}${btn('clear','СБРОС','','secondary')}${btn('hint','ПОДСКАЗКА','','secondary')}${btn('shuffle','ПЕРЕМЕШАТЬ','','secondary')}</div>`;
+out+=`<div class="wordarc-selection" aria-live="polite">${g.selected.length?e(g.selected.map(i=>g.board[i]).join('')):tr('match.select')}</div><div class="wordarc-match ${g.clockPaused?'match-paused':''}" role="group" aria-label="${e(tr('match.board'))}">${g.board.map((c,i)=>`<button type="button" class="wordarc-tile ${g.selected.includes(i)?'picked':''} ${g.fall.includes(i)?'fall':''}" data-action="wordarc-tile" data-value="${i}" ${g.clockPaused?'disabled':''} style="--delay:${i%N*12}ms">${e(c)}</button>`).join('')}</div>`;
+out+=`<div class="match-last-word" role="status">${g.lastWord?`<span class="match-last-label">${g.lastWord.bonus?tr('match.bonus'):tr('match.collected')}</span><div class="match-last-main"><strong lang="zh-CN">${e(g.lastWord.hanzi)}</strong><span>${e(g.lastWord.pinyin||'')}</span>${say(g.lastWord.hanzi,'◖')}</div><p>${e(g.lastWord.ru)}</p>`:'<span class="match-last-label">'+e(tr('match.last'))+'</span>'}</div>`;
+out+=`<div class="wordarc-controls match-controls">${btn('pause',g.clockPaused?tr('match.resume'):tr('match.pause'),'','secondary')}${btn('clear',tr('match.clear'),'','secondary')}${btn('hint',tr('match.hint'),'','secondary')}${btn('shuffle',tr('match.shuffle'),'','secondary')}</div>`;
 }else{
 const fmap=new Map(g.food.map(f=>[f.pos,f.c])),body=new Set(g.body);
 out+=`<div class="wordarc-selection">${e(char(w.hanzi).slice(0,g.part).join(''))}${'□'.repeat(Math.max(0,char(w.hanzi).length-g.part))}</div><div class="wordarc-snake" id="wordarc-snake-board" tabindex="0" role="group" aria-label="Поле змейки">${Array.from({length:S*S},(_,i)=>`<div class="snake-cell ${i===g.body[0]?'snake-head':body.has(i)?'snake-body':''} ${fmap.has(i)?'snake-food':''}" ${i===g.body[0]?`data-dir="${g.dir}"`:''}>${fmap.has(i)?e(fmap.get(i)):i===g.body[0]?'••':''}</div>`).join('')}</div>`;
-out+=`<div class="wordarc-controls">${btn('pause',g.paused?'СТАРТ / ПРОДОЛЖИТЬ':'ПАУЗА')}${btn('slow',g.slow?'УСКОРИТЬ':'ЗАМЕДЛИТЬ','','secondary')}</div><div class="snake-dpad">${btn('dir','↑','up','secondary')}${btn('dir','←','left','secondary')}${btn('dir','↓','down','secondary')}${btn('dir','→','right','secondary')}</div><div class="match-last-word snake-last-word" role="status">${g.lastWord?`<span class="match-last-label">СОБРАНО</span><div class="match-last-main"><strong lang="zh-CN">${e(g.lastWord.hanzi)}</strong><span>${e(g.lastWord.pinyin||'')}</span>${say(g.lastWord.hanzi,'')}</div><p>${e(g.lastWord.ru)}</p>`:'<span class="match-last-label">Здесь появится собранное слово.</span>'}</div>`;
+out+=`<div class="wordarc-controls">${btn('pause',g.paused?'СТАРТ / ПРОДОЛЖИТЬ':tr('match.pause'))}${btn('slow',g.slow?'УСКОРИТЬ':'ЗАМЕДЛИТЬ','','secondary')}</div><div class="snake-dpad">${btn('dir','↑','up','secondary')}${btn('dir','←','left','secondary')}${btn('dir','↓','down','secondary')}${btn('dir','→','right','secondary')}</div><div class="match-last-word snake-last-word" role="status">${g.lastWord?`<span class="match-last-label">СОБРАНО</span><div class="match-last-main"><strong lang="zh-CN">${e(g.lastWord.hanzi)}</strong><span>${e(g.lastWord.pinyin||'')}</span>${say(g.lastWord.hanzi,'')}</div><p>${e(g.lastWord.ru)}</p>`:'<span class="match-last-label">Здесь появится собранное слово.</span>'}</div>`;
 }
 if(!g.result)out+=`<p class="audio-note wordarc-status" role="status">${e(g.feedback||'')}</p>`;
 return out;

@@ -1,6 +1,6 @@
 (function trainingPlanner(global){
 'use strict';
-const labels={pairs:'Соедини пары',wordSnake:'Змейка',tones:'Тоны',input:'Чтение истории',restoreStory:'Восстанови историю',recall:'Вспомни слово',hanziMatch:'Match',build:'Собери слово',rogue:'Рогалик'};
+const labels=Object.freeze({get pairs(){return global.ChineseLabI18n.t('training.pairs');},get wordSnake(){return global.ChineseLabI18n.t('training.wordSnake');},get tones(){return global.ChineseLabI18n.t('training.tones');},get input(){return global.ChineseLabI18n.t('training.input');},get restoreStory(){return global.ChineseLabI18n.t('training.restoreStory');},get recall(){return global.ChineseLabI18n.t('training.recall');},get hanziMatch(){return global.ChineseLabI18n.t('training.hanziMatch');},get build(){return global.ChineseLabI18n.t('training.build');},get rogue(){return global.ChineseLabI18n.t('training.rogue');}});
 const weights={pairs:1,wordSnake:1.25,tones:1,input:1.5,restoreStory:1.5,recall:1,hanziMatch:1,build:1,rogue:1.3};
 const durations=[5,10,15,20,30];
 const DAY=86400000;

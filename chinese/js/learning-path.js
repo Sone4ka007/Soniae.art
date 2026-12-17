@@ -3,7 +3,7 @@
   'use strict';
   const STAGES = Object.freeze([
     Object.freeze({id:'words',mode:'words',get title(){return global.ChineseLabI18n.t('stage.words');},icon:'字',modes:['words']}),
-    Object.freeze({id:'games',mode:'pairs',get title(){return global.ChineseLabI18n.t('stage.games');},icon:'↔',modes:['pairs','sceneMatch','translate','reverse','build','sentence','substitute','rogue','recall','duckPond','hanziMatch','wordSnake','tones']}),
+    Object.freeze({id:'games',mode:'pairs',get title(){return global.ChineseLabI18n.t('stage.games');},icon:'↔',modes:['pairs','sceneMatch','translate','reverse','build','sentence','substitute','recall','hanziMatch','tones']}),
     Object.freeze({id:'input',mode:'input',get title(){return global.ChineseLabI18n.t('stage.input');},icon:'文',modes:['input']}),
     Object.freeze({id:'story',mode:'story',get title(){return global.ChineseLabI18n.t('stage.story');},icon:'◎',modes:['story']}),
     Object.freeze({id:'practice',mode:'writing',get title(){return global.ChineseLabI18n.t('stage.practice');},icon:'✎',modes:['writing','video']})

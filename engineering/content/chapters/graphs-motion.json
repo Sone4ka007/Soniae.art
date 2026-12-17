@@ -1,0 +1,303 @@
+{
+  "id": "graphs-motion",
+  "title": "Графики и движение",
+  "status": "draft",
+  "grade": 10,
+  "subject": "interdisciplinary",
+  "externalPrerequisites": [
+    "Арифметические действия с рациональными числами",
+    "Решение линейных уравнений",
+    "Единицы длины и времени",
+    "Основные свойства квадратного корня"
+  ],
+  "lessons": [
+    {
+      "id": "gm-lesson-coordinates",
+      "title": "Координаты",
+      "skills": [
+        "gm-axis",
+        "gm-plane"
+      ]
+    },
+    {
+      "id": "gm-lesson-reference",
+      "title": "Механическое движение",
+      "skills": [
+        "gm-reference",
+        "gm-trajectory",
+        "gm-displacement"
+      ]
+    },
+    {
+      "id": "gm-lesson-functions",
+      "title": "Функции и графики",
+      "skills": [
+        "gm-function",
+        "gm-graph-read"
+      ]
+    },
+    {
+      "id": "gm-lesson-linear",
+      "title": "Линейная функция",
+      "skills": [
+        "gm-linear",
+        "gm-slope"
+      ]
+    },
+    {
+      "id": "gm-lesson-uniform",
+      "title": "Равномерное движение",
+      "skills": [
+        "gm-velocity",
+        "gm-uniform"
+      ]
+    },
+    {
+      "id": "gm-lesson-meeting",
+      "title": "Встречное движение",
+      "skills": [
+        "gm-systems",
+        "gm-meeting"
+      ]
+    },
+    {
+      "id": "gm-lesson-acceleration",
+      "title": "Ускорение",
+      "skills": [
+        "gm-acceleration",
+        "gm-velocity-time"
+      ]
+    },
+    {
+      "id": "gm-lesson-quadratic",
+      "title": "Квадратичная функция",
+      "skills": [
+        "gm-quadratic",
+        "gm-quadratic-roots",
+        "gm-quadratic-vertex"
+      ]
+    },
+    {
+      "id": "gm-lesson-graph-area",
+      "title": "Площадь под графиком скорости",
+      "skills": [
+        "gm-area",
+        "gm-signed-area",
+        "gm-velocity-area"
+      ]
+    },
+    {
+      "id": "gm-lesson-accelerated",
+      "title": "Равноускоренное движение",
+      "skills": [
+        "gm-accelerated",
+        "gm-turning"
+      ]
+    },
+    {
+      "id": "gm-lesson-free-fall",
+      "title": "Свободное падение",
+      "skills": [
+        "gm-free-fall"
+      ]
+    },
+    {
+      "id": "gm-lesson-transfer",
+      "title": "Комплексная задача",
+      "skills": [
+        "gm-motion-transfer"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "gm-axis",
+      "title": "Координата на числовой оси",
+      "prerequisites": []
+    },
+    {
+      "id": "gm-plane",
+      "title": "Координатная плоскость",
+      "prerequisites": [
+        "gm-axis"
+      ]
+    },
+    {
+      "id": "gm-reference",
+      "title": "Система отсчёта",
+      "prerequisites": [
+        "gm-axis"
+      ]
+    },
+    {
+      "id": "gm-trajectory",
+      "title": "Траектория и путь",
+      "prerequisites": [
+        "gm-reference"
+      ]
+    },
+    {
+      "id": "gm-displacement",
+      "title": "Проекция перемещения",
+      "prerequisites": [
+        "gm-reference",
+        "gm-axis"
+      ]
+    },
+    {
+      "id": "gm-function",
+      "title": "Аргумент и значение функции",
+      "prerequisites": [
+        "gm-plane"
+      ]
+    },
+    {
+      "id": "gm-graph-read",
+      "title": "Чтение графика функции",
+      "prerequisites": [
+        "gm-function"
+      ]
+    },
+    {
+      "id": "gm-linear",
+      "title": "Линейная функция",
+      "prerequisites": [
+        "gm-function"
+      ]
+    },
+    {
+      "id": "gm-slope",
+      "title": "Угловой коэффициент",
+      "prerequisites": [
+        "gm-linear",
+        "gm-graph-read"
+      ]
+    },
+    {
+      "id": "gm-velocity",
+      "title": "Проекция скорости равномерного движения",
+      "prerequisites": [
+        "gm-displacement",
+        "gm-slope"
+      ]
+    },
+    {
+      "id": "gm-uniform",
+      "title": "Уравнение равномерного движения",
+      "prerequisites": [
+        "gm-velocity",
+        "gm-linear"
+      ]
+    },
+    {
+      "id": "gm-systems",
+      "title": "Решение системы линейных уравнений",
+      "prerequisites": [
+        "gm-linear"
+      ]
+    },
+    {
+      "id": "gm-meeting",
+      "title": "Время и координата встречи",
+      "prerequisites": [
+        "gm-uniform",
+        "gm-systems"
+      ]
+    },
+    {
+      "id": "gm-acceleration",
+      "title": "Проекция ускорения",
+      "prerequisites": [
+        "gm-velocity",
+        "gm-slope"
+      ]
+    },
+    {
+      "id": "gm-velocity-time",
+      "title": "График скорости при постоянном ускорении",
+      "prerequisites": [
+        "gm-acceleration",
+        "gm-linear"
+      ]
+    },
+    {
+      "id": "gm-quadratic",
+      "title": "Квадратичная функция и парабола",
+      "prerequisites": [
+        "gm-function"
+      ]
+    },
+    {
+      "id": "gm-quadratic-roots",
+      "title": "Корни квадратного уравнения",
+      "prerequisites": [
+        "gm-quadratic"
+      ]
+    },
+    {
+      "id": "gm-quadratic-vertex",
+      "title": "Вершина параболы",
+      "prerequisites": [
+        "gm-quadratic"
+      ]
+    },
+    {
+      "id": "gm-area",
+      "title": "Площади прямоугольника, треугольника и трапеции",
+      "prerequisites": []
+    },
+    {
+      "id": "gm-signed-area",
+      "title": "Знаковая площадь под кусочно-линейным графиком",
+      "prerequisites": [
+        "gm-area",
+        "gm-graph-read"
+      ]
+    },
+    {
+      "id": "gm-velocity-area",
+      "title": "Перемещение по графику скорости",
+      "prerequisites": [
+        "gm-signed-area",
+        "gm-velocity-time",
+        "gm-displacement"
+      ]
+    },
+    {
+      "id": "gm-accelerated",
+      "title": "Уравнение координаты при постоянном ускорении",
+      "prerequisites": [
+        "gm-velocity-area",
+        "gm-quadratic"
+      ]
+    },
+    {
+      "id": "gm-turning",
+      "title": "Остановка и смена направления",
+      "prerequisites": [
+        "gm-accelerated",
+        "gm-quadratic-vertex",
+        "gm-velocity-time"
+      ]
+    },
+    {
+      "id": "gm-free-fall",
+      "title": "Свободное падение без сопротивления",
+      "prerequisites": [
+        "gm-accelerated",
+        "gm-quadratic-roots"
+      ]
+    },
+    {
+      "id": "gm-motion-transfer",
+      "title": "Комплексное моделирование движения",
+      "prerequisites": [
+        "gm-meeting",
+        "gm-turning",
+        "gm-free-fall",
+        "gm-velocity-area"
+      ]
+    }
+  ],
+  "notes": "Provisional original curriculum, not verified against a specific school textbook or official FIPI codifier. Area precedes derivation of constant acceleration coordinate equation. Skill IDs are not existing legacy topic IDs."
+}

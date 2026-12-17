@@ -221,3 +221,13 @@ ChineseLabI18n.register('ru', {
   "adventure.progress": "Задание {index} из {total} · Верно: {correct}",
   "adventure.first": "Первый иероглиф: {first} · {count} зн."
 });
+
+ChineseLabI18n.register('ru', {
+  "sentence.modal": "Здесь 会 — модальный глагол. Он должен стоять перед действием 用: «会用…». Попробуй передвинуть 会.",
+  "sentence.prefix": "Первые {count} слов(а) стоят верно. ",
+  "sentence.position": "На позиции {position} попробуй поставить «{next}» вместо «{actual}».",
+  "sentence.order": "Проверь порядок частей предложения. Можно открыть образец ответа или пропустить задание.",
+  "sentence.hint1": "Начни с «{first}». Затем «{second}». Не обязательно угадывать всё сразу.",
+  "sentence.hint2": "Первые {count} блока: {blocks}. Остальное попробуй собрать самостоятельно.",
+  "sentence.answer": "Один правильный вариант: {answer} Можно прослушать его и перейти к следующему заданию."
+});

@@ -1,5 +1,5 @@
 /* HSK4 Chinese lab — scoped offline support. Network-first keeps course data fresh. */
-const CACHE_NAME = 'hsk4-chinese-lab-pwa-v75';
+const CACHE_NAME = 'hsk4-chinese-lab-pwa-v76';
 const CORE_URLS = [
   "/chinese/",
   "/chinese/index.html",
@@ -19,13 +19,14 @@ const CORE_URLS = [
   "/chinese/css/learning-path.css?v=20261202-3",
   "/chinese/css/sentence-coach.css?v=20261202-2",
   "/chinese/css/substitution-cards.css?v=20261202-2",
-  "/chinese/js/writing-guide-ru.js?v=20261202-4",
+  "/chinese/locales/writing-guide-ru.js?v=20261217-i18n4",
+  "/chinese/js/writing-guide-ru.js?v=20261217-i18n4",
   "/chinese/js/word-context.js?v=20261203-1",
-  "/chinese/js/writing-memory.js?v=20261212-2",
-  "/chinese/js/writing.js?v=20261212-1",
+  "/chinese/js/writing-memory.js?v=20261217-i18n4",
+  "/chinese/js/writing.js?v=20261217-i18n4",
   "/chinese/js/scene-match.js?v=20261217-i18n3",
   "/chinese/js/i18n.js?v=1",
-  "/chinese/locales/ru.js?v=20261217-i18n3",
+  "/chinese/locales/ru.js?v=20261217-i18n4",
   "/chinese/js/learning-path.js?v=20261217-i18n3",
   "/chinese/js/adventure-games.js?v=20261217-i18n3",
   "/chinese/js/duck-game.js?v=20261209-1",

@@ -580,3 +580,18 @@ ChineseLabI18n.register('ru', {
   "writingGuide.37": "Викисловарь",
   "writingGuide.38": "Мнемоника — не доказательство происхождения."
 });
+
+ChineseLabI18n.register('ru', {
+  "reading.adapted": "Адаптированный текст",
+  "reading.quote": "Фрагмент оригинала",
+  "reading.translation": "Перевод адаптированного текста",
+  "reading.source": "Открыть источник",
+  "reading.speak": "Озвучить",
+  "reading.retry": "Повторить звук",
+  "reading.pageTitle": "Чтение · Chinese Lab",
+  "reading.heading": "Чтение",
+  "reading.intro": "Нажми на китайское слово, чтобы увидеть его перевод в тексте.",
+  "reading.material": "Материал",
+  "reading.gloss": "Перевод слова",
+  "reading.close": "Закрыть перевод"
+});

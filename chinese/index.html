@@ -2317,7 +2317,7 @@ function activateLesson(id) {
   saveActiveSession();
   if (!state.lessons.some(x => x.id === id)) return;
   state.lessonId = id;
-  if(isReviewLesson()||isItalkiLesson()||state.wordsSection==='italki')state.wordsSection='lesson';
+  if(isReviewLesson()||isItalkiLesson()||['italki','notes'].includes(state.wordsSection))state.wordsSection='lesson';
   state.progress.lastLessonId = id;
   $('#lesson-chooser')?.removeAttribute('open');
   save();
@@ -3312,6 +3312,247 @@ function sentenceAction(action,id){
  }
  renderSentence();
 }
+const italkiNotes = [
+  [
+    "17 декабря",
+    "什么 + 都 / 也 + 不",
+    "Полное отрицание: вопросительное слово в сочетании с 都 или 也 и отрицанием означает «ничего».",
+    [
+      [
+        "我什么都不知道。",
+        "Wǒ shénme dōu bù zhīdào.",
+        "Я ничего не знаю."
+      ],
+      [
+        "我什么也不喜欢。",
+        "Wǒ shénme yě bù xǐhuan.",
+        "Мне ничего не нравится."
+      ],
+      [
+        "我什么都不会画。",
+        "Wǒ shénme dōu bú huì huà.",
+        "Я ничего не умею рисовать."
+      ]
+    ]
+  ],
+  [
+    "17 декабря",
+    "Результат действия: 到 и 好",
+    "到 обозначает достижение результата, 好 — успешное завершение действия.",
+    [
+      [
+        "我听到了。",
+        "Wǒ tīngdào le.",
+        "Я услышала."
+      ],
+      [
+        "我换好网络了。",
+        "Wǒ huànhǎo wǎngluò le.",
+        "Я переключила сеть."
+      ],
+      [
+        "没想到。",
+        "Méi xiǎngdào.",
+        "Не ожидала."
+      ]
+    ]
+  ],
+  [
+    "17 декабря",
+    "Глагол + 得 + характеристика",
+    "得 связывает действие с описанием того, как оно выполняется.",
+    [
+      [
+        "玩得开心",
+        "wán de kāixīn",
+        "Веселиться, хорошо проводить время."
+      ]
+    ]
+  ],
+  [
+    "17 декабря",
+    "Время: 前 / 后 / 一会儿",
+    "前 — до события, 后 — после; 一会儿 — некоторое короткое время.",
+    [
+      [
+        "上课前，我看一会儿书。",
+        "Shàngkè qián, wǒ kàn yíhuìr shū.",
+        "Перед уроком я немного читаю."
+      ],
+      [
+        "下课后，我和朋友去饭店。",
+        "Xiàkè hòu, wǒ hé péngyou qù fàndiàn.",
+        "После урока я иду с друзьями в ресторан."
+      ],
+      [
+        "下节课",
+        "xià jié kè",
+        "Следующий урок."
+      ]
+    ]
+  ],
+  [
+    "17 декабря",
+    "Разговорные выражения",
+    "我的意思是 уточняет мысль; 刷手机 — листать контент, а не просто пользоваться телефоном.",
+    [
+      [
+        "我的意思是",
+        "wǒ de yìsi shì",
+        "Я имею в виду."
+      ],
+      [
+        "参加活动",
+        "cānjiā huódòng",
+        "Участвовать в мероприятии."
+      ],
+      [
+        "刷手机",
+        "shuā shǒujī",
+        "Листать ленту в телефоне."
+      ],
+      [
+        "开玩笑",
+        "kāi wánxiào",
+        "Шутить."
+      ],
+      [
+        "擅长画画",
+        "shàncháng huàhuà",
+        "Хорошо уметь рисовать."
+      ]
+    ]
+  ],
+  [
+    "9 декабря",
+    "将来 / 未来 / 以后",
+    "将来 — в будущем; 未来 — будущее как понятие; 以后 — в дальнейшем или после определённого момента. Преподаватель предпочитает 我的未来在… конструкции …是我的将来.",
+    [
+      [
+        "我的未来",
+        "wǒ de wèilái",
+        "Моё будущее."
+      ],
+      [
+        "以后",
+        "yǐhòu",
+        "В дальнейшем."
+      ]
+    ]
+  ],
+  [
+    "9 декабря",
+    "老师 / 教师 / 教授",
+    "老师 — обычное обращение и название учителя; 教师 — официальное обозначение профессии; 教授 — профессор.",
+    [
+      [
+        "老师",
+        "lǎoshī",
+        "Учитель."
+      ],
+      [
+        "教师",
+        "jiàoshī",
+        "Педагог."
+      ],
+      [
+        "教授",
+        "jiàoshòu",
+        "Профессор."
+      ]
+    ]
+  ],
+  [
+    "9 декабря",
+    "是……的",
+    "Выделяет обстоятельство уже совершённого действия, например того, кто его совершил.",
+    [
+      [
+        "这些猫是她收养的吗？",
+        "Zhèxiē māo shì tā shōuyǎng de ma?",
+        "Это она приютила этих кошек?"
+      ]
+    ]
+  ],
+  [
+    "9 декабря",
+    "如果……就……",
+    "Условие и следствие. Дополнительный учебный пример, адаптированный из конспекта.",
+    [
+      [
+        "如果他们卖出去了，就会给我钱。",
+        "Rúguǒ tāmen màichūqù le, jiù huì gěi wǒ qián.",
+        "Если они продадут, то заплатят мне."
+      ]
+    ]
+  ],
+  [
+    "9 декабря",
+    "Полезные выражения",
+    "通过 употребляется для успешно сданного экзамена; 看起来 описывает впечатление; 跟……学习 — учиться у кого-либо.",
+    [
+      [
+        "通过考试",
+        "tōngguò kǎoshì",
+        "Сдать экзамен."
+      ],
+      [
+        "在网上工作",
+        "zài wǎngshàng gōngzuò",
+        "Работать онлайн."
+      ],
+      [
+        "看起来很严肃",
+        "kànqǐlái hěn yánsù",
+        "Выглядеть серьёзно."
+      ],
+      [
+        "空闲时间",
+        "kòngxián shíjiān",
+        "Свободное время."
+      ],
+      [
+        "跟老师学习",
+        "gēn lǎoshī xuéxí",
+        "Учиться у преподавателя."
+      ]
+    ]
+  ],
+  [
+    "17 декабря",
+    "Естественный порядок слов",
+    "В конструкции 花时间 + действие средство действия вводится через 用. Исправленный учебный пример.",
+    [
+      [
+        "我花很长时间用手机看社交媒体。",
+        "Wǒ huā hěn cháng shíjiān yòng shǒujī kàn shèjiāo méitǐ.",
+        "Я трачу много времени на просмотр соцсетей с телефона."
+      ]
+    ]
+  ],
+  [
+    "9 декабря",
+    "Исправления формулировок",
+    "很多人 естественнее, чем 多人 в данном контексте. Для переезда в другой город подходит 搬到……去.",
+    [
+      [
+        "很多人对这个国家有刻板印象。",
+        "Hěn duō rén duì zhège guójiā yǒu kèbǎn yìnxiàng.",
+        "У многих есть стереотипы об этой стране."
+      ],
+      [
+        "她搬到别的城市去了。",
+        "Tā bān dào bié de chéngshì qù le.",
+        "Она переехала в другой город."
+      ]
+    ]
+  ]
+];
+function renderItalkiNotes(tabs){
+ const groups=['17 декабря','9 декабря'].map(date=>'<h3>'+esc(date)+' 2026</h3>'+italkiNotes.filter(n=>n[0]===date).map(n=>`<details class="italki-note" data-search="${esc(n.flat(3).join(' ').toLowerCase())}" style="border:1px solid currentColor;border-radius:12px;padding:12px;margin:10px 0"><summary style="cursor:pointer;font-weight:600">${esc(n[1])}</summary><p>${esc(n[2])}</p>${n[3].map(([zh,py,ru])=>`<div style="padding:8px 0"><button type="button" class="action-btn secondary" data-action="note-audio" data-zh="${esc(zh)}">◖)) ${esc(zh)}</button><p class="pinyin">${esc(py)}</p><p>${esc(ru)}</p></div>`).join('')}</details>`).join('')).join('');
+ $('#game-panel').innerHTML=header('ЗАМЕТКИ С УРОКОВ','Грамматика и разговорные выражения. Объяснения и адаптированные примеры.','ITALKI')+'<div class="dictionary-tabs">'+tabs+'</div><input class="words-search" id="words-search" placeholder="Поиск по заметкам…" aria-label="Поиск по заметкам" autocomplete="off">'+groups;
+}
+
 function renderWords(){
  const l=lesson();
  const source=allVocabulary();
@@ -3319,8 +3560,9 @@ function renderWords(){
  const common=[...source.values()].filter(w=>!l.words.some(x=>x.hanzi===w.hanzi));
  const all=state.wordsSection==='lesson'?lessonCards:state.wordsSection==='all'?[...lessonCards,...common]:state.wordsSection==='italki'?italkiVocabulary():Object.values(state.progress.saved||{}).map(w=>{const base=source.get(w.hanzi)||{};return {...base,...w,pinyin:String(w.pinyin||'').trim()||base.pinyin||guessPinyin(w.hanzi)};});
  const cards=all.map(w=>`<div class="word-card" data-search="${esc(`${w.hanzi} ${w.pinyin||''} ${w.ru||''}`.toLowerCase())}"><button class="word-open" type="button" data-action="inspect" data-zh="${esc(w.hanzi)}"><span class="speaker-symbol" aria-hidden="true">◖))</span><span class="hanzi">${esc(w.hanzi)}</span><span class="pinyin">${esc(w.pinyin||'◖)) СЛУШАТЬ')}</span><span class="translation" hidden>${esc(w.ru||'Значение пока не проверено')}</span></button><button class="quest-reveal word-reveal" data-action="word-reveal" type="button">ПЕРЕВОД ↓</button><button class="word-add" data-action="save-quick" data-zh="${esc(w.hanzi)}" type="button" aria-label="Добавить ${esc(w.hanzi)} в повторение">${state.progress.saved?.[w.hanzi]?'✓ В КОЛОДЕ':(state.wordsSection==='italki'||isItalkiLesson()&&state.wordsSection==='lesson')?'✓ В ПОВТОРЕНИИ':'+ В КОЛОДУ'}</button></div>`).join('');
- const tabs=[['lesson',`${isItalkiLesson()?'ITALKI':isReviewLesson()?'УРОКИ 1–4':'УРОК '+l.id} · ${lessonCards.length}`],['all',`ВЕСЬ СЛОВАРЬ · ${source.size}`],...(!isItalkiLesson()?[['italki',`СЛОВА С ITALKI · ${italkiWords.length}`]]:[]),['saved',`МОЯ КОЛОДА · ${Object.keys(state.progress.saved||{}).length}`]].map(([id,label])=>`<button class="dictionary-tab ${state.wordsSection===id?'active':''}" type="button" data-action="dictionary-tab" data-id="${id}">${label}</button>`).join('');
- $('#game-panel').innerHTML=`${header('СЛОВАРЬ СО ЗВУКОМ','Все использованные слова и выражения доступны во вкладке «Весь словарь». Значения скрыты до нажатия.', 'СЛОВА / КВЕСТЫ / ИСТОРИИ')}<div class="dictionary-tabs">${tabs}</div>${(state.wordsSection==='italki'||isItalkiLesson()&&state.wordsSection==='lesson')?'<div class="words-tools"><button type="button" class="action-btn" data-action="italki-games">ИГРАТЬ СО СЛОВАМИ ITALKI →</button><button type="button" class="action-btn secondary" data-action="italki-review">ПОВТОРИТЬ ITALKI →</button></div><p class="audio-note">Лексика с занятий italki · 75 слов и выражений. Все включены в общее интервальное повторение. Если слово есть в учебнике, история повторений общая.</p>':''}<div class="words-tools"><label for="words-search" class="sr-only">Найти слово</label><input class="words-search" id="words-search" placeholder="Поиск по иероглифам, пиньинь, переводу…" autocomplete="off"><div class="speed-row"><span>СКОРОСТЬ:</span>${[.7,.9,1].map(v=>`<button data-action="rate" data-rate="${v}" class="${Number(state.progress.rate)===v?'is-active':''}">${v===.7?'МЕДЛЕННО':v===.9?'0.9×':'1×'}</button>`).join('')}</div></div><div class="word-grid" id="word-grid">${cards}</div><p class="audio-note">Слова из контекста не попадают автоматически в интервальные повторы. Добавляй только те, которые хочешь учить. Произношение воспроизводит китайский голос устройства.</p>`;
+ const tabs=[['lesson',`${isItalkiLesson()?'ITALKI':isReviewLesson()?'УРОКИ 1–4':'УРОК '+l.id} · ${lessonCards.length}`],...(isItalkiLesson()?[['notes','ЗАМЕТКИ С УРОКОВ']]:[]),['all',`ВЕСЬ СЛОВАРЬ · ${source.size}`],...(!isItalkiLesson()?[['italki',`СЛОВА С ITALKI · ${italkiWords.length}`]]:[]),['saved',`МОЯ КОЛОДА · ${Object.keys(state.progress.saved||{}).length}`]].map(([id,label])=>`<button class="dictionary-tab ${state.wordsSection===id?'active':''}" type="button" data-action="dictionary-tab" data-id="${id}">${label}</button>`).join('');
+ if(isItalkiLesson()&&state.wordsSection==='notes'){renderItalkiNotes(tabs);return;}
+ $('#game-panel').innerHTML=`${header('СЛОВАРЬ СО ЗВУКОМ','Все использованные слова и выражения доступны во вкладке «Весь словарь». Значения скрыты до нажатия.', 'СЛОВА / КВЕСТЫ / ИСТОРИИ')}<div class="dictionary-tabs">${tabs}</div>${(state.wordsSection==='italki'||isItalkiLesson()&&state.wordsSection==='lesson')?'<div class="words-tools"><button type="button" class="action-btn" data-action="italki-games">ИГРАТЬ СО СЛОВАМИ ITALKI →</button><button type="button" class="action-btn secondary" data-action="italki-review">ПОВТОРИТЬ ITALKI →</button></div><p class="audio-note">Лексика с занятий italki · '+italkiWords.length+' слов и выражений. Все включены в общее интервальное повторение. Если слово есть в учебнике, история повторений общая.</p>':''}<div class="words-tools"><label for="words-search" class="sr-only">Найти слово</label><input class="words-search" id="words-search" placeholder="Поиск по иероглифам, пиньинь, переводу…" autocomplete="off"><div class="speed-row"><span>СКОРОСТЬ:</span>${[.7,.9,1].map(v=>`<button data-action="rate" data-rate="${v}" class="${Number(state.progress.rate)===v?'is-active':''}">${v===.7?'МЕДЛЕННО':v===.9?'0.9×':'1×'}</button>`).join('')}</div></div><div class="word-grid" id="word-grid">${cards}</div><p class="audio-note">Слова из контекста не попадают автоматически в интервальные повторы. Добавляй только те, которые хочешь учить. Произношение воспроизводит китайский голос устройства.</p>`;
 }
 function videoUrl(v){
   const provided=String(v?.source||'').trim();
@@ -4025,6 +4267,7 @@ document.addEventListener('click', event => {
  case 'quiz-next':quizNext();break;
  case 'tile-add':case 'tile-remove':case 'tile-clear':case 'tile-check':case 'build-next':tileAction(action,btn.dataset.id);break;
  case 'rate':state.progress.rate=Number(btn.dataset.rate);save();renderWords();break;
+ case 'note-audio':speech(btn.dataset.zh);break;
  case 'dictionary-tab':state.wordsSection=btn.dataset.id;renderWords();break;
  case 'italki-games':if(!isItalkiLesson())activateLesson(ITALKI_ID);activateMode('pairs');break;
  case 'italki-review':if(!isItalkiLesson())activateLesson(ITALKI_ID);state.progress.reviewScope='italki';state.progress.reviewSelect={kind:'lessons',lessonIds:[ITALKI_ID]};save();activateMode('review');break;
@@ -4064,7 +4307,7 @@ document.addEventListener('change',event=>{
    $('#game-panel [data-training-mode][value="'+mode+'"]')?.focus({preventScroll:true});
  }
 });
-document.addEventListener('input', event => {if(event.target.id!=='words-search')return;const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.word-card').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
+document.addEventListener('input', event => {if(event.target.id!=='words-search')return;const q=event.target.value.trim().toLowerCase();document.querySelectorAll('.word-card, .italki-note').forEach(card=>card.hidden=!card.dataset.search.includes(q));});
 $('#audio-toggle').addEventListener('click', ()=>{state.interacted=true;state.progress.sound=!state.progress.sound;save();renderShell();if(state.progress.sound)speech('你好');else{if(readerPlayback.status!=='stopped')stopReader();ChineseLabSpeech.stop();toast('АВТОЗВУК ВЫКЛЮЧЕН');}});
 function refreshSpeechVoices(){
  const status=ChineseLabSpeech.status(),select=$('#speech-voice'),info=$('#speech-info');

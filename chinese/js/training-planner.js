@@ -1,7 +1,7 @@
 (function trainingPlanner(global){
 'use strict';
-const labels=Object.freeze({get pairs(){return global.ChineseLabI18n.t('training.pairs');},get wordSnake(){return global.ChineseLabI18n.t('training.wordSnake');},get tones(){return global.ChineseLabI18n.t('training.tones');},get input(){return global.ChineseLabI18n.t('training.input');},get restoreStory(){return global.ChineseLabI18n.t('training.restoreStory');},get recall(){return global.ChineseLabI18n.t('training.recall');},get hanziMatch(){return global.ChineseLabI18n.t('training.hanziMatch');},get build(){return global.ChineseLabI18n.t('training.build');},get rogue(){return global.ChineseLabI18n.t('training.rogue');}});
-const weights={pairs:1,wordSnake:1.25,tones:1,input:1.5,restoreStory:1.5,recall:1,hanziMatch:1,build:1,rogue:1.3};
+const labels=Object.freeze({get pairs(){return global.ChineseLabI18n.t('training.pairs');},get tones(){return global.ChineseLabI18n.t('training.tones');},get input(){return global.ChineseLabI18n.t('training.input');},get restoreStory(){return global.ChineseLabI18n.t('training.restoreStory');},get recall(){return global.ChineseLabI18n.t('training.recall');},get hanziMatch(){return global.ChineseLabI18n.t('training.hanziMatch');},get build(){return global.ChineseLabI18n.t('training.build');}});
+const weights={pairs:1,tones:1,input:1.5,restoreStory:1.5,recall:1,hanziMatch:1,build:1};
 const durations=[5,10,15,20,30];
 const DAY=86400000;
 function pool(lessons,ids){
@@ -60,7 +60,7 @@ function readingChoices(lessons,ids,readings,words,p,run,now=Date.now()){
 function availableModes(words,ids,lessons,readings,p,run){
  const hasReading=readingChoices(lessons,ids,readings,words,p,run).length>0;
  const readMode=hasReading?'input':ids.includes(109)?'restoreStory':null;
- const modes=['pairs','wordSnake','tones',readMode,'recall','hanziMatch','build','rogue'].filter(Boolean).filter(mode=>mode==='input'||mode==='restoreStory'||words.some(w=>eligible(w,mode)));
+ const modes=['pairs','tones',readMode,'recall','hanziMatch','build'].filter(Boolean).filter(mode=>mode==='input'||mode==='restoreStory'||words.some(w=>eligible(w,mode)));
  return modes;
 }
 function plan(minutes,ids,lessons,readings,p,selectedModes=null){

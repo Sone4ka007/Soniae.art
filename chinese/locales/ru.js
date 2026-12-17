@@ -115,3 +115,36 @@ ChineseLabI18n.register('ru', {
   "scene.roundDone": "РАУНД ЗАВЕРШЁН · {total} ПРЕДМЕТОВ НАЙДЕНО",
   "scene.correct": "Верно! {word} — {meaning}."
 });
+
+ChineseLabI18n.register('ru', {
+  "match.hintFeedback": "Подсказка: выбери следующий иероглиф.",
+  "match.award": "СЛОВО СОБРАНО",
+  "match.wrong": "Не то слово. Нажми выбранную плитку ещё раз или сбрось выбор.",
+  "match.listen": "ПОСЛУШАТЬ",
+  "match.title": "Иероглифы · Word Match",
+  "match.intro": "Выбирай нужные иероглифы в правильном порядке — они могут быть в любой части поля. После сборки слова плитки падают.",
+  "match.kicker": "АРКАДА / СО ЗВУКОМ",
+  "match.done": "Все слова пройдены!",
+  "match.restart": "НОВАЯ ИГРА",
+  "match.audio": "ЗАДАНИЕ НА СЛУХ",
+  "match.assemble": "СОБЕРИ СЛОВО",
+  "match.heard": "Что прозвучало?",
+  "match.select": "Выбери иероглифы по порядку",
+  "match.bonus": "БОНУСНОЕ СЛОВО",
+  "match.collected": "СОБРАНО",
+  "match.resume": "ПРОДОЛЖИТЬ",
+  "match.pause": "ПАУЗА",
+  "match.clear": "СБРОС",
+  "match.hint": "ПОДСКАЗКА",
+  "match.shuffle": "ПЕРЕМЕШАТЬ",
+  "match.points": "ОЧКИ",
+  "match.combo": "КОМБО",
+  "match.words": "СЛОВА",
+  "match.time": "ВРЕМЯ",
+  "match.timeAria": "Время игры",
+  "match.board": "Поле иероглифов",
+  "match.last": "Здесь появится последнее собранное слово.",
+  "match.stats": "Собрано: {found}/{total} · Лучшее комбо: {best} · Очки: {points}",
+  "match.elapsed": " · Время: {time}",
+  "match.characters": "{count} иерогл."
+});

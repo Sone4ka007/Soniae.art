@@ -47,3 +47,30 @@ ChineseLabI18n.register('ru', {
   "tone.aria": "{number} тон",
   "tone.yourAnswer": "Твой ответ: {answer}"
 });
+
+ChineseLabI18n.register('ru', {
+  "streak.complete": "цель выполнена",
+  "streak.statusDone": "Дневная цель выполнена. Завтра можно продолжить серию.",
+  "streak.goalDone": "ЦЕЛЬ ВЫПОЛНЕНА",
+  "streak.goalToday": "ЦЕЛЬ НА СЕГОДНЯ",
+  "streak.remaining": "Ещё {remaining} действий с XP, чтобы засчитать сегодняшний день.",
+  "streak.count": "{amount} / {goal} действий",
+  "streak.of": "{amount} из {goal}",
+  "streak.xpCount": "{count} / {goal} действий с XP",
+  "streak.panel": "Серия дней занятий",
+  "streak.kicker": "ЕЖЕДНЕВНАЯ ПРАКТИКА",
+  "streak.title": "УДАРНЫЙ РЕЖИМ",
+  "streak.current": "ДНЕЙ ПОДРЯД",
+  "streak.best": "ЛУЧШАЯ СЕРИЯ",
+  "streak.today": "СЕГОДНЯ",
+  "streak.goal": "Дневная цель",
+  "streak.calendar": "ПОСЛЕДНИЕ 28 ДНЕЙ",
+  "streak.mon": "ПН",
+  "streak.tue": "ВТ",
+  "streak.wed": "СР",
+  "streak.thu": "ЧТ",
+  "streak.fri": "ПТ",
+  "streak.sat": "СБ",
+  "streak.sun": "ВС",
+  "streak.note": "Засчитываются дни с пятью успешными действиями, за которые начислен XP. Старые XP без даты нельзя добавить в календарь задним числом."
+});

@@ -595,3 +595,15 @@ ChineseLabI18n.register('ru', {
   "reading.gloss": "Перевод слова",
   "reading.close": "Закрыть перевод"
 });
+
+ChineseLabI18n.register('ru', {
+  "ci.audio.paused": "ПАУЗА",
+  "ci.audio.playing": "СЛУШАЕМ",
+  "ci.audio.ready": "ГОТОВО",
+  "ci.audio.position": "{status} · ФРАЗА {index} / {total}",
+  "ci.audio.pause": "Ⅱ ПАУЗА",
+  "ci.audio.resume": "▶ ПРОДОЛЖИТЬ",
+  "ci.audio.listen": "▶ СЛУШАТЬ",
+  "ci.audio.fragment": "Сейчас звучит фрагмент · до фразы {end} из {total}. Можно поставить на паузу и продолжить.",
+  "ci.audio.note": "Текущая фраза подсвечивается и прокручивается к центру экрана. «Продолжить» повторяет фразу с начала."
+});

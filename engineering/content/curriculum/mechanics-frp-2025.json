@@ -1,0 +1,359 @@
+{
+  "status": "draft",
+  "grade": 10,
+  "source": {
+    "title": "ФРП физика углубленный уровень 2025",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_fizika_10_11_ugl.pdf",
+    "pages": "8–12"
+  },
+  "notes": "Авторская группировка содержания раздела 2; не официальный перечень кодов. Практикум рекомендательный. Математические связи предварительные. Демонстрации, технические приложения, результаты обучения и ФИПИ 2027 требуют отдельной сверки. Уроки не считаются готовыми.",
+  "groups": [
+    {
+      "id": "kinematics",
+      "sourcePages": [
+        8,
+        9
+      ],
+      "elements": [
+        {
+          "id": "mech-kinematics-01",
+          "title": "Механическое движение и системы отсчёта",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-02",
+          "title": "Прямая и обратная задачи механики",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-03",
+          "title": "Радиус-вектор и проекции",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-04",
+          "title": "Траектория, путь, перемещение",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-05",
+          "title": "Средняя и мгновенная скорость",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-06",
+          "title": "Ускорение и проекции",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-07",
+          "title": "Сложение перемещений и скоростей",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-08",
+          "title": "Равномерное движение и графики",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-09",
+          "title": "Равноускоренное движение: координата, скорость, ускорение, путь и графики",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-10",
+          "title": "Свободное падение",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-11",
+          "title": "Бросок горизонтально и под углом: графики",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-12",
+          "title": "Криволинейное движение",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-13",
+          "title": "Окружность: угловая и линейная скорости, период, частота",
+          "status": "planned"
+        },
+        {
+          "id": "mech-kinematics-14",
+          "title": "Нормальное, касательное и полное ускорение",
+          "status": "planned"
+        }
+      ],
+      "recommendedLabs": [
+        "Измерение мгновенной скорости",
+        "Ускорение на наклонной плоскости",
+        "Путь от времени",
+        "Измерение g",
+        "Горизонтальный бросок",
+        "Движение по окружности",
+        "Конический маятник"
+      ],
+      "mathPrerequisites": [
+        "Векторы",
+        "Функции",
+        "Производная",
+        "Тригонометрия"
+      ]
+    },
+    {
+      "id": "dynamics",
+      "sourcePages": [
+        9,
+        10
+      ],
+      "elements": [
+        {
+          "id": "mech-dynamics-01",
+          "title": "Первый закон Ньютона и инерциальные системы",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-02",
+          "title": "Относительность Галилея и неинерциальные системы",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-03",
+          "title": "Масса, сила, суперпозиция",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-04",
+          "title": "Второй закон Ньютона",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-05",
+          "title": "Третий закон Ньютона",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-06",
+          "title": "Всемирное тяготение и эквивалентность масс",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-07",
+          "title": "Сила тяжести, зависимость g от высоты и широты",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-08",
+          "title": "Орбиты, законы Кеплера, первая космическая скорость",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-09",
+          "title": "Упругость и закон Гука",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-10",
+          "title": "Вес при ускоренном движении",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-11",
+          "title": "Сухое трение: покой, скольжение, коэффициент",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-12",
+          "title": "Сопротивление жидкости и газа, зависимость от скорости",
+          "status": "planned"
+        },
+        {
+          "id": "mech-dynamics-13",
+          "title": "Давление, гидростатика, Архимед",
+          "status": "planned"
+        }
+      ],
+      "recommendedLabs": [
+        "Равнодействующая на наклонной плоскости",
+        "Проверка зависимости времени спуска от массы",
+        "Деформация пружины и резины",
+        "Связанные тела и блок",
+        "Коэффициент трения по графику",
+        "Переменный коэффициент трения",
+        "Груз на валу с трением"
+      ],
+      "mathPrerequisites": [
+        "Векторы",
+        "Проекции",
+        "Системы уравнений",
+        "Степенные зависимости"
+      ]
+    },
+    {
+      "id": "statics",
+      "sourcePages": [
+        10,
+        11
+      ],
+      "elements": [
+        {
+          "id": "mech-statics-01",
+          "title": "Абсолютно твёрдое тело",
+          "status": "planned"
+        },
+        {
+          "id": "mech-statics-02",
+          "title": "Поступательное и вращательное движение",
+          "status": "planned"
+        },
+        {
+          "id": "mech-statics-03",
+          "title": "Момент и плечо силы",
+          "status": "planned"
+        },
+        {
+          "id": "mech-statics-04",
+          "title": "Сложение сил твёрдого тела",
+          "status": "planned"
+        },
+        {
+          "id": "mech-statics-05",
+          "title": "Центр тяжести",
+          "status": "planned"
+        },
+        {
+          "id": "mech-statics-06",
+          "title": "Условия равновесия",
+          "status": "planned"
+        },
+        {
+          "id": "mech-statics-07",
+          "title": "Устойчивое, неустойчивое и безразличное равновесие",
+          "status": "planned"
+        }
+      ],
+      "recommendedLabs": [
+        "Равновесие тела с осью",
+        "Конструирование кронштейна",
+        "Устойчивость тела с площадью опоры"
+      ],
+      "mathPrerequisites": [
+        "Геометрия",
+        "Тригонометрия",
+        "Векторы"
+      ]
+    },
+    {
+      "id": "conservation",
+      "sourcePages": [
+        11,
+        12
+      ],
+      "elements": [
+        {
+          "id": "mech-conservation-01",
+          "title": "Импульс точки и системы",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-02",
+          "title": "Центр масс и теорема о его движении",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-03",
+          "title": "Импульс силы и изменение импульса",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-04",
+          "title": "Сохранение импульса",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-05",
+          "title": "Реактивное движение",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-06",
+          "title": "Момент импульса и сохранение в центральном поле",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-07",
+          "title": "Работа на малом и конечном перемещении, график",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-08",
+          "title": "Мощность",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-09",
+          "title": "Кинетическая энергия и теорема об изменении",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-10",
+          "title": "Потенциальные и непотенциальные силы",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-11",
+          "title": "Энергия пружины и однородного поля тяжести",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-12",
+          "title": "Гравитационная энергия внутри и вне однородного шара",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-13",
+          "title": "Вторая и третья космические скорости",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-14",
+          "title": "Работа непотенциальных сил и изменение механической энергии",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-15",
+          "title": "Сохранение механической энергии",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-16",
+          "title": "Упругие и неупругие столкновения",
+          "status": "planned"
+        },
+        {
+          "id": "mech-conservation-17",
+          "title": "Уравнение Бернулли",
+          "status": "planned"
+        }
+      ],
+      "recommendedLabs": [
+        "Импульс по тормозному пути",
+        "Тяга и мощность модели электромобиля",
+        "Импульс силы и изменение импульса",
+        "Сохранение импульса при упругом взаимодействии",
+        "Кинетическая энергия по тормозному пути",
+        "Энергия пружины и работа трения",
+        "Работа трения на наклонной плоскости"
+      ],
+      "mathPrerequisites": [
+        "Векторы",
+        "Системы уравнений",
+        "Площадь под графиком",
+        "Степени",
+        "Производная"
+      ]
+    }
+  ]
+}

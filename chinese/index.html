@@ -1437,7 +1437,7 @@ body:has(#workspace[data-training=active]) .topbar .study-utilities{display:none
   <dialog id="lexicon-dialog" class="lexicon-dialog" aria-label="Карточка слова"></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="./js/i18n.js?v=1"></script>
-<script src="./locales/ru.js?v=20261217-i18n5"></script>
+<script src="./locales/ru.js?v=20261218-i18n6"></script>
   <script src="./js/speech-engine.js?v=20261210-3"></script>
   <script src="./js/offline-bundle.js"></script>
 <script src="./js/progress-store.js"></script>
@@ -3793,15 +3793,16 @@ function stopReader(){
  syncReaderUI(false);
 }
 function syncReaderUI(shouldScroll=false){
+ const tr=(key,params)=>window.ChineseLabI18n.t(key,params);
  const r=currentReading();if(!r)return;
  const valid=readerMatches(),active=valid&&readerPlayback.status!=='stopped';
  const index=valid?Math.max(0,Math.min(readerPlayback.index,r.lines.length-1)):0;
- const status=active?(readerPlayback.status==='paused'?'ПАУЗА':'СЛУШАЕМ'):'ГОТОВО';
- const title=document.querySelector('#ci-audio-position');if(title)title.textContent=`${status} · ФРАЗА ${String(index+1).padStart(2,'0')} / ${r.lines.length}`;
- const toggle=document.querySelector('#ci-toggle');if(toggle){toggle.textContent=readerPlayback.status==='playing'&&valid?'Ⅱ ПАУЗА':readerPlayback.status==='paused'&&valid?'▶ ПРОДОЛЖИТЬ':'▶ СЛУШАТЬ';toggle.setAttribute('aria-pressed',String(readerPlayback.status==='playing'&&valid));}
+ const status=active?(readerPlayback.status==='paused'?tr('ci.audio.paused'):tr('ci.audio.playing')):tr('ci.audio.ready');
+ const title=document.querySelector('#ci-audio-position');if(title)title.textContent=tr('ci.audio.position',{status,index:String(index+1).padStart(2,'0'),total:r.lines.length});
+ const toggle=document.querySelector('#ci-toggle');if(toggle){toggle.textContent=readerPlayback.status==='playing'&&valid?tr('ci.audio.pause'):readerPlayback.status==='paused'&&valid?tr('ci.audio.resume'):tr('ci.audio.listen');toggle.setAttribute('aria-pressed',String(readerPlayback.status==='playing'&&valid));}
  const track=document.querySelector('#ci-playback-track');if(track)track.setAttribute('aria-valuenow',String(active?index+1:0));
  const fill=document.querySelector('#ci-playback-fill');if(fill)fill.style.width=`${active?(index+1)/r.lines.length*100:0}%`;
- const note=document.querySelector('#ci-player-note');if(note)note.textContent=active&&readerPlayback.end<r.lines.length?`Сейчас звучит фрагмент · до фразы ${readerPlayback.end} из ${r.lines.length}. Можно поставить на паузу и продолжить.`:'Текущая фраза подсвечивается и прокручивается к центру экрана. «Продолжить» повторяет фразу с начала.';
+ const note=document.querySelector('#ci-player-note');if(note)note.textContent=active&&readerPlayback.end<r.lines.length?tr('ci.audio.fragment',{end:readerPlayback.end,total:r.lines.length}):tr('ci.audio.note');
  document.querySelectorAll('.ci-line[data-ci-line]').forEach(el=>{const selected=active&&Number(el.dataset.ciLine)===index;el.classList.toggle('is-reading',selected);if(selected)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');});
  if(shouldScroll&&active){const line=document.querySelector(`[data-ci-line="${index}"]`);if(line)line.scrollIntoView({block:'center',behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
 }

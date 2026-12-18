@@ -80,7 +80,8 @@ try {
   await page.locator('[data-action="training-current"]').click();
   await page.locator('[data-training-lesson][value="3"]').check();
   await page.locator('[data-action="training-minutes"][data-value="5"]').click();
-  assert.equal(await page.locator('.training-route-item').count(),4);
+  assert.deepEqual(await page.locator('[data-training-mode]').evaluateAll(nodes=>nodes.map(n=>n.value)),['pairs','tones','input','recall','hanziMatch','build']);
+  assert.deepEqual(await page.locator('[data-training-mode]:checked').evaluateAll(nodes=>nodes.map(n=>n.value)),['pairs','tones','input','recall']);
   const oldPairs=await page.evaluate(()=>JSON.stringify(state.progress.sessions?.['1']?.pairs||null));
   await page.locator('[data-action="training-start"]').click();
   await page.locator('#training-bar').waitFor();
@@ -92,12 +93,12 @@ try {
   assert.equal(await page.evaluate(()=>state.training.remainingMs),remaining);
   await page.locator('[data-action="training-pause"]').click();
   await page.locator('[data-action="training-next"]').click();
-  await page.locator('.wordarc-snake').waitFor();
-  await page.locator('[data-action="training-next"]').click();
   await page.locator('.tone-keys').waitFor();
   await page.locator('[data-action="training-next"]').click();
   await page.locator('.ci-paragraph').first().waitFor();
   assert(await page.evaluate(()=>[1,3].includes(state.lessonId)));
+  await page.locator('[data-action="training-next"]').click();
+  assert.equal(await page.evaluate(()=>state.mode),'recall');
   await page.locator('[data-action="training-finish"]').click();
   await page.locator('.training-summary').waitFor();
   assert.equal(await page.evaluate(()=>JSON.stringify(state.progress.sessions?.['1']?.pairs||null)),oldPairs);

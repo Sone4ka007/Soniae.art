@@ -18,7 +18,11 @@ test('five stages preserve every study mode and legacy progress access',()=>{
   assert.deepEqual(Array.from(path.STAGES,stage=>stage.id),['words','games','input','story','practice']);
   const modes=path.STAGES.flatMap(stage=>stage.modes);
   assert.equal(new Set(modes).size,modes.length);
-  assert(['sentence','substitute','sceneMatch','writing','video','tones','wordSnake','hanziMatch','recall','rogue','duckPond'].every(id=>modes.includes(id)));
+  assert(['sentence','substitute','sceneMatch','writing','video','tones','hanziMatch','recall','pairs','translate','reverse','build'].every(id=>modes.includes(id)));
+  for (const removed of ['wordSnake','rogue','duckPond']) {
+    assert.ok(!modes.includes(removed));
+    assert.equal(path.stageForMode(removed),null);
+  }
   assert.equal(path.stageForMode('review'),null);
   assert.equal(path.stageForMode('sentence'),'games');
   assert.equal(path.stageForMode('substitute'),'games');

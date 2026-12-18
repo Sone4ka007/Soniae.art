@@ -14,7 +14,7 @@ test('Chinese Lab browser inline scripts have valid syntax',()=>{
  let n=0;
  for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
    const attrs=m[1],code=m[2];
-   if(/\bsrc\s*=/.test(attrs)||/\btype\s*=\s*["']application\/json/.test(attrs)||!code.trim())continue;
+   if(/\bsrc\s*=/.test(attrs)||/\btype\s*=\s*["']application\/(?:ld\+)?json/.test(attrs)||!code.trim())continue;
    assert.doesNotThrow(()=>new Script(code),`Inline script ${++n} is invalid`);
  }
  assert.ok(n>=2,'Expected inline application scripts');

@@ -1,0 +1,49 @@
+name: Open calls bot diagnostic
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/opencalls-diagnostic.yml'
+permissions: {}
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check bot without posting
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_OPEN_CALLS_BOT_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error
+          token = os.environ.get("BOT_TOKEN")
+          if not token:
+              raise SystemExit("Bot secret missing")
+          def api(method, **params):
+              try:
+                  req = urllib.request.Request("https://api.telegram.org/bot"+token+"/"+method, data=json.dumps(params).encode(), headers={"Content-Type":"application/json"})
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      return json.load(r)["result"]
+              except urllib.error.HTTPError as e:
+                  raise SystemExit(f"{method}: HTTP {e.code}") from None
+              except Exception:
+                  raise SystemExit(f"{method}: request failed") from None
+          bot = api("getMe")
+          print("Bot username:", bot["username"])
+          if bot["username"].lower() != "open_call_se_bot":
+              raise SystemExit("Unexpected bot")
+          if api("getWebhookInfo").get("url"):
+              print("Webhook active; left unchanged. Cannot use getUpdates.")
+              raise SystemExit(0)
+          updates = api("getUpdates", timeout=0)
+          chats = {}
+          for update in updates:
+              for key in ("message", "edited_message", "my_chat_member", "channel_post"):
+                  chat = update.get(key, {}).get("chat", {})
+                  if chat.get("title") == "Open calls" and chat.get("type") in ("group", "supergroup"):
+                      chats[chat["id"]] = chat
+          if not chats:
+              print("No matching group in pending updates. Send a command addressed to the bot in the group and rerun.")
+          for cid in chats:
+              member = api("getChatMember", chat_id=cid, user_id=bot["id"])
+              print("Group chat_id:", cid, "Bot membership:", member["status"])
+          PY

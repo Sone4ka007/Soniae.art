@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "events": [
     {
       "id": "moscow-2025-09-03-6b54dbdbf3",
@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -78226,7 +78228,7 @@
       "title": "Коллективная выставка Хотелки под лапником",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 12000,
+      "price": 3500,
       "price_text": "Бесплатно",
       "registration": null,
       "categories": [
@@ -83636,34 +83638,6 @@
       "reviewed_at": "2026-12-11"
     },
     {
-      "id": "spb-2026-12-17-78c8a7cd0d",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "«Светлячки» подвели итоги «Театральных практик общения»",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "встреча"
-      ],
-      "description": "В декабре завершается первый этап проекта «Театральные практики общения», который реализуется на базе инклюзивного театра «Светлячки» при поддержке Фонда президентских грантов.",
-      "url": "https://spbcult.ru/news/anonsy/svetlyachki-podveli-itogi-teatralnykh-praktik-obshcheniya-/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "moscow-2026-12-17-b7055ebca2",
       "status": "approved",
       "kind": "event",
@@ -83698,175 +83672,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
-    },
-    {
-      "id": "spb-2026-12-17-786601dcea",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "«Человек незачем» предстанет на сцене БТК",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [],
-      "description": "19 и 20 декабря Большой театр кукол представляет студенческую премьеру «Человек незачем». Правообладатель: Большой театр кукол. «Человек незачем» станет новой пластической постановкой и четвёртой работой сегодняшних студентов Мастерской Руслана Кудашова в репертуаре Большого театра кукол.",
-      "url": "https://spbcult.ru/news/anonsy/chelovek-nezachem-predstanet-na-stsene-btk/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-17-901ef06bfc",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Академический симфонический оркестр впервые выступит после гастролей во Вьетнаме",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "19 декабря, в первые после г астролей во Вьетнаме, Академический симфонический оркестр и Димитрис Ботинис выступят в Петербурге – на Международном зимнем фестивале «Площадь Искусств». Концерт станет первым совместным выступлением коллектива и дирижёра в Большом зале после их гастролей во Вьетнаме – первых в 95-летней истории оркестра .",
-      "url": "https://spbcult.ru/news/anonsy/akademicheskiy-simfonicheskiy-orkestr-vpervye-vystupit-posle-gastroley-vo-vetname/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "spb-2026-12-17-d36bfbc1d0",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Актёры с инвалидностью воссоздают несостоявшуюся премьеру «Бориса Годунова»",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "«В этот раз нам захотелось отойти от документальных, перформативных и иммерсивных практик и взять за основу художественный материал. Во время экскурсии по экспозиционному пространству БДТ нас очень впечатлила история о спектакле „Борис Годунов“, который планировалось сделать по эскизам К. Петрова‑Водкина, но который зрители БДТ так и не увидели.",
-      "url": "https://spbcult.ru/news/anonsy/aktyery-s-invalidnostyu-vossozdayut-nesostoyavshuyusya-premeru-borisa-godunova/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "spb-2026-12-17-2b03aa0323",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "В Музее Академии художеств проведут бесплатные выходные",
-      "venue": "",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "игра"
-      ],
-      "description": "19 и 20 декабря вход на выставку, посвящённую 240-летию Огюста Монферрана, в Музее Академии художеств будет свободным для всех желающих. Фото: Андрей Стрельников. Правообладатель: Музей Академии художеств.",
-      "url": "https://spbcult.ru/news/anonsy/v-muzee-akademii-khudozhestv-provedut-besplatnye-vykhodnye-/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-17-44f3b7bf1c",
-      "status": "new",
-      "kind": "exhibition",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "В Музее печати покажут открытки Владимира Зарубина",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "выставка"
-      ],
-      "description": "Правообладатель изображений: Музей печати/Владимир Зарубин. Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами!",
-      "url": "https://spbcult.ru/news/anonsy/v-muzee-pechati-pokazhut-otkrytki-vladimira-zarubina/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "start_date": "2026-12-17"
-    },
-    {
-      "id": "spb-2026-12-17-5995f84169",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Государственный Эрмитаж",
-      "venue": "Государственный Эрмитаж",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
-      "source": "Государственный Эрмитаж — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-17-c0f0f9a5b5",
@@ -83984,63 +83789,6 @@
       "reviewed_at": "2026-12-11"
     },
     {
-      "id": "moscow-2026-12-17-ee274841e7",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Квиз «Время музейных ответов»",
-      "venue": "Музей русского импрессионизма",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://www.rusimp.su/events/kviz-vremya-muzeynyh-otvetov",
-      "source": "Музей русского импрессионизма",
-      "checked_at": "",
-      "review_reason": "year_not_explicit_on_primary_listing",
-      "discovered_at": "2026-12-08",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-17-fd4d43ffef",
-      "status": "new",
-      "kind": "exhibition",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Культурный центр «Дом Пушнины» откроется тремя событиями",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "выставка"
-      ],
-      "description": "Январь подарит Петербургу ещё одну точку культурного притяжения: в здании ленинградского пушного аукциона начнёт работу частный культурный центр «Дом Пушнины».",
-      "url": "https://spbcult.ru/news/anonsy/kulturnyy-tsentr-dom-pushniny-otkroetsya-v-peterburge/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "start_date": "2026-12-17"
-    },
-    {
       "id": "moscow-2026-12-17-92faa734a5",
       "status": "approved",
       "kind": "event",
@@ -84077,34 +83825,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-08"
-    },
-    {
-      "id": "moscow-2026-12-17-19606f2101",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Медленное чтение на французском языке: «Кармен» Проспера Мериме",
-      "venue": "РГБМ",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [],
-      "description": "Медленное чтение на французском языке: «Кармен» Проспера Мериме 12+ 17 декабря 2026 (четверг) 19:00 Зал редкой книги Вход свободный Желательный минимальный уровень знания языка — А2 Знаменитая новелла французского писателя впервые была опубликована в 1845 году. История о страстной цыганке Кармен и солдате Хосе, чья любовь приводит к трагедии, стала одним из самых известных сюжетов мировой литературы и легла в основу оперы Жоржа Бизе. Мы продолжим читать и переводить «Кармен» в оригинале. Разберём новеллу, обсудим особенности авторского стиля, поработаем с лексикой и грамматическими конструкциями. Также поговорим о том, как образ Кармен менялся в переводах на русский язык и в музыкальной традиции. Ведущая: Татьяна Сосенская, преподаватель французского языка",
-      "url": "https://rgub.ru/schedule/item.php?new_id=50224",
-      "source": "Российская государственная библиотека для молодёжи — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-01",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-17-ae0698ff3c",
@@ -84163,62 +83883,34 @@
       "availability_checked_at": ""
     },
     {
-      "id": "spb-2026-12-17-ac69bff1ed",
+      "id": "moscow-2026-12-17-cd94857e66",
       "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Новогоднюю программу Манежа посвятят театру",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "программа"
-      ],
-      "description": "18 декабря праздничная программа Музейно-выставочного комплекса «Манеж» начнётся с открытия уличной ёлки на площади у западного фасада. Этой зимой в Музейно-выставочном комплексе проходит художественная выставка «Сцена действия» , посвящённая театру.",
-      "url": "https://spbcult.ru/news/anonsy/novogodnyuyu-programmu-manezha-posvyatili-teatru/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-17-9f703f36f1",
-      "status": "new",
-      "kind": "event",
+      "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-17",
       "time": "",
-      "title": "ПОДПИШИТЕСЬ И ПОЛУЧАЙТЕ НОВОСТИ МУЗЕЯ ПЕРВЫМИ",
-      "venue": "Еврейский музей и центр толерантности",
+      "title": "Открытый город",
+      "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 1500,
-      "price_text": "1500 ₽",
+      "price": 0,
+      "price_text": "Бесплатно",
       "registration": null,
       "categories": [
-        "лекция"
+        "выставка"
       ],
       "description": "",
-      "url": "https://www.jewish-museum.ru/events/",
-      "source": "Еврейский музей и центр толерантности",
+      "url": "https://www.winzavod.ru/calendar/exhibitions/otkrytyy-gorod/",
+      "source": "ЦСИ Винзавод",
       "checked_at": "",
       "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "paid",
+      "discovered_at": "2026-12-18",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-26",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-17-84b65b4d8b",
@@ -84247,36 +83939,6 @@
       "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-17-5bf68881ae",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "",
-      "title": "Сокровища и чудовища древнего мира",
-      "venue": "Еврейский музей и центр толерантности",
-      "address": "",
-      "price": 1100,
-      "price_text": "1100 ₽",
-      "registration": null,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "1 100 ₽ - разовое занятие 4 000 ₽ - абонемент на четыре занятия Сентябрь посвятим таинственной Египетской цивилизации: три занятия с мастер-классами для детей 5 — 7 лет, где дети познакомятся с древней историей Египта!",
-      "url": "https://www.jewish-museum.ru/events/sokrovishcha-i-chudovishcha-drevnego-mira/",
-      "source": "Еврейский музей и центр толерантности",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-16",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "kind": "exhibition",
@@ -84384,82 +84046,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
-    },
-    {
-      "id": "moscow-2026-10-25-c40e7952b7",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "10:00",
-      "title": "Воркшопы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/workshops/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
-    },
-    {
-      "id": "moscow-2026-10-25-fefbfbd35d",
-      "status": "rejected",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "10:00",
-      "title": "Курсы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/course/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-10-25",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false,
-        "status": "rejected"
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": "2026-10-27"
     },
     {
       "id": "spb-2026-12-17-8c517adada",
@@ -84645,15 +84231,7 @@
       "checked_at": "2026-12-14",
       "discovered_at": "2026-12-14",
       "reviewed_at": "",
-      "start_date": "2026-12-17",
-      "editor_overrides": {
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "availability_evidence": "",
-      "ticket_required": false
+      "start_date": "2026-12-17"
     },
     {
       "id": "moscow-2026-12-17-03d65bd16a",
@@ -84741,67 +84319,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "moscow-2026-12-17-6b9601a859",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "15:13",
-      "title": "Школа Родченко - Персональный проект Евгении Ел Хури «Следы близости»",
-      "venue": "Московская школа фотографии и мультимедиа имени Родченко",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://mdfschool.ru/events/all/personalnyy-proekt-evgenii-el-huri-sledy-blizosti/",
-      "source": "Школа Родченко — новости и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-17",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "spb-2026-12-17-c3bb7b434d",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "16:00",
-      "title": "И это самый многообещающий тандем сезона! Дом Радио становится петербургской резиденцией",
-      "venue": "Дом Радио",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [],
-      "description": "под руководством режиссера Антона Фёдорова. Первый совместный показ — «Шинель». В версии Фёдорова гоголевский текст распадется на прибаутки, цитаты, аллюзии, словесный мусор и междометия. Грим окажется масочным, пластика — утрированной, а каждый актер сыграет множество фантомных существ. Из знакомого зрителю останутся только основная сюжетная коллизия, главный герой Акакий Акакиевич и Петербург. «[Антон Фёдоров создал] вместе с артистами смешную, страшную, нежную и беспощадную словесно-звуковую партитуру спектакля. Там мало слов, но много шепотов-топотов-шорохов-вскриков-вздохов-стонов, переме",
-      "url": "https://t.me/domradio_online/2343",
-      "source": "Дом Радио — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-16",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-17-e01769a119",
       "status": "rejected",
       "kind": "event",
@@ -84859,32 +84376,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "spb-2026-12-17-b54dc0ff66",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "18:00",
-      "title": "Вечер камерной музыки «Созвездие ансамблей»",
-      "venue": "Российская национальная библиотека",
-      "address": "наб. р. Фонтанки, д. 36",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": true,
-      "categories": [],
-      "description": "Исполнители — студенты класса камерного ансамбля доцента Т. В. Брижаневой.",
-      "url": "https://nlr.ru/nlr_visit/event/3761",
-      "source": "Российская национальная библиотека — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-13",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "moscow-2026-12-17-e0e4257d9d",
       "status": "approved",
       "kind": "event",
@@ -84923,32 +84414,6 @@
       "reviewed_at": "2026-12-12"
     },
     {
-      "id": "spb-2026-12-17-a589e564b1",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "18:00",
-      "title": "Х/ф «Нежный полицейский » (Франция, 1978; криминальная комедия)",
-      "venue": "Российская национальная библиотека",
-      "address": "Московский пр., д. 165, корп. 2",
-      "price": null,
-      "price_text": "",
-      "registration": true,
-      "categories": [],
-      "description": "Режиссер — Ф. де Брока В гл. ролях: А. Жирардо, Ф. Нуаре, Г. Маршан, С. Ренан, П. Дюбо Автор и ведущий цикла — киновед Ф. Ю. Коркин. Дата начала регистрации — 10 декабря",
-      "url": "https://nlr.ru/nlr_visit/event/3778",
-      "source": "Российская национальная библиотека — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-13",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
       "id": "moscow-2026-12-17-93971ab962",
       "status": "approved",
       "kind": "event",
@@ -84985,70 +84450,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-12"
-    },
-    {
-      "id": "spb-2026-12-17-dc770ae245",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-17",
-      "time": "19:00",
-      "title": "Лекция «Сокровища Российской империи в XX веке: продажи, утраты и новые владельцы»",
-      "venue": "Российская национальная библиотека",
-      "address": "Садовая ул., д. 18",
-      "price": null,
-      "price_text": "",
-      "registration": true,
-      "categories": [
-        "лекция"
-      ],
-      "description": "Что произошло с драгоценностями самых богатых людей Российской империи после революции 1917 года и где сегодня можно увидеть некогда принадлежавшие им сокровища? Лектор : Екатерина Савищенко — искусствовед, соавтор научно-популярного блога delicate fancy",
-      "url": "https://nlr.ru/nlr_visit/event/3703",
-      "source": "Российская национальная библиотека — афиша",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-13",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false
-    },
-    {
-      "id": "moscow-2026-12-17-4f8ad480e4",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "19:00",
-      "title": "лекция",
-      "venue": "Музей Москвы",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://t.me/mosmuseum/7746",
-      "source": "Музей Москвы — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "official_telegram_fallback_needs_primary_event_link",
-      "discovered_at": "2026-12-14",
-      "editor_note": "",
-      "reviewed_at": "",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-17-bf0efaa3c3",
@@ -85106,53 +84507,14 @@
       "url": "https://garagemca.org/event/alexey-maslyaev-s-lecture-the-russian-art-system-in-the-individual-and-collective-imagination-at-the-turn-of-the-1980s-and-1990s",
       "source": "Музей современного искусства «Гараж»",
       "id": "manual-weekly-ai-23cc8753e90a4be9",
-      "status": "check",
+      "status": "rejected",
       "availability": "unknown",
       "availability_checked_at": "",
       "price_type": "free",
-      "review_reason": "ai_discovery",
+      "review_reason": "past_event",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "checked_at": "2026-12-13",
       "discovered_at": "2026-12-13",
-      "reviewed_at": "",
-      "editor_overrides": {
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "availability_evidence": "",
-      "ticket_required": true
-    },
-    {
-      "id": "moscow-2026-12-17-8cec522b70",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-17",
-      "time": "19:30",
-      "title": "Хромакей",
-      "venue": "ГЭС-2",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "перформанс"
-      ],
-      "description": "",
-      "url": "https://ges-2.org/chromakey",
-      "source": "Дом культуры «ГЭС-2»",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-01",
-      "audience_text": "› Программа Проект : Натюрморт. Портрет. Пейзаж. После жанра Дата: 16 дек 2026– 12 фев 2027 Возраст: от 6 Тип: Перформанс Место: Галереи, –1-й этаж Возрастные ограничения 6+ Перформанс танцхудожницы Анастасии Ребкало в экспозиции выставки « Натюрморт. Портрет. Пейзаж. После жанра ». Премьерные показы 16 дек 19:30-20:10 17 дек 19:30-20:10 18 дек 19:30-20:10 Посетить перформанс можно по билетам на выставку, действительным 16 декабря , 17 декабря и 18 декабря . Дополнительно регистрироваться или покупать билет не нужно. Повторные показы 10–12 фев 2027 T Специально для раздела «Пейзаж» Анастасия Ребкало создает кочующий агентный фон — персонажа Хромакей. Его зеленый костюм того оттенка, что используют фоном на съемках с последующей цифровой обработкой, напоминает пипидастр — пушистую метелку для смахивания пыли. Этот образ воплощает незаметный труд по поддержанию чистоты — только забота Хромакея направлена не на пространство, а на внимание зрителя. В иллюстрации использовано: Анастасия Ребкало. Эскиз к перформансу «Хромакей» Хореография движений персонажа построена на идее, что в пространстве существуют некие чувственные сгустки цифровой информации, которые можно обнаружить и расщепить. Процесс комментирует искусственно обработанный голос художницы. Реплики напоминают системные сообщения на экране бытовых приборов: «обнаружен цифровой сгусток», «очищаем кэш», «удерживаем паузу». Зритель становится участником современного ритуала, где цифровое переплетается с телесным. В завершение перформанса Хромакей повязывает некоторым зрителям на запястье нить из бахромы своего костюма как оберег от цифрового шума. Этот жест становится продолжением перформанса и возвращает внимание к телу и физическому контакту. Анастасия Ребкало — танцхудожница, выпускница Академии русского балета имени А. Я. Вагановой. Участница резиденций Дома Радио (Санкт-Петербург), Московского музея современного искусства, Дома культуры « ГЭС-2 », арт-площадки «СТАНЦИЯ» (Кострома). Сотрудничала со студией «Сдвиг», Новой сценой Александринского театра, Центром современного искусства имени С. Курехина, «Пространством А» (Санкт-Петербург), Галереей современного искусства ГМИИ РТ и театральной площадкой MOÑ (Казань). Ведущая лаборатории «Инклюзивные мастерские» и преподаватель на платформе современного танца «Берег» (Санкт-Петербург). Создательница канала мемов о современном танце perfpaket . Медиадизайн Lyubashin Brothers Group Художник по костюмам Евгения Черепанова {\"grid\":{\"width\":963,\"column_width\":",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
       "reviewed_at": ""
     },
     {
@@ -85349,6 +84711,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-03"
+    },
+    {
+      "id": "spb-2026-12-18-5995f84169",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-18",
+      "time": "",
+      "title": "Государственный Эрмитаж",
+      "venue": "Государственный Эрмитаж",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
+      "source": "Государственный Эрмитаж — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-18",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-18-0b562c2e2b",
@@ -85710,6 +85098,110 @@
       "reviewed_at": "2026-11-19"
     },
     {
+      "id": "spb-2026-12-18-ed51307991",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-18",
+      "time": "",
+      "title": "Русский музей представил выставку «Иван Билибин. К 150-летию со дня рождения»",
+      "venue": "Лекторий Русского музея",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "В Михайловском (Инженерном) замке Русского музея открылась выставка, посвящённая 150-летию выдающегося графика, иллюстратора и одного из самых ярких представителей Серебряного века Ивана Билибина. Экспозиция познакомит с самобытным творчеством художника, чьи образы знакомы нам с детства.",
+      "url": "https://rusmuseum.ru/news/",
+      "source": "Русский музей — лекторий",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-18",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-10-25-c40e7952b7",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "time": "10:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
+      "id": "moscow-2026-10-25-fefbfbd35d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-18",
+      "time": "10:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-10-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false,
+        "status": "rejected"
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": "2026-10-27"
+    },
+    {
       "id": "moscow-2026-12-18-b920f54838",
       "status": "rejected",
       "kind": "event",
@@ -85881,7 +85373,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-17"
+      "availability_checked_at": "2026-12-18"
     },
     {
       "id": "spb-2026-12-18-8a7009017d",
@@ -86093,7 +85585,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-ai-international-2026-12-18-analog-trash-rewind",
@@ -86310,7 +85804,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-17"
+      "availability_checked_at": "2026-12-18",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-18-9f9366aa84",
@@ -86447,7 +85943,7 @@
       "discovered_at": "2026-12-07",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": true,
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -86594,7 +86090,7 @@
       "price_text": "4000 ₽",
       "registration": false,
       "categories": [],
-      "description": "В предновогодние дни в Музей «Гараж» вернется «Арт-эксперимент» — флагманский проект публичной программы, в котором главная роль отведена посетителям. Каждый «Арт-эксперимент» обращается к новой теме — от фотографии до ольфакторного искусства, но всегда остается пространством для игры, совместного творчества и семейного досуга.",
+      "description": "Форма и формочки» — новогодний проект Музея «Гараж» для всей семьи. В этом году «Арт-эксперимент» посвящен архитектуре модернизма. Следуя его принципам, участники на трех творческих станциях смастерят елочные игрушки, сделают необычные снимки обычных предметов и спроектируют форму мыла.",
       "url": "https://garagemca.org/event/art-experiment-forms",
       "source": "Музей современного искусства «Гараж»",
       "checked_at": "",
@@ -86651,6 +86147,38 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-23"
+    },
+    {
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-19",
+      "start_date": "2026-12-19",
+      "end_date": "2027-03-28",
+      "time": "",
+      "title": "Иван Билибин. Сказка. Сцена. Судьба",
+      "venue": "Государственный музей А. С. Пушкина, выставочные залы первого этажа",
+      "address": "Пречистенка, 12/2",
+      "price": 600,
+      "price_text": "600 ₽ — комплексный билет музея",
+      "price_type": "paid",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "выставка",
+        "книжная графика",
+        "иллюстрация"
+      ],
+      "description": "Первый день показа 19 декабря, музей работает с 10:00. Книжная графика, акварели, прижизненные издания, журнальные обложки и театральные эскизы Ивана Билибина. Наличие билетов проверить не удалось.",
+      "url": "https://www.pushkinmuseum.ru/vystavki/vystavka-ivan-bilibin-skazka-stsena-sudba-k-150-letiyu-khudozhnika/",
+      "source": "Государственный музей А. С. Пушкина",
+      "id": "manual-weekly-ai-0ac0a991aac3399b",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-19-255420102c",
@@ -87454,6 +86982,34 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2026-12-19-715400bcab",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Дискуссия об экспериментальной архитектуре и современных художественных практиках",
+      "venue": "Музей «Гараж»",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "перформанс"
+      ],
+      "description": "Куратор и участники проекта «Арт-эксперимент. Форма и формочки» обсудят, как наследие советского модернизма живет в современных архитектурных практиках. Зачем архитектуре выходить за пределы привычного проектирования — в область изобразительного искусства, перформанса, фотографии?",
+      "url": "https://garagemca.org/event/discussion-on-experimental-architecture-and-contemporary-artistic-practices",
+      "source": "Музей современного искусства «Гараж»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-18",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-19-b737973ef6",
       "status": "rejected",
       "kind": "event",
@@ -87610,7 +87166,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-17",
+      "availability_checked_at": "2026-12-18",
       "editor_overrides": {
         "telegram_include": false,
         "instagram_include": false
@@ -87814,6 +87370,35 @@
       "reviewed_at": ""
     },
     {
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "title": "Творческая встреча «Тёплая анимация „Союзмультфильма“»",
+      "venue": "Новая Третьяковка",
+      "address": "Крымский Вал, 10",
+      "price": null,
+      "price_text": "Цена и наличие билетов не подтверждены",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "анимация",
+        "встреча"
+      ],
+      "description": "Встреча о 90-летии анимационной студии в рамках выставки «Фабрика чудес». Участники — Сергей Капков и Борис Машковцев. Состояние продажи билетов не подтверждено.",
+      "url": "https://www.tretyakovgallery.ru/events/o/sovremennaya-rossiyskaya-animatsiya-tvorcheskaya-vstrecha-i-prezentatsiya-knigi-tyeplaya-animatsiya-/",
+      "source": "Государственная Третьяковская галерея",
+      "id": "manual-weekly-ai-a176d796157ed0dc",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "reviewed_at": ""
+    },
+    {
       "id": "spb-2026-12-19-950141b5fa",
       "status": "check",
       "kind": "event",
@@ -87874,7 +87459,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-19-4f8ad480e4",
@@ -88113,7 +87700,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2026-12-20-ac7bab1a99",
@@ -88303,6 +87892,38 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-20",
+      "start_date": "2026-12-20",
+      "end_date": "2027-01-17",
+      "time": "",
+      "title": "Линии жизни — Мария Скурихина и Анастасия Панькова",
+      "venue": "Арт-центр «Пушкинская-10», галерея «Арт-Лига»",
+      "address": "Пушкинская улица, 10, вход с Лиговского проспекта, 53",
+      "price": 500,
+      "price_text": "500 ₽ — единый билет арт-центра",
+      "price_type": "paid",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "выставка",
+        "графика",
+        "мозаика"
+      ],
+      "description": "Проект соединяет графику, мозаику и музыку. Выставка с 20 декабря по 17 января. Билеты продают на стойке арт-центра, наличие онлайн не подтверждено. Время открытия отдельно не опубликовано.",
+      "url": "https://p-10.ru/exhibition/linii-zhizni/",
+      "source": "Арт-центр «Пушкинская-10»",
+      "id": "manual-weekly-ai-620c8370a2ad7b17",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-18",
+      "discovered_at": "2026-12-18",
       "reviewed_at": ""
     },
     {
@@ -88647,7 +88268,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-17",
+      "availability_checked_at": "2026-12-18",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -88723,7 +88344,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-20-38ff5b71c2",
@@ -89263,6 +88886,39 @@
       "reviewed_at": ""
     },
     {
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-21",
+      "start_date": "2026-12-21",
+      "end_date": "2027-02-26",
+      "time": "",
+      "title": "Искусство печатной иллюстрации: из коллекций Дома Романовых",
+      "venue": "Российская государственная библиотека, Голубой выставочный зал",
+      "address": "Воздвиженка, 3/5, подъезд 3, этаж 3",
+      "price": null,
+      "price_text": "Условия входа не опубликованы",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "выставка",
+        "книжная графика",
+        "иллюстрация",
+        "гравюра"
+      ],
+      "description": "Книжные иллюстрации из фондов РГБ и гравюры художницы-анималиста Ирины Маковеевой. Время первого дня и условия посещения на странице выставки не указаны.",
+      "url": "https://www.rsl.ru/events/iskusstvo-pechatnoy-illyustratsii-iz-kollektsiy-romanovyh/",
+      "source": "Российская государственная библиотека",
+      "id": "manual-weekly-ai-08ee6567b6538b27",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "reviewed_at": ""
+    },
+    {
       "id": "spb-2026-12-21-e67cd97edb",
       "status": "rejected",
       "kind": "event",
@@ -89502,7 +89158,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-21-eebb063dbc",
@@ -89851,7 +89509,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-22-3c0d8a74c0",
@@ -89956,7 +89616,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-22-f431a6a4a3",
@@ -90078,7 +89740,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-17"
+      "availability_checked_at": "2026-12-18"
     },
     {
       "id": "moscow-2026-12-22-b046b5f18c",
@@ -90114,7 +89776,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-22-14734cb6da",
@@ -90177,7 +89841,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-22-ac549b63f4",
@@ -90212,6 +89878,34 @@
       },
       "telegram_include": false,
       "instagram_include": false
+    },
+    {
+      "id": "moscow-2026-12-22-1768a8e757",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "title": "Международный круглый стол «Благотворительность и дела милосердия в русском зарубежье: страницы истории, вопросы и исследования»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "игра"
+      ],
+      "description": "22 декабря 2026 года в 18 часов 30 минут в рамках научно-просветительского проекта «Отражения» приглашаем на международный круглый стол «Благотворительность и дела милосердия в русском зарубежье: страницы истории, вопросы и исследования». Дела милосердия в русском зарубежье были естественной составляющей церковной и общественной жизни русской эмиграции.",
+      "url": "https://www.domrz.ru/event/71656_kruglyy_stol_blagotvoritelnost_i_dela_miloserdiya_v_russkom_zarubezhe_stranitsy_istorii_voprosy_i_is/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-18",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-18"
     },
     {
       "id": "spb-2026-12-22-a150f3ec3c",
@@ -90745,7 +90439,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-23-422be2d050",
@@ -90803,6 +90499,36 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
+    },
+    {
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-23",
+      "time": "15:00–16:00",
+      "title": "Кураторская экскурсия «Солнце светит всем»: животный мир в рукописных книгах",
+      "venue": "Дом Пашкова, Румянцевский зал",
+      "address": "Воздвиженка, 3/5, стр. 1",
+      "price": null,
+      "price_text": "Вход по читательскому билету РГБ",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "кураторская экскурсия",
+        "книжная графика",
+        "иллюстрация"
+      ],
+      "description": "Кураторский сеанс об изображениях животных в славянских и западноевропейских рукописях. РГБ указывает вход по читательскому билету. Отдельная регистрация и число мест не указаны.",
+      "url": "https://www.rsl.ru/events/solntse-svetit-vsem/",
+      "source": "Российская государственная библиотека",
+      "id": "manual-weekly-ai-758ccc6c9f9632d8",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-23-e3f865b4e6",
@@ -90935,7 +90661,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-23-b818ed44e8",
@@ -91090,6 +90818,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-24-9f15d41cf1",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "«Бывают странные сближенья»: диалог культур народов России. Почему всем необходим кокошник?",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "диалог"
+      ],
+      "description": "«Бывают странные сближенья» — эта пушкинская фраза лучше всего описывает идею просветительской программы центра толерантности в еврейском музее. Традиционная культура каждого народа неисчерпаема, в нее хочется погружаться как в отдельный мир. Но тем интереснее обнаружить мосты между этими мирами.",
+      "url": "https://www.jewish-museum.ru/events/-byvayut-strannye-sblizhenya-dialog-kultur-narodov-rossii-pochemu-vsem-neobkhodim-kokoshnik/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-18",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-24-16c9b8e0f5",
       "status": "check",
       "kind": "event",
@@ -91236,6 +90992,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-24-e9297ac0e7",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "От первого лица | Умолчание как способ рассказать о себе: Виктор Шкловский",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "игра"
+      ],
+      "description": "Четвертый читательский семинар «От первого лица»: читаем Виктора Шкловского. 24 декабря завершаем семинар «От первого лица» романом в письмах Виктора Шкловского «Zoo, или Письма не о любви». Разбираемся, как рассказать о себе, когда говорить о главном запрещено.",
+      "url": "https://www.jewish-museum.ru/events/ot-pervogo-litsa-umolchanie-kak-sposob-rasskazat-o-sebe-viktor-shklovskiy/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-18",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-24-e2e26399d9",
@@ -91463,7 +91247,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-6de6981347",
@@ -91589,7 +91375,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-24-59f12677f9",
@@ -92022,7 +91810,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-25-020d3b2f98",
@@ -92117,7 +91907,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-25-45bb445e04",
@@ -92368,7 +92160,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-26-6f26d00fd9",
@@ -92647,7 +92441,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-422be2d050",
@@ -92908,7 +92704,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-26-99b78b9ecb",
@@ -93186,7 +92984,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-27-422be2d050",
@@ -93930,6 +93730,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-29-378b993b6a",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "title": "ÐÑÐ¾Ð²ÐµÑÐºÐ° Ð±ÑÐ°ÑÐ·ÐµÑÐ° Ð¿ÐµÑÐµÐ´ Ð¿ÐµÑÐµÑ Ð¾Ð´Ð¾Ð¼ Ð½Ð° otkrytaya-gostinaya.timepad.ru",
+      "venue": "Открытая гостиная",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "На этой лекции мы продолжим разбираться в истории одного из самых значимых праздников западной культуры и убедимся сами, насколько многогранными, неожиданными и даже пугающими могут быть связанные с ним обычаи. Нам предстоит выяснить, при чём же здесь козлы и черти, что там было в Древнем Риме, кто приносит детям подарки (нет, это не Санта-Клаус), что у него за странный спутник, почему в рождественских традициях зачастую так мало библейского и так много откровенно обескураживающего, что нужно делать, чтобы был хороший урожай, где на Рождество можно повстречаться с котиком и почему эта встреча",
+      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364271/",
+      "source": "Открытая гостиная — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-18",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-29-4f5cb4bff0",
       "status": "rejected",
       "kind": "event",
@@ -94219,6 +94047,36 @@
       "reviewed_at": ""
     },
     {
+      "kind": "open_call",
+      "city": "russia",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "Опен-колл «12 историй из детства» — третий сезон",
+      "venue": "Онлайн",
+      "address": "",
+      "price": 0,
+      "price_text": "Взнос не указан; подготовка материалов за счёт автора",
+      "price_type": "free",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-18",
+      "categories": [
+        "open-call",
+        "графика",
+        "живопись"
+      ],
+      "description": "Принимают произведения о детстве, в том числе графику. Для совершеннолетних налоговых резидентов РФ со счётом в российском банке. Вознаграждение 50 000 ₽ до НДФЛ за неисключительную лицензию. Форма открыта до 31 декабря, час закрытия не указан.",
+      "url": "https://12istoriy.lovepirogova.ru/",
+      "source": "Любовь Пирогова",
+      "id": "manual-weekly-ai-632bd5c72e602446",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "reviewed_at": ""
+    },
+    {
       "id": "spb-2026-12-31-195576b4b2",
       "status": "approved",
       "kind": "event",
@@ -94366,6 +94224,37 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "kind": "open_call",
+      "city": "international",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "title": "Erich Sokol Prize 2027/2028 — конкурс карикатуры и сатирического рисунка",
+      "venue": "Онлайн; выставка в Karikaturmuseum Krems",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатная подача",
+      "price_type": "free",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-18",
+      "categories": [
+        "open-call",
+        "рисунок",
+        "графика",
+        "иллюстрация"
+      ],
+      "description": "Международный приём портфолио с цифровыми и традиционными карикатурами и сатирическими рисунками. PDF до 9 МБ. Для зарубежных участников предусмотрены две резиденции. Дедлайн 31 декабря в 20:00 CET, 22:00 МСК.",
+      "url": "https://www.kunstmeile.at/de/institutionen/karikaturmuseum/erich-sokol-preis/ausschreibung-2027",
+      "source": "Karikaturmuseum Krems / Kunstmeile Krems",
+      "id": "manual-weekly-ai-2586b1bd1199df63",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-18",
+      "discovered_at": "2026-12-18",
+      "reviewed_at": ""
     },
     {
       "title": "Animayo 2027 — международный конкурс плаката",
@@ -95976,7 +95865,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-12-fdba99f20b",
@@ -96216,7 +96107,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-15-e560dc7339",
@@ -96245,7 +96138,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-15-5af28b9499",
@@ -96432,6 +96327,69 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "spb-2027-01-17-aa3e037d45",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-17",
+      "time": "",
+      "title": "Архив Николая Акимова Фотография как записная книжка",
+      "venue": "РОСФОТО",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "Выставочный проект «Архив Николая Акимова. Фотография как записная книжка» представляет коллекцию фотографий выдающегося художника, сценографа, режиссера и педагога Николая Павловича Акимова (1901–1968), чье 125-летие со дня рождения отмечается в этом году. В экспозиции представлено около 200 снимков, созданных в период с 1957 по 1968 год, и экземпляры фотографической техники.",
+      "url": "https://rosphoto.org/events/arhiv-nikolaya-akimova/",
+      "source": "РОСФОТО",
+      "checked_at": "",
+      "review_reason": "wrong_year",
+      "discovered_at": "2026-12-18",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2027-01-17-7df681501d",
+      "status": "check",
+      "kind": "open_call",
+      "city": "moscow",
+      "date": "2027-01-17",
+      "time": "",
+      "title": "Комикс-джем. Трехдневный марафон по созданию коллективных комикс-зинов",
+      "venue": "Музей «Гараж»",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "open-call",
+        "зины",
+        "комиксы"
+      ],
+      "description": "В рамках проекта «Пространство печати» Музей современного искусства «Гараж» проводит «Комикс-джем» — трехдневный марафон по созданию коллективных комикс-зинов. Формат комикс-джема восходит к сюрреалистической игре «Изысканный труп», где участники поочередно рисуют или пишут на листе бумаги, не видя, что нарисовал предыдущий человек.",
+      "url": "https://garagemca.org/event/comics-jam-a-three-day-marathon-of-collaborative-comic-zine-creation",
+      "source": "Музей современного искусства «Гараж»",
+      "checked_at": "2026-12-13",
+      "review_reason": "wrong_year",
+      "discovered_at": "2026-12-18",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      }
     },
     {
       "id": "international-2027-01-17-9b15831301",

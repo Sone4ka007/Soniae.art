@@ -4,7 +4,7 @@ const root=document.getElementById('app');
 const el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
 const button=(t,f)=>{const b=el('button',t);b.type='button';b.onclick=f;return b};
 const card=()=>{const n=el('article');n.className='card';return n};
-const get=async p=>{const r=await fetch('./content/'+p+'?v=050');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+const get=async p=>{const r=await fetch('./content/'+p+'?v=051');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
 function inline(parent,line){for(const [i,part] of line.split('$').entries()){if(i%2){const m=el('span');if(window.katex){try{window.katex.render(part,m,{throwOnError:true,trust:false,displayMode:line.trim()==='$'+part+'$'})}catch(e){m.textContent=part;m.title='Ошибка отображения формулы'}}else{m.textContent=part;m.title='Математический модуль не загрузился'}parent.append(m)}else parent.append(document.createTextNode(part))}}
 function prose(parent,s){let table=null;for(const line of s.split(/\n+/)){if(line.startsWith('|')){const first=!table;if(first){table=el('table');table.style.width='100%';table.style.borderCollapse='collapse';parent.append(table)}const row=el('tr');for(const part of line.slice(1,-1).split('|')){const cell=el(first?'th':'td');cell.style.padding='8px';cell.style.borderBottom='1px solid #d5ded8';cell.style.textAlign='left';inline(cell,part.trim());row.append(cell)}table.append(row)}else{table=null;const p=el('p');inline(p,line);parent.append(p)}}}
 function model(parent,id){

@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -85850,7 +85852,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-19-d263f2499f",
@@ -86979,6 +86983,36 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": "2026-12-12"
+    },
+    {
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "title": "«Цвет и форма. Гармония растительного мира» — вернисаж",
+      "venue": "Санкт-Петербургский союз художников, Кинозал",
+      "address": "Большая Морская улица, 38",
+      "price": null,
+      "price_text": "Условия входа на вернисаж не указаны; обычный единый билет 300 ₽",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "вернисаж",
+        "ботаническое искусство",
+        "встреча"
+      ],
+      "description": "Открытие с участием художников. Экспозиция ботанического искусства идёт с 15 по 27 декабря. Организатор отдельно подтвердил вернисаж 19 декабря в 16:00; условия входа на него не указаны.",
+      "url": "https://spbsh.ru/tsvet-i-forma/",
+      "source": "Санкт-Петербургский союз художников",
+      "id": "manual-weekly-ai-5fa13d9d8ef6ef51",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-19-7d3155d4a2",
@@ -90469,7 +90503,15 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-19"
+      "availability_checked_at": "2026-12-19",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-23-422be2d050",
@@ -90801,7 +90843,15 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-19"
+      "availability_checked_at": "2026-12-19",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-23-350f0d7c16",
@@ -90984,6 +91034,38 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-24",
+      "start_date": "2026-12-24",
+      "end_date": "2027-03-09",
+      "time": "",
+      "title": "Владимир Зарубин: сказка из почтового ящика",
+      "venue": "Музей печати",
+      "address": "Набережная реки Мойки, 32",
+      "price": null,
+      "price_text": "Обычный билет музея 200 ₽; отдельная цена открытия не подтверждена",
+      "price_type": "unknown",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "выставка",
+        "иллюстрация",
+        "печатная графика"
+      ],
+      "description": "Оригиналы и тиражные открытки художника-графика и мультипликатора Владимира Зарубина. Открытие 24 декабря в 16:00; регулярное посещение с 25 декабря. Музей публикует общий тариф 200 ₽. Статус билетов на открытие не подтверждён.",
+      "url": "https://spbmuseum.ru/themuseum/museum_complex/museum_of_printing/",
+      "source": "Государственный музей истории Санкт-Петербурга",
+      "id": "manual-weekly-ai-d8bf5b115f2587af",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-19",
+      "discovered_at": "2026-12-19",
       "reviewed_at": ""
     },
     {
@@ -92232,6 +92314,37 @@
       "reviewed_at": "2026-12-04"
     },
     {
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-26",
+      "start_date": "2026-12-26",
+      "end_date": "2027-01-26",
+      "time": "",
+      "title": "Игра в Бисер — персональная выставка Алексея Жучкова",
+      "venue": "Галерея «Мастерская СХМ»",
+      "address": "Брюсов переулок, 2/14",
+      "price": 0,
+      "price_text": "Вход свободный",
+      "price_type": "free",
+      "registration": false,
+      "availability": "available",
+      "availability_checked_at": "2026-12-19",
+      "categories": [
+        "выставка",
+        "современное искусство"
+      ],
+      "description": "Персональная выставка художника-монументалиста Алексея Жучкова. Новые и более ранние работы с использованием бетона, камня и металла. Указаны часы посещения; отдельное время вернисажа не объявлено.",
+      "url": "https://a-x-m.ru/igra-v-biser",
+      "source": "Ассоциация художников-монументалистов",
+      "id": "manual-weekly-ai-94af44dcd272fbc7",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "reviewed_at": ""
+    },
+    {
       "id": "spb-2026-12-26-83969b54c8",
       "status": "check",
       "kind": "event",
@@ -93287,6 +93400,36 @@
       "reviewed_at": "2026-12-08"
     },
     {
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-27",
+      "time": "15:00–16:30",
+      "title": "Мастерская гравюры — линогравюра с Александрой Бурмистровой",
+      "venue": "Музей русского импрессионизма",
+      "address": "Ленинградский проспект, 15, стр. 11",
+      "price": 2500,
+      "price_text": "2 500 ₽, нужен билет",
+      "price_type": "paid",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "печатная графика",
+        "линогравюра",
+        "воркшоп"
+      ],
+      "description": "Практическое занятие из серии по печатной графике: работа с линолеумом и создание оттиска. Сеанс есть в официальной программе и у продавца билетов, наличие свободных мест не подтверждено.",
+      "url": "https://www.rusimp.su/events/masterskaya-gravyury-seriya-master-klassov-po-pechatnoy-grafike",
+      "source": "Музей русского импрессионизма",
+      "id": "manual-weekly-ai-3bcb20ec1e9f412e",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "reviewed_at": ""
+    },
+    {
       "title": "Наброски «Декабрь _ арт»",
       "status": "rejected",
       "date": "2026-12-27",
@@ -93622,7 +93765,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -93636,7 +93779,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-91c3c05e64",
@@ -97002,7 +97154,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-22-c246c0b662",
@@ -97371,6 +97525,37 @@
       "ticket_required": false
     },
     {
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-31",
+      "time": "01:59",
+      "title": "Artificio A.I.R. 2026–2027 — резиденция цифрового искусства",
+      "venue": "Artificio Studios, Sa Manifattura, Кальяри",
+      "address": "Кальяри, Италия",
+      "price": null,
+      "price_text": "Взнос за заявку в условиях не указан",
+      "price_type": "unknown",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "open-call",
+        "резиденция",
+        "цифровое искусство",
+        "грант"
+      ],
+      "description": "Резиденция на 2–4 недели для авторов от 18 лет любой национальности, использующих ИИ в художественной практике. Подходят, в частности, изображение, видео и сторителлинг. До 2 400 € до налогов за четыре недели; предусмотрены проезд, проживание и производственный бюджет. Дедлайн 30 января в 23:59 по Италии, 31 января в 01:59 МСК. Отбор идёт по мере поступления заявок, остаток мест не опубликован.",
+      "url": "https://artificio.opificioinnova.it/air/en.html",
+      "source": "OpificioInnova",
+      "id": "manual-weekly-ai-f6bf44df3d0d4afb",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "reviewed_at": ""
+    },
+    {
       "id": "international-2027-02-01-4793b5ba65",
       "status": "rejected",
       "kind": "open_call",
@@ -97529,7 +97714,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "open-call"
       ],
@@ -97544,7 +97729,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-12-f8a14b7373",
@@ -98035,7 +98229,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "выставка"
       ],
@@ -98050,7 +98244,16 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
-      "start_date": "2027-03-19"
+      "start_date": "2027-03-19",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-03-19-938acdc425",
@@ -98064,7 +98267,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "выставка"
       ],
@@ -98079,7 +98282,16 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
-      "start_date": "2027-03-19"
+      "start_date": "2027-03-19",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     }
   ]
 }

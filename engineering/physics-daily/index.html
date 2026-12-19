@@ -35,7 +35,7 @@ function only(name){for(const x of ['load','menu','task','finish'])$(x).hidden=x
 function day(){const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-')}
 function rec(t){return state.records[t.id]||{}}
 function mistakes(){return bank.tasks.filter(t=>rec(t).wrong).sort((a,b)=>(rec(a).time||0)-(rec(b).time||0))}
-function home(){only('menu');const e=mistakes();$('stats').textContent=bank.tasks.length+' задач · к повтору: '+e.length;$('review').disabled=!e.length;const d=state.day;$('daily').textContent=d?.date===day()?(d.done?'Результат за сегодня':'Продолжить тренировку'):'Тренировка на сегодня';$('count').disabled=d?.date===day()}
+function home(){only('menu');const e=mistakes();$('stats').textContent=bank.tasks.length+' задач · сверено условий: '+bank.tasks.filter(t=>t.card?.reviewed).length+' · к повтору: '+e.length;$('review').disabled=!e.length;const d=state.day;$('daily').textContent=d?.date===day()?(d.done?'Результат за сегодня':'Продолжить тренировку'):'Тренировка на сегодня';$('count').disabled=d?.date===day()}
 function makeDay(){const count=Number($('count').value);const wr=mistakes();const newTasks=bank.tasks.filter(t=>t.n<=20&&!rec(t).attempted).sort((a,b)=>a.v-b.v||a.n-b.n);const least=bank.tasks.filter(t=>t.n<=20&&!rec(t).wrong).sort((a,b)=>(rec(a).time||0)-(rec(b).time||0));return [...new Set([...wr.slice(0,Math.floor(count/2)),...newTasks,...wr,...least])].slice(0,count).map(t=>t.id)}
 function fromId(id){return bank.tasks.find(t=>t.id===id)}
 function start(m, ids, i=0, counter={ok:0,bad:0,skip:0}){mode=m;queue=ids.map(fromId).filter(Boolean);pos=i;stats=counter;if(pos>=queue.length)finish();else showTask()}
@@ -108,6 +108,27 @@ for (const [id,max] of [['variant',30],['number',26]])for(let i=1;i<=max;i++)$(i
 $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeBank(f)}catch{}home()}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
 const SB=window.CHINESE_LAB_SUPABASE;
 let cloudClient=null,cloudBusy=false;
+
+function applyReviewedRows(data){
+ const byId=new Map(bank.tasks.map(t=>[t.id,t]));let applied=0;
+ for(const row of data){
+  const t=byId.get(row?.task_id),c=row?.card;
+  if(!t||!c?.reviewed||typeof c.text!=='string'||c.text.length<24)continue;
+  const figures=Array.isArray(c.figures)?c.figures.filter(f=>typeof f?.label==='string'&&Array.isArray(f.crop)&&f.crop.length===4&&f.crop.every(x=>Number.isFinite(x)&&x>=0&&x<=1)):[];
+  const choices=Array.isArray(c.choices)?c.choices.filter(x=>typeof x==='string'):[];
+  t.card={...t.card,text:c.text,reviewed:true,figures,choices,unit:typeof c.unit==='string'?c.unit:null};
+  applied++;
+ }
+ return applied;
+}
+async function loadReviewedCards(){
+ for(let offset=0;offset<1000;offset+=200){
+  const {data,error}=await cloudClient.from('engineering_physics_card_overrides').select('task_id,card').order('task_id').range(offset,offset+199);
+  if(error)throw error;
+  applyReviewedRows(data||[]);
+  if(!data||data.length<200)break;
+ }
+}
 async function openCloudBank(){
  if(cloudBusy)return;
  cloudBusy=true;$('openCloud').disabled=true;
@@ -127,7 +148,7 @@ async function openCloudBank(){
     $('cloudState').textContent='Этот аккаунт не получил доступ к банку. Можно открыть Китайскую лабораторию и проверить, под каким аккаунтом ты вошёл.';
     $('cloudLogin').hidden=false;return;
   }
-  await decode(data);cachedImgs.clear();home();
+  await decode(data);cachedImgs.clear();try{await loadReviewedCards()}catch{}home();
  }catch(e){$('cloudState').textContent='Не удалось открыть банк. Попробуй ещё раз или выбери файл вручную.';}
  finally{cloudBusy=false;$('openCloud').disabled=false;}
 }

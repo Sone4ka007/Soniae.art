@@ -4,8 +4,8 @@ const root=document.getElementById('app');
 const el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
 const button=(t,f)=>{const b=el('button',t);b.type='button';b.onclick=f;return b};
 const card=()=>{const n=el('article');n.className='card';return n};
-const get=async p=>{const r=await fetch('./content/'+p+'?v=047');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
-function prose(parent,s){for(const line of s.split(/\n+/)){const p=el('p');for(const [i,part] of line.split('$').entries()){if(i%2){const m=el('span');m.textContent=part.replace(/\\Delta/g,'Δ').replace(/\\sqrt\{([^{}]*)\}/g,'√($1)').replace(/\^2/g,'²').replace(/\\\|/g,'|');p.append(m)}else p.append(document.createTextNode(part))}parent.append(p)}}
+const get=async p=>{const r=await fetch('./content/'+p+'?v=048');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+function prose(parent,s){for(const line of s.split(/\n+/)){const p=el('p');for(const [i,part] of line.split('$').entries()){if(i%2){const m=el('span');if(window.katex){try{window.katex.render(part,m,{throwOnError:true,trust:false,displayMode:line.trim()==='$'+part+'$'})}catch(e){m.textContent=part;m.title='Ошибка отображения формулы'}}else{m.textContent=part;m.title='Математический модуль не загрузился'}p.append(m)}else p.append(document.createTextNode(part))}parent.append(p)}}
 function model(parent,id){
 const axis=id==='gm-number-line',distance=id==='gm-plane-distance';if(!axis&&!distance&&id!=='gm-coordinate-plane')return;
 const v=axis?[3,0]:distance?[1,1,5,4]:[3,2],labels=axis?['Робот','Начало отсчёта']:distance?['A: x','A: y','B: x','B: y']:['x','y'];

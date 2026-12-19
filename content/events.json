@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": null,
+      "registration": false,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": null
+        "registration": false
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": null
+        "registration": false
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": null
+        "registration": false
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -87005,16 +87005,17 @@
       "url": "https://spbsh.ru/tsvet-i-forma/",
       "source": "Санкт-Петербургский союз художников",
       "id": "manual-weekly-ai-5fa13d9d8ef6ef51",
-      "status": "check",
+      "status": "approved",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "review_reason": "ai_discovery",
       "checked_at": "2026-12-19",
       "discovered_at": "2026-12-19",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-19",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -89410,7 +89411,7 @@
     },
     {
       "id": "moscow-2026-12-22-d6f4420f66",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-22",
@@ -89438,12 +89439,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "spb-2026-12-22-b2da613a48",
@@ -90486,7 +90488,7 @@
     },
     {
       "id": "moscow-2026-12-23-019070e7ff",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-23",
@@ -90513,12 +90515,13 @@
       "availability_checked_at": "2026-12-19",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "moscow-2026-12-23-422be2d050",
@@ -90790,7 +90793,7 @@
     },
     {
       "id": "spb-2026-12-23-a72cb3d2ce",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2026-12-23",
@@ -90817,16 +90820,17 @@
       "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "moscow-2026-12-23-89d40f1668",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-23",
@@ -90853,12 +90857,13 @@
       "availability_checked_at": "2026-12-19",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "spb-2026-12-23-350f0d7c16",
@@ -91068,16 +91073,17 @@
       "url": "https://spbmuseum.ru/themuseum/museum_complex/museum_of_printing/",
       "source": "Государственный музей истории Санкт-Петербурга",
       "id": "manual-weekly-ai-d8bf5b115f2587af",
-      "status": "check",
+      "status": "rejected",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "review_reason": "ai_discovery",
       "checked_at": "2026-12-19",
       "discovered_at": "2026-12-19",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-19",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -91709,7 +91715,7 @@
     },
     {
       "id": "moscow-2026-12-24-394fe3d4b9",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-24",
@@ -91738,12 +91744,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "moscow-2026-12-24-517ed8da28",
@@ -92353,15 +92360,16 @@
       "url": "https://a-x-m.ru/igra-v-biser",
       "source": "Ассоциация художников-монументалистов",
       "id": "manual-weekly-ai-94af44dcd272fbc7",
-      "status": "check",
+      "status": "approved",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "review_reason": "ai_discovery",
       "checked_at": "2026-12-19",
       "discovered_at": "2026-12-19",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-19",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -92557,7 +92565,7 @@
     },
     {
       "id": "moscow-2026-12-26-8f17c24a15",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-26",
@@ -92585,12 +92593,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "spb-2026-12-26-378b993b6a",
@@ -92698,7 +92707,7 @@
     },
     {
       "id": "spb-2026-12-26-874cf58c70-1300",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2026-12-26",
@@ -92726,12 +92735,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "kind": "event",
@@ -93483,16 +93493,17 @@
       "url": "https://www.rusimp.su/events/masterskaya-gravyury-seriya-master-klassov-po-pechatnoy-grafike",
       "source": "Музей русского импрессионизма",
       "id": "manual-weekly-ai-3bcb20ec1e9f412e",
-      "status": "check",
+      "status": "rejected",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "review_reason": "ai_discovery",
       "checked_at": "2026-12-19",
       "discovered_at": "2026-12-19",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-19",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -93853,7 +93864,7 @@
     },
     {
       "id": "spb-2026-12-28-e8358a71ad",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2026-12-28",
@@ -93881,12 +93892,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "moscow-2026-12-28-91c3c05e64",
@@ -94405,7 +94417,7 @@
     },
     {
       "id": "spb-2026-12-30-372a0f3109",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "spb",
       "date": "2026-12-30",
@@ -94431,12 +94443,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "moscow-2026-12-30-422be2d050",
@@ -97646,15 +97659,16 @@
       "url": "https://artificio.opificioinnova.it/air/en.html",
       "source": "OpificioInnova",
       "id": "manual-weekly-ai-f6bf44df3d0d4afb",
-      "status": "check",
+      "status": "approved",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "review_reason": "ai_discovery",
       "checked_at": "2026-12-19",
       "discovered_at": "2026-12-19",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-19",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -97810,7 +97824,7 @@
     },
     {
       "id": "international-2027-02-07-54a896e6a1",
-      "status": "check",
+      "status": "rejected",
       "kind": "open_call",
       "city": "international",
       "date": "2027-02-07",
@@ -97839,12 +97853,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "spb-2027-02-12-f8a14b7373",
@@ -98325,7 +98340,7 @@
     },
     {
       "id": "spb-2027-03-19-1011550221",
-      "status": "check",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2027-03-19",
@@ -98354,16 +98369,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     },
     {
       "id": "spb-2027-03-19-938acdc425",
-      "status": "check",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2027-03-19",
@@ -98392,12 +98408,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-19"
     }
   ]
 }

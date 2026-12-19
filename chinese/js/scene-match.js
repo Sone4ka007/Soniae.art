@@ -1,6 +1,7 @@
 /* Chinese Lab — illustrated object-to-word matching. */
 (function (global) {
   'use strict';
+  const tr=(key,params)=>global.ChineseLabI18n.t(key,params);
   const ASSETS = new Set([
     'cafeteria-search','campus-submit','family-room','family-shop',
     'festival-home','festival-zoo','fitness-gym','fitness-training',
@@ -15,7 +16,7 @@
   const LESSON_ONE_ART = Object.freeze([
     {
       image:'sonya-lesson1-documents',
-      title:'Документы на стипендию',
+      get title(){return tr('scene.art1');},
       spots:[
         {id:'sonya-visa',word:'签证',x:3.52,y:5.97,w:24.81,h:49.68},
         {id:'sonya-materials',word:'材料',x:37.96,y:0.65,w:18.89,h:47.74},
@@ -25,7 +26,7 @@
     },
     {
       image:'sonya-lesson1-campus',
-      title:'Университетская жизнь',
+      get title(){return tr('scene.art2');},
       spots:[
         {id:'sonya-teacher',word:'教师',x:5.28,y:0.65,w:21.2,h:49.19},
         {id:'sonya-course',word:'课程',x:34.91,y:5.97,w:25.37,h:42.1},
@@ -40,7 +41,7 @@
   const LESSON_TWO_ART = Object.freeze([
     {
       image:'sonya-lesson2-apartment',
-      title:'Осмотр квартиры',
+      get title(){return tr('scene.art3');},
       spots:[
         {id:'sonya-lesson2-kitchen',word:'厨房',x:9.35,y:2.26,w:31.20,h:45.81},
         {id:'sonya-lesson2-living',word:'客厅',x:56.39,y:2.42,w:36.76,h:48.39},
@@ -50,7 +51,7 @@
     },
     {
       image:'sonya-lesson2-details',
-      title:'Вещи и повседневные дела',
+      get title(){return tr('scene.art4');},
       spots:[
         {id:'sonya-lesson2-price',word:'价格',x:7.59,y:2.10,w:31.94,h:60.48},
         {id:'sonya-lesson2-diary',word:'日记',x:53.43,y:3.06,w:38.15,h:48.71},
@@ -63,7 +64,7 @@
   // to distinct drawings, so no generic HSK-3 objects can leak into it.
   const LESSON_ART = Object.freeze({
     8:Object.freeze({
-      image:'lesson8-vocabulary', title:'Отдых и путешествия',
+      image:'lesson8-vocabulary', get title(){return tr('scene.art5');},
       spots:[
         {id:'lesson8-hat',word:'帽子',x:2,y:18,w:22.4,h:70},
         {id:'lesson8-nature',word:'大自然',x:26.2,y:18,w:22.4,h:70},
@@ -72,7 +73,7 @@
       ]
     }),
     9:Object.freeze({
-      image:'gallery-studio', title:'Друзья и воспоминания',
+      image:'gallery-studio', get title(){return tr('scene.art6');},
       spots:[
         {id:'lesson9-responsibility',word:'责任',x:54,y:22,w:32,h:32},
         {id:'lesson9-chocolate',word:'巧克力',x:10,y:64,w:23,h:23},
@@ -81,7 +82,7 @@
       ]
     }),
     10:Object.freeze({
-      image:'winter-plan', title:'Подготовка к зимней поездке',
+      image:'winter-plan', get title(){return tr('scene.art7');},
       spots:[
         {id:'lesson10-temp',word:'气温',x:11,y:24,w:29,h:36},
         {id:'lesson10-distance',word:'公里',x:56,y:23,w:30,h:33},
@@ -90,7 +91,7 @@
       ]
     }),
     11:Object.freeze({
-      image:'lesson11-vocabulary', title:'Учебные инструменты',
+      image:'lesson11-vocabulary', get title(){return tr('scene.art8');},
       spots:[
         {id:'lesson11-video',word:'视频',x:2,y:18,w:22.4,h:70},
         {id:'lesson11-web',word:'网页',x:26.2,y:18,w:22.4,h:70},
@@ -143,7 +144,7 @@
       pairs:scene.spots.map(p=>({...p,ru:wordLookup.get(p.word)})),
       order:shuffle(scene.spots.map(p=>p.word)),
       matched:[],chosenSpot:null,chosenWord:null,hintWord:null,zoom:false,
-      notice:'Выбери рисунок и соответствующее китайское слово.'
+      notice:tr('scene.start')
     };
   }
   function init(lesson) {
@@ -163,12 +164,12 @@
       })),
       order:shuffle(scene.spots.map(p=>p.word)),
       matched:[], chosenSpot:null,chosenWord:null,
-      hintWord:null,zoom:false,notice:'Выбери предмет на иллюстрации и его название по-китайски.'
+      hintWord:null,zoom:false,notice:tr('scene.startGeneric')
     };
   }
   function render(lesson, game, helpers) {
     const esc=helpers.esc;
-    if (!game||!Array.isArray(game.pairs)) return '<section class="panel-head"><div><div class="eyebrow">ВИЗУАЛЬНЫЙ СЛОВАРЬ</div><h3>НЕТ ПОДХОДЯЩЕЙ СЦЕНЫ</h3><p class="panel-desc">Для этого урока пока нет иллюстрации со словами из словаря урока.</p></div></section>';
+    if (!game||!Array.isArray(game.pairs)) return '<section class="panel-head"><div><div class="eyebrow">'+esc(tr('scene.visual'))+'</div><h3>'+esc(tr('scene.empty'))+'</h3><p class="panel-desc">'+esc(tr('scene.emptyDesc'))+'</p></div></section>';
     const total=game.pairs.length, done=game.matched.length;
     const authorScenes=AUTHOR_ART[lesson.id] || [];
     const isSonya=Number.isInteger(game.sceneIndex) &&
@@ -178,8 +179,7 @@
     const totalArt=isSonya?authorScenes.reduce((sum,x)=>sum+x.spots.length,0):total;
     const nextScene=isSonya && !finalScene && done===total;
     const matchNumber=pair=>String(game.pairs.indexOf(pair)+1);
-    const stage=isSonya?'<p class="scene-match-stage">СЦЕНА '+(game.sceneIndex+1)+' / '+
-      game.sceneCount+' · '+esc(game.sceneTitle)+'</p>':'';
+    const stage=isSonya?'<p class="scene-match-stage">'+tr('scene.stage',{current:game.sceneIndex+1,total:game.sceneCount})+' · '+esc(game.sceneTitle)+'</p>':'';
     const spots=game.pairs.map((p,i)=>{
       const matched=game.matched.includes(p.id);
       const active=game.chosenSpot===p.id;
@@ -188,7 +188,7 @@
         '" style="left:'+p.x+'%;top:'+p.y+'%;width:'+p.w+'%;height:'+p.h+
         '%" data-action="scene-spot" data-scene-id="'+esc(p.id)+
         '" aria-pressed="'+active+'" aria-label="'+
-        (matched?'Уже найдено: '+esc(p.word):'Выбрать объект '+(i+1))+
+        (matched?esc(tr('scene.found',{word:p.word})):esc(tr('scene.choose',{number:i+1})))+
         '" '+(matched?'disabled':'')+
         '><span class="scene-match-target" aria-hidden="true">'+matchNumber(p)+'</span></button>';
     }).join('');
@@ -207,34 +207,34 @@
     const hint=game.hintWord ? game.pairs.find(p=>p.word===game.hintWord):null;
     const finished=done===total;
     return '<div class="panel-head"><div><div class="eyebrow">'+esc(lesson.label.toUpperCase())+
-      ' / ВИЗУАЛЬНЫЙ СЛОВАРЬ</div><h3>СЛОВА И ПРЕДМЕТЫ</h3>'+
-      '<p class="panel-desc">Нажми на номер на рисунке, затем на китайское слово. Можно и в обратном порядке.</p></div>'+
-      '<span class="chip">СОВПАДЕНИЙ '+done+' / '+total+'</span></div>'+stage+
-      '<div class="exercise-resume-bar"><span>АВТОСОХРАНЕНИЕ ЗАДАНИЙ</span>'+
-      '<button type="button" data-action="exercise-restart">НАЧАТЬ ЗАНОВО ↻</button></div>'+
+      ' / '+esc(tr('scene.visual'))+'</div><h3>'+esc(tr('scene.title'))+'</h3>'+
+      '<p class="panel-desc">'+esc(tr('scene.intro'))+'</p></div>'+
+      '<span class="chip">'+tr('scene.matches',{done,total})+'</span></div>'+stage+
+      '<div class="exercise-resume-bar"><span>'+esc(tr('scene.autosave'))+'</span>'+
+      '<button type="button" data-action="exercise-restart">'+esc(tr('scene.restart'))+'</button></div>'+
       '<div class="progress-track"><div style="width:'+(100*done/total)+'%"></div></div>'+
       '<div class="scene-match-toolbar">'+
       '<button type="button" class="scene-match-zoom" data-action="scene-zoom" aria-pressed="'+
-      Boolean(game.zoom)+'">'+(game.zoom?'ВЕСЬ РИСУНОК':'УВЕЛИЧИТЬ РИСУНОК')+'</button>'+
-      '<span class="scene-match-pan-hint">← ПРОКРУЧИВАЙ РИСУНОК В СТОРОНЫ →</span></div>'+
+      Boolean(game.zoom)+'">'+(game.zoom?tr('scene.whole'):tr('scene.zoom'))+'</button>'+
+      '<span class="scene-match-pan-hint">'+esc(tr('scene.pan'))+'</span></div>'+
       '<div class="scene-match-board'+(game.zoom?' is-zoomed':'')+'" id="scene-match-board">'+
       '<div class="scene-match-picture" data-scene="'+esc(game.scene)+'">'+
       '<div class="scene-match-canvas"><img src="'+esc(helpers.sceneURL(game.scene))+
       '" alt="'+esc(game.sceneTitle)+'" draggable="false">'+spots+'</div></div>'+
-      '<div class="scene-match-words"><p class="scene-match-caption">СОЕДИНИ СО СЛОВОМ</p>'+labels+'</div>'+
+      '<div class="scene-match-words"><p class="scene-match-caption">'+esc(tr('scene.connect'))+'</p>'+labels+'</div>'+
       '<svg class="scene-match-wires" aria-hidden="true" preserveAspectRatio="none"></svg></div>'+
       '<div class="scene-match-footer"><p class="scene-match-status" role="status">'+
-      esc(finished?(nextScene?'Все четыре предмета найдены! Переходи к следующей сцене.':
-        finalScene?'Все '+totalArt+' рисунков найдены! Урок завершён.':
-        'Все предметы найдены! Можно начать новый раунд.'):game.notice)+
+      esc(finished?(nextScene?tr('scene.nextDone'):
+        finalScene?tr('scene.final',{total:totalArt}):
+        tr('scene.done')):game.notice)+
       '</p><button type="button" class="action-btn secondary" data-action="scene-hint"'+
-      (finished?' disabled':'')+'>ПЕРЕВОД ПО ПОДСКАЗКЕ</button></div>'+
-      (nextScene?'<button type="button" class="action-btn" data-action="scene-next">СЛЕДУЮЩАЯ СЦЕНА →</button>':'')+
+      (finished?' disabled':'')+'>'+esc(tr('scene.hint'))+'</button></div>'+
+      (nextScene?'<button type="button" class="action-btn" data-action="scene-next">'+esc(tr('scene.next'))+'</button>':'')+
       (hint?'<p class="scene-match-hint"><span lang="zh-CN">'+esc(hint.word)+
-        '</span> — '+esc(hint.ru||'Значение смотри в словаре урока')+'</p>':'')+
+        '</span> — '+esc(hint.ru||tr('scene.hintFallback'))+'</p>':'')+
       (finished?'<div class="feedback is-success">'+
-        (finalScene?'УРОК '+String(lesson.id).padStart(2,'0')+' · '+totalArt+' РИСУНКОВ НАЙДЕНО':
-          'РАУНД ЗАВЕРШЁН · '+total+' ПРЕДМЕТОВ НАЙДЕНО')+'</div>':'');
+        (finalScene?tr('scene.lessonDone',{lesson:String(lesson.id).padStart(2,'0'),total:totalArt}):
+          tr('scene.roundDone',{total}))+'</div>':'');
   }
   function paint(game) {
     const board=document.getElementById('scene-match-board');
@@ -291,17 +291,17 @@
       helpers.speech(word);
     } else if(type==='scene-hint') {
       game.hintWord=game.chosenWord||null;
-      game.notice=game.chosenWord?'Перевод открыт. Найди соответствующий предмет.':'Сначала выбери китайское слово, затем нажми «Перевод по подсказке».';
+      game.notice=game.chosenWord?tr('scene.hintOpen'):tr('scene.hintChoose');
     } else return;
     if(game.chosenSpot&&game.chosenWord) {
       const pair=game.pairs.find(p=>p.id===game.chosenSpot);
       if(pair.word===game.chosenWord) {
         game.matched.push(pair.id);
-        game.notice='Верно! '+pair.word+' — '+pair.ru+'.';
+        game.notice=tr('scene.correct',{word:pair.word,meaning:pair.ru});
         game.chosenSpot=null;game.chosenWord=null;game.hintWord=null;
-        helpers.award(8,'ПРЕДМЕТ НАЙДЕН');
+        helpers.award(8,tr('scene.award'));
       } else {
-        game.notice='Эта пара не подходит. Выбери предмет и слово заново.';
+        game.notice=tr('scene.wrong');
         helpers.miss(game.chosenWord);
         game.chosenSpot=null;game.chosenWord=null;game.hintWord=null;
       }

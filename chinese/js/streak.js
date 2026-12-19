@@ -4,6 +4,7 @@
  */
 (function (global) {
   'use strict';
+  const tr=(key,params)=>global.ChineseLabI18n.t(key,params);
   const GOAL = 5;
   const DAY_MS = 86400000;
   const pad = value => String(value).padStart(2, '0');
@@ -68,24 +69,24 @@
       const amount = safeCount(stats.activity[key]);
       const css = amount >= GOAL ? 'is-complete' : amount > 0 ? 'is-partial' : 'is-empty';
       const todayClass = key === stats.today ? ' is-today' : '';
-      const stamp = date.toLocaleDateString('ru-RU', { day:'numeric', month:'long' });
-      return '<span class="streak-day ' + css + todayClass + '" title="' + stamp + ': ' + amount + ' / ' + GOAL + ' действий" aria-label="' + stamp + ': ' + (amount >= GOAL ? 'цель выполнена' : amount + ' из ' + GOAL) + '">' + date.getDate() + '</span>';
+      const stamp = date.toLocaleDateString(global.ChineseLabI18n.getLocale(), { day:'numeric', month:'long' });
+      return '<span class="streak-day ' + css + todayClass + '" title="' + stamp + ': ' + tr('streak.count',{amount,goal:GOAL}) + '" aria-label="' + stamp + ': ' + (amount >= GOAL ? tr('streak.complete') : tr('streak.of',{amount,goal:GOAL})) + '">' + date.getDate() + '</span>';
     }).join('');
     const status = stats.completedToday
-      ? 'Дневная цель выполнена. Завтра можно продолжить серию.'
-      : 'Ещё ' + stats.remaining + ' действий с XP, чтобы засчитать сегодняшний день.';
-    return '<section class="streak-panel" aria-label="Серия дней занятий">' +
-      '<div class="streak-head"><div><p class="streak-kicker">ЕЖЕДНЕВНАЯ ПРАКТИКА</p><h4>УДАРНЫЙ РЕЖИМ</h4></div>' +
-      '<span class="streak-label">' + (stats.completedToday ? 'ЦЕЛЬ ВЫПОЛНЕНА' : 'ЦЕЛЬ НА СЕГОДНЯ') + '</span></div>' +
-      '<div class="streak-metrics"><div><strong>' + stats.current + '</strong><span>ДНЕЙ ПОДРЯД</span></div>' +
-      '<div><strong>' + stats.best + '</strong><span>ЛУЧШАЯ СЕРИЯ</span></div></div>' +
-      '<div class="streak-goal"><div><b>СЕГОДНЯ</b><span>' + count + ' / ' + GOAL + ' действий с XP</span></div>' +
-      '<div class="streak-track" role="progressbar" aria-label="Дневная цель" aria-valuemin="0" aria-valuemax="' + GOAL + '" aria-valuenow="' + count + '"><i style="width:' + percent + '%"></i></div>' +
+      ? tr('streak.statusDone')
+      : tr('streak.remaining',{remaining:stats.remaining});
+    return '<section class="streak-panel" aria-label="' + tr('streak.panel') + '">' +
+      '<div class="streak-head"><div><p class="streak-kicker">' + tr('streak.kicker') + '</p><h4>' + tr('streak.title') + '</h4></div>' +
+      '<span class="streak-label">' + (stats.completedToday ? tr('streak.goalDone') : tr('streak.goalToday')) + '</span></div>' +
+      '<div class="streak-metrics"><div><strong>' + stats.current + '</strong><span>' + tr('streak.current') + '</span></div>' +
+      '<div><strong>' + stats.best + '</strong><span>' + tr('streak.best') + '</span></div></div>' +
+      '<div class="streak-goal"><div><b>' + tr('streak.today') + '</b><span>' + tr('streak.xpCount',{count,goal:GOAL}) + '</span></div>' +
+      '<div class="streak-track" role="progressbar" aria-label="' + tr('streak.goal') + '" aria-valuemin="0" aria-valuemax="' + GOAL + '" aria-valuenow="' + count + '"><i style="width:' + percent + '%"></i></div>' +
       '<p>' + status + '</p></div>' +
-      '<div class="streak-calendar-title">ПОСЛЕДНИЕ 28 ДНЕЙ</div>' +
-      '<div class="streak-weekdays" aria-hidden="true"><span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span></div>' +
+      '<div class="streak-calendar-title">' + tr('streak.calendar') + '</div>' +
+      '<div class="streak-weekdays" aria-hidden="true"><span>' + tr('streak.mon') + '</span><span>' + tr('streak.tue') + '</span><span>' + tr('streak.wed') + '</span><span>' + tr('streak.thu') + '</span><span>' + tr('streak.fri') + '</span><span>' + tr('streak.sat') + '</span><span>' + tr('streak.sun') + '</span></div>' +
       '<div class="streak-calendar">' + empty + cells + '</div>' +
-      '<p class="streak-note">Засчитываются дни с пятью успешными действиями, за которые начислен XP. Старые XP без даты нельзя добавить в календарь задним числом.</p></section>';
+      '<p class="streak-note">' + tr('streak.note') + '</p></section>';
   }
   global.ChineseLabStreak = Object.freeze({goal: GOAL, dayKey, record, summary, render});
 })(window);

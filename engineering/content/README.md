@@ -19,3 +19,9 @@ One JSON file per lesson, Markdown strings with LaTeX delimiters. UTF-8. Stable 
 Only the lesson schema is implemented in this draft. Other schemas and runtime integration remain pending. Markdown must be rendered safely, with raw HTML disabled. Validate references, unique IDs, prerequisite cycles and review status before publication. Review status is not proof of actual review: retain reviewer and evidence separately.
 
 Pilot: graphs and motion. School textbook source mapping pending. Existing app remains unchanged.
+
+
+## Cross-topic links / Перекрёстные ссылки
+Каждая зависимость между темами должна иметь стабильный идентификатор и обратную ссылку. В текущем уроке даётся достаточное локальное объяснение; ссылка не заменяет теорию. До появления целевого урока связь хранится как planned, без неработающей ссылки в интерфейсе.
+
+Первый обязательный случай: `gm-lesson-coordinates` (раздел `plane-distance`) ↔ планируемый урок `geometry-pythagorean-theorem`. Связь: применение / математическая предпосылка. При публикации геометрического урока проверить обе ссылки. Дополнительные применения: перемещение, навигация, сложение перпендикулярных векторов. Интерактивная демонстрация Пифагора в уроке координат остаётся отдельной незавершённой задачей.

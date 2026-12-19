@@ -34,7 +34,7 @@
   {
     "id": "gm-coord-05",
     "skill": "gm-axis",
-    "question": "Для тех же точек найди расстояние между ними.",
+    "question": "A=4 м, B=−3 м. Найди расстояние между точками.",
     "answer": 7,
     "explanation": "|−3−4|=7 м.",
     "status": "draft"
@@ -61,6 +61,38 @@
     "question": "Точка лежит на оси Oy. Чему равна её абсцисса?",
     "answer": 0,
     "explanation": "Все точки оси Oy имеют x=0.",
+    "status": "draft"
+  },
+  {
+    "id": "gm-coord-09",
+    "skill": "gm-plane",
+    "question": "Найди расстояние между точками −4 и 9 на оси.",
+    "answer": 13,
+    "explanation": "|9−(−4)|=13.",
+    "status": "draft"
+  },
+  {
+    "id": "gm-coord-10",
+    "skill": "gm-plane",
+    "question": "Найди расстояние от (−6;8) до начала координат.",
+    "answer": 10,
+    "explanation": "По Пифагору: √(36+64)=10.",
+    "status": "draft"
+  },
+  {
+    "id": "gm-coord-11",
+    "skill": "gm-plane",
+    "question": "Найди расстояние между A(−2;1) и B(4;9).",
+    "answer": 10,
+    "explanation": "Разности 6 и 8, гипотенуза 10.",
+    "status": "draft"
+  },
+  {
+    "id": "gm-coord-12",
+    "skill": "gm-plane",
+    "question": "Точка (7;3), новое начало (2;−1), оси параллельны прежним и масштаб сохранён. Найди новую абсциссу.",
+    "answer": 5,
+    "explanation": "7−2=5.",
     "status": "draft"
   }
 ]

@@ -4,10 +4,10 @@
 </style></head><body><main>
 <header><a href="/engineering/">ENGINEERING / LAB</a></header><h1>Физика ЕГЭ</h1><p class="muted">Несколько задач в день. Ошибки возвращаются в следующих тренировках.</p>
 <noscript><p>Для тренажёра нужен JavaScript.</p></noscript>
-<section id="load"><h2>Подключить сборник</h2><p>Скачай файл банка <strong>ege-fizika-2027.bank.gz</strong>, который тебе прислали, и выбери его ниже. Он и твой прогресс остаются в этом браузере, ничего не отправляется на сайт.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
+<section id="load"><h2>Подключить сборник</h2><div class="row"><button id="openCloud" class="primary">Открыть банк</button><a id="cloudLogin" href="/chinese/" target="_blank" rel="noopener" hidden>Открыть вход в Китайской лаборатории ↗</a></div><p id="cloudState" role="status" class="muted">Если ты уже вошёл через Google в Китайской лаборатории, файл скачивать не нужно.</p><p>Для ручной загрузки скачай файл банка <strong>ege-fizika-2027.bank.gz</strong>, который тебе прислали, и выбери его ниже. Он и твой прогресс остаются в этом браузере, ничего не отправляется на сайт.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
 <section id="menu" hidden><div class="eyebrow" id="stats"></div><h2>Что решаем?</h2>
 <div class="row"><label for="count">Задач за раз</label><select id="count"><option>3</option><option>4</option><option>5</option><option>6</option></select><button class="primary" id="daily">Тренировка на сегодня</button><button id="review">Повторить ошибки</button></div>
-<details><summary>Открыть конкретную задачу</summary><div class="row"><label for="variant">Вариант</label><select id="variant"></select><label for="number">№</label><select id="number"></select><button id="openTask">Открыть</button></div></details><button id="replace" class="linkbtn">Выбрать другой файл банка</button></section>
+<details><summary>Открыть конкретную задачу</summary><div class="row"><label for="variant">Вариант</label><select id="variant"></select><label for="number">№</label><select id="number"></select><button id="openTask">Открыть</button></div></details><button id="replace" class="linkbtn">Сменить источник задач</button></section>
 <section id="task" hidden aria-labelledby="taskTitle"><div class="row"><button id="back">← К тренировкам</button><span id="step" class="eyebrow"></span></div><h2 id="taskTitle" tabindex="-1"></h2>
 <figure><a id="zoom" class="pagezoom" target="_blank" rel="noopener"><img id="questionImage" alt=""></a></figure><p id="pageHint" class="muted"></p><div id="questionPages" class="row"></div>
 <form id="answerForm"><label for="answer" id="answerLabel">Ответ</label><div class="row"><input id="answer" autocomplete="off" spellcheck="false"><button class="primary" id="check">Проверить</button></div></form>
@@ -15,6 +15,7 @@
 <p id="feedback" aria-live="polite"></p><div id="self" hidden><figure><a id="keyZoom" target="_blank" rel="noopener"><img id="keyImage" alt="Ответы и критерии из сборника"></a></figure><p id="keyHint" class="muted"></p><div id="keyPages" class="row"></div><div class="row"><button id="markOK">Верно</button><button id="markBad">Повторить</button></div></div>
 <div class="row"><button id="skip">Пропустить</button><button id="next" class="primary" hidden>Дальше →</button></div></section>
 <section id="finish" hidden><h2 id="finishTitle"></h2><p id="finishText"></p><button id="finishHome" class="primary">К тренировкам</button></section></main>
+<script src="/chinese/config/supabase.js"></script>
 <script>
 'use strict';
 const $=s=>document.getElementById(s), SET=new Set([5,9,14,18,20]), SEQ=new Set([6,10,15,17]), KEY='engineering-fizika-2027-v1';
@@ -52,5 +53,40 @@ $('answerForm').onsubmit=e=>{e.preventDefault();const t=queue[pos],a=$('answer')
 $('daily').onclick=openDaily;$('review').onclick=()=>start('review',mistakes().slice(0,Number($('count').value)).map(t=>t.id));$('openTask').onclick=()=>start('bank',[$('variant').value+'-'+$('number').value]);$('back').onclick=home;$('finishHome').onclick=home;$('next').onclick=advance;$('skip').onclick=()=>{mark('skip','Задача пропущена.');advance()};$('showLong').onclick=reveal;$('markOK').onclick=()=>mark('ok','Отмечено как верное.');$('markBad').onclick=()=>mark('bad','Задача добавлена в повтор.');$('replace').onclick=()=>{only('load');$('fileState').textContent='Выбери файл банка.'};
 for (const [id,max] of [['variant',30],['number',26]])for(let i=1;i<=max;i++)$(id).append(new Option(String(i),String(i)));
 $('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeBank(f)}catch{}home()}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
+const SB=window.CHINESE_LAB_SUPABASE;
+let cloudClient=null,cloudBusy=false;
+async function openCloudBank(){
+ if(cloudBusy)return;
+ cloudBusy=true;$('openCloud').disabled=true;
+ $('cloudState').textContent='Проверяю вход…';
+ try{
+  if(!SB?.url||!SB?.publishableKey)throw Error('Не удалось подключиться к Китайской лаборатории.');
+  if(!cloudClient){const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.90.1/+esm');cloudClient=createClient(SB.url,SB.publishableKey,{auth:{detectSessionInUrl:false}});}
+  const {data:sessionInfo,error:sessionError}=await cloudClient.auth.getSession();
+  if(sessionError)throw sessionError;
+  if(!sessionInfo.session){
+   $('cloudState').textContent='Войди через Google в Китайской лаборатории, вернись сюда и нажми «Открыть банк» ещё раз.';
+   $('cloudLogin').hidden=false;return;
+  }
+  $('cloudState').textContent='Загружаю банк…';
+  const {data,error}=await cloudClient.storage.from('engineering-physics-bank').download('ege-fizika-2027.bank.gz');
+  if(error){
+    $('cloudState').textContent='Этот аккаунт не получил доступ к банку. Можно открыть Китайскую лабораторию и проверить, под каким аккаунтом ты вошёл.';
+    $('cloudLogin').hidden=false;return;
+  }
+  await decode(data);cachedImgs.clear();home();
+ }catch(e){$('cloudState').textContent='Не удалось открыть банк. Попробуй ещё раз или выбери файл вручную.';}
+ finally{cloudBusy=false;$('openCloud').disabled=false;}
+}
+$('openCloud').onclick=openCloudBank;
+let waitingForChineseLogin=false;
+$('cloudLogin').onclick=()=>{waitingForChineseLogin=true;};
+window.addEventListener?.('focus',()=>{
+ if(!waitingForChineseLogin||$('load').hidden)return;
+ waitingForChineseLogin=false;
+ void openCloudBank();
+});
+
+
 (async()=>{try{db=await dbOpen();const f=await readBank();if(f){await decode(f);home();return}}catch{}$('fileState').textContent='Выбери скачанный файл банка.'})();
 </script></body></html>

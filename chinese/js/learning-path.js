@@ -2,11 +2,11 @@
 (function (global) {
   'use strict';
   const STAGES = Object.freeze([
-    Object.freeze({id:'words',mode:'words',title:'Словарь',icon:'字',modes:['words']}),
-    Object.freeze({id:'games',mode:'pairs',title:'Игры',icon:'↔',modes:['pairs','sceneMatch','translate','reverse','build','sentence','substitute','recall','hanziMatch','tones']}),
-    Object.freeze({id:'input',mode:'input',title:'История',icon:'文',modes:['input']}),
-    Object.freeze({id:'story',mode:'story',title:'Квест',icon:'◎',modes:['story']}),
-    Object.freeze({id:'practice',mode:'writing',title:'Письмо и видео',icon:'✎',modes:['writing','video']})
+    Object.freeze({id:'words',mode:'words',get title(){return global.ChineseLabI18n.t('stage.words');},icon:'字',modes:['words']}),
+    Object.freeze({id:'games',mode:'pairs',get title(){return global.ChineseLabI18n.t('stage.games');},icon:'↔',modes:['pairs','sceneMatch','translate','reverse','build','sentence','substitute','recall','hanziMatch','tones']}),
+    Object.freeze({id:'input',mode:'input',get title(){return global.ChineseLabI18n.t('stage.input');},icon:'文',modes:['input']}),
+    Object.freeze({id:'story',mode:'story',get title(){return global.ChineseLabI18n.t('stage.story');},icon:'◎',modes:['story']}),
+    Object.freeze({id:'practice',mode:'writing',get title(){return global.ChineseLabI18n.t('stage.practice');},icon:'✎',modes:['writing','video']})
   ]);
   const EXTRA_GAME_MODES=['synonyms','restoreStory','conversation'];
   const MODES = new Set([...STAGES.flatMap(stage=>stage.modes),'review',...EXTRA_GAME_MODES]);

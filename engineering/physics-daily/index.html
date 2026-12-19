@@ -1,16 +1,19 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183b32"><title>Физика ЕГЭ · ежедневная тренировка</title>
 <style>
-:root{color-scheme:light;--green:#183b32;--muted:#4b625b;--line:#d5dfd8;--paper:#f5f7f3}*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#142c25;background:var(--paper)}main{max-width:760px;margin:auto;padding:20px 14px 36px}header{font-weight:750;letter-spacing:.14em;font-size:.81rem}a{color:var(--green)}h1{font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.12;margin:18px 0 10px}h2{font-size:1.35rem;margin:4px 0 10px}p{margin:8px 0 14px}.muted{color:var(--muted)}section{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(14px,4vw,25px);margin-top:16px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}button,select,input{font:inherit;min-height:44px;border:1px solid #879e95;border-radius:9px;padding:7px 12px;color:inherit;background:white;max-width:100%}button{cursor:pointer;font-weight:650}button[disabled]{opacity:.5;cursor:default}.primary{background:var(--green);color:white;border-color:var(--green)}input[type=file]{width:100%;margin:7px 0}input:not([type=file]){width:12em}textarea{width:100%;min-height:75px;font:inherit;border:1px solid #879e95;border-radius:9px;padding:9px}figure{margin:12px 0}img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:white}summary{cursor:pointer;padding:9px 0;font-weight:650}.ok{color:#14563a}.bad{color:#8e2821}label{font-weight:620}.eyebrow{font-size:.875rem;font-weight:700;color:var(--muted)}[hidden]{display:none!important}.linkbtn{border:0;padding:0 6px;text-decoration:underline;text-underline-offset:3px;background:none;color:var(--green)}.pagezoom{display:block}.pagezoom:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #175a47;outline-offset:3px}
+:root{color-scheme:light;--green:#183b32;--muted:#4b625b;--line:#d5dfd8;--paper:#f5f7f3}*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#142c25;background:var(--paper)}main{max-width:760px;margin:auto;padding:20px 14px 36px}header{font-weight:750;letter-spacing:.14em;font-size:.81rem}a{color:var(--green)}h1{font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.12;margin:18px 0 10px}h2{font-size:1.35rem;margin:4px 0 10px}p{margin:8px 0 14px}.muted{color:var(--muted)}section{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(14px,4vw,25px);margin-top:16px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}button,select,input{font:inherit;min-height:44px;border:1px solid #879e95;border-radius:9px;padding:7px 12px;color:inherit;background:white;max-width:100%}button{cursor:pointer;font-weight:650}button[disabled]{opacity:.5;cursor:default}.primary{background:var(--green);color:white;border-color:var(--green)}input[type=file]{width:100%;margin:7px 0}input:not([type=file]){width:12em}textarea{width:100%;min-height:75px;font:inherit;border:1px solid #879e95;border-radius:9px;padding:9px}figure{margin:12px 0}img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:white}summary{cursor:pointer;padding:9px 0;font-weight:650}.ok{color:#14563a}.bad{color:#8e2821}label{font-weight:620}.eyebrow{font-size:.875rem;font-weight:700;color:var(--muted)}[hidden]{display:none!important}.linkbtn{border:0;padding:0 6px;text-decoration:underline;text-underline-offset:3px;background:none;color:var(--green)}.stem{white-space:pre-line;font-size:1.04rem;line-height:1.64;margin:14px 0}.draft-note{border-left:3px solid #9a6b22;padding-left:9px;color:#684c1c;font-size:.92rem}.paper-figure figcaption{font-size:.85rem;color:var(--muted);margin:4px 0}.paper-figure figure{max-width:570px}.paper-figure img{width:auto;max-width:100%;margin:auto}.choices{padding-left:1.55rem}.choices li{padding-left:.2rem;margin:.5rem 0}.answer-unit{font-weight:550;margin-left:4px}.pagezoom{display:block}.pagezoom:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #175a47;outline-offset:3px}
 </style></head><body><main>
-<header><a href="/engineering/">ENGINEERING / LAB</a></header><h1>Физика ЕГЭ</h1><p class="muted">Несколько задач в день. Ошибки возвращаются в следующих тренировках.</p>
+<header><a href="/engineering/">ENGINEERING / LAB</a></header><h1>Физика ЕГЭ</h1><p class="muted">Текстовые карточки · несколько задач в день. Ошибки возвращаются в следующих тренировках.</p>
 <noscript><p>Для тренажёра нужен JavaScript.</p></noscript>
-<section id="load"><h2>Подключить сборник</h2><div class="row"><button id="openCloud" class="primary">Открыть банк</button><a id="cloudLogin" href="/chinese/" target="_blank" rel="noopener" hidden>Открыть вход в Китайской лаборатории ↗</a></div><p id="cloudState" role="status" class="muted">Если ты уже вошёл через Google в Китайской лаборатории, файл скачивать не нужно.</p><p>Для ручной загрузки скачай файл банка <strong>ege-fizika-2027.bank.gz</strong>, который тебе прислали, и выбери его ниже. Он и твой прогресс остаются в этом браузере, ничего не отправляется на сайт.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
+<section id="load"><h2>Подключить сборник</h2><div class="row"><button id="openCloud" class="primary">Открыть банк</button><a id="cloudLogin" href="/chinese/" target="_blank" rel="noopener" hidden>Открыть вход в Китайской лаборатории ↗</a></div><p id="cloudState" role="status" class="muted">Если ты уже вошёл через Google в Китайской лаборатории, файл скачивать не нужно.</p><p>Для ручной загрузки скачай файл банка <strong>ege-fizika-2027-cards.bank.gz</strong>, который тебе прислали, и выбери его ниже. Он и твой прогресс остаются в этом браузере, ничего не отправляется на сайт.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
 <section id="menu" hidden><div class="eyebrow" id="stats"></div><h2>Что решаем?</h2>
 <div class="row"><label for="count">Задач за раз</label><select id="count"><option>3</option><option>4</option><option>5</option><option>6</option></select><button class="primary" id="daily">Тренировка на сегодня</button><button id="review">Повторить ошибки</button></div>
 <details><summary>Открыть конкретную задачу</summary><div class="row"><label for="variant">Вариант</label><select id="variant"></select><label for="number">№</label><select id="number"></select><button id="openTask">Открыть</button></div></details><button id="replace" class="linkbtn">Сменить источник задач</button></section>
 <section id="task" hidden aria-labelledby="taskTitle"><div class="row"><button id="back">← К тренировкам</button><span id="step" class="eyebrow"></span></div><h2 id="taskTitle" tabindex="-1"></h2>
-<figure><a id="zoom" class="pagezoom" target="_blank" rel="noopener"><img id="questionImage" alt=""></a></figure><p id="pageHint" class="muted"></p><div id="questionPages" class="row"></div>
-<form id="answerForm"><label for="answer" id="answerLabel">Ответ</label><div class="row"><input id="answer" autocomplete="off" spellcheck="false"><button class="primary" id="check">Проверить</button></div></form>
+<div id="cardContent" hidden><p id="cardStatus" class="eyebrow"></p><div id="cardText" class="stem"></div><div id="cardFigures" class="paper-figure"></div><ol id="cardChoices" class="choices"></ol></div>
+<details id="sourceDetails" hidden><summary>Фрагмент оригинала</summary><figure><a id="sourceZoom" target="_blank" rel="noopener"><img id="sourceCrop" alt=""></a></figure><button id="fullSourceButton">Показать страницу целиком</button><div id="fullOriginal" hidden></div></details>
+<div id="oldSource"><figure><a id="zoom" class="pagezoom" target="_blank" rel="noopener"><img id="questionImage" alt=""></a></figure><p id="pageHint" class="muted"></p><div id="questionPages" class="row"></div></div>
+<details id="reference" hidden><summary>Справочные данные</summary><figure><a id="refZoom11" target="_blank" rel="noopener"><img id="refImg11" alt=""></a></figure><figure><a id="refZoom12" target="_blank" rel="noopener"><img id="refImg12" alt=""></a></figure></details>
+<form id="answerForm"><label for="answer" id="answerLabel">Ответ</label><div class="row"><input id="answer" autocomplete="off" spellcheck="false"><span id="answerUnit" class="answer-unit"></span><button class="primary" id="check">Проверить</button></div></form>
 <div id="longAnswer" hidden><label for="notes">Решение или заметка (необязательно)</label><textarea id="notes"></textarea><div class="row"><button id="showLong">Сверить с критериями</button></div></div>
 <p id="feedback" aria-live="polite"></p><div id="self" hidden><figure><a id="keyZoom" target="_blank" rel="noopener"><img id="keyImage" alt="Ответы и критерии из сборника"></a></figure><p id="keyHint" class="muted"></p><div id="keyPages" class="row"></div><div class="row"><button id="markOK">Верно</button><button id="markBad">Повторить</button></div></div>
 <div class="row"><button id="skip">Пропустить</button><button id="next" class="primary" hidden>Дальше →</button></div></section>
@@ -21,6 +24,7 @@
 const $=s=>document.getElementById(s), SET=new Set([5,9,14,18,20]), SEQ=new Set([6,10,15,17]), KEY='engineering-fizika-2027-v1';
 let bank, state=readState(), mode='', queue=[], pos=0, judged=false, currentPage, currentKey, stats, db;
 let cachedImgs=new Map();
+const originalMarkup=$('oldSource');
 function readState(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x?.records)return x}catch{}return {records:{},day:null}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
 function dbOpen(){return new Promise((ok,no)=>{const req=indexedDB.open(KEY,1);req.onupgradeneeded=()=>req.result.createObjectStore('files');req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)})}
@@ -39,9 +43,58 @@ function openDaily(){if(state.day?.date!==day()){state.day={date:day(),ids:makeD
 function imageURL(n){if(cachedImgs.has(n))return cachedImgs.get(n);const u='data:image/webp;base64,'+bank.pages[n];cachedImgs.set(n,u);return u}
 function showPicture(n,image,anchor,alt){const p=imageURL(n);$(image).src=p;$(image).alt=alt;$(anchor).href=p;$(anchor).onclick=e=>{e.preventDefault();const w=window.open('','_blank');if(!w)return;w.opener=null;const im=w.document.createElement('img');im.alt=alt;im.src=p;im.style.maxWidth='100%';w.document.body.append(im)}}
 function pages(id, p, a, b, cb){const root=$(id);root.replaceChildren();if(a===b)return;for(const [label,i] of [['← Пред. стр.',p-1],['След. стр. →',p+1]]){const el=document.createElement('button');el.textContent=label;el.disabled=i<a||i>b;el.onclick=()=>cb(i);root.append(el)}}
+let cardDraw=0;
+function zoomImage(anchor,img,p,alt){
+ img.src=p;img.alt=alt;anchor.href=p;
+ anchor.onclick=e=>{e.preventDefault();const w=window.open('','_blank');if(!w)return;w.opener=null;const im=w.document.createElement('img');im.alt=alt;im.src=p;im.style.maxWidth='100%';w.document.body.append(im)};
+}
+async function cropURL(page,box){
+ if(!Array.isArray(box)||box.length!==4||box.some(x=>!Number.isFinite(x)||x<0||x>1))return imageURL(page);
+ const src=new Image();src.src=imageURL(page);await src.decode();
+ const [x,y,r,b]=box,w=(r-x)*src.naturalWidth,h=(b-y)*src.naturalHeight;
+ if(!(w>0&&h>0))return imageURL(page);
+ const can=document.createElement('canvas');can.width=Math.round(w);can.height=Math.round(h);
+ const context=can.getContext('2d');if(!context)return imageURL(page);
+ context.drawImage(src,x*src.naturalWidth,y*src.naturalHeight,w,h,0,0,can.width,can.height);
+ return can.toDataURL('image/webp',.94);
+}
+async function renderSourceCrop(t,token){
+ try{
+   const url=t.card.text?.trim().length>=24?await cropURL(t.p,t.card.crop):imageURL(t.p);
+   if(token!==cardDraw)return;
+   zoomImage($('sourceZoom'),$('sourceCrop'),url,'Фрагмент страницы '+t.p+', задача '+t.n);
+ }catch{if(token===cardDraw)zoomImage($('sourceZoom'),$('sourceCrop'),imageURL(t.p),'Оригинал, страница '+t.p);}
+}
+function renderCard(t){
+ const token=++cardDraw,c=t.card;
+ $('cardContent').hidden=!c;$('sourceDetails').hidden=!c;
+ $('oldSource').hidden=!!c;$('sourceDetails').open=false;
+ $('fullOriginal').hidden=!!c;$('fullSourceButton').hidden=false;
+ $('cardText').textContent='';$('cardChoices').replaceChildren();$('cardFigures').replaceChildren();
+ $('sourceCrop').removeAttribute('src');$('sourceZoom').removeAttribute('href');
+ $('reference').hidden=!bank.pages[11];$('reference').open=false;
+ $('reference').ontoggle=()=>{
+   if(!$('reference').open||token!==cardDraw)return;
+   for(const n of [11,12])if(bank.pages[n])zoomImage($('refZoom'+n),$('refImg'+n),imageURL(n),'Справочные данные, страница '+n);
+ };
+ if(!c){if(originalMarkup.parentNode!==$('task'))$('task').insertBefore(originalMarkup,$('reference'));showQPage(t.p);return;}
+ $('cardStatus').textContent=c.reviewed?'Условие сверено с оригиналом':'Черновая оцифровка. Формулы, числа и рисунки сверяй с оригиналом.';
+ $('cardStatus').className=c.reviewed?'eyebrow':'draft-note';
+ $('cardText').textContent=c.text?.trim().length>=24?c.text:'Эту задачу пока надёжнее читать по оригиналу.';
+ if(c.choices?.length)for(const choice of c.choices){const li=document.createElement('li');li.textContent=choice;$('cardChoices').append(li);}
+ for(const f of c.figures||[]){
+   const fig=document.createElement('figure'),a=document.createElement('a'),caption=document.createElement('figcaption'),img=document.createElement('img');
+   img.alt=f.label;a.target='_blank';a.rel='noopener';caption.textContent=f.label;
+   a.append(img);fig.append(a,caption);$('cardFigures').append(fig);
+   cropURL(t.p,f.crop).then(url=>{if(token===cardDraw)zoomImage(a,img,url,f.label);}).catch(()=>{if(token===cardDraw)caption.textContent=f.label+' (см. оригинал)';});
+ }
+ $('sourceDetails').ontoggle=()=>{if($('sourceDetails').open&&!$('sourceCrop').getAttribute('src'))void renderSourceCrop(t,token);};
+ $('fullSourceButton').onclick=()=>{$('fullSourceButton').hidden=true;$('fullOriginal').hidden=false;$('fullOriginal').append(originalMarkup);originalMarkup.hidden=false;showQPage(t.p);};
+}
+
 function showQPage(n){const t=queue[pos];currentPage=n;showPicture(n,'questionImage','zoom','Страница '+n+' из сборника');$('pageHint').textContent='Стр. '+n+' · решай задание № '+t.n+'. Нажми на страницу, чтобы увеличить.';pages('questionPages',n,t.a,t.b,showQPage)}
 function showKPage(n){const t=queue[pos];currentKey=n;showPicture(n,'keyImage','keyZoom','Ключ, страница '+n);$('keyHint').textContent=t.n<=20?'Сверь строку № '+t.n+' и столбец варианта '+t.v+'.':'Сверь решение с критериями для варианта '+t.v+', № '+t.n+'. Стр. '+n+'.';pages('keyPages',n,t.n<=20?t.k:t.ka,t.n<=20?t.k:t.kb,showKPage)}
-function showTask(){only('task');const t=queue[pos];judged=false;$('step').textContent=mode==='bank'?'Банк задач':((pos+1)+' из '+queue.length);$('taskTitle').textContent='Вариант '+t.v+' · задача '+t.n;$('taskTitle').focus();showQPage(t.p);$('answerForm').hidden=t.n>20;$('longAnswer').hidden=t.n<=20;$('answer').value='';$('answer').disabled=false;$('notes').disabled=false;$('notes').value=rec(t).note||'';$('check').disabled=false;$('showLong').disabled=false;$('answerLabel').textContent=t.n===19?'Ответ, как записал бы в бланк':'Твой ответ';$('check').textContent=t.aKey?'Проверить':'Сверить с ключом';$('feedback').textContent='';$('self').hidden=true;$('next').hidden=true;$('skip').hidden=false;const pending=mode==='daily'?state.day.pending:null;if(pending?.id===t.id)paintResult(pending.outcome,pending.feedback)}
+function showTask(){only('task');const t=queue[pos];judged=false;$('step').textContent=mode==='bank'?'Банк задач':((pos+1)+' из '+queue.length);$('taskTitle').textContent='Вариант '+t.v+' · задача '+t.n;$('taskTitle').focus();renderCard(t);$('answerUnit').textContent=t.card?.unit||'';$('answerForm').hidden=t.n>20;$('longAnswer').hidden=t.n<=20;$('answer').value='';$('answer').disabled=false;$('notes').disabled=false;$('notes').value=rec(t).note||'';$('check').disabled=false;$('showLong').disabled=false;$('answerLabel').textContent=t.n===19?'Ответ, как записал бы в бланк':'Твой ответ';$('check').textContent=t.aKey?'Проверить':'Сверить с ключом';$('feedback').textContent='';$('self').hidden=true;$('next').hidden=true;$('skip').hidden=false;const pending=mode==='daily'?state.day.pending:null;if(pending?.id===t.id)paintResult(pending.outcome,pending.feedback)}
 function normalize(s){return s.trim().replace(/[\s\u00a0]/g,'').replace(/[−–]/g,'-').replace(/,/g,'.')}
 function grade(n,value,expected){const a=normalize(value),b=normalize(expected);if(SET.has(n))return /^\d+$/.test(a)&&[...a].sort().join('')===[...b].sort().join('');if(SEQ.has(n))return a===b;return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(a)&&Number(a)===Number(b)}
 function paintResult(outcome, feedback){judged=true;$('answer').disabled=true;$('check').disabled=true;$('notes').disabled=true;$('showLong').disabled=true;$('self').hidden=true;$('skip').hidden=true;$('next').hidden=false;$('next').textContent=pos+1===queue.length?'К результату →':'Дальше →';$('feedback').className=outcome==='ok'?'ok':outcome==='bad'?'bad':'muted';$('feedback').textContent=feedback}
@@ -69,7 +122,7 @@ async function openCloudBank(){
    $('cloudLogin').hidden=false;return;
   }
   $('cloudState').textContent='Загружаю банк…';
-  const {data,error}=await cloudClient.storage.from('engineering-physics-bank').download('ege-fizika-2027.bank.gz');
+  const {data,error}=await cloudClient.storage.from('engineering-physics-bank').download('ege-fizika-2027-cards.bank.gz');
   if(error){
     $('cloudState').textContent='Этот аккаунт не получил доступ к банку. Можно открыть Китайскую лабораторию и проверить, под каким аккаунтом ты вошёл.';
     $('cloudLogin').hidden=false;return;

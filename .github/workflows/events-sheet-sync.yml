@@ -32,6 +32,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A queued run may start after the collector has pushed a newer DB.
+          # Never publish the triggering (stale) commit back to the Sheet.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -57,7 +61,10 @@ jobs:
         env:
           EVENTS_SHEET_ID: ${{ vars.EVENTS_SHEET_ID }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-        run: python scripts/events/push_sheet.py
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          python scripts/events/push_sheet.py
       - name: Persist editor changes captured during push
         if: github.event_name == 'push' || inputs.direction == 'push'
         run: |

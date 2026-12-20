@@ -38291,7 +38291,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -38317,7 +38317,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41054,7 +41054,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41081,7 +41081,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -49427,7 +49427,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -49444,7 +49444,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -51674,14 +51674,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -55187,7 +55189,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -57101,7 +57103,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -87254,6 +87256,32 @@
       "end_date": "2027-05-18"
     },
     {
+      "id": "spb-2026-12-20-bb1100acbd",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-20",
+      "time": "",
+      "title": "«Серебряное копытце» по мотивам сказок П.Бажова",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "Обратите внимание, что в указанный день показы пройдут в 13:00 и в 16:00 Зимний спектакль для всей семьи о добром новогоднем чуде. «Серебряное копытце» — сказка о дружбе, милосердии и душевной щедрости. Это трогательная история о вере в чудо маленькой девочки Даренки, и о большом и чутком сердце деда Коковани.",
+      "url": "https://p-10.ru/events/serebryanoe-kopytce-po-motivam-skazok-p-bazhova-5/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-20",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-20-70097518a7",
       "status": "new",
       "kind": "event",
@@ -87307,7 +87335,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-20-e896924d38",
@@ -87534,7 +87564,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-20-e09caafd73",
@@ -90313,7 +90345,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-23-5920084eb3",
@@ -90558,7 +90592,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-23-350f0d7c16",
@@ -91400,7 +91436,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-24-e148efc95a",
@@ -91925,7 +91963,7 @@
       "discovered_at": "2026-11-30",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -92132,6 +92170,35 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-26-999422c88c",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "",
+      "title": "Лариса Голубева. Живопись / Марина Спивак. Текстильный коллаж",
+      "venue": "Борей",
+      "address": "",
+      "price": 60,
+      "price_text": "60 ₽",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "Выставка объединяет двух художниц, работающих в разных техниках, разных темах, разных колоритах. Путь в творчестве тоже несхож: Марина Спивак, дочь известного художника Льва Сморгона, выросла в творческой атмосфере и очень рано сложилась как талантливый самобытный скульптор.",
+      "url": "https://borey.ru/gallery/larisa-golubeva-zhivopis-marina-spivak-tekstilnyj-kollazh/",
+      "source": "Борей",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-26"
+    },
+    {
       "id": "moscow-2026-12-26-e6a9dd461f",
       "status": "rejected",
       "kind": "event",
@@ -92222,6 +92289,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-26-321bf5effa",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "",
+      "title": "Рихард Васми. НЮ",
+      "venue": "Борей",
+      "address": "",
+      "price": 60,
+      "price_text": "60 ₽",
+      "registration": null,
+      "categories": [
+        "презентация"
+      ],
+      "description": "Выставка графики Рихарда Васми представит рисунки 1950-1970-х гг. из частных коллекций, ранее никогда не экспонировавшиеся. Приурочена к выходу альбома «Ню» Васми.",
+      "url": "https://borey.ru/gallery/rihard-vasmi-nyu/",
+      "source": "Борей",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-26-6f26d00fd9",
@@ -92648,6 +92743,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "moscow-2026-12-26-02d7112de6",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-26",
+      "time": "15:00",
+      "title": "Новогодняя сказка в музее Аполлинария Васнецова. Волшебный сундучок братьев Васнецовых",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [],
+      "description": "Театрализованная программа для детей 6–9 лет и родителей. Продолжительность – 1 час 30 минут. Сопровождающий взрослый посещает музей по входному билету соответствующей категории. Билет можно приобрести в кассе в день проведения мероприятия или онлайн.",
+      "url": "https://www.tretyakovgallery.ru/events/o/novogodnyaya-skazka-v-muzee-apollinariya-vasnetsova-volshebnyy-sunduchok-bratev-vasnetsov-26/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-26-b737973ef6",
@@ -93116,7 +93237,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-27-38ff5b71c2",
@@ -93251,7 +93374,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "kind": "event",
@@ -93459,6 +93584,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-27-a443482347",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-27",
+      "time": "17:00",
+      "title": "шорты и блеск мишуры: цикл анимационных короткометражек",
+      "venue": "Библиотека комиксов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "в библиотеке комиксов (7-я Красноармейская, д.30) продолжается цикл шорты, в рамках которого мы смотрим и обсуждаем короткометражные анимационные фильмы из разных стран. в программе — всё как мы любим: культовые и редкие, красивые и ужасные, эксперименты и трогательные истории. разные по стилям и темам, как снежинки за окном (только некоторые из них — с безуминкой). — приходите без короткометражного опыта; — хотите — обсуждайте активно; — хотите — просто смотрите и наслаждайтесь. в этот раз подборка постарается быть доброй...",
+      "url": "https://comix-library.timepad.ru/event/4341309/",
+      "source": "Библиотека комиксов — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-20",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-27-8822da97b7",
       "status": "new",
       "kind": "event",
@@ -93484,7 +93635,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-27-e4cb45c21d",
@@ -95975,7 +96128,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "russia-2027-01-10-c72d7265f1",
@@ -96167,7 +96322,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-10-e86a87b85f",

@@ -286,9 +286,9 @@
     {
       "name": "Третьяковская галерея — выставки",
       "city": "moscow",
-      "url": "https://www.tretyakovgallery.ru/exhibitions/tekushchie-vystavki/",
+      "url": "https://www.tretyakovgallery.ru/tickets/exhibitions/",
       "venue": "Третьяковская галерея",
-      "adapter": "event_links",
+      "adapter": "exhibition_cards",
       "href_contains": [
         "/exhibitions/o/"
       ],
@@ -299,8 +299,7 @@
       "max_detail_pages": 100,
       "detail_workers": 8,
       "fallback_urls": [
-        "https://www.tretyakovgallery.ru/tickets/exhibitions/",
-        "https://www.tretyakovgallery.ru/exhibitions/budushchie-vystavki/"
+        "https://www.tretyakovgallery.ru/tickets/exhibitions/?special_version=Y"
       ],
       "embedded_detail_links": true,
       "detail_path_regex": "^/exhibitions/o/[^/]+/?$"
@@ -637,7 +636,7 @@
       "city": "moscow",
       "url": "https://www.mtmuseum.ru/affiche/",
       "venue": "Музей Транспорта Москвы",
-      "adapter": "event_links",
+      "adapter": "exhibition_cards",
       "href_contains": [
         "/affiche/"
       ],
@@ -663,7 +662,13 @@
       ],
       "exclude_paths": [
         "/affiche/",
-        "/affiche"
+        "/affiche",
+        "/affiche/vystavki/",
+        "/affiche/vystavki",
+        "/affiche/ekskursii/",
+        "/affiche/ekskursii",
+        "/affiche/master-klassy/",
+        "/affiche/prosvet/"
       ],
       "max_detail_pages": 80,
       "detail_workers": 8,

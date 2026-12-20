@@ -6,7 +6,7 @@ from pathlib import Path
 from google.oauth2.service_account import Credentials
 from googleapiclient.discovery import build
 from verified_schedule import apply_verified_schedule
-from editor_queue import reason
+from editor_queue import reason, dedupe_pending
 from sheet_editorial import capture_editor_overrides, apply_editor_overrides, snapshot_from_event
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -136,6 +136,9 @@ def main():
                 exclusions[why] += 1
             continue
         (approved if e.get("status") == "approved" else pending).append(e)
+    pending,duplicates=dedupe_pending(pending,db.get('events',[]))
+    if duplicates:
+        exclusions['duplicate_occurrence']+=duplicates
     pending.sort(key=lambda e: (priority.get(e.get("status"),9),
                                 e.get("date",""),e.get("time",""),e.get("title","")))
     sheet_events = pending + approved

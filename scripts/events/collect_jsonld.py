@@ -1300,6 +1300,14 @@ def extract_telegram_channel_events(html, src):
                 if len(line)>=6:
                     title=line
                     break
+        if strict and title:
+            # Prefer an actual named programme to advertising prose. When
+            # no title can be established, leave the post out of the queue.
+            named=re.search(r"(лекция|мастер-класс|выставка|кинопоказ|воркшоп|презентация)\s*[«\"]([^»\"\n]{4,150})[»\"]",raw,re.I)
+            if named:
+                title=clean(named.group(1).capitalize()+" «"+named.group(2)+"»")
+            elif re.match(r"^(?:продолжаем|где\b|как\b|а вы\b|у нас\b|афиша\b|приглашаем\b|дорогие\b|друзья\b|сегодня\b|завтра\b)",title,re.I) or "?" in title or title_looks_like_description(title):
+                continue
         if title and title_looks_like_description(title) and event_url not in (post_url,src["url"]):
             resolved=extract_page_title(event_url)
             if resolved:
@@ -1936,6 +1944,93 @@ def extract_ges2(src, days=31):
             out.append(ev)
     return out
 
+def extract_exhibition_cards(html,src):
+    """Read explicit dates and titles from the organisers' ticket/affiche cards.
+
+    These two calendars can contain real exhibition cards whose visible title
+    isn't an anchor. Never treat a category page or a permanent collection as
+    one dated exhibition; only use a single-card explicit date interval.
+    """
+    soup=BeautifulSoup(html,"html.parser")
+    today=date.today()
+    host=urlparse(src["url"]).netloc.lower()
+    is_tretyakov="tretyakovgallery.ru" in host
+    venues=("Корпус на Кадашёвской набережной","Новая Третьяковка","Инженерный корпус",
+            "Музей Виктора Васнецова","Дом-музей В.М. Васнецова","Третьяковская галерея",
+            "Музей Транспорта Москвы","ВДНХ","Северный речной вокзал","Южный речной вокзал")
+    out=[]; seen=set()
+    for node in soup.find_all(string=True):
+        if getattr(node.parent,"name","") in ("script","style"):
+            continue
+        start,end=parse_exhibition_range(str(node))
+        if not start or not end or end<today or start>today+timedelta(days=90):
+            continue
+        for card in list(node.parents)[:8]:
+            txt=clean(card.get_text(" ",strip=True))
+            if len(txt)>2200:
+                break
+            chunks=[clean(x) for x in card.stripped_strings if clean(x)]
+            range_chunks=[i for i,x in enumerate(chunks) if parse_exhibition_range(x)==(start,end)]
+            if len(range_chunks)!=1:
+                continue
+            all_ranges=[x for x in chunks if all(parse_exhibition_range(x))]
+            if len(all_ranges)!=1:
+                break
+            if not is_tretyakov and not any(x.lower()=="выставки" for x in chunks):
+                continue
+            venue=next((v for v in venues if any(x.lower().startswith(v.lower()) for x in chunks)), "")
+            detail_url=""
+            title=""
+            for link in card.find_all("a",href=True):
+                full=urljoin(src["url"],link["href"])
+                p=urlparse(full)
+                detail_pattern=r"/exhibitions/o/[^/]+/?" if is_tretyakov else r"/affiche/[^/]+/?"
+                if p.netloc.lower().removeprefix("www.")!=host.removeprefix("www.") or not re.fullmatch(detail_pattern,p.path):
+                    continue
+                if p.path.rstrip("/").endswith(("/vystavki","/ekskursii","/master-klassy","/prosvet")):
+                    continue
+                detail_url=full
+                label=clean(link.get_text(" ",strip=True))
+                if len(label)>3 and label.lower() not in SKIP_TITLES and not all(parse_exhibition_range(label)):
+                    title=label
+                    break
+            if not venue and not detail_url:
+                continue
+            if not title:
+                for h in card.select("h2,h3,h4,[class*='card__title'],[class*='card-title'],[class*='event-title']"):
+                    candidate=clean(h.get_text(" ",strip=True))
+                    if candidate and candidate.lower() not in SKIP_TITLES and not all(parse_exhibition_range(candidate)):
+                        title=candidate
+                        break
+            if not title and is_tretyakov:
+                # The ticket listing puts the plain exhibition name after
+                # its date; other text in that sequence is admission metadata.
+                for candidate in chunks[range_chunks[0]+1:]:
+                    low=candidate.lower()
+                    if (low in SKIP_TITLES or any(low.startswith(v.lower()) for v in venues)
+                        or re.search(r"вход по билет|^купить|^стоимость|^льгот|^пушкинская|^\d+\+?$",low)):
+                        continue
+                    if 4<=len(candidate)<=180:
+                        title=candidate
+                        break
+            if not title or title.lower() in ("выставки","постоянная экспозиция","афиша") or len(title)>180:
+                continue
+            key=(start,end,title.lower())
+            if key in seen:
+                break
+            seen.add(key)
+            ev=make_event(src,start.isoformat(),"",title,detail_url or src["url"],
+                          venue=venue,categories=["выставка"],status="check",
+                          reason="official_exhibition_card")
+            ev.update(kind="exhibition",start_date=start.isoformat(),end_date=end.isoformat())
+            if not detail_url:
+                ev["url_scope"]="listing"
+                ev["editor_note"]="Даты по официальной афише; уточнить наличие билетов."
+            out.append(ev)
+            break
+    return out
+
+
 def extract_rusmuseum_lectures(html, src):
     """The museum's schedule uses dated cards; image anchors are not event links."""
     soup=BeautifulSoup(html,"html.parser")
@@ -1996,7 +2091,7 @@ def collect_source(src):
     if adapter=="ges2":
         return extract_ges2(src)
     html=fetch(src["url"])
-    candidates=extract_jsonld(html,src)
+    candidates=[] if adapter=="exhibition_cards" else extract_jsonld(html,src)
     if adapter.startswith("sketch_"):
         from sketch_sources import extract as extract_sketch
         candidates=extract_sketch(html,src,make_event,parse_price)
@@ -2008,6 +2103,8 @@ def collect_source(src):
         candidates.extend(extract_rnb(html,src))
     elif adapter=="rusmuseum_lectures":
         candidates.extend(extract_rusmuseum_lectures(html,src))
+    elif adapter=="exhibition_cards":
+        candidates.extend(extract_exhibition_cards(html,src))
     elif adapter=="event_links":
         candidates.extend(extract_event_links(html,src))
     elif adapter=="single_event_page":
@@ -2109,7 +2206,7 @@ def main():
             if not old_id and n_url and n_url != src_url and n.get("url_scope")!="listing" and not adapter.startswith("sketch_") and not src.get("split_programs"):
                 old_id=url_date_index.get((n.get("city"),n.get("date"),n_url))
             host=urlparse(n_url).netloc.lower() if n_url else ""
-            if not old_id and n.get("kind")=="exhibition":
+            if not old_id and n.get("kind")=="exhibition" and n.get("url_scope")!="listing":
                 matches=[e for e in existing.values() if e.get("city")==n.get("city") and str(e.get("url","")).strip().lower()==n_url]
                 if matches:
                     matches.sort(key=lambda e:(e.get("status")!="approved",e.get("date","")))
@@ -2118,7 +2215,7 @@ def main():
             # from page chrome. Match their existing approved records by stable
             # detail URL + title so a corrected scrape repairs facts instead of
             # creating a duplicate candidate.
-            if not old_id and n.get("kind")=="exhibition" and n_url and any(h in host for h in ("winzavod.ru","museum-az.com","rgub.ru")):
+            if not old_id and n.get("kind")=="exhibition" and n.get("url_scope")!="listing" and n_url and any(h in host for h in ("winzavod.ru","museum-az.com","rgub.ru")):
                 old_id=url_title_index.get((
                     n.get("city"),n_url,re.sub(r"\W+","",str(n.get("title","")).lower())
                 ))

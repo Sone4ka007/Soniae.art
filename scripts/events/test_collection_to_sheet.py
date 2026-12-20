@@ -4,7 +4,7 @@ import unittest
 from datetime import date
 from types import SimpleNamespace
 from unittest.mock import patch
-from editor_queue import reason
+from editor_queue import reason, dedupe_pending
 import collect_jsonld as collector
 
 class Date2026(date):
@@ -43,6 +43,17 @@ class QueueTests(unittest.TestCase):
         self.assertEqual(reason(self.event(title="Регистрация на событие"),date(2026,12,20)),"generic_title")
         self.assertEqual(reason(self.event(title="Мастер-класс для детей"),date(2026,12,20)),"children")
         self.assertEqual(reason(self.event(title="Обычная экскурсия",categories=["экскурсия"]),date(2026,12,20)),"ordinary_tour")
+
+    def test_duplicate_pending_preserves_curated_and_different_time(self):
+        one=self.event(id="auto",time="19:00")
+        richer=self.event(id="manual-weekly-1",time="19:00",description="Лекция о живописи")
+        later=self.event(id="later",time="20:00")
+        rows,n=dedupe_pending([one,richer,later],[])
+        self.assertEqual(n,1)
+        self.assertEqual({e["id"] for e in rows},{"manual-weekly-1","later"})
+        rows,n=dedupe_pending([one,richer,later],[dict(one,status="approved")])
+        self.assertEqual(n,2)
+        self.assertEqual([e["id"] for e in rows],["later"])
 
 class CollectorTests(unittest.TestCase):
     def test_utf8_without_http_charset(self):
@@ -128,6 +139,23 @@ class CollectorTests(unittest.TestCase):
         rows=collector.extract_jsonld(html,src)
         self.assertEqual(len(rows),1)
         self.assertEqual((rows[0]["kind"],rows[0]["date"],rows[0]["end_date"]),("exhibition","2026-12-04","2027-01-23"))
+
+    def test_ticket_listing_exhibitions(self):
+        html='<article><span>15 декабря 2026 — 27 июня 2027</span><div>Русский стиль</div><div>Корпус на Кадашёвской набережной</div></article><article><span>24 ноября 2026 — 28 марта 2027</span><div>Стили и направления. От авангарда до цифрового искусства</div><div>Новая Третьяковка</div></article>'
+        src={"name":"Третьяковская галерея — выставки","city":"moscow","url":"https://www.tretyakovgallery.ru/tickets/exhibitions/","kind":"exhibition","venue":"Третьяковская галерея"}
+        with patch.object(collector,"date",Date2026):
+            rows=collector.extract_exhibition_cards(html,src)
+        self.assertEqual(len(rows),2)
+        self.assertEqual([(x["title"],x["end_date"]) for x in rows],[("Русский стиль","2027-06-27"),("Стили и направления. От авангарда до цифрового искусства","2027-03-28")])
+        self.assertTrue(all(x["url_scope"]=="listing" for x in rows))
+
+    def test_transport_exhibition_not_category(self):
+        html='<article><a href="/affiche/vystavki/">Выставки</a><h2>Постоянная экспозиция</h2><p>С 15.09.2026</p></article><article><a href="/affiche/vystavki/">Выставки</a><h2>Бархатный путь</h2><div>21.09.2026 — 28.02.2027</div><div>Музей Транспорта Москвы</div></article>'
+        src={"name":"Музей транспорта Москвы — выставки","city":"moscow","url":"https://www.mtmuseum.ru/affiche/","kind":"exhibition"}
+        with patch.object(collector,"date",Date2026):
+            rows=collector.extract_exhibition_cards(html,src)
+        self.assertEqual(len(rows),1)
+        self.assertEqual((rows[0]["title"],rows[0]["end_date"],rows[0]["url"]),("Бархатный путь","2027-02-28",src["url"]))
 
 if __name__=="__main__":
     unittest.main()

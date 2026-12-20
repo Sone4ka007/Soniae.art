@@ -24,6 +24,9 @@ concurrency:
   group: events-data-sync
   cancel-in-progress: false
 
+env:
+  TZ: Europe/Moscow
+
 permissions:
   contents: write
 

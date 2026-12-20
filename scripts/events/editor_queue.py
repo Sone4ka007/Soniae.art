@@ -4,8 +4,9 @@ Only pending rows pass these filters. Reviewed decisions and the archived
 approved history are never altered by this module.
 """
 import re
-from datetime import date
-from urllib.parse import urlsplit
+from datetime import date, datetime
+from urllib.parse import urlsplit, urlunsplit
+from zoneinfo import ZoneInfo
 
 ARCHIVE_CUTOFF = "2026-10-30"
 GENERIC_TITLES = {
@@ -52,7 +53,7 @@ def active(e, today):
         return False
 
 def reason(e, today=None):
-    today = today or date.today()
+    today = today or datetime.now(ZoneInfo('Europe/Moscow')).date()
     status = str(e.get("status", "")).strip()
     if status == "approved":
         return ""
@@ -119,3 +120,45 @@ def reason(e, today=None):
 
 def show_in_editor(e, today=None):
     return not reason(e, today)
+
+
+def duplicate_identity(e):
+    """Only collapse an exact occurrence, not different sessions on one URL."""
+    try:
+        p=urlsplit(str(e.get("url") or ""))
+        if p.scheme not in ("https","http") or not p.netloc:
+            return None
+        url=urlunsplit((p.scheme.lower(),p.netloc.lower().removeprefix("www."),p.path.rstrip("/"),p.query,""))
+    except ValueError:
+        return None
+    title=re.sub(r"\W+","",str(e.get("title") or "").lower())
+    if not title:
+        return None
+    return (e.get("city"),e.get("kind"),e.get("date"),e.get("time") or "",title,url)
+
+
+def dedupe_pending(pending, reviewed):
+    """Keep editorial history, avoid showing a duplicate pending occurrence."""
+    decided={duplicate_identity(e) for e in reviewed
+             if e.get("status") in ("approved","rejected")}
+    chosen={}
+    unknown=[]
+    count=0
+    def score(e):
+        return (bool(e.get("editor_overrides")),str(e.get("id","")).startswith("manual"),
+                bool(e.get("description")),bool(e.get("address")),len(str(e.get("description") or "")))
+    for e in pending:
+        key=duplicate_identity(e)
+        if key is None:
+            unknown.append(e)
+            continue
+        if key in decided:
+            count+=1
+            continue
+        if key in chosen:
+            count+=1
+            if score(e)>score(chosen[key]):
+                chosen[key]=e
+        else:
+            chosen[key]=e
+    return list(chosen.values())+unknown,count

@@ -74,5 +74,60 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(rows[0]["date"],"2027-01-13")
         self.assertIn("лекция",rows[0]["categories"])
 
+    def test_explicit_written_exhibition_range(self):
+        for text, expected in [
+            ("15 декабря 2026 — 27 июня 2027",(date(2026,12,15),date(2027,6,27))),
+            ("с 4 декабря 2026 по 23 января 2027",(date(2026,12,4),date(2027,1,23))),
+            ("21.12 — 09.01.2027",(date(2026,12,21),date(2027,1,9))),
+            ("05.05.26 - 25.01.27",(date(2026,5,5),date(2027,1,25))),
+        ]:
+            with self.subTest(text=text):
+                self.assertEqual(collector.parse_exhibition_range(text),expected)
+
+    def test_tretyakov_embedded_detail_link_and_range(self):
+        html=r'<script>window.data={"link":"\/exhibitions\/o\/russkiy-stil\/","bad":"https://example.org/exhibitions/o/another/"}</script>'
+        detail='<main><h1>Русский стиль</h1><div class="event-detail__info-date">15 декабря 2026 — 27 июня 2027</div><p>История русского искусства и графики.</p></main>'
+        src={"name":"Третьяковская галерея — выставки","city":"moscow","url":"https://www.tretyakovgallery.ru/exhibitions/tekushchie-vystavki/","kind":"exhibition","href_contains":["/exhibitions/o/"],"embedded_detail_links":True,"detail_path_regex":r"^/exhibitions/o/[^/]+/?$"}
+        with patch.object(collector,"date",Date2026),patch.object(collector,"fetch",return_value=detail) as request:
+            rows=collector.extract_event_links(html,src)
+        self.assertEqual(request.call_count,1)
+        self.assertEqual(len(rows),1)
+        self.assertEqual((rows[0]["date"],rows[0]["end_date"],rows[0]["time"]),("2026-12-15","2027-06-27",""))
+
+    def test_nekrasovka_detail_url_and_time(self):
+        html='<a href="/afisha/23-12-2026/9284">Архитектурное наследие</a><a href="/afisha/archive">Архив</a>'
+        detail='<nav>Сегодня 20 декабря 2026 10:00</nav><main><p>23 декабря среда</p><p>19:30 16+</p><h1>Архитектурное наследие БАМа</h1><p>Презентация книги об архитектуре.</p><p>Вход свободный по предварительной регистрации.</p></main>'
+        src={"name":"Библиотека им. Н. А. Некрасова","city":"moscow","url":"https://nekrasovka.ru/afisha","href_contains":["/afisha/"],"detail_path_regex":r"^/afisha/\d{2}-\d{2}-20\d{2}/\d+/?$"}
+        with patch.object(collector,"date",Date2026),patch.object(collector,"fetch",return_value=detail) as request:
+            rows=collector.extract_event_links(html,src)
+        self.assertEqual(request.call_count,1)
+        self.assertEqual(len(rows),1)
+        self.assertEqual((rows[0]["date"],rows[0]["time"]),("2026-12-23","19:30"))
+
+    def test_rusmuseum_cards_have_separate_dates(self):
+        html='<section><article><div>23 декабря, 19:00</div><span>#Скоро</span><h3>Константин Коровин и проблема русского импрессионизма</h3><span>Михайловский (Инженерный) замок</span></article><article><div>15 января, 19:00</div><span>#Скоро</span><h3>Академия художеств и ее роль в развитии национального искусства</h3></article><article><div>16 января, 00:00</div><h3>Александр Иванов</h3></article><article><div>17 января, 12:00</div><h3>Экскурсия по залам</h3></article></section>'
+        src={"name":"Русский музей — лекторий","city":"spb","url":"https://rusmuseum.ru/lectures/","venue":"Лекторий Русского музея"}
+        with patch.object(collector,"date",Date2026):
+            rows=collector.extract_rusmuseum_lectures(html,src)
+        self.assertEqual(len(rows),3)
+        self.assertEqual([(x["date"],x["time"]) for x in rows],[("2026-12-23","19:00"),("2027-01-15","19:00"),("2027-01-16","")])
+        self.assertTrue(all(x["url_scope"]=="listing" and x["status"]=="check" for x in rows))
+
+    def test_rsl_exhibition_date_from_written_range(self):
+        html='<a href="/events/vystavka-niti-kultur/">Нити культур</a>'
+        detail='<main><div>с 4 декабря 2026 по 23 января 2027</div><h1>Выставка «Нити культур»</h1><p>Традиционная вышивка и костюмы.</p></main>'
+        src={"name":"Российская государственная библиотека — афиша","city":"moscow","url":"https://www.rsl.ru/events/","href_contains":["/events/"],"mixed_exhibitions":True}
+        with patch.object(collector,"date",Date2026),patch.object(collector,"fetch",return_value=detail):
+            rows=collector.extract_event_links(html,src)
+        self.assertEqual(len(rows),1)
+        self.assertEqual((rows[0]["kind"],rows[0]["end_date"]),("exhibition","2027-01-23"))
+
+    def test_jsonld_item_list_exhibition(self):
+        html='<script type="application/ld+json">{"@type":"ItemList","itemListElement":[{"@type":"ListItem","item":{"@type":"ExhibitionEvent","name":"Нити культур","startDate":"2026-12-04","endDate":"2027-01-23","url":"/events/niti/"}}]}</script>'
+        src={"name":"РГБ","city":"moscow","url":"https://www.rsl.ru/events/"}
+        rows=collector.extract_jsonld(html,src)
+        self.assertEqual(len(rows),1)
+        self.assertEqual((rows[0]["kind"],rows[0]["date"],rows[0]["end_date"]),("exhibition","2026-12-04","2027-01-23"))
+
 if __name__=="__main__":
     unittest.main()

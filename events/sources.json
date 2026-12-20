@@ -74,7 +74,13 @@
       ],
       "max_detail_pages": 100,
       "detail_workers": 8,
-      "source_group": "museum"
+      "source_group": "museum",
+      "fallback_urls": [
+        "https://www.tretyakovgallery.ru/events/",
+        "https://www.tretyakovgallery.ru/tickets/events/"
+      ],
+      "embedded_detail_links": true,
+      "detail_path_regex": "^/events/o/[^/]+/?$"
     },
     {
       "name": "Центр Вознесенского",
@@ -280,20 +286,24 @@
     {
       "name": "Третьяковская галерея — выставки",
       "city": "moscow",
-      "url": "https://www.tretyakovgallery.ru/tickets/exhibitions/",
+      "url": "https://www.tretyakovgallery.ru/exhibitions/tekushchie-vystavki/",
       "venue": "Третьяковская галерея",
       "adapter": "event_links",
       "href_contains": [
-        "/exhibitions/o/",
-        "/exhibition/",
-        "/tickets/exhibitions/"
+        "/exhibitions/o/"
       ],
       "exclude_paths": [
         "/tickets/exhibitions/"
       ],
       "kind": "exhibition",
       "max_detail_pages": 100,
-      "detail_workers": 8
+      "detail_workers": 8,
+      "fallback_urls": [
+        "https://www.tretyakovgallery.ru/tickets/exhibitions/",
+        "https://www.tretyakovgallery.ru/exhibitions/budushchie-vystavki/"
+      ],
+      "embedded_detail_links": true,
+      "detail_path_regex": "^/exhibitions/o/[^/]+/?$"
     },
     {
       "name": "Государственный Эрмитаж — выставки и события",
@@ -355,7 +365,7 @@
       "city": "spb",
       "url": "https://rusmuseum.ru/lectures/",
       "venue": "Лекторий Русского музея",
-      "adapter": "event_links",
+      "adapter": "rusmuseum_lectures",
       "href_contains": [
         "/lectures/"
       ],
@@ -364,27 +374,25 @@
         "/lectures"
       ],
       "max_detail_pages": 60,
-      "detail_workers": 8,
-      "fallback_urls": [
-        "https://rusmuseum.ru/pages/lecture/"
-      ]
+      "detail_workers": 8
     },
     {
       "name": "Библиотека им. Н. А. Некрасова",
       "city": "moscow",
-      "url": "https://biblioteka.nekrasovka.ru/",
+      "url": "https://nekrasovka.ru/afisha",
       "venue": "Библиотека им. Н. А. Некрасова",
       "adapter": "event_links",
       "href_contains": [
-        "/events/",
-        "/event/",
-        "/projects/",
-        "/lectures/"
+        "/afisha/"
       ],
       "max_detail_pages": 100,
       "detail_workers": 8,
       "source_group": "library",
-      "high_free_yield": true
+      "high_free_yield": true,
+      "detail_path_regex": "^/afisha/\\d{2}-\\d{2}-20\\d{2}/\\d+/?$",
+      "fallback_urls": [
+        "https://nekrasovka.ru/"
+      ]
     },
     {
       "name": "Библиотека иностранной литературы — мероприятия",
@@ -403,20 +411,29 @@
     {
       "name": "Российская государственная библиотека — афиша",
       "city": "moscow",
-      "url": "https://www.rsl.ru/ru/events/afisha/",
+      "url": "https://www.rsl.ru/events/",
       "venue": "Российская государственная библиотека",
       "adapter": "event_links",
       "href_contains": [
         "/events/"
       ],
       "exclude_paths": [
-        "/ru/events/afisha/",
-        "/events/"
+        "/events/",
+        "/events",
+        "/events/archive/",
+        "/events/archive"
       ],
       "max_detail_pages": 140,
       "detail_workers": 10,
       "source_group": "library",
-      "high_free_yield": true
+      "high_free_yield": true,
+      "fallback_urls": [
+        "https://www.rsl.ru/international-news/",
+        "https://www.rsl.ru/"
+      ],
+      "embedded_detail_links": true,
+      "detail_path_regex": "^/events/[^/]+/?$",
+      "mixed_exhibitions": true
     },
     {
       "name": "Российская национальная библиотека — афиша",
@@ -618,40 +635,41 @@
     {
       "name": "Музей транспорта Москвы — выставки",
       "city": "moscow",
-      "url": "https://mtmuseum.ru/exhibitions",
+      "url": "https://www.mtmuseum.ru/affiche/",
       "venue": "Музей Транспорта Москвы",
       "adapter": "event_links",
       "href_contains": [
-        "/exhibitions/",
-        "/exhibition/",
-        "/projects/"
+        "/affiche/"
       ],
       "exclude_paths": [
-        "/exhibitions",
-        "/exhibitions/"
+        "/affiche/",
+        "/affiche"
       ],
       "kind": "exhibition",
-      "max_detail_pages": 120,
+      "max_detail_pages": 80,
       "detail_workers": 8,
-      "source_group": "museum"
+      "source_group": "museum",
+      "detail_path_regex": "^/affiche/[^/]+/?$",
+      "require_exhibition_marker": true
     },
     {
       "name": "Музей транспорта Москвы — афиша",
       "city": "moscow",
-      "url": "https://mtmuseum.ru/affiche/",
+      "url": "https://www.mtmuseum.ru/affiche/",
       "venue": "Музей Транспорта Москвы",
       "adapter": "event_links",
       "href_contains": [
-        "/affiche/",
-        "/events/",
-        "/event/"
-      ],
-      "exclude_paths": [
         "/affiche/"
       ],
-      "max_detail_pages": 120,
+      "exclude_paths": [
+        "/affiche/",
+        "/affiche"
+      ],
+      "max_detail_pages": 80,
       "detail_workers": 8,
-      "source_group": "museum"
+      "source_group": "museum",
+      "detail_path_regex": "^/affiche/[^/]+/?$",
+      "mixed_exhibitions": true
     },
     {
       "name": "Музей ЗИЛАРТ",
@@ -1514,6 +1532,52 @@
       "adapter": "sketch_telegram",
       "kind": "event",
       "source_group": "sketching"
+    },
+    {
+      "name": "Музей ЗИЛАРТ — официальный Telegram",
+      "city": "moscow",
+      "url": "https://t.me/s/zilart_museum",
+      "venue": "Музей «ЗИЛАРТ»",
+      "adapter": "telegram_channel_events",
+      "source_group": "official_telegram",
+      "strict_announcement": true
+    },
+    {
+      "name": "Российская национальная библиотека — официальный Telegram",
+      "city": "spb",
+      "url": "https://t.me/s/nationallibraryofrussia",
+      "venue": "Российская национальная библиотека",
+      "adapter": "telegram_channel_events",
+      "source_group": "official_telegram",
+      "strict_announcement": true
+    },
+    {
+      "name": "Российская государственная библиотека — официальный Telegram",
+      "city": "moscow",
+      "url": "https://t.me/s/leninka_ru",
+      "venue": "Российская государственная библиотека",
+      "adapter": "telegram_channel_events",
+      "source_group": "official_telegram",
+      "strict_announcement": true
+    },
+    {
+      "name": "Театральный музей им. А. А. Бахрушина — официальный Telegram",
+      "city": "moscow",
+      "url": "https://t.me/s/bakhrushinmuseum",
+      "venue": "Театральный музей им. А. А. Бахрушина",
+      "adapter": "telegram_channel_events",
+      "source_group": "official_telegram",
+      "strict_announcement": true
+    },
+    {
+      "name": "Простая школа — анонсы практик",
+      "city": "moscow",
+      "url": "https://t.me/s/prostaya_praktiki",
+      "venue": "Простая школа",
+      "adapter": "sketch_telegram",
+      "source_group": "official_telegram",
+      "kind": "event",
+      "address": "Москва, ул. Пятницкая, 71/5, строение 2, офис 503"
     }
   ]
 }

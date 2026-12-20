@@ -122,7 +122,7 @@ def main():
             e["price_type"]=classify_price(e)
             kept.append(e)
 
-    urls=sorted({str(e.get("url","")) for e in kept if str(e.get("url","")).startswith("http")})
+    urls=sorted({str(e.get("url","")) for e in kept if str(e.get("url","")).startswith("http") and e.get("url_scope")!="listing"})
     results={}
     with ThreadPoolExecutor(max_workers=12) as pool:
         futures={pool.submit(inspect_url,u):u for u in urls}
@@ -131,6 +131,13 @@ def main():
 
     checked=datetime.now(timezone.utc).date().isoformat()
     for e in kept:
+        if e.get("url_scope")=="listing":
+            # A shared schedule may contain sold-out and available sessions.
+            # Never copy page-wide ticket status to each unrelated card.
+            e["availability"]="unknown"
+            e["availability_checked_at"]=""
+            e["availability_evidence"]=""
+            continue
         url=str(e.get("url",""))
         availability,has_reg,has_ticket,page_price,buy_ticket,explicit_free=results.get(
             url,("unknown",False,False,"unknown",False,False))

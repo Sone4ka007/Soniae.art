@@ -1,0 +1,77 @@
+name: Events source probe
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'events/sources.json'
+      - 'scripts/events/collect_jsonld.py'
+      - 'scripts/events/test_collection_to_sheet.py'
+      - '.github/workflows/events-source-probe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: events-source-probe
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install parser dependencies
+        run: pip install beautifulsoup4 requests certifi
+      - name: Run regression tests
+        run: python scripts/events/test_collection_to_sheet.py
+      - name: Probe recently repaired sources without writing the database
+        run: |
+          python - <<'PY'
+          import json, sys
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          sys.path.insert(0, 'scripts/events')
+          from collect_jsonld import collect_source
+          names={
+              "Третьяковская галерея — выставки",
+              "Третьяковская галерея — лекции",
+              "Русский музей — лекторий",
+              "Библиотека им. Н. А. Некрасова",
+              "Российская государственная библиотека — афиша",
+              "Музей транспорта Москвы — выставки",
+              "Музей ЗИЛАРТ — официальный Telegram",
+              "Простая школа — анонсы практик"
+          }
+          sources=[s for s in json.load(open("events/sources.json"))["sources"] if s["name"] in names]
+          def probe(src):
+              errors=[]
+              rows=[]
+              selected=src["url"]
+              for url in dict.fromkeys([src["url"],*src.get("fallback_urls",[])]):
+                  try:
+                      selected=url
+                      rows=collect_source(dict(src,url=url,max_detail_pages=10,detail_workers=3))
+                  except Exception as exc:
+                      errors.append(str(exc))
+                      continue
+                  if rows:
+                      break
+              items=[(x.get("date"),x.get("title"),x.get("end_date"),x.get("url")) for x in rows[:3]]
+              return src["name"], selected, len(rows), items, errors
+          with ThreadPoolExecutor(max_workers=4) as ex:
+              futures=[ex.submit(probe,s) for s in sources]
+              for f in as_completed(futures):
+                  name,url,count,items,errors=f.result()
+                  print("PROBE",name,"candidates",count,"url",url,flush=True)
+                  for item in items:
+                      print("  SAMPLE",item,flush=True)
+                  for error in errors:
+                      print("  FETCH_WARNING",error,flush=True)
+          PY

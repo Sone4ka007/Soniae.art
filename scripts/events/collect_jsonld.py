@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import hashlib, json, re, sys, time, urllib.request
+import hashlib, html as html_lib, json, re, sys, time, urllib.request
 import requests
 import urllib3
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -199,19 +199,33 @@ def parse_deadline(text):
 
 def parse_exhibition_range(text):
     t=clean(text).lower().replace("ё","е")
+    # The official Tretyakov/RSL exhibition pages use written months and
+    # either "—" or "по": 15 декабря 2026 — 27 июня 2027.
+    month_pat = "|".join(sorted(MONTHS, key=len, reverse=True))
+    m = re.search(rf"(?<!\d)(\d{{1,2}})\s+({month_pat})\.?\s*(20\d{{2}})?\s*(?:г\.?\s*)?(?:[-–—]|по)\s*(\d{{1,2}})\s+({month_pat})\.?\s*(20\d{{2}})?", t)
+    if m and (m.group(3) or m.group(6)):
+        sm, em = MONTHS[m.group(2)], MONTHS[m.group(5)]
+        sy = int(m.group(3)) if m.group(3) else int(m.group(6)) - (sm > em)
+        ey = int(m.group(6)) if m.group(6) else sy + (em < sm)
+        try:
+            start, end = date(sy, sm, int(m.group(1))), date(ey, em, int(m.group(4)))
+            if end >= start:
+                return start, end
+        except ValueError:
+            pass
     # 24.04-04.11.2026 / 24.04 — 04.11.2026
     m=re.search(r"(?<!\d)(\d{1,2})[./](\d{1,2})\s*[-–—]\s*(\d{1,2})[./](\d{1,2})[./](20\d{2})(?!\d)",t)
     if m:
         try:
             y=int(m.group(5))
-            return date(y,int(m.group(2)),int(m.group(1))), date(y,int(m.group(4)),int(m.group(3)))
+            return date(y-(int(m.group(2))>int(m.group(4))),int(m.group(2)),int(m.group(1))), date(y,int(m.group(4)),int(m.group(3)))
         except ValueError:
             pass
-    # 09.09.2026-25.10.2026
-    m=re.search(r"(?<!\d)(\d{1,2})[./](\d{1,2})[./](20\d{2})\s*[-–—]\s*(\d{1,2})[./](\d{1,2})[./](20\d{2})(?!\d)",t)
+    # 09.09.2026-25.10.2026 and 05.05.26 — 25.01.27
+    m=re.search(r"(?<!\d)(\d{1,2})[./](\d{1,2})[./](20\d{2}|\d{2})\s*[-–—]\s*(\d{1,2})[./](\d{1,2})[./](20\d{2}|\d{2})(?!\d)",t)
     if m:
         try:
-            return date(int(m.group(3)),int(m.group(2)),int(m.group(1))), date(int(m.group(6)),int(m.group(5)),int(m.group(4)))
+            return date(int(m.group(3))+(2000 if len(m.group(3))==2 else 0),int(m.group(2)),int(m.group(1))), date(int(m.group(6))+(2000 if len(m.group(6))==2 else 0),int(m.group(5)),int(m.group(4)))
         except ValueError:
             pass
     return None,None
@@ -259,6 +273,9 @@ def parse_event_page_time(text, host=""):
     return ""
 
 def parse_ru_date_range(text, default_year=None):
+    start,end=parse_exhibition_range(text)
+    if start and end:
+        return start,end
     t=clean(text).lower().replace("ё","е")
     month_pat="|".join(sorted(MONTHS,key=len,reverse=True))
     # 10 октября — 11 октября 2026 / 01 сентября — 11 октября 2026
@@ -430,10 +447,13 @@ def flatten_jsonld(x):
             yield from flatten_jsonld(i)
     elif isinstance(x, dict):
         typ = x.get("@type")
-        if typ == "Event" or (isinstance(typ, list) and "Event" in typ):
+        types=typ if isinstance(typ,list) else [typ]
+        if any(str(t or "").split("/")[-1].endswith("Event") for t in types):
             yield x
-        if "@graph" in x:
-            yield from flatten_jsonld(x["@graph"])
+        # Official calendar pages often wrap Event objects in ItemList.
+        for key in ("@graph","itemListElement","item","mainEntity"):
+            if key in x:
+                yield from flatten_jsonld(x[key])
 
 def extract_jsonld(html, src):
     out = []
@@ -464,12 +484,28 @@ def extract_jsonld(html, src):
             except Exception:
                 pass
             url = urljoin(src["url"], ev.get("url") or src["url"])
-            out.append(make_event(
-                src, dt, parse_time(ev.get("startDate","")), title, url,
+            typ=ev.get("@type")
+            types=typ if isinstance(typ,list) else [typ]
+            is_exhibition=(src.get("kind")=="exhibition" or any(str(t).endswith("ExhibitionEvent") for t in types)
+                           or bool(re.match(r"^(?:выставка|выставочный проект)\b",title,re.I)))
+            if str(ev.get("eventStatus","")).endswith(("EventCancelled","EventPostponed")):
+                continue
+            if isinstance(loc,dict) and str(loc.get("@type","")).endswith("VirtualLocation"):
+                continue
+            record=make_event(
+                src, dt, "" if is_exhibition else parse_time(ev.get("startDate","")), title, url,
                 clean(ev.get("description")),
                 clean(loc.get("name")) if isinstance(loc,dict) else src.get("venue",""),
-                clean(address), price
-            ))
+                clean(address), price,
+                categories=["выставка"] if is_exhibition else ([event_category(title)] if event_category(title) else [])
+            )
+            if is_exhibition:
+                record["kind"]="exhibition"
+                end=str(ev.get("endDate",""))[:10]
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}",end) and end>=dt:
+                    record["start_date"]=dt
+                    record["end_date"]=end
+            out.append(record)
     return out
 
 def nearest_dated_block(anchor, require_year=True, limit=2400):
@@ -618,13 +654,27 @@ def extract_event_links(html, src):
     patterns=src.get("href_contains") or ["/events/"]
     exclude_paths=set(src.get("exclude_paths") or [])
     urls=[]
-    for a in soup.find_all("a",href=True):
-        full=urljoin(src["url"],a.get("href",""))
+    detail_regex=src.get("detail_path_regex")
+    def add_link(href):
+        full=urljoin(src["url"],href)
         parsed=urlparse(full)
-        if parsed.path in exclude_paths:
-            continue
+        if parsed.scheme not in ("http","https") or parsed.path in exclude_paths:
+            return
+        if detail_regex and (
+            parsed.netloc.lower().removeprefix("www.") != urlparse(src["url"]).netloc.lower().removeprefix("www.")
+            or not re.fullmatch(detail_regex, parsed.path)):
+            return
         if any(p in full for p in patterns) and full not in seen_urls:
             seen_urls.add(full); urls.append(full)
+    for a in soup.find_all("a",href=True):
+        add_link(a.get("href",""))
+    if src.get("embedded_detail_links") and detail_regex:
+        # Some official listings render cards in JavaScript but include their
+        # detail paths as literal strings in the initial document. Only accept
+        # configured same-origin detail paths; never construct guessed URLs.
+        decoded=html_lib.unescape(html).replace(r"\/","/")
+        for match in re.finditer(r"""["']((?:https?://[^/"'\s]+)?/[^"'\s<>]+)["']""",decoded):
+            add_link(match.group(1))
 
     if src.get("listing_pages"):
         for page in range(2,int(src["listing_pages"])+1):
@@ -633,9 +683,7 @@ def extract_event_links(html, src):
                 more=BeautifulSoup(fetch(page_url),"html.parser")
             except Exception: continue
             for a in more.find_all("a",href=True):
-                full=urljoin(src["url"],a["href"])
-                if any(p in full for p in patterns) and urlparse(full).path not in exclude_paths and full not in seen_urls:
-                    seen_urls.add(full);urls.append(full)
+                add_link(a["href"])
     max_pages=int(src.get("max_detail_pages",60))
     if not urls:
         print(f"EMPTY_LINKS {src['name']}: matching_links=0 total_anchors={len(soup.find_all('a',href=True))} patterns={patterns} url={src['url']}",file=sys.stderr)
@@ -699,7 +747,7 @@ def extract_event_links(html, src):
             if candidate and candidate.lower() not in SKIP_TITLES:
                 title=candidate
         if not title:
-            for h in dsoup.find_all(["h1","h2","h3"]):
+            for h in dsoup.find_all("h1")+dsoup.find_all(["h2","h3"]):
                 t=clean(h.get_text(" ",strip=True))
                 if len(t)>=8 and not t.startswith("#") and t.lower() not in SKIP_TITLES and t.lower() not in EVENT_TYPES:
                     title=t; break
@@ -719,6 +767,16 @@ def extract_event_links(html, src):
         schedule_node=dsoup.select_one(".event-detail__info-date") if "tretyakov" in host else None
         schedule_text=clean(schedule_node.get_text(" ",strip=True)) if schedule_node else ""
         context=event_context(dtext,title,6000 if "mispxx-xxi.ru" in host else 2200)
+        title_pos=dtext.lower().find(title.lower())
+        title_neighborhood=dtext[max(0,title_pos-500):title_pos+len(title)+400] if title_pos>=0 else ""
+        heading_prefix=dtext[max(0,title_pos-100):title_pos] if title_pos>=0 else ""
+        explicit_exhibition=bool(re.match(r"^(?:выставка|выставочный проект)\b",title,re.I))
+        if "mtmuseum.ru" in host:
+            explicit_exhibition=explicit_exhibition or bool(re.search(r"\bВыставки\s*$",heading_prefix,re.I))
+        if src.get("require_exhibition_marker") and not explicit_exhibition:
+            return None
+        if src.get("mixed_exhibitions") and explicit_exhibition:
+            is_exhibition=True
         if "rosphoto.org" in host and re.search(r"(?:персональн\\w*|представ\\w*).{0,80}выставк", context, re.I):
             is_exhibition = True
         if "manege.spb.ru" in host:
@@ -743,8 +801,23 @@ def extract_event_links(html, src):
             date_node=dsoup.select_one(".list__news-date")
             dt=parse_date(date_node.get_text(" ",strip=True),require_year=False,default_year=today.year) if date_node else None
         elif is_exhibition:
-            start_dt,end_dt=parse_exhibition_range(dtext)
-            dt=start_dt or parse_date(dtext,require_year=True)
+            # Prefer the date next to the exhibition heading, not a date
+            # in the global header, footer or related-events carousel.
+            start_dt,end_dt=parse_exhibition_range(schedule_text or title_neighborhood)
+            if not start_dt:
+                start_dt,end_dt=parse_exhibition_range(dtext)
+            dt=start_dt or parse_date(schedule_text or title_neighborhood,require_year=True) or parse_date(dtext,require_year=True)
+        elif "nekrasovka.ru" in host and re.fullmatch(r"/afisha/\d{2}-\d{2}-20\d{2}/\d+/?",path_low):
+            # The new official detail URLs encode the session date.
+            try:
+                dt=datetime.strptime(path_low.split("/")[2],"%d-%m-%Y").date()
+            except ValueError:
+                return None
+            # The day/month and start time precede the H1 on the detail page.
+            schedule_text=title_neighborhood
+        elif host.removeprefix("www.")=="rsl.ru":
+            dt=parse_date(title_neighborhood,require_year=True)
+            schedule_text=title_neighborhood
         elif "rusmuseum.ru" in host and path_low.startswith("/lectures/"):
             # Official lecture pages show the dated session next to the heading.
             heading=dsoup.find("h1")
@@ -772,9 +845,22 @@ def extract_event_links(html, src):
         elif is_exhibition and dt<today-timedelta(days=365):
             return None
 
-        tm=parse_event_page_time(schedule_text,host) if "tretyakov" in host else parse_event_page_time(context,host)
-        price,price_text=parse_price(context[:1200] if (is_az or is_winzavod) else dtext)
-        reg=bool(re.search(r"регистрац|зарегистр|купить билет",context[:1400] if (is_az or is_winzavod) else dtext,re.I)) or None
+        tm=parse_event_page_time(schedule_text or context,host)
+        if "nekrasovka.ru" in host and schedule_text:
+            month_pat="|".join(sorted(MONTHS,key=len,reverse=True))
+            m=re.search(rf"(?<!\d){dt.day:02d}\s+(?:{month_pat})\s*(?:[а-яё]+\s+)?([01]?\d|2[0-3]):([0-5]\d)",schedule_text,re.I)
+            if not m:
+                m=re.search(rf"(?<!\d){dt.day}\s+(?:{month_pat})\s*(?:[а-яё]+\s+)?([01]?\d|2[0-3]):([0-5]\d)",schedule_text,re.I)
+            tm=f"{int(m.group(1)):02d}:{m.group(2)}" if m else tm
+        if host.removeprefix("www.")=="rsl.ru" and schedule_text:
+            m=re.search(r"\b20\d{2}\s*[•·]\s*([01]?\d|2[0-3]):([0-5]\d)",schedule_text)
+            if m:
+                tm=f"{int(m.group(1)):02d}:{m.group(2)}"
+        if is_exhibition:
+            tm=""
+        scoped_details=is_az or is_winzavod or "nekrasovka.ru" in host or host.removeprefix("www.")=="rsl.ru"
+        price,price_text=parse_price(context[:1600] if scoped_details else dtext)
+        reg=bool(re.search(r"регистрац|зарегистр|купить билет",context[:1800] if scoped_details else dtext,re.I)) or None
         cat="лекция" if "rusmuseum.ru" in host and path_low.startswith("/lectures/") else event_category(context[:1800])
         desc=""
         # Russian Museum exhibition pages have a reliable "О выставке" section.
@@ -1090,7 +1176,24 @@ def extract_telegram_channel_events(html, src):
             continue
         raw=text_node.get_text("\n",strip=True)
         low=raw.lower()
-        if "эрмитаж" in low or "биеннале" in low:
+        strict=bool(src.get("strict_announcement"))
+        published=None
+        stamp=msg.select_one("time[datetime]")
+        if stamp:
+            try:
+                published=date.fromisoformat(stamp["datetime"][:10])
+            except (TypeError,ValueError):
+                pass
+        if strict:
+            # Official news channels also announce holidays, recaps and
+            # whole-week digests. Do not equate any mentioned date with an event.
+            if not published or published<today-timedelta(days=60):
+                continue
+            if re.search(r"режим работы|санитарн(?:ый|ые) д(?:ень|ни)|состоял(?:ась|ся|ись)|прошедш|отменен|отменён|не состоится|афиша на неделю|афиша на \d",low):
+                continue
+            if not re.search(r"лекци|мастер-класс|выставк|вернисаж|воркшоп|презентаци|показ|встреч[аи]",low):
+                continue
+        if src.get("name")=="Соня Go — события" and ("эрмитаж" in low or "биеннале" in low):
             print("SONYA_GO_RAW_BEGIN", file=sys.stderr)
             print(raw[:12000], file=sys.stderr)
             print("SONYA_GO_RAW_END", file=sys.stderr)
@@ -1110,8 +1213,10 @@ def extract_telegram_channel_events(html, src):
             if not dt:
                 dt=parse_date(raw,require_year=False,default_year=today.year)
         else:
-            dt=parse_date(raw,require_year=False,default_year=today.year)
+            dt=parse_listing_date(raw,published or today)
         if not dt:
+            continue
+        if strict and not today<=dt<=today+timedelta(days=45):
             continue
         if dt < today - timedelta(days=60):
             continue
@@ -1143,6 +1248,10 @@ def extract_telegram_channel_events(html, src):
             link_candidates.append((score,full,label))
         link_candidates.sort(key=lambda x:(-x[0],x[1]))
         event_url=link_candidates[0][1] if link_candidates else post_url
+        if strict:
+            # The named organiser's announcement is the authoritative source;
+            # arbitrary external links in news posts may describe other cities.
+            event_url=post_url
 
         lines=[clean(x).replace("�","") for x in raw.split("\n") if clean(x)]
         title=""
@@ -1827,6 +1936,61 @@ def extract_ges2(src, days=31):
             out.append(ev)
     return out
 
+def extract_rusmuseum_lectures(html, src):
+    """The museum's schedule uses dated cards; image anchors are not event links."""
+    soup=BeautifulSoup(html,"html.parser")
+    today=date.today()
+    out=[]
+    seen=set()
+    month_pat="|".join(sorted(MONTHS,key=len,reverse=True))
+    schedule=re.compile(rf"(?<!\d)(\d{{1,2}}\s+(?:{month_pat})(?:\s+20\d{{2}})?)\s*[,|]\s*([01]?\d|2[0-3]):([0-5]\d)",re.I)
+    for heading in soup.find_all("h3"):
+        title=clean(heading.get_text(" ",strip=True))
+        if not title or title.lower() in SKIP_TITLES or re.search(r"^(?:квест|экскурсия|занятие)\b|для детей",title,re.I):
+            continue
+        # The smallest ancestor containing this title and an explicitly
+        # dated session avoids accidentally taking a neighbouring card's date.
+        for card in list(heading.parents)[:7]:
+            if len(card.find_all("h3"))!=1:
+                break
+            txt=clean(card.get_text(" ",strip=True))
+            if len(txt)>1400 or re.search(r"#\s*архив|отменено|перенесено",txt,re.I):
+                break
+            matches=list(schedule.finditer(txt))
+            if len(matches)!=1:
+                continue
+            m=matches[0]
+            dt=parse_listing_date(m.group(1),today)
+            if not dt or not today<=dt<=today+timedelta(days=45):
+                break
+            tm=f"{int(m.group(2)):02d}:{m.group(3)}"
+            if tm=="00:00":  # missing time in the museum's schedule, not midnight
+                tm=""
+            key=(dt.isoformat(),tm,title.lower())
+            if key in seen:
+                break
+            seen.add(key)
+            url=src["url"]
+            # Use a true official detail link only if the card contains one.
+            for link in card.find_all("a",href=True):
+                full=urljoin(src["url"],link["href"])
+                path=urlparse(full).path
+                if urlparse(full).netloc==urlparse(src["url"]).netloc and re.fullmatch(r"/lectures/[^/]+/?",path):
+                    url=full
+                    break
+            venue=src.get("venue","")
+            if "Михайловский (Инженерный) замок" in txt:
+                venue="Михайловский (Инженерный) замок"
+            ev=make_event(src,dt.isoformat(),tm,title,url,venue=venue,categories=["лекция"],
+                          status="check",reason="official_schedule_card")
+            if url==src["url"]:
+                ev["url_scope"]="listing"
+                ev["editor_note"]="Дата по официальному расписанию; уточнить наличие билетов."
+            out.append(ev)
+            break
+    return out
+
+
 def collect_source(src):
     adapter=src.get("adapter","")
     if adapter=="ges2":
@@ -1842,6 +2006,8 @@ def collect_source(src):
         candidates.extend(extract_rusimp(html,src))
     elif adapter=="rnb":
         candidates.extend(extract_rnb(html,src))
+    elif adapter=="rusmuseum_lectures":
+        candidates.extend(extract_rusmuseum_lectures(html,src))
     elif adapter=="event_links":
         candidates.extend(extract_event_links(html,src))
     elif adapter=="single_event_page":
@@ -1925,12 +2091,22 @@ def main():
             occ=(n.get("city"),n.get("date"),str(n.get("url","")).strip().lower(),
                  re.sub(r"\W+","",str(n.get("title","")).lower()))
             old_id=occurrence_index.get(occ)
+            if n.get("url_scope")=="listing":
+                # A schedule card must not replace a reviewed/specific detail
+                # page for the same lecture. Check date, title, source and time.
+                matches=[e for e in existing.values()
+                         if e.get("city")==n.get("city") and e.get("date")==n.get("date")
+                         and e.get("source")==n.get("source")
+                         and re.sub(r"\W+","",str(e.get("title","")).lower())==occ[3]
+                         and (not e.get("time") or not n.get("time") or e.get("time")==n.get("time"))]
+                if matches and any(e.get("url")!=n.get("url") and e.get("url_scope")!="listing" for e in matches):
+                    continue
             # A specific official event URL on the same date is a stronger
             # duplicate signal than slightly different editorial titles.
             # Do not use this shortcut for a source's shared listing URL.
             n_url=str(n.get("url","")).strip().lower()
             src_url=str(src.get("url","")).strip().lower()
-            if not old_id and n_url and n_url != src_url and not adapter.startswith("sketch_") and not src.get("split_programs"):
+            if not old_id and n_url and n_url != src_url and n.get("url_scope")!="listing" and not adapter.startswith("sketch_") and not src.get("split_programs"):
                 old_id=url_date_index.get((n.get("city"),n.get("date"),n_url))
             host=urlparse(n_url).netloc.lower() if n_url else ""
             if not old_id and n.get("kind")=="exhibition":

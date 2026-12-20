@@ -78,6 +78,8 @@ def occurrence_scope(e):
     return scope
 
 def url_key(e):
+    if e.get("url_scope")=="listing":
+        return None
     u=canonical_url(e.get("url"))
     return (occurrence_scope(e),u) if u else None
 

@@ -42,6 +42,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Scheduled/push jobs may wait behind the Sheet sync lock.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

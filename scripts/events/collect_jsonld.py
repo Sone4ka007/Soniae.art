@@ -1959,6 +1959,51 @@ def extract_exhibition_cards(html,src):
             "Музей Виктора Васнецова","Дом-музей В.М. Васнецова","Третьяковская галерея",
             "Музей Транспорта Москвы","ВДНХ","Северный речной вокзал","Южный речной вокзал")
     out=[]; seen=set()
+    # Real server-rendered cards split date ranges across child elements,
+    # and Tretyakov's title is a nuxt-link rather than a normal anchor.
+    cards=soup.select(".event__item" if is_tretyakov else "article.affiche-card")
+    if cards:
+        for card in cards:
+            if not is_tretyakov and not any(clean(x).lower()=="выставки" for x in card.stripped_strings):
+                continue
+            h=card.select_one(".event__title, .affiche-card__title, [class*='card__title'], h2, h3, h4")
+            title=clean(h.get_text(" ",strip=True)) if h else ""
+            if not title or len(title)>180 or title.lower() in ("выставки","постоянная экспозиция","афиша"):
+                continue
+            dates=card.select("[class*='date'], [class*='period'], time")
+            start=end=None
+            for el in dates+[card]:
+                start,end=parse_exhibition_range(el.get_text(" ",strip=True))
+                if start and end:
+                    break
+            if not start or not end or end<today or start>today+timedelta(days=90):
+                continue
+            detail_url=""
+            for link in card.find_all("a",href=True):
+                full=urljoin(src["url"],link["href"])
+                p=urlparse(full)
+                target=p.netloc.lower().removeprefix("www.")
+                if is_tretyakov and target=="tretyakovgallery.ru" and re.fullmatch(r"/exhibitions/o/[^/]+/?",p.path):
+                    detail_url=full
+                    break
+                if not is_tretyakov and ((target=="mtmuseum.ru" and re.fullmatch(r"/affiche/[^/]+/?",p.path) and p.path.rstrip("/").split("/")[-1] not in ("vystavki","ekskursii","master-klassy","prosvet")) or (target=="new.mtmuseum.ru" and p.path.strip("/"))):
+                    detail_url=full
+                    break
+            chunks=[clean(x) for x in card.stripped_strings if clean(x)]
+            venue=next((v for v in venues if any(x.lower().startswith(v.lower()) for x in chunks)),src.get("venue",""))
+            key=(start,end,title.lower())
+            if key in seen:
+                continue
+            seen.add(key)
+            ev=make_event(src,start.isoformat(),"",title,detail_url or src["url"],
+                          venue=venue,categories=["выставка"],status="check",
+                          reason="official_exhibition_card")
+            ev.update(kind="exhibition",start_date=start.isoformat(),end_date=end.isoformat())
+            if not detail_url:
+                ev["url_scope"]="listing"
+                ev["editor_note"]="Даты по официальной афише; уточнить наличие билетов."
+            out.append(ev)
+        return out
     for node in soup.find_all(string=True):
         if getattr(node.parent,"name","") in ("script","style"):
             continue

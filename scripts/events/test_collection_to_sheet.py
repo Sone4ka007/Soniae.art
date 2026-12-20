@@ -149,6 +149,20 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual([(x["title"],x["end_date"]) for x in rows],[("Русский стиль","2027-06-27"),("Стили и направления. От авангарда до цифрового искусства","2027-03-28")])
         self.assertTrue(all(x["url_scope"]=="listing" for x in rows))
 
+    def test_live_markup_split_exhibition_dates(self):
+        html='<div class="event__item"><a href="/exhibitions/o/russkiy-stil/"></a><div class="event__info"><div><span>15 декабря 2026</span><span>—</span><span>27 июня 2027</span></div><nuxt-link class="event__title">Русский стиль</nuxt-link></div><div>Корпус на Кадашёвской набережной</div></div>'
+        src={"name":"Третьяковская галерея","city":"moscow","url":"https://www.tretyakovgallery.ru/tickets/exhibitions/"}
+        with patch.object(collector,"date",Date2026):
+            rows=collector.extract_exhibition_cards(html,src)
+        self.assertEqual(len(rows),1)
+        self.assertEqual((rows[0]["title"],rows[0]["end_date"],rows[0]["url"]),("Русский стиль","2027-06-27","https://www.tretyakovgallery.ru/exhibitions/o/russkiy-stil/"))
+        html='<article class="affiche-card"><a href="https://new.mtmuseum.ru/barhatny-put"></a><a href="/affiche/vystavki/">Выставки</a><h2 class="affiche-card__title">Бархатный путь</h2><div class="affiche-card__date"><span>21.09.2026</span><span>—</span><span>28.02.2027</span></div><div>Музей Транспорта Москвы</div></article>'
+        src={"name":"Музей транспорта Москвы","city":"moscow","url":"https://www.mtmuseum.ru/affiche/"}
+        with patch.object(collector,"date",Date2026):
+            rows=collector.extract_exhibition_cards(html,src)
+        self.assertEqual(len(rows),1)
+        self.assertEqual((rows[0]["title"],rows[0]["end_date"],rows[0]["url"]),("Бархатный путь","2027-02-28","https://new.mtmuseum.ru/barhatny-put"))
+
     def test_transport_exhibition_not_category(self):
         html='<article><a href="/affiche/vystavki/">Выставки</a><h2>Постоянная экспозиция</h2><p>С 15.09.2026</p></article><article><a href="/affiche/vystavki/">Выставки</a><h2>Бархатный путь</h2><div>21.09.2026 — 28.02.2027</div><div>Музей Транспорта Москвы</div></article>'
         src={"name":"Музей транспорта Москвы — выставки","city":"moscow","url":"https://www.mtmuseum.ru/affiche/","kind":"exhibition"}

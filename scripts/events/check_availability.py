@@ -107,7 +107,7 @@ def main():
         except Exception:
             kept.append(e); continue
         kind=e.get("kind")
-        horizon=today+timedelta(days=90 if kind in ("open_call","exhibition") else 30)
+        horizon=today+timedelta(days=90 if kind in ("open_call","exhibition") else 45)
         # Exhibitions are active by their end date, not only by opening date.
         # An exhibition opened last month must not disappear while it is still running.
         if kind=="exhibition":

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 import datetime as _dt
 import json, os
+from collections import Counter
 from pathlib import Path
 from google.oauth2.service_account import Credentials
 from googleapiclient.discovery import build
 from verified_schedule import apply_verified_schedule
+from editor_queue import reason
 from sheet_editorial import capture_editor_overrides, apply_editor_overrides, snapshot_from_event
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -123,60 +125,21 @@ def main():
           if str(e.get("discovered_at","")).replace("-","").isdigit() else 0),
         e.get("date",""),e.get("time",""),e.get("title","")
     ))
-    # The old unreviewed backlog was archived on 2026-10-30. It must not
-    # reappear in the editor's working queue. Keep collecting new discoveries,
-    # but only expose promising recent candidates from vetted institutions.
-    def show_in_editor(e):
-        status=str(e.get("status", "")).strip()
-        if status == "approved":
-            return True
-        if status not in ("new", "check"):
-            return False
-        # Manually shortlisted items belong in the approval queue even if
-        # their discovery date predates a scheduled collector run.
-        if str(e.get("id","")).startswith("manual-weekly-"):
-            return True
-        # This is a hand-curated source, not the old automated backlog.
-        # Keep its unreviewed upcoming posts even if originally found in October.
-        if str(e.get("source", "")).strip().lower() == "соня go — события":
-            return bool(str(e.get("title", "")).strip() and str(e.get("date", "")).strip())
-        if str(e.get("discovered_at", "")) <= "2026-10-30":
-            return False
-        title=str(e.get("title", "")).strip().lower()
-        if len(title) < 12 or title in {
-            "мероприятия", "наши события", "новости", "государственный эрмитаж",
-            "музыка", "афиша", "события"
-        }:
-            return False
-        source=str(e.get("source", "")).lower()
-        trusted=(
-            "третьяковская", "русский музей", "росфото", "гараж", "центр зотов",
-            "манеж", "гэс-2", "школа дизайна", "простая школа", "музей az",
-            "музей архитектуры", "новая голландия", "открытые мастерские",
-            "масловка", "кгалерея", "kgallery", "фото департамент",
-            "фотодепартамент", "пушкинская-10", "музей современного искусства"
-        )
-        topical=(
-            "лекция", "мастер-класс", "наброс", "рисунок", "иллюстрац",
-            "фотограф", "книга", "зин", "график", "художник", "живопис",
-            "дизайн", "типограф", "плакат", "керамик", "резиденц",
-            "биеннале", "artist", "open call", "опен-колл"
-        )
-        if not any(s in source for s in trusted) and not any(t in title for t in topical):
-            return False
-        if any(s in title for s in ("детская", "для детей", "школьников", "семейная экскурсия")):
-            return False
-        categories=e.get("categories") or []
-        if isinstance(categories, str):
-            categories=[categories]
-        categories=" ".join(str(x).lower() for x in categories)
-        if "экскурсия" in categories and not any(
-            t in title for t in ("кураторская", "авторская", "с художником")
-        ):
-            return False
-        return True
-
-    sheet_events=[e for e in existing+fresh if show_in_editor(e)]
+    # Keep every approved row and every editorial override; put the
+    # actual moderation queue first rather than appending it after history.
+    exclusions = Counter()
+    pending, approved = [], []
+    for e in existing + fresh:
+        why = reason(e)
+        if why:
+            if e.get("status") in ("new", "check"):
+                exclusions[why] += 1
+            continue
+        (approved if e.get("status") == "approved" else pending).append(e)
+    pending.sort(key=lambda e: (priority.get(e.get("status"),9),
+                                e.get("date",""),e.get("time",""),e.get("title","")))
+    sheet_events = pending + approved
+    print(f"EDITOR_QUEUE pending={len(pending)} approved_history={len(approved)} excluded_pending={dict(exclusions)}")
     rows=[HEADERS]+[row_for_event(e) for e in sheet_events]
 
     DB.write_text(json.dumps(db,ensure_ascii=False,indent=2)+"\n","utf-8")

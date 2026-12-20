@@ -47,6 +47,8 @@ jobs:
           python-version: "3.12"
       - name: Install collector and Google dependencies
         run: pip install beautifulsoup4 requests certifi google-api-python-client google-auth
+      - name: Test collection and moderation regressions
+        run: python scripts/events/test_collection_to_sheet.py
       - name: Pull editor decisions before collection
         env:
           EVENTS_SHEET_ID: ${{ vars.EVENTS_SHEET_ID }}

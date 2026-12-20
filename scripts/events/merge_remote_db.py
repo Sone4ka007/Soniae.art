@@ -25,7 +25,7 @@ def canonical_url(v):
         p=urlsplit(str(v or "").strip())
         if not p.scheme or not p.netloc:
             return ""
-        return urlunsplit((p.scheme.lower(),p.netloc.lower(),p.path.rstrip("/"),"",""))
+        return urlunsplit((p.scheme.lower(),p.netloc.lower(),p.path.rstrip("/"),p.query,""))
     except Exception:
         return ""
 
@@ -68,22 +68,36 @@ def unique_map(events, key_fn):
 # Secondary identities protect editorial decisions when a source slightly changes
 # a title/date and therefore produces a new generated id. Shared museum landing
 # pages are deliberately ignored unless they identify exactly one remote record.
-remote_by_unique_url=unique_map(remote.get("events",[]), lambda e: canonical_url(e.get("url")))
-remote_by_unique_title_venue=unique_map(
-    remote.get("events",[]),
-    lambda e: (norm(e.get("title")), norm(e.get("venue") or e.get("source")))
-        if norm(e.get("title")) and norm(e.get("venue") or e.get("source")) else None
-)
+def occurrence_scope(e):
+    # A weekly lecture can repeat its title or even share the booking URL.
+    # A rejection/approval from an earlier date is not a decision about
+    # the next session. Exhibitions/open calls retain a stable identity.
+    scope=(e.get("city"), e.get("kind") or "event")
+    if scope[1]=="event":
+        scope += (e.get("date"), e.get("time") or "")
+    return scope
+
+def url_key(e):
+    u=canonical_url(e.get("url"))
+    return (occurrence_scope(e),u) if u else None
+
+def title_venue_key(e):
+    title=norm(e.get("title"))
+    venue=norm(e.get("venue") or e.get("source"))
+    return (occurrence_scope(e),title,venue) if title and venue else None
+
+remote_by_unique_url=unique_map(remote.get("events",[]),url_key)
+remote_by_unique_title_venue=unique_map(remote.get("events",[]),title_venue_key)
 
 def find_remote_match(e):
     rid=e.get("id")
     if rid and rid in remote_by_id:
         return remote_by_id[rid]
-    u=canonical_url(e.get("url"))
-    if u and u in remote_by_unique_url:
-        return remote_by_unique_url[u]
-    key=(norm(e.get("title")), norm(e.get("venue") or e.get("source")))
-    if all(key) and key in remote_by_unique_title_venue:
+    key=url_key(e)
+    if key and key in remote_by_unique_url:
+        return remote_by_unique_url[key]
+    key=title_venue_key(e)
+    if key and key in remote_by_unique_title_venue:
         return remote_by_unique_title_venue[key]
     return None
 
@@ -139,6 +153,12 @@ for generated_event in generated.get("events",[]):
         e["editor_overrides"]=combined_overrides
         apply_editor_overrides(e)
 
+    # Consume both technical identities so the old reviewed record is not
+    # appended again as an obsolete duplicate.
+    if old and old.get("id"):
+        seen.add(old["id"])
+    if rid:
+        seen.add(rid)
     merged.append(e)
     final_id=e.get("id")
     if final_id:

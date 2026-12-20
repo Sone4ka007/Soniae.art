@@ -125,10 +125,15 @@ def main():
             cats=e.get("categories") or []
             if not any(str(x).lower() in ("выставка","exhibition") for x in cats):
                 e["categories"]=list(cats)+["выставка"]
-        key=(e.get("date"),re.sub(r"\W+","",e.get("title","").lower()))
+        key=(e.get("city"), e.get("date"), e.get("time"), re.sub(r"\W+","",e.get("title","").lower()), re.sub(r"\W+","",str(e.get("venue") or e.get("source") or "").lower()))
         problems=[]
         if not re.fullmatch(r"20\d\d-\d\d-\d\d",e.get("date","")): problems.append("invalid_date")
-        if e.get("date","")[:4] != str(date.today().year): problems.append("wrong_year")
+        # A future event in January is valid in December. Check the actual date,
+        # not equality with the current calendar year.
+        try:
+            date.fromisoformat(str(e.get("date","")))
+        except (ValueError,TypeError):
+            if "invalid_date" not in problems: problems.append("invalid_date")
         if not str(e.get("url","")).startswith("http"): problems.append("no_primary_url")
         if key in seen: problems.append("possible_duplicate")
         else: seen[key]=e.get("id")

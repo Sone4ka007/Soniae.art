@@ -6,6 +6,8 @@ on:
     paths:
       - 'content/events.json'
       - 'content/events_time_verified.json'
+      - 'scripts/events/push_sheet.py'
+      - 'scripts/events/editor_queue.py'
       - '.github/workflows/events-sheet-sync.yml'
   workflow_dispatch:
     inputs:

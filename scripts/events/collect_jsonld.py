@@ -16,6 +16,7 @@ BROWSER_HEADERS = {
     "User-Agent": UA,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
     "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.8",
+    "Accept-Encoding": "identity",  # some origins advertise gzip but send plain HTML
     "Cache-Control": "no-cache",
     "Pragma": "no-cache",
     "Upgrade-Insecure-Requests": "1",
@@ -75,6 +76,15 @@ def stable_id(city, dt, title):
     digest = hashlib.sha1(title.encode("utf-8")).hexdigest()[:10]
     return f"{city}-{dt}-{digest}"
 
+def response_text(response):
+    # requests defaults text/html without an explicit HTTP charset to
+    # ISO-8859-1, which corrupts UTF-8 Cyrillic. Prefer a valid UTF-8
+    # payload; retain the site's declared/detected encoding otherwise.
+    try:
+        return response.content.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return response.content.decode(response.encoding or response.apparent_encoding or "utf-8", errors="replace")
+
 def fetch(url):
     last_error = None
     host = urlparse(url).netloc.lower()
@@ -96,8 +106,7 @@ def fetch(url):
                 r = requests.get(url, headers=retry_headers, timeout=30, allow_redirects=True)
             if r.status_code >= 400:
                 r.raise_for_status()
-            r.encoding = r.encoding or "utf-8"
-            return r.text
+            return response_text(r)
         except requests.exceptions.SSLError as exc:
             last_error = exc
             # Hermitage currently serves a certificate chain that fails in the
@@ -108,8 +117,7 @@ def fetch(url):
                     r = requests.get(url, headers=BROWSER_HEADERS, timeout=30,
                                      allow_redirects=True, verify=False)
                     r.raise_for_status()
-                    r.encoding = r.encoding or "utf-8"
-                    return r.text
+                    return response_text(r)
                 except Exception as fallback_exc:
                     last_error = fallback_exc
         except Exception as exc:
@@ -120,6 +128,12 @@ def fetch(url):
 
 def parse_date(text, require_year=True, default_year=None):
     t = clean(text).lower().replace("ё","е")
+    iso = re.search(r"(?<!\d)(20\d{2})-(\d{2})-(\d{2})(?!\d)", t)
+    if iso:
+        try:
+            return date(int(iso.group(1)), int(iso.group(2)), int(iso.group(3)))
+        except ValueError:
+            return None
     m = re.search(r"(?<!\d)(\d{1,2})[./](\d{1,2})[./](\d{2,4})(?!\d)", t)
     if m:
         y = int(m.group(3))
@@ -148,6 +162,9 @@ def parse_listing_date(text, today=None):
     """Parse compact museum listing dates without inventing a year for old posts."""
     today = today or date.today()
     t = clean(text).lower()
+    explicit = parse_date(t, require_year=True)
+    if explicit:
+        return explicit
     m = re.search(r"(?<!\d)(\d{1,2})[./](\d{1,2})(?![./\d])", t)
     if m:
         try:
@@ -159,7 +176,10 @@ def parse_listing_date(text, today=None):
             return d
         except ValueError:
             return None
-    return parse_date(t, require_year=False, default_year=today.year)
+    d = parse_date(t, require_year=False, default_year=today.year)
+    if d and today.month >= 11 and d.month <= 2 and d < today - timedelta(days=45):
+        d = d.replace(year=today.year + 1)
+    return d
 
 def parse_deadline(text):
     d=parse_date(text,require_year=True)
@@ -725,6 +745,12 @@ def extract_event_links(html, src):
         elif is_exhibition:
             start_dt,end_dt=parse_exhibition_range(dtext)
             dt=start_dt or parse_date(dtext,require_year=True)
+        elif "rusmuseum.ru" in host and path_low.startswith("/lectures/"):
+            # Official lecture pages show the dated session next to the heading.
+            heading=dsoup.find("h1")
+            scoped=clean(heading.parent.get_text(" ",strip=True))[:1500] if heading and heading.parent else ""
+            dt=parse_date(scoped,require_year=True) or parse_date(context,require_year=True) or parse_date(dtext,require_year=True)
+            is_exhibition=False
         elif "brodsky.online" in host:
             # The museum publishes event dates as "15.10, чт • 19:30" without a year.
             # Read the event heading/date block, not unrelated dates in the footer.
@@ -749,7 +775,7 @@ def extract_event_links(html, src):
         tm=parse_event_page_time(schedule_text,host) if "tretyakov" in host else parse_event_page_time(context,host)
         price,price_text=parse_price(context[:1200] if (is_az or is_winzavod) else dtext)
         reg=bool(re.search(r"регистрац|зарегистр|купить билет",context[:1400] if (is_az or is_winzavod) else dtext,re.I)) or None
-        cat=event_category(context[:1800])
+        cat="лекция" if "rusmuseum.ru" in host and path_low.startswith("/lectures/") else event_category(context[:1800])
         desc=""
         # Russian Museum exhibition pages have a reliable "О выставке" section.
         # Prefer it over generic paragraph scraping, which otherwise reaches the legal footer.
@@ -1329,12 +1355,43 @@ def extract_zotov(html, src):
 
     for a in soup.find_all("a",href=True):
         raw=clean(a.get_text(" ",strip=True))
-        if not raw or len(raw)<8:
-            continue
         full=urljoin(src["url"],a.get("href",""))
+        if not raw or len(raw)<4:
+            continue
         if urlparse(full).netloc and not urlparse(full).netloc.endswith("centrezotov.ru"):
             # Ticket links are not event cards.
             continue
+
+        # The newer listing separates the date and title into sibling
+        # elements and prepends a status badge. Only use a small card whose
+        # event-detail link is unique, never an entire listing container.
+        detail_path=urlparse(full).path.rstrip("/")
+        if detail_path.startswith("/events/"):
+            date_time_pattern=r"(\d{1,2}\.\d{1,2}\.\d{2,4})\s*(?:/\s*)?(\d{1,2}:\d{2})"
+            fallback_added=False
+            for node in [a, *list(a.parents)[:4]]:
+                candidate=clean(node.get_text(" ",strip=True))
+                if len(candidate)>700:
+                    break
+                matches=list(re.finditer(date_time_pattern,candidate))
+                detail_links={urlparse(urljoin(src["url"],link.get("href",""))).path.rstrip("/")
+                              for link in node.find_all("a",href=True)
+                              if urlparse(urljoin(src["url"],link.get("href",""))).path.startswith("/events/")}
+                if len(detail_links - {detail_path}) or len(matches)!=1 or re.search(r"\d{2}\.\d{2}\.\d{2,4}\s*(?:и|,|[-–—])",candidate):
+                    continue
+                m=matches[0]
+                tail=candidate[m.end():].strip()
+                cat=next((name for name in category_names if tail.lower().startswith(name)),"")
+                if not cat:
+                    continue
+                title=tail[len(cat):].strip()
+                title=re.split(r"\s+(?:Купить билет(?:ы)?|Зарегистрироваться|Подробнее)\b",title,1,flags=re.I)[0].strip()
+                if len(title)>=4:
+                    add_one(parse_date(m.group(1),True),m.group(2),cat,title,full,candidate)
+                    fallback_added=True
+                    break
+            if fallback_added:
+                continue
 
         # Standard cards: 24.09.26 / 19:30 Лекция Название
         m=re.match(r"^(\d{1,2}\.\d{1,2}\.\d{2,4})\s*/\s*(\d{1,2}:\d{2})\s+(.+)$",raw)
@@ -1401,6 +1458,42 @@ def extract_zotov(html, src):
                     continue
                 add_one(dt,m.group(2),cat,rest,full,raw)
 
+    if not out:
+        detail_urls=[]
+        for a in soup.find_all("a",href=True):
+            full=urljoin(src["url"],a["href"])
+            p=urlparse(full)
+            if p.netloc.endswith("centrezotov.ru") and p.path.rstrip("/").startswith("/events/") and full not in detail_urls:
+                detail_urls.append(full)
+        def from_detail(full):
+            try:
+                dsoup=BeautifulSoup(fetch(full),"html.parser")
+            except Exception:
+                return None
+            heading=dsoup.find("h1")
+            if not heading:
+                return None
+            title=clean(heading.get_text(" ",strip=True))
+            if title.lower() in SKIP_TITLES or title.lower() in ("события","программа"):
+                return None
+            # The official event page repeats the date and time close to h1.
+            # Do not borrow the date from the related events footer.
+            for node in list(heading.parents)[:4]:
+                text=clean(node.get_text(" ",strip=True))
+                if len(text)>1600:
+                    break
+                dates=set(re.findall(r"(?<!\d)(\d{1,2}\.\d{1,2}\.\d{2,4})\s*(?:/\s*)?(\d{1,2}:\d{2})",text))
+                if len(dates)!=1:
+                    continue
+                ds,tm=next(iter(dates))
+                cat=event_category(text)
+                if cat:
+                    return parse_date(ds,True),tm,cat,title,full,text
+            return None
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for value in pool.map(from_detail,detail_urls[:50]):
+                if value:
+                    add_one(*value)
     return out
 
 
@@ -1734,6 +1827,40 @@ def extract_ges2(src, days=31):
             out.append(ev)
     return out
 
+def collect_source(src):
+    adapter=src.get("adapter","")
+    if adapter=="ges2":
+        return extract_ges2(src)
+    html=fetch(src["url"])
+    candidates=extract_jsonld(html,src)
+    if adapter.startswith("sketch_"):
+        from sketch_sources import extract as extract_sketch
+        candidates=extract_sketch(html,src,make_event,parse_price)
+    elif adapter=="hse":
+        candidates.extend(extract_hse(html,src))
+    elif adapter=="rusimp":
+        candidates.extend(extract_rusimp(html,src))
+    elif adapter=="rnb":
+        candidates.extend(extract_rnb(html,src))
+    elif adapter=="event_links":
+        candidates.extend(extract_event_links(html,src))
+    elif adapter=="single_event_page":
+        candidates.extend(extract_single_event_page(html,src))
+    elif adapter=="zotov":
+        candidates.extend(extract_zotov(html,src))
+    elif adapter=="mamm":
+        candidates.extend(extract_mamm(html,src))
+    elif adapter=="design_mate":
+        candidates.extend(extract_design_mate(html,src))
+    elif adapter=="open_call_listing":
+        candidates.extend(extract_open_call_listing(html,src))
+    elif adapter=="telegram_digest":
+        candidates.extend(extract_telegram_digest(html,src))
+    elif adapter=="telegram_channel_events":
+        candidates.extend(extract_telegram_channel_events(html,src))
+
+    return candidates
+
 def main():
     cfg=load_json(SOURCES,{"sources":[]})
     db=load_json(DB,{"schema_version":1,"events":[]})
@@ -1772,66 +1899,28 @@ def main():
             src["href_contains"] = ["/events/archive/" if re.fullmatch(r"/events/archive/\d{4}/", p) else p for p in src.get("href_contains", [])]
         adapter=src.get("adapter","")
         candidates=[]
-        if adapter=="ges2":
-            candidates=extract_ges2(src)
-        else:
+        successful_attempt=False
+        for url in dict.fromkeys([src["url"], *src.get("fallback_urls",[])]):
+            attempt_src=dict(src,url=url)
             try:
-                html=fetch(src["url"])
-            except Exception as e:
-                print(f"WARN {src['name']}: {e}",file=sys.stderr)
-                html = None
-                for fallback_url in src.get("fallback_urls", []):
-                    try:
-                        html = fetch(fallback_url)
-                        src["url"] = fallback_url
-                        break
-                    except Exception as fallback_exc:
-                        print(f"WARN {src['name']} fallback {fallback_url}: {fallback_exc}", file=sys.stderr)
-                if html is None:
-                    continue
-            candidates.extend(extract_jsonld(html,src))
-            if adapter.startswith("sketch_"):
-                from sketch_sources import extract as extract_sketch
-                try:
-                    candidates = extract_sketch(html, src, make_event, parse_price)
-                except Exception as exc:
-                    print(f"WARN {src['name']}: {exc}", file=sys.stderr)
-                    candidates = []
-                    for fallback_url in src.get("fallback_urls", []):
-                        try:
-                            candidates = extract_sketch(fetch(fallback_url), src, make_event, parse_price)
-                            print(f"FALLBACK {src['name']}: {fallback_url} candidates={len(candidates)}")
-                            if candidates:
-                                break
-                        except Exception as fallback_exc:
-                            print(f"WARN {src['name']} fallback {fallback_url}: {fallback_exc}", file=sys.stderr)
-            elif adapter=="hse":
-                candidates.extend(extract_hse(html,src))
-            elif adapter=="rusimp":
-                candidates.extend(extract_rusimp(html,src))
-            elif adapter=="rnb":
-                candidates.extend(extract_rnb(html,src))
-            elif adapter=="event_links":
-                candidates.extend(extract_event_links(html,src))
-            elif adapter=="single_event_page":
-                candidates.extend(extract_single_event_page(html,src))
-            elif adapter=="zotov":
-                candidates.extend(extract_zotov(html,src))
-            elif adapter=="mamm":
-                candidates.extend(extract_mamm(html,src))
-            elif adapter=="design_mate":
-                candidates.extend(extract_design_mate(html,src))
-            elif adapter=="open_call_listing":
-                candidates.extend(extract_open_call_listing(html,src))
-            elif adapter=="telegram_digest":
-                candidates.extend(extract_telegram_digest(html,src))
-            elif adapter=="telegram_channel_events":
-                candidates.extend(extract_telegram_channel_events(html,src))
-
+                candidates=collect_source(attempt_src)
+                successful_attempt=True
+            except Exception as exc:
+                print(f"WARN {src['name']} {url}: {exc}",file=sys.stderr)
+                continue
+            if candidates:
+                if url!=src["url"]:
+                    print(f"FALLBACK {src['name']}: {url} candidates={len(candidates)}")
+                src=attempt_src
+                break
+        if not successful_attempt:
+            print(f"FAILED_SOURCE {src['name']}: all configured URLs failed",file=sys.stderr)
+        source_filtered=0
         source_added=0
         for n in candidates:
             from quality_gate import exclusion_reason
             if exclusion_reason(n):
+                source_filtered+=1
                 continue
             occ=(n.get("city"),n.get("date"),str(n.get("url","")).strip().lower(),
                  re.sub(r"\W+","",str(n.get("title","")).lower()))
@@ -1841,10 +1930,10 @@ def main():
             # Do not use this shortcut for a source's shared listing URL.
             n_url=str(n.get("url","")).strip().lower()
             src_url=str(src.get("url","")).strip().lower()
-            if not old_id and n_url and n_url != src_url and not adapter.startswith("sketch_"):
+            if not old_id and n_url and n_url != src_url and not adapter.startswith("sketch_") and not src.get("split_programs"):
                 old_id=url_date_index.get((n.get("city"),n.get("date"),n_url))
             host=urlparse(n_url).netloc.lower() if n_url else ""
-            if not old_id and (n.get("kind")=="exhibition" or "rgub.ru" in host):
+            if not old_id and n.get("kind")=="exhibition":
                 matches=[e for e in existing.values() if e.get("city")==n.get("city") and str(e.get("url","")).strip().lower()==n_url]
                 if matches:
                     matches.sort(key=lambda e:(e.get("status")!="approved",e.get("date","")))
@@ -1853,7 +1942,7 @@ def main():
             # from page chrome. Match their existing approved records by stable
             # detail URL + title so a corrected scrape repairs facts instead of
             # creating a duplicate candidate.
-            if not old_id and n_url and any(h in host for h in ("winzavod.ru","museum-az.com","rgub.ru")):
+            if not old_id and n.get("kind")=="exhibition" and n_url and any(h in host for h in ("winzavod.ru","museum-az.com","rgub.ru")):
                 old_id=url_title_index.get((
                     n.get("city"),n_url,re.sub(r"\W+","",str(n.get("title","")).lower())
                 ))
@@ -1880,7 +1969,7 @@ def main():
                     url_title_index[(n.get("city"),n_url,re.sub(r"\W+","",str(n.get("title","")).lower()))]=n["id"]
                 found+=1
                 source_added+=1
-        print(f"SOURCE {src['name']}: candidates={len(candidates)} new={source_added} adapter={adapter} url={src['url']}")
+        print(f"SOURCE {src['name']}: candidates={len(candidates)} new={source_added} filtered={source_filtered} adapter={adapter} url={src['url']}")
         if not candidates:
             print(f"EMPTY_SOURCE {src['name']}: adapter={adapter} url={src['url']} (inspect listing links, date format, or blocked fetch)",file=sys.stderr)
 

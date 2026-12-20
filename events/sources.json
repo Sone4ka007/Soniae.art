@@ -150,14 +150,24 @@
     {
       "name": "ММОМА — события",
       "city": "moscow",
-      "url": "https://mmoma.ru/visit/events",
+      "url": "https://mmoma.ru/now",
       "venue": "ММОМА",
       "adapter": "event_links",
       "href_contains": [
-        "/visit/events/"
+        "/visit/events/",
+        "/learn/lectures/"
       ],
       "max_detail_pages": 40,
-      "detail_workers": 8
+      "detail_workers": 8,
+      "exclude_paths": [
+        "/visit/events/",
+        "/visit/events",
+        "/learn/lectures/",
+        "/learn/lectures"
+      ],
+      "fallback_urls": [
+        "https://mmoma.ru/visit/events"
+      ]
     },
     {
       "name": "ММОМА — выставки",
@@ -343,19 +353,21 @@
     {
       "name": "Русский музей — лекторий",
       "city": "spb",
-      "url": "https://rusmuseum.ru/pages/lecture/",
+      "url": "https://rusmuseum.ru/lectures/",
       "venue": "Лекторий Русского музея",
       "adapter": "event_links",
       "href_contains": [
-        "/pages/lecture/",
-        "/events/",
-        "/news/"
+        "/lectures/"
       ],
       "exclude_paths": [
-        "/pages/lecture/"
+        "/lectures/",
+        "/lectures"
       ],
       "max_detail_pages": 60,
-      "detail_workers": 8
+      "detail_workers": 8,
+      "fallback_urls": [
+        "https://rusmuseum.ru/pages/lecture/"
+      ]
     },
     {
       "name": "Библиотека им. Н. А. Некрасова",

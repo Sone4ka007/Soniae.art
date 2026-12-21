@@ -39192,7 +39192,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39218,7 +39218,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41870,7 +41870,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41897,7 +41897,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50245,7 +50245,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50262,7 +50262,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52531,14 +52531,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56122,7 +56124,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58037,7 +58039,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -79616,7 +79618,7 @@
       "title": "Алексей Азаров Delirium",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 3500,
+      "price": 0,
       "price_text": "Бесплатно",
       "registration": false,
       "categories": [
@@ -79916,7 +79918,7 @@
       "title": "Коллективная выставка Хотелки под лапником",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 12000,
+      "price": 0,
       "price_text": "Бесплатно",
       "registration": false,
       "categories": [
@@ -90840,7 +90842,7 @@
       "address": "",
       "price": 0,
       "price_text": "Бесплатно",
-      "registration": null,
+      "registration": false,
       "categories": [
         "диалог"
       ],
@@ -90854,7 +90856,14 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-22-ed99744b44",
@@ -91178,7 +91187,7 @@
       "address": "",
       "price": 750,
       "price_text": "750 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "наброски"
       ],
@@ -91192,7 +91201,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-22-91c3c05e64",
@@ -95690,7 +95708,13 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-26-fd86a3686b",
@@ -95720,43 +95744,6 @@
       "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
-    },
-    {
-      "id": "spb-2026-12-26-378b993b6a",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-26",
-      "time": "13:00",
-      "title": "Лекция «Рождество в польской традиции» / События на TimePad.ru",
-      "venue": "Открытая гостиная",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "Рождество в Польше можно назвать самым важным и любимым праздником в году. Люди готовятся к нему заблаговременно и очень тщательно. Наша лекция будет посвящена разбору рождественских традиций и обычаев в Польше. - какие блюда готовят на Рождество в каждом польском доме; - кто на самом деле приносит подарки детям на Рождество; - зачем оставляют одно пустое место за праздничным столом; - какие рождественские песни существуют в польской традиции. Ведущая — Кленская Ирина, лингвист-преподаватель иностранных языков и культур.",
-      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364746/",
-      "source": "Открытая гостиная — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-16",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-26-0745347de9",
@@ -95833,6 +95820,43 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-19"
+    },
+    {
+      "id": "spb-2026-12-26-378b993b6a",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "13:00",
+      "title": "Проверка браузера перед переходом на otkrytaya-gostinaya.timepad.ru",
+      "venue": "Открытая гостиная",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": false,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Рождество в Польше можно назвать самым важным и любимым праздником в году. Люди готовятся к нему заблаговременно и очень тщательно. Наша лекция будет посвящена разбору рождественских традиций и обычаев в Польше. - какие блюда готовят на Рождество в каждом польском доме; - кто на самом деле приносит подарки детям на Рождество; - зачем оставляют одно пустое место за праздничным столом; - какие рождественские песни существуют в польской традиции. Ведущая — Кленская Ирина, лингвист-преподаватель иностранных языков и культур.",
+      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364746/",
+      "source": "Открытая гостиная — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-16",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-26-0b5892a534",
@@ -96623,7 +96647,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-c6b639089f",
@@ -98017,7 +98043,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "За привычными образами «Смешариков» и успехами студии «Пилот» стоит он — Анатолий Прохоров. Руководитель, наставник и друг. Фильм «Сократ в мультипликации» — это попытка рассказать о нём не только как о профессионале, но и как о человеке. В фильмы вы услышите истории о совместной работе и дружбе с Прохоровым от режиссёров, сценаристов и музыкантов. Через их воспоминания раскроется личность того, кто стоял у истоков важных анимационных проектов. Приходите в Библиотеку Комиксов на премьеру фильма, чтобы познакомиться с Анатолием Прохоровым по-настоящему.",
       "url": "https://comix-library.timepad.ru/event/4365787/",
@@ -98029,7 +98055,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-28-9b24156626",
@@ -98306,36 +98341,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "spb-2026-12-29-378b993b6a",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "18:00",
-      "title": "Лекция «Рождество в европейской культуре: странные, забавные и страшные персонажи и традиции» / События на TimePad.ru",
-      "venue": "Открытая гостиная",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "На этой лекции мы продолжим разбираться в истории одного из самых значимых праздников западной культуры и убедимся сами, насколько многогранными, неожиданными и даже пугающими могут быть связанные с ним обычаи. Нам предстоит выяснить, при чём же здесь козлы и черти, что там было в Древнем Риме, кто приносит детям подарки (нет, это не Санта-Клаус), что у него за странный спутник, почему в рождественских традициях зачастую так мало библейского и так много откровенно обескураживающего, что нужно делать, чтобы был хороший урожай, где на Рождество можно повстречаться с котиком и почему эта встреча",
-      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364271/",
-      "source": "Открытая гостиная — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-18",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "spb-2026-12-29-4f5cb4bff0",
       "status": "rejected",
       "kind": "event",
@@ -98372,6 +98377,36 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "spb-2026-12-29-378b993b6a",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "title": "Проверка браузера перед переходом на otkrytaya-gostinaya.timepad.ru",
+      "venue": "Открытая гостиная",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "На этой лекции мы продолжим разбираться в истории одного из самых значимых праздников западной культуры и убедимся сами, насколько многогранными, неожиданными и даже пугающими могут быть связанные с ним обычаи. Нам предстоит выяснить, при чём же здесь козлы и черти, что там было в Древнем Риме, кто приносит детям подарки (нет, это не Санта-Клаус), что у него за странный спутник, почему в рождественских традициях зачастую так мало библейского и так много откровенно обескураживающего, что нужно делать, чтобы был хороший урожай, где на Рождество можно повстречаться с котиком и почему эта встреча",
+      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364271/",
+      "source": "Открытая гостиная — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-18",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-2e4a55f395",
@@ -100373,7 +100408,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "мастер-класс"
       ],
@@ -100387,7 +100422,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-dp-bosch",
@@ -101168,7 +101212,15 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-10-62ed13514d",
@@ -104092,7 +104144,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -104106,7 +104158,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-25-b49c69acb6",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "events": [
     {
       "id": "moscow-2024-08-01-65a88e0e64",
@@ -412,7 +412,7 @@
       "review_reason": "",
       "discovered_at": "2026-12-20",
       "start_date": "2026-04-30",
-      "end_date": "2027-01-11",
+      "end_date": "2027-01-25",
       "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
@@ -464,7 +464,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-05-08-2012cffb16",
@@ -489,7 +491,7 @@
       "review_reason": "",
       "discovered_at": "2026-12-20",
       "start_date": "2026-05-08",
-      "end_date": "2027-01-11",
+      "end_date": "2027-01-25",
       "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
@@ -2086,7 +2088,8 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-09-23-be2f28b6b4",
@@ -35935,7 +35938,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-10-20-061819e03c",
@@ -39179,7 +39184,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39205,7 +39210,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41857,7 +41862,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41884,7 +41889,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50232,7 +50237,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50249,7 +50254,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52516,14 +52521,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56107,7 +56114,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58022,7 +58029,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -65950,7 +65957,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-11-18-c6d5f947cc",
@@ -73751,7 +73760,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-11-27-2810533d6e",
@@ -78122,7 +78133,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2025-12-04-7daa2bd5e7",
@@ -79893,7 +79906,7 @@
       "title": "Коллективная выставка Хотелки под лапником",
       "venue": "ЦСИ Винзавод",
       "address": "",
-      "price": 12000,
+      "price": 3500,
       "price_text": "Бесплатно",
       "registration": false,
       "categories": [
@@ -80338,7 +80351,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-09-be93e1d577",
@@ -89914,6 +89929,32 @@
       "ticket_required": false
     },
     {
+      "id": "spb-2026-12-21-5995f84169",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-21",
+      "time": "",
+      "title": "Государственный Эрмитаж",
+      "venue": "Государственный Эрмитаж",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
+      "source": "Государственный Эрмитаж — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-21",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "title": "Искусство печатной иллюстрации: из коллекций Дома Романовых",
       "status": "approved",
       "date": "2026-12-21",
@@ -90685,6 +90726,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-club-photographer",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "title": "Творческий вечер фотографа Михаила Михальчука. МНОГОПОРТРЕТ. Тишина внутри хаоса.",
+      "url": "https://openklub.ru/events/386c7d1f-8ddf-470b-98e5-e59f3202834d",
+      "source": "Открытый клуб — лекции и встречи",
+      "venue": "Галерея «Открытый клуб»",
+      "address": "Москва, Спиридоновка, 9/2",
+      "description": "Встреча о многолетнем фотопроекте, портретах и творческом методе автора.",
+      "categories": [
+        "встреча"
+      ],
+      "registration": null,
+      "price": 0,
+      "price_text": "Бесплатно",
+      "price_type": "free",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": ""
+    },
+    {
       "id": "moscow-2026-12-22-ed99744b44",
       "status": "new",
       "kind": "event",
@@ -90733,7 +90802,7 @@
       "address": "",
       "price": 0,
       "price_text": "Бесплатно",
-      "registration": null,
+      "registration": false,
       "categories": [
         "мастер-класс"
       ],
@@ -90749,7 +90818,14 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2026-12-22-64a75e002a",
@@ -90932,7 +91008,7 @@
       "address": "",
       "price": 0,
       "price_text": "Бесплатно",
-      "registration": null,
+      "registration": false,
       "categories": [
         "встреча"
       ],
@@ -90948,7 +91024,14 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-22-3c0d8a74c0",
@@ -91214,7 +91297,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-20"
+      "availability_checked_at": "2026-12-21"
     },
     {
       "id": "moscow-2026-12-22-b046b5f18c",
@@ -91448,7 +91531,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-20",
+      "availability_checked_at": "2026-12-21",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -91517,6 +91600,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-22-d793f92625",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "title": "Лекция «Живопись Пскова XIV – начала XV века»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №15 «Древнерусская живопись XIV – начала XV века. «Вторая встреча с Византией». 17 ноября 2026 – 29 декабря 2026 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-zhivopis-pskova-xiv-nachala-xv-vekov-12-2026/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-22-4d10a2d654-1900",
@@ -91694,6 +91805,36 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-pr-rebus",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-22",
+      "time": "19:30",
+      "title": "Ребус в Средние века. Михаил Майзульс",
+      "url": "https://www.pryamaya.ru/mihail_majzul_s_rebus_v_srednie_veka_22_12_2026",
+      "source": "Лекторий «Прямая речь» — искусство",
+      "venue": "Лекторий «Прямая речь»",
+      "address": "Москва, Ермолаевский переулок, 25",
+      "description": "Практическая лекция о чтении средневековых визуальных загадок.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": null,
+      "price_text": "",
+      "price_type": "unknown",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
     },
     {
       "id": "moscow-2026-12-22-b57d697c0d",
@@ -92198,7 +92339,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-20",
+      "availability_checked_at": "2026-12-21",
       "editor_overrides": {
         "telegram_include": false,
         "instagram_include": false,
@@ -92450,7 +92591,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "встреча"
       ],
@@ -92466,7 +92607,42 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
+    },
+    {
+      "id": "moscow-2026-12-23-c9c133ce97",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-23",
+      "time": "18:45",
+      "title": "Встреча Английского литературного клуба в Светловке / English Literature Club in Svetlovka",
+      "venue": "Библиотека им. М. А. Светлова",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "встреча"
+      ],
+      "description": "«Величайший дар» (1943) — трогательный, но в то же время заставляющий задуматься рождественский рассказ о ценности человеческой жизни, важности человеческих связей и значении самых обычных, на первый взгляд ничем не примечательных вещей.",
+      "url": "https://www.svetlovka.ru/events/other/vstrecha-angliyskogo-literaturnogo-klubba-v-svetlovke-english-literature-club-in-svetlovka/",
+      "source": "Светловка — лекции и встречи",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-21",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-23-a72cb3d2ce",
@@ -92574,6 +92750,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-23-c7864eb747",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-23",
+      "time": "19:00",
+      "title": "Лекция «Пётр I и его окружение»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №12 «Русская история в шедеврах Третьяковской галереи». 11 ноября 2026 – 28 апреля 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-pyetr-i-i-ego-okruzhenie-12-2026/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-23-89d40f1668",
       "status": "rejected",
       "kind": "event",
@@ -92599,7 +92803,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-20",
+      "availability_checked_at": "2026-12-21",
       "editor_overrides": {
         "telegram_include": false,
         "instagram_include": false,
@@ -93069,8 +93273,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -93086,7 +93290,7 @@
       "address": "",
       "price": 0,
       "price_text": "Бесплатно",
-      "registration": null,
+      "registration": false,
       "categories": [
         "встреча"
       ],
@@ -93102,7 +93306,14 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-24-e9297ac0e7",
@@ -93184,7 +93395,7 @@
       "address": "",
       "price": 350,
       "price_text": "350 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "мастер-класс"
       ],
@@ -93200,7 +93411,14 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-24-734741274c",
@@ -93657,6 +93875,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2026-12-24-d2e78d756a",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "title": "Книжный клуб, посвященный обсуждению литературы русской эмиграции. Нина Берберова «Маленькая девочка»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "игра"
+      ],
+      "description": "24 декабря 2026 года в 19 часов приглашаем на очередную встречу книжного клуба, посвященного обсуждению литературы русской эмиграции. Что такое русское зарубежье? Казалось бы, это парадоксальное словосочетание изучено вдоль и поперек: миллионы лекций и семинаров, тысячи конференций, сотни статей, десятки диссертаций.",
+      "url": "https://www.domrz.ru/event/70009_knizhnyy_klub_posvyashchennyy_obsuzhdeniyu_literatury_russkoy_emigratsii_nina_berberova_malenkaya_de/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-21",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21"
+    },
+    {
       "id": "spb-2026-12-24-26b2709e7b",
       "status": "approved",
       "kind": "event",
@@ -93730,6 +93976,64 @@
       "reviewed_at": "2026-12-20"
     },
     {
+      "id": "manual-weekly-talks-dp-klimt",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "title": "Рождество в стиле модерн: Климт, золото и игристое",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/rozhdestvo-v-stile-modern-klimt-zoloto-i-igristoe/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "Москва, Старая Басманная, 15Ас4",
+      "description": "Венский модерн, Климт и рождественская графика эпохи Belle Époque.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 2700,
+      "price_text": "2700 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
+      "id": "manual-weekly-talks-club-gryaznova",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "title": "Традиционная новогодняя лекция Елены Грязновой",
+      "url": "https://openklub.ru/events/44df1d7d-a587-4d43-bd66-ac8da67ec63a",
+      "source": "Открытый клуб — лекции и встречи",
+      "venue": "Галерея «Открытый клуб»",
+      "address": "Москва, Спиридоновка, 9/2",
+      "description": "Советские новогодние открытки, плакаты и художественная культура 1930–1980-х годов.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 500,
+      "price_text": "500 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": ""
+    },
+    {
       "id": "spb-2026-12-24-e148efc95a",
       "status": "rejected",
       "kind": "event",
@@ -93766,6 +94070,34 @@
       "time_verification": "verified",
       "time_evidence": "24.09.2026 в 19:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00"
+    },
+    {
+      "id": "spb-2026-12-24-4f8ad480e4",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "title": "лекция",
+      "venue": "Открытые мастерские",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "ЖЕНСКИЙ ОБРАЗ В КИНЕМАТОГРАФЕ ЦЕНТРАЛЬНОЙ АЗИИ Приглашаем в Открытые мастерские на лекцию Александры Быстровой «Женский образ в кинематографе Центральной Азии: от комсомолок до героини нового времени». Может ли судьба экранной героини рассказать об истории целого региона? Женский образ в кинематографе Центральной Азии поистине является уникальным культурным феноменом, так как в нём соединились традиции, советское наследие и религия, что позволило создать образы, которые и в наши дни являются образцами для целых поколений.",
+      "url": "https://otkrytye--masterskie.timepad.ru/event/4340396/",
+      "source": "Открытые мастерские — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-21",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-24-394fe3d4b9",
@@ -93909,6 +94241,36 @@
       "instagram_include": false
     },
     {
+      "id": "manual-weekly-talks-pr-greco",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "title": "Рождество с Эль Греко и Рубенсом. Татьяна Пигарёва",
+      "url": "https://www.pryamaya.ru/tat_ana_pigareva_rozdestvo_s_el_greko_i_rubensom_24_12_26",
+      "source": "Лекторий «Прямая речь» — искусство",
+      "venue": "Лекторий «Прямая речь»",
+      "address": "Москва, Ермолаевский переулок, 25",
+      "description": "Как великие художники изображали Рождество.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": null,
+      "price_text": "",
+      "price_type": "unknown",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
       "id": "moscow-2026-12-24-c2fc46dd55",
       "status": "new",
       "kind": "event",
@@ -93968,8 +94330,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-08"
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21"
     },
     {
       "id": "russia-2026-12-25-5748272491",
@@ -94316,7 +94678,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-20"
+      "availability_checked_at": "2026-12-21"
     },
     {
       "id": "moscow-2026-12-25-38ff5b71c2",
@@ -94660,8 +95022,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-08",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
@@ -94841,8 +95203,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-08"
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21"
     },
     {
       "id": "spb-2026-12-26-80ffa23286",
@@ -95792,6 +96154,64 @@
       "availability_checked_at": ""
     },
     {
+      "id": "manual-weekly-talks-tg-vasnetsov-skazki",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "title": "Лекция «Что мы видим, когда смотрим» по циклу сказочных картин «Поэма семи сказок»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-chto-my-vidim-kogda-smotrim-po-tsiklu-skazochnykh-kartin-poema-semi-skazok/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Музей Виктора Васнецова",
+      "address": "Москва, переулок Васнецова, 13",
+      "description": "Людмила Фёдорова о сказочных картинах Виктора Васнецова.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": null,
+      "price_text": "",
+      "price_type": "unknown",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
+      "id": "moscow-2026-12-26-75a66a06e2",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "title": "Лекция «Что мы видим, когда смотрим» по циклу сказочных картин «Поэма семи сказок»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция из цикла «Поэма семи сказок» Виктора Васнецова. Продолжительность – 60 минут. Лекция проходит в мастерской, музей Виктора Васнецова. В стоимость билета входит самостоятельный осмотр экспозиции музея до начала лекции (рекомендуемое время 16:15–17:00).",
+      "url": "http://www.tretyakovgallery.ru/events/o/lektsiya-chto-my-vidim-kogda-smotrim-po-tsiklu-skazochnykh-kartin-poema-semi-skazok/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "possible_duplicate",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-26-ad39c6ff26",
       "status": "new",
       "kind": "event",
@@ -95849,6 +96269,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "moscow-2026-12-26-c6b639089f",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "title": "Перформанс «Чудесным образом» от театра «Можно»",
+      "venue": "Библиотека им. М. А. Светлова",
+      "address": "",
+      "price": 400,
+      "price_text": "400 ₽",
+      "registration": true,
+      "categories": [
+        "перформанс"
+      ],
+      "description": "",
+      "url": "https://www.svetlovka.ru/events/other/perfomans-chudesnym-obrazom-ot-teatra-mozhno/",
+      "source": "Светловка — лекции и встречи",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-27-dd93b8c277",
       "status": "new",
       "kind": "event",
@@ -95882,34 +96330,6 @@
       },
       "telegram_include": false,
       "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-27-8e004b1b65",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-27",
-      "time": "",
-      "title": "Да, целых три дня! За это время можно успеть:",
-      "venue": "Библиотека Маяковского",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "— сдать задержанные книги без денежной компенсации; — сделать это на любой из площадок (даже если брали на другой); — списать компенсацию, если вы уже вернули издания; — начать составлять список чтения на 2027 год и взять новые книги со спокойной душой. Адреса и режим работы отделов Маяковки можно Ждём в гости вас (и книги!) Записывайте даты и пересылайте этот пост друзьям, чтобы не забыть",
-      "url": "https://pl.spb.ru/contacts/addresses/",
-      "source": "Библиотека Маяковского — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-04",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -96200,6 +96620,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-27-8e004b1b65",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "title": "Название требует проверки",
+      "venue": "Библиотека Маяковского",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "А ещё мы подготовили небольшую праздничную программу для читателей в отделении на набережной Фонтанки, 44: Адреса и режим работы отделов Маяковки можно",
+      "url": "https://pl.spb.ru/contacts/addresses/",
+      "source": "Библиотека Маяковского — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source, invalid_title_from_description",
+      "discovered_at": "2026-12-04",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
       "id": "moscow-2026-12-27-422be2d050",
       "status": "rejected",
       "kind": "event",
@@ -96441,8 +96889,8 @@
       "price_text": "2 500 ₽, нужен билет",
       "price_type": "paid",
       "registration": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21",
       "categories": [
         "печатная графика",
         "линогравюра",
@@ -96705,6 +97153,36 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-dp-star",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Новогодняя лекция «От Вифлеемской звезды до советской ёлки: путешествие праздника в искусстве»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/ot-vifleemskoy-zvezdy-do-sovetskoy-yelki-puteshestvie-prazdnika-v-iskusstve/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "Москва, Старая Басманная, 15Ас4",
+      "description": "Как европейская и русская живопись изображала зимние праздники.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 1600,
+      "price_text": "1600 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "spb-2026-12-27-e4cb45c21d",
@@ -97278,8 +97756,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-08"
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21"
     },
     {
       "id": "moscow-2026-12-29-91c3c05e64",
@@ -97512,6 +97990,64 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-tg-icon-dec",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "Лекция «Иконопись среднерусских княжеств XIV–XV веков»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-ikonopis-srednerusskikh-knyazhestv-xiv-xv-vekov-12-2026/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "История иконописи среднерусских художественных центров.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
+      "id": "moscow-2026-12-29-fbe64d6f16",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "Лекция «Иконопись среднерусских княжеств XIV–XV веков»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №15 «Древнерусская живопись XIV – начала XV века. «Вторая встреча с Византией». 17 ноября 2026 – 29 декабря 2026 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "http://www.tretyakovgallery.ru/events/o/lektsiya-ikonopis-srednerusskikh-knyazhestv-xiv-xv-vekov-12-2026/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "possible_duplicate",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-29-7407c23243",
       "status": "check",
       "kind": "event",
@@ -97709,8 +98245,8 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "2026-12-08"
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-21"
     },
     {
       "kind": "open_call",
@@ -97842,7 +98378,13 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-30-67ff77153f",
@@ -97926,7 +98468,13 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2026-12-30-61b5865625",
@@ -98501,6 +99049,36 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-dp-taro",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "title": "Лекция «Таро и сюрреализм: карты в искусстве и литературе»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-taro-i-syurrealizm-karty-v-iskusstve-i-literature/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "Москва, Старая Басманная, 15Ас4",
+      "description": "История карточной иллюстрации и символизма в визуальной культуре.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 2600,
+      "price_text": "2600 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "kind": "open_call",
       "city": "international",
       "date": "2027-01-04",
@@ -98524,7 +99102,7 @@
       "id": "manual-weekly-ai-43e84db58b8f43b3",
       "status": "approved",
       "price_type": "free",
-      "availability_checked_at": "2026-12-20",
+      "availability_checked_at": "2026-12-21",
       "review_reason": "ai_discovery",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "checked_at": "2026-12-15",
@@ -99031,6 +99609,36 @@
       "availability_checked_at": ""
     },
     {
+      "id": "manual-weekly-talks-dp-shagal",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-05",
+      "time": "18:00",
+      "title": "Лекция «Марк Шагал: взмывая над реальностью»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-mark-shagal-vzmyvaya-nad-realnostyu/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "Москва, Старая Басманная, 15Ас4",
+      "description": "Художественный язык Марка Шагала и связь между биографией и живописными образами.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 1600,
+      "price_text": "1600 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "moscow-2027-01-06-0e1c5c06f7",
       "status": "new",
       "kind": "event",
@@ -99199,6 +99807,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-misp-rozh",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-07",
+      "time": "17:00",
+      "title": "Лекция Софьи Кучерявенко «Дары волхвов: рождественские сюжеты в европейском искусстве»",
+      "url": "https://mispxx-xxi.ru/about/afisha/22792/",
+      "source": "МИСП — тематические лекции",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "address": "Санкт-Петербург, наб. канала Грибоедова, 101",
+      "description": "Рождественская иконография европейской живописи от Средневековья до барокко.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 600,
+      "price_text": "600 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": ""
+    },
+    {
       "id": "moscow-2027-01-07-13cdf00567",
       "status": "check",
       "kind": "event",
@@ -99225,6 +99861,36 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-dp-bosch",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-08",
+      "time": "19:00",
+      "title": "Лекция «Ад Босха: инструкция по выживанию»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-ad-boskha-instruktsiya-po-vyzhivaniyu/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "Москва, Старая Басманная, 15Ас4",
+      "description": "Валерия Косякова об образах Босха и их влиянии на сюрреализм.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 2000,
+      "price_text": "2000 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "international-2027-01-09-056d3d13a0",
@@ -99481,6 +100147,36 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-svet-09",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "title": "Встреча «Ароматы Рождества: праздник на полотнах художников»",
+      "url": "https://www.svetlovka.ru/events/other/vstrecha-aromaty-rozhdestva-prazdnik-na-polotnakh-khudozhnikov/",
+      "source": "Светловка — лекции и встречи",
+      "venue": "Библиотека им. М. А. Светлова",
+      "address": "Москва, Большая Садовая, 1",
+      "description": "Встреча о праздничных сюжетах в живописи и сенсорном восприятии искусства.",
+      "categories": [
+        "встреча"
+      ],
+      "registration": true,
+      "price": 0,
+      "price_text": "Бесплатно",
+      "price_type": "free",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "moscow-2027-01-09-9abea91309",
@@ -99758,7 +100454,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-16",
-      "audience_text": "Opportunity details | TOP ART of the year | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. TOP ART of the year Deadline: 10/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator TOP ART OF THE YEAR is an international virtual group exhibition organised by DiversaMente Arte, running for one month, with three solo exhibitions awarded as prizes and special mentions. Application deadline: 10 January 2027. Participation fee: €30 for one artwork, €45 for two artworks. The initiative offers artists the opportunity to present their work to an international audience through DiversaMente Arte's exhibition and promotional channels, with over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. PRIZES AND RECOGNITION First Prize: a one-month solo exhibition featuring up to 30 artworks and a dedicated video on DiversaMente Arte's YouTube channel. Second Prize: a one-month solo exhibition featuring 10 artworks. Third Prize: a one-month solo exhibition featuring 10 artworks. Special Mentions. FOR ALL PARTICIPATING ARTISTS One-month virtual group exhibition on the Kunstmatrix platform. Exhibition video permanently available on DiversaMente Arte's YouTube channel. Bilingual digital catalogue, available to browse online and download in PDF format. Certificate of participation. Exhibition poster featuring the artists' names, published on the opening day. PARTICIPATION FEES One artwork: €30 Two artworks: €45 KEY DATES Application deadline: 10 January 2027. Announcement of winners: 13 January 2027. Exhibition opening: 15 January 2027. Exhibition closing: 15 February 2027. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? The open call is open to artists of all nationalities. All artistic techniques suitable for display in a virtual gallery are accepted. When is the deadline? 10 January 2027. How many works can I submit? One or two artworks How much does it cost? Applications are free. Only selected artists pay the participation fee of €30 for one artwork or €45 for two artworks. Are there payments to artists? No. The opportunity includes exhibition prizes and special mentions, with no monetary awards. Is there a private view / opening? The virtual group exhibition will open on Kunstmatrix on 15 January 2027 What are the exhibition opening hours? The exhibition will be accessible online 24 hours a day, from 15 January to 15 February 2027. What publicity will be provided as part of the opportunity? DiversaMente Arte has over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. All participating artists will benefit from a one-month virtual group exhibition on Kunstmatrix, a permanent exhibition video on YouTube, a bilingual digital catalogue available online and downloadable in PDF format, a certificate of participation and inclusion of their names on the exhibition opening poster. Do I need to be present? No. Participation is entirely online. Where will my venue be listed? The group exhibition will be hosted online on Kunstmatrix. How do you decide on proposals? DiversaMente Arte evaluates the artworks and supporting information submitted through CuratorSpace. What happens if my proposal is chosen? Selected artists will receive confirmation through CuratorSpace, together with instructions for paying the participation fee. What kind of proposals are you looking for? We welcome submissions from artists worldwide working in artistic media suitable for virtual exhibitions. What are the selection criteria? Selection is based on the submitted artworks and supporting information. Artworks must be suitable for display in a virtual gallery. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Wild Nature Collect Art invites artists worldwide to submit their work for the upcoming online exhibition... Memory & Dreamscape — International Online Group Exhibition 2026 No. 35 Gallery invites artists worldwide to submit work for Memory & Dreamscape—International... INTERNATIONAL SOLO EXHIBITION — OPEN THEME Open Call Introduction Galeria 5ª ao Sul invites emerging and established artists worldwide... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | TOP ART of the year | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. TOP ART of the year Deadline: 10/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator TOP ART OF THE YEAR is an international virtual group exhibition organised by DiversaMente Arte, running for one month, with three solo exhibitions awarded as prizes and special mentions. Application deadline: 10 January 2027. Participation fee: €30 for one artwork, €45 for two artworks. The initiative offers artists the opportunity to present their work to an international audience through DiversaMente Arte's exhibition and promotional channels, with over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. PRIZES AND RECOGNITION First Prize: a one-month solo exhibition featuring up to 30 artworks and a dedicated video on DiversaMente Arte's YouTube channel. Second Prize: a one-month solo exhibition featuring 10 artworks. Third Prize: a one-month solo exhibition featuring 10 artworks. Special Mentions. FOR ALL PARTICIPATING ARTISTS One-month virtual group exhibition on the Kunstmatrix platform. Exhibition video permanently available on DiversaMente Arte's YouTube channel. Bilingual digital catalogue, available to browse online and download in PDF format. Certificate of participation. Exhibition poster featuring the artists' names, published on the opening day. PARTICIPATION FEES One artwork: €30 Two artworks: €45 KEY DATES Application deadline: 10 January 2027. Announcement of winners: 13 January 2027. Exhibition opening: 15 January 2027. Exhibition closing: 15 February 2027. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? The open call is open to artists of all nationalities. All artistic techniques suitable for display in a virtual gallery are accepted. When is the deadline? 10 January 2027. How many works can I submit? One or two artworks How much does it cost? Applications are free. Only selected artists pay the participation fee of €30 for one artwork or €45 for two artworks. Are there payments to artists? No. The opportunity includes exhibition prizes and special mentions, with no monetary awards. Is there a private view / opening? The virtual group exhibition will open on Kunstmatrix on 15 January 2027 What are the exhibition opening hours? The exhibition will be accessible online 24 hours a day, from 15 January to 15 February 2027. What publicity will be provided as part of the opportunity? DiversaMente Arte has over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. All participating artists will benefit from a one-month virtual group exhibition on Kunstmatrix, a permanent exhibition video on YouTube, a bilingual digital catalogue available online and downloadable in PDF format, a certificate of participation and inclusion of their names on the exhibition opening poster. Do I need to be present? No. Participation is entirely online. Where will my venue be listed? The group exhibition will be hosted online on Kunstmatrix. How do you decide on proposals? DiversaMente Arte evaluates the artworks and supporting information submitted through CuratorSpace. What happens if my proposal is chosen? Selected artists will receive confirmation through CuratorSpace, together with instructions for paying the participation fee. What kind of proposals are you looking for? We welcome submissions from artists worldwide working in artistic media suitable for virtual exhibitions. What are the selection criteria? Selection is based on the submitted artworks and supporting information. Artworks must be suitable for display in a virtual gallery. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Mono Dot Gallery are looking for artworks that convey ‘Mono’; how you interpret this theme is... M A X I S M A X I S 2 0 2 7 CALL FOR SUBMISSIONS: MAXIS2027 Symposium, performance, and residency ... Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -100264,7 +100960,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | Under the Bed Sale 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Under the Bed Sale 2027 Deadline: 11/01/2027 City: Sheffield | Karen Sherwood Report this? Description Opportunity FAQs Make a submission Contact curator Expression of interest in the Under The Bed Sale 2027 The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is open to all. Although all works will be accepted please send an expression of interest by completing the submission form so we can message you with all details required to take part. There is no fee for taking part. The Under the Bed Sale invites artists to root out older and early works that they may have hidden under their beds, in the corner of the studio, stored in the attic or the shed and send it to us to sell off at bargain prices. It is important to understand this is not about undercutting a market price for current work it is about selling off older works you no longer hold dear or that you have never shown anyone, at bargain prices. We ask that if the work has ever been on sale it needs to be priced at 50% or less than the original selling price. However, work does not have to be of exhibition quality. We are happy to receive unframed, unmounted drawings or paintings, pages from sketchbooks, mis-prints, maquettes, mistakes, experiments, life drawings etc. Abstract , figurative and things that defy description, across all media, are all welcome. This event has been described as a 'Salon jumble sale' which I feel is a fair description. *Although we are open to all styles of work we retain the right to remove any work we deem to be offensive. In addition, works likely to leak or stain or mark other works need to be clear celophane wrapped to prevent damage to other unwrapped artworks. We cap the retail price to a maximum £350. However, prices can start from under a £1 Artists are welcome to give us up to 100 unframed items, 50 x 3D items and 25 wall pieces (canvases or framed works) each. Any items in excess of 1 metre by 1 metre need to be negotiated with the gallery. All items need to arrive labelled and priced with the retail selling price and with the relevant paperwork. Work is welcome to arrive for the sale by post and unsold items can be returned by post at the artists expense. Appointments need to be made for the delivery and collection of work. We only accept in person deliveries during the week. No payments will be made for sales until unsold work has been collected. As we regularly receive between 2-4000 items, it is essential unsold work is collected as we do not have capacity to store the work for any period of time. Although sales are regularly in excess of 1000 items in three weeks, there is still plenty of work to be returned. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Wild Nature Collect Art invites artists worldwide to submit their work for the upcoming online exhibition... Memory & Dreamscape — International Online Group Exhibition 2026 No. 35 Gallery invites artists worldwide to submit work for Memory & Dreamscape—International... INTERNATIONAL SOLO EXHIBITION — OPEN THEME Open Call Introduction Galeria 5ª ao Sul invites emerging and established artists worldwide... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Under the Bed Sale 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Under the Bed Sale 2027 Deadline: 11/01/2027 City: Sheffield | Karen Sherwood Report this? Description Opportunity FAQs Make a submission Contact curator Expression of interest in the Under The Bed Sale 2027 The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is open to all. Although all works will be accepted please send an expression of interest by completing the submission form so we can message you with all details required to take part. There is no fee for taking part. The Under the Bed Sale invites artists to root out older and early works that they may have hidden under their beds, in the corner of the studio, stored in the attic or the shed and send it to us to sell off at bargain prices. It is important to understand this is not about undercutting a market price for current work it is about selling off older works you no longer hold dear or that you have never shown anyone, at bargain prices. We ask that if the work has ever been on sale it needs to be priced at 50% or less than the original selling price. However, work does not have to be of exhibition quality. We are happy to receive unframed, unmounted drawings or paintings, pages from sketchbooks, mis-prints, maquettes, mistakes, experiments, life drawings etc. Abstract , figurative and things that defy description, across all media, are all welcome. This event has been described as a 'Salon jumble sale' which I feel is a fair description. *Although we are open to all styles of work we retain the right to remove any work we deem to be offensive. In addition, works likely to leak or stain or mark other works need to be clear celophane wrapped to prevent damage to other unwrapped artworks. We cap the retail price to a maximum £350. However, prices can start from under a £1 Artists are welcome to give us up to 100 unframed items, 50 x 3D items and 25 wall pieces (canvases or framed works) each. Any items in excess of 1 metre by 1 metre need to be negotiated with the gallery. All items need to arrive labelled and priced with the retail selling price and with the relevant paperwork. Work is welcome to arrive for the sale by post and unsold items can be returned by post at the artists expense. Appointments need to be made for the delivery and collection of work. We only accept in person deliveries during the week. No payments will be made for sales until unsold work has been collected. As we regularly receive between 2-4000 items, it is essential unsold work is collected as we do not have capacity to store the work for any period of time. Although sales are regularly in excess of 1000 items in three weeks, there is still plenty of work to be returned. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Mono Dot Gallery are looking for artworks that convey ‘Mono’; how you interpret this theme is... M A X I S M A X I S 2 0 2 7 CALL FOR SUBMISSIONS: MAXIS2027 Symposium, performance, and residency ... Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -100399,6 +101095,36 @@
       "reviewed_at": "2026-10-25"
     },
     {
+      "id": "manual-weekly-talks-tg-rublev",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-12",
+      "time": "19:00",
+      "title": "Лекция «Андрей Рублев. Становление мастера и ранние произведения»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-andrey-rublev-stanovlenie-mastera-i-rannie-proizvedeniya-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Лекция Екатерины Гладышевой о раннем творчестве Андрея Рублёва.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "moscow-2027-01-12-c367a4d5c9",
       "status": "new",
       "kind": "event",
@@ -100496,6 +101222,64 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-tg-morozov",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "title": "Лекция «Михаил Абрамович и Иван Абрамович Морозовы»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-mikhail-abramovich-morozov-i-ivan-abramovich-morozov-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "История московских коллекционеров.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
+      "id": "moscow-2027-01-13-d11251a153",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "title": "Лекция «Михаил Абрамович и Иван Абрамович Морозовы»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №11 «Московские коллекционеры». 28 октября 2026 – 10 марта 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "http://www.tretyakovgallery.ru/events/o/lektsiya-mikhail-abramovich-morozov-i-ivan-abramovich-morozov-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "possible_duplicate",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "manual-weekly-repair-rusmuseum-landscape-0113",
@@ -100752,6 +101536,36 @@
       "reviewed_at": "2026-11-23"
     },
     {
+      "id": "manual-weekly-talks-tg-vasnetsov",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "title": "Лекция «Виктор Васнецов»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-viktor-vasnetsov-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Екатерина Евсеева о художнике неорусского стиля.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "moscow-2027-01-14-108d884d81",
       "status": "new",
       "kind": "event",
@@ -100882,7 +101696,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | CERBERUS (in three-part harmony) | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. CERBERUS (in three-part harmony) Deadline: 15/01/2027 City: London | Country: United Kingdom | Maia Shelley Report this? Description Opportunity FAQs Make a submission Contact curator A group show exploring three heads of the self. The second in the ANIMA/ exhibition series, CERBERUS seeks artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Not chaos, multiple. This choir of artists seeks to address three heads of the self. The cerberus holds multiple truths at once, sees through three pairs of eyes. Everything is repeated, in sequence, in pattern, in logic. The moon she howls to is threefold, thrice as beautiful, thrice as distant. For the second in the ANIMA/ exhibition series, we seek artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Mediums: We welcome paintings, sculptures, textiles, moving image, installations, and proposals for other forms of work Venue: Peckham Oasis Gallery Open call deadline: 15 Jan 27 Show dates: 11 – 14 Feb 27 Following their debut exhibition in Hackney last September, ANIMA/ prowls again. Exploring the lengthways body of the creatural, ANIMA/ creates pop-up artistic nests for fluid and shifting forms to inhabit. Participating artists will benefit from: Exhibiting in a vibrant London gallery space Professional photography of their work installed (free for use on websites, portfolios, etc.) Installation and technical support Opportunities for an interview and spotlight on the Instagram and TikTok accounts An optional opportunity to sell work ANIMA/ is a project by painter and curator Maia Shelley Rakovic, a current student in painting at the RCA. Make a submission Contact the curator Who is eligible for this opportunity? We accept proposals from artists of all mediums – if you have an idea, we're happy to hear it. When is the deadline? 15th January 2027 How many works can I submit? Please submit one work. When is install? Install will be the day of the 11th February. Please make sure you are available, or can make arrangements for your work to be dropped off. When do I need to collect my work? Sunday 14th February, afternoon. How much does it cost? Applying is totally free. If accepted, we ask a £60 participation fee to cover venue expenses. Is there a private view / opening? Yes, evening of the 11th February. What publicity will be provided as part of the opportunity? The event will be promoted through our social media accounts, with nearly 700 followers on Instagram over two accounts, and promotional graphics will be shared with participating artists for use on their own social media accounts. Do I need to be present? No (but we'd love to see you there) You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Wild Nature Collect Art invites artists worldwide to submit their work for the upcoming online exhibition... Memory & Dreamscape — International Online Group Exhibition 2026 No. 35 Gallery invites artists worldwide to submit work for Memory & Dreamscape—International... INTERNATIONAL SOLO EXHIBITION — OPEN THEME Open Call Introduction Galeria 5ª ao Sul invites emerging and established artists worldwide... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | CERBERUS (in three-part harmony) | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. CERBERUS (in three-part harmony) Deadline: 15/01/2027 City: London | Country: United Kingdom | Maia Shelley Report this? Description Opportunity FAQs Make a submission Contact curator A group show exploring three heads of the self. The second in the ANIMA/ exhibition series, CERBERUS seeks artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Not chaos, multiple. This choir of artists seeks to address three heads of the self. The cerberus holds multiple truths at once, sees through three pairs of eyes. Everything is repeated, in sequence, in pattern, in logic. The moon she howls to is threefold, thrice as beautiful, thrice as distant. For the second in the ANIMA/ exhibition series, we seek artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Mediums: We welcome paintings, sculptures, textiles, moving image, installations, and proposals for other forms of work Venue: Peckham Oasis Gallery Open call deadline: 15 Jan 27 Show dates: 11 – 14 Feb 27 Following their debut exhibition in Hackney last September, ANIMA/ prowls again. Exploring the lengthways body of the creatural, ANIMA/ creates pop-up artistic nests for fluid and shifting forms to inhabit. Participating artists will benefit from: Exhibiting in a vibrant London gallery space Professional photography of their work installed (free for use on websites, portfolios, etc.) Installation and technical support Opportunities for an interview and spotlight on the Instagram and TikTok accounts An optional opportunity to sell work ANIMA/ is a project by painter and curator Maia Shelley Rakovic, a current student in painting at the RCA. Make a submission Contact the curator Who is eligible for this opportunity? We accept proposals from artists of all mediums – if you have an idea, we're happy to hear it. When is the deadline? 15th January 2027 How many works can I submit? Please submit one work. When is install? Install will be the day of the 11th February. Please make sure you are available, or can make arrangements for your work to be dropped off. When do I need to collect my work? Sunday 14th February, afternoon. How much does it cost? Applying is totally free. If accepted, we ask a £60 participation fee to cover venue expenses. Is there a private view / opening? Yes, evening of the 11th February. What publicity will be provided as part of the opportunity? The event will be promoted through our social media accounts, with nearly 700 followers on Instagram over two accounts, and promotional graphics will be shared with participating artists for use on their own social media accounts. Do I need to be present? No (but we'd love to see you there) You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Mono Dot Gallery are looking for artworks that convey ‘Mono’; how you interpret this theme is... M A X I S M A X I S 2 0 2 7 CALL FOR SUBMISSIONS: MAXIS2027 Symposium, performance, and residency ... Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -100913,7 +101727,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | The Hari Art Prize Hong Kong 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hari Art Prize Hong Kong 2027 Deadline: 15/01/2027 City: Hong Kong | Country: Hong Kong | Asiimov Baker Report this? Description Opportunity FAQs Make a submission Contact curator The Hari Art Prize has been running for five years in London, four years in Hong Kong and is starting up in Singapore next year. Committed to platforming exceptional artistic talent in the cities it's based in, this initiative awards the winners and runners-up with cash prizes as well as a public exhibition for the shortlisted artists. Back for its fourth year, The Hari Art Prize Hong Kong is committed to championing the diverse and rich talent based in its home city. The winner of the prize receives cash prize of HK$100,000 and the two runners-up receive HK$20,000. On top of that, the shortlisted artists will have their works exhibited in The Hari Hotel, where we've put on shows with the likes of White Cube, Rossi Rossi, and Ben Brown Fine Art. Open to all Hong Kong-based artists - whether self-taught or art grads - and all mediums and disciplines are allowed. Dates: Deadline 15th January 2027. The awards ceremony for the art prize will take place on the 15th of April 2027. Make a submission Contact the curator Who is eligible for this opportunity? Hong Kong-based artists at any stage of their career, whether self taught or art school grad. When is the deadline? 15th January 2027 How many works can I submit? As many as you want. When is the delivery date? Artwork collections will be carried out in late March and installed in early April. How much does it cost? It is completely free to enter. Are there payments to artists? The winner and two runners-up will receive a cash prize. Is there a private view / opening? The awards ceremony for the art prize will take place on the 15th of April 2027. What publicity will be provided as part of the opportunity? Social Media Posts as well as coverage by our official media partner, Harper's Bazaar Hong Kong. What happens if my proposal is chosen? We will reach out to you for additional details and fill you in on timelines. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Wild Nature Collect Art invites artists worldwide to submit their work for the upcoming online exhibition... Memory & Dreamscape — International Online Group Exhibition 2026 No. 35 Gallery invites artists worldwide to submit work for Memory & Dreamscape—International... INTERNATIONAL SOLO EXHIBITION — OPEN THEME Open Call Introduction Galeria 5ª ao Sul invites emerging and established artists worldwide... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | The Hari Art Prize Hong Kong 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hari Art Prize Hong Kong 2027 Deadline: 15/01/2027 City: Hong Kong | Country: Hong Kong | Asiimov Baker Report this? Description Opportunity FAQs Make a submission Contact curator The Hari Art Prize has been running for five years in London, four years in Hong Kong and is starting up in Singapore next year. Committed to platforming exceptional artistic talent in the cities it's based in, this initiative awards the winners and runners-up with cash prizes as well as a public exhibition for the shortlisted artists. Back for its fourth year, The Hari Art Prize Hong Kong is committed to championing the diverse and rich talent based in its home city. The winner of the prize receives cash prize of HK$100,000 and the two runners-up receive HK$20,000. On top of that, the shortlisted artists will have their works exhibited in The Hari Hotel, where we've put on shows with the likes of White Cube, Rossi Rossi, and Ben Brown Fine Art. Open to all Hong Kong-based artists - whether self-taught or art grads - and all mediums and disciplines are allowed. Dates: Deadline 15th January 2027. The awards ceremony for the art prize will take place on the 15th of April 2027. Make a submission Contact the curator Who is eligible for this opportunity? Hong Kong-based artists at any stage of their career, whether self taught or art school grad. When is the deadline? 15th January 2027 How many works can I submit? As many as you want. When is the delivery date? Artwork collections will be carried out in late March and installed in early April. How much does it cost? It is completely free to enter. Are there payments to artists? The winner and two runners-up will receive a cash prize. Is there a private view / opening? The awards ceremony for the art prize will take place on the 15th of April 2027. What publicity will be provided as part of the opportunity? Social Media Posts as well as coverage by our official media partner, Harper's Bazaar Hong Kong. What happens if my proposal is chosen? We will reach out to you for additional details and fill you in on timelines. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Mono Dot Gallery are looking for artworks that convey ‘Mono’; how you interpret this theme is... M A X I S M A X I S 2 0 2 7 CALL FOR SUBMISSIONS: MAXIS2027 Symposium, performance, and residency ... Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -101079,6 +101893,34 @@
       "reviewed_at": "2026-12-12"
     },
     {
+      "id": "manual-weekly-talks-club-illustration",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-15",
+      "time": "",
+      "title": "Презентация альбома «Сказки и легенды. Из истории советской иллюстрации»",
+      "url": "https://openklub.ru/events/d66ea881-0672-4893-94cb-954bd4713a1a",
+      "source": "Открытый клуб — лекции и встречи",
+      "venue": "Галерея «Открытый клуб»",
+      "address": "Москва, Спиридоновка, 9/2",
+      "description": "Альбом о советской книжной графике по материалам коллекции Нины и Вадима Гинзбург.",
+      "categories": [
+        "презентация"
+      ],
+      "registration": null,
+      "price": 0,
+      "price_text": "Бесплатно",
+      "price_type": "free",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Время начала не объявлено (в афише техническое 00:00); проверить перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": ""
+    },
+    {
       "id": "russia-2027-01-15-969fc70d9d",
       "status": "rejected",
       "kind": "open_call",
@@ -101218,6 +102060,36 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-tg-xx",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-16",
+      "time": "13:00",
+      "title": "Лекция «Искусство первой половины ХХ века. Часть 1»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-iskusstvo-pervoy-poloviny-khkh-veka-chast-1-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Новая Третьяковка",
+      "address": "Москва, Крымский Вал, 10",
+      "description": "Лекция из цикла краткой истории искусства XX века.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "spb-2027-01-16-06153f6df6",
@@ -101465,7 +102337,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-16",
-      "audience_text": "Opportunity details | ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 Deadline: 17/01/2027 City: Cardiff, Wales | Country: United Kingdom | Helen Stokes Report this? Description Opportunity FAQs Make a submission Contact curator CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. 2027 promises to be a truly special and celebratory year for the Contemporary Glass Society . From its humble beginnings 30 years ago, CGS has grown into a thriving, dynamic, and proactive organisation, proudly supporting a vibrant international membership of over 1,300 artists, makers, collectors, and enthusiasts. As part of our 30th Anniversary celebrations, CGS is delighted to be partnering with The Makers Guild Wales for this exciting exhibition opportunity. The exhibition is open to all CGS members. CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’ . This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. Artists may submit images of up to three artworks as part of their application. And we recommend applying with a range of works to suit the average selling price point of this gallery. (Average is £550, we are looking for beautifully made pieces with a variety of prices, from editions, one offs and small batch production.) The exhibition will take place at Craft in the Bay, a stunning gallery space with expansive windows that showcase glass beautifully in natural light. The gallery is able to accommodate a wide range of work, including wall-based pieces, plinth works, suspended installations, and cabinet-displayed artworks, offering exciting possibilities for presentation and display. Selection Process Selection will take place late January 2027, with all applicants being notified of the outcome by 7th February 2027. The selection panel will consist of representatives from the Contemporary Glass Society Board and the Makers Guild of Wales. The panel will be looking for: A strong and imaginative individual interpretation of the exhibition theme, ‘The Nature of Things’ Originality and creativity in concept and presentation A high level of technical skill and craftsmanship in the use of glass Professional presentation and suitability for exhibition within the gallery space Artists may submit: Up to three individual artworks, or a small related group of works as a single submission. Artworks must be at least 50% glass. Please note that all work should be professionally finished and ready for display. Artists are responsible for ensuring that suspended, wall-mounted, or complex installations can be safely installed within the gallery environment. Exhibition Opening & Closing : The Exhibition Opening will take place on Saturday 10th April from 2pm, when there will be a short meet the makers session. We would love to see you there - exhibiting artists are encouraged to attend. The show closes on Sunday the 6th June. Any unsold work must be collected week commencing 7th June 2027. We will confirm exact dates with you. Fees to submit: £15 Fees to participate To help with Private View and Marketing costs, we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2 pm on the 10th April; we hope you can join us. The gallery takes a 40% commission plus VAT on sales. Submission fees The following submission fees apply to this opportunity. Application Fee - 15.00 GBP The appropriate fee will be payable using a debit or credit card after the first submission has been completed. If the submission fee allows you to submit more than once, you will be able to make further submissions after the first. Contact the curator if you have any questions about the opportunity or the submission fee, or email help@curatorspace.com if you have any questions about the payment process. Make a submission Contact the curator Who is eligible for this opportunity? You need to be a Contemporary Glass Society Member, and include your membership number in the application form. If you aren't a member, you can join via our website, then apply for the exhibition. When is the deadline? 17th January 2027. How many works can I submit? Up to three individual artworks, or a small related group of works as a single submission. When is the delivery date? The week leading upto the 20th March 2027 by arrangement. When do I need to collect my work? The week of 7th June by arrangement How much does it cost? To help with Private View and Marketing costs we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2pm on the 10th April, we hope you can join us. Are there payments to artists? The gallery takes a commission of 40% plus VAT for sales - we hope you'll get payments through selling your work in the show! Is there a private view / opening? Show opening is on the Saturday 10th April from 2pm. We would love to see you there - exhibiting artists are encourage to attend. We would like to invite those exhibiting to share a little bit about their work in the show. Is there anything else I need to know? There is the opportunity to run a workshop whilst the exhibition is open, so please do let us know in the application if you would like to be considered for this. Can you explain the theme a little more? The exhibition title is ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Wild Nature Collect Art invites artists worldwide to submit their work for the upcoming online exhibition... Memory & Dreamscape — International Online Group Exhibition 2026 No. 35 Gallery invites artists worldwide to submit work for Memory & Dreamscape—International... INTERNATIONAL SOLO EXHIBITION — OPEN THEME Open Call Introduction Galeria 5ª ao Sul invites emerging and established artists worldwide... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 Deadline: 17/01/2027 City: Cardiff, Wales | Country: United Kingdom | Helen Stokes Report this? Description Opportunity FAQs Make a submission Contact curator CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. 2027 promises to be a truly special and celebratory year for the Contemporary Glass Society . From its humble beginnings 30 years ago, CGS has grown into a thriving, dynamic, and proactive organisation, proudly supporting a vibrant international membership of over 1,300 artists, makers, collectors, and enthusiasts. As part of our 30th Anniversary celebrations, CGS is delighted to be partnering with The Makers Guild Wales for this exciting exhibition opportunity. The exhibition is open to all CGS members. CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’ . This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. Artists may submit images of up to three artworks as part of their application. And we recommend applying with a range of works to suit the average selling price point of this gallery. (Average is £550, we are looking for beautifully made pieces with a variety of prices, from editions, one offs and small batch production.) The exhibition will take place at Craft in the Bay, a stunning gallery space with expansive windows that showcase glass beautifully in natural light. The gallery is able to accommodate a wide range of work, including wall-based pieces, plinth works, suspended installations, and cabinet-displayed artworks, offering exciting possibilities for presentation and display. Selection Process Selection will take place late January 2027, with all applicants being notified of the outcome by 7th February 2027. The selection panel will consist of representatives from the Contemporary Glass Society Board and the Makers Guild of Wales. The panel will be looking for: A strong and imaginative individual interpretation of the exhibition theme, ‘The Nature of Things’ Originality and creativity in concept and presentation A high level of technical skill and craftsmanship in the use of glass Professional presentation and suitability for exhibition within the gallery space Artists may submit: Up to three individual artworks, or a small related group of works as a single submission. Artworks must be at least 50% glass. Please note that all work should be professionally finished and ready for display. Artists are responsible for ensuring that suspended, wall-mounted, or complex installations can be safely installed within the gallery environment. Exhibition Opening & Closing : The Exhibition Opening will take place on Saturday 10th April from 2pm, when there will be a short meet the makers session. We would love to see you there - exhibiting artists are encouraged to attend. The show closes on Sunday the 6th June. Any unsold work must be collected week commencing 7th June 2027. We will confirm exact dates with you. Fees to submit: £15 Fees to participate To help with Private View and Marketing costs, we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2 pm on the 10th April; we hope you can join us. The gallery takes a 40% commission plus VAT on sales. Submission fees The following submission fees apply to this opportunity. Application Fee - 15.00 GBP The appropriate fee will be payable using a debit or credit card after the first submission has been completed. If the submission fee allows you to submit more than once, you will be able to make further submissions after the first. Contact the curator if you have any questions about the opportunity or the submission fee, or email help@curatorspace.com if you have any questions about the payment process. Make a submission Contact the curator Who is eligible for this opportunity? You need to be a Contemporary Glass Society Member, and include your membership number in the application form. If you aren't a member, you can join via our website, then apply for the exhibition. When is the deadline? 17th January 2027. How many works can I submit? Up to three individual artworks, or a small related group of works as a single submission. When is the delivery date? The week leading upto the 20th March 2027 by arrangement. When do I need to collect my work? The week of 7th June by arrangement How much does it cost? To help with Private View and Marketing costs we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2pm on the 10th April, we hope you can join us. Are there payments to artists? The gallery takes a commission of 40% plus VAT for sales - we hope you'll get payments through selling your work in the show! Is there a private view / opening? Show opening is on the Saturday 10th April from 2pm. We would love to see you there - exhibiting artists are encourage to attend. We would like to invite those exhibiting to share a little bit about their work in the show. Is there anything else I need to know? There is the opportunity to run a workshop whilst the exhibition is open, so please do let us know in the application if you would like to be considered for this. Can you explain the theme a little more? The exhibition title is ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Mono Dot Gallery are looking for artworks that convey ‘Mono’; how you interpret this theme is... M A X I S M A X I S 2 0 2 7 CALL FOR SUBMISSIONS: MAXIS2027 Symposium, performance, and residency ... Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -101626,7 +102498,13 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "international-2027-01-19-4d15b95664",
@@ -101765,6 +102643,64 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-tg-dvor",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-20",
+      "time": "19:00",
+      "title": "Лекция «Эпоха дворцовых переворотов»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-epokha-dvortsovykh-perevorotov-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Историческая эпоха через портретную и историческую живопись.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
+      "id": "moscow-2027-01-20-02cddaf383",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-20",
+      "time": "19:00",
+      "title": "Лекция «Эпоха дворцовых переворотов»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №12 «Русская история в шедеврах Третьяковской галереи». 11 ноября 2026 – 28 апреля 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "http://www.tretyakovgallery.ru/events/o/lektsiya-epokha-dvortsovykh-perevorotov-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "possible_duplicate",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "manual-weekly-repair-rusmuseum-vrubel-0120",
       "status": "check",
       "kind": "event",
@@ -101802,6 +102738,36 @@
       "ticket_required": true
     },
     {
+      "id": "manual-weekly-talks-pr-avant",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-20",
+      "time": "19:30",
+      "title": "Авангард: от маргиналии к мейнстриму. Андрей Сарабьянов",
+      "url": "https://www.pryamaya.ru/andrej_sarab_anov_avangard_ot_marginalii_k_mejnstrimu_20_01_2027",
+      "source": "Лекторий «Прямая речь» — искусство",
+      "venue": "Лекторий «Прямая речь»",
+      "address": "Москва, Ермолаевский переулок, 25",
+      "description": "Лекция историка искусства об авангарде.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 3500,
+      "price_text": "3500 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
       "id": "moscow-2027-01-20-d7632cfbb8",
       "status": "new",
       "kind": "event",
@@ -101835,7 +102801,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-21-54ec379b37",
@@ -101903,6 +102871,36 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-tg-nesterov",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-21",
+      "time": "19:00",
+      "title": "Лекция «Михаил Нестеров»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-mikhail-nesterov-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Мастера русской живописи неорусского стиля.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "moscow-2027-01-21-d02ff3a3b8",
@@ -101994,7 +102992,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-19",
-      "audience_text": "Opportunity details | DiversaMente Art Prize Winter Edition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. DiversaMente Art Prize Winter Edition Deadline: 22/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator DiversaMente Art Prize – Winter Edition is an international prize for contemporary artists from around the world. Submission is free, with a €30 participation fee payable only by selected artists, who will benefit from publication in the official catalogue and on our websites. A Certificate of Merit and social media promotion reaching over 15,000 followers worldwide. The winner will also receive dedicated recognition and a six-month virtual solo exhibition on Arte virtual Gallery. DiversaMente Art Prize – Winter Edition welcomes contemporary artists of all nationalities. Applications are free of charge. DiversaMente Arte APS will assess all submissions, and a participation fee of €30 will be required only from selected artists. Each selected artist will receive: Inclusion of the artwork in the official DiversaMente Art Prize – Winter Edition catalogue. Publication on our websites including artwork specifications and artist references. Certificate of Merit. Promotion of both the artist and the artwork across the DiversaMente Arte social media network, reaching more than 15,000 followers worldwide. The official Italian-English bilingual catalogue will feature every selected artwork and will be published online as an interactive flipbook, available to browse, download and print independently. All materials related to the Prize will also be published on our website where they will remain accessible for one year. The video will remain permanently available on the DiversaMente Arte YouTube channel. In addition to these benefits, the winner will receive: A critical analysis dedicated to the winning artwork. A virtual solo exhibition lasting six months on Arte Virtual Gallery, featuring a maximum of 30 artworks. A dedicated exhibition video permanently available on the DiversaMente Arte YouTube channel. Additional promotion across the DiversaMente Arte social media network. Application deadline: 22 January 2027. Winner announcement: 24 January 2027. Exhibition: 26 January to 27 February 2027. The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. The winner will receive individual notification by email, followed by an announcement on our social media channels. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? Contemporary artists of all nationalities. When is the deadline? 22 January 2027. How many works can I submit? One artwork per artist. How much does it cost? Applications are free of charge. Selected artists pay a €30 participation fee. Are there payments to artists? No What are the exhibition opening hours? The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. What publicity will be provided as part of the opportunity? Artists and their selected artworks will be promoted across the DiversaMente Arte network, reaching over 15,000 followers worldwide. The DiversaMente Arte website receives 5,000+ average monthly visits, and the Aliamensarte website receives 3,000+ monthly visits. All materials will remain accessible on aliamensarte for one year, while the video will remain permanently available on YouTube. Do I need to be present? No. The entire initiative takes place online. How do you decide on proposals? DiversaMente Arte APS assesses submissions throughout the application period. What happens if my proposal is chosen? Selected artists will be invited to pay the €30 participation fee and will receive publication in the official catalogue and on our websites, a Certificate of Merit and social media promotion. What kind of proposals are you looking for? Contemporary artworks representing any artistic language. What are the selection criteria? The artistic quality of the submitted work and the strength of the artist’s visual research. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Wild Nature Collect Art invites artists worldwide to submit their work for the upcoming online exhibition... Memory & Dreamscape — International Online Group Exhibition 2026 No. 35 Gallery invites artists worldwide to submit work for Memory & Dreamscape—International... INTERNATIONAL SOLO EXHIBITION — OPEN THEME Open Call Introduction Galeria 5ª ao Sul invites emerging and established artists worldwide... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | DiversaMente Art Prize Winter Edition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. DiversaMente Art Prize Winter Edition Deadline: 22/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator DiversaMente Art Prize – Winter Edition is an international prize for contemporary artists from around the world. Submission is free, with a €30 participation fee payable only by selected artists, who will benefit from publication in the official catalogue and on our websites. A Certificate of Merit and social media promotion reaching over 15,000 followers worldwide. The winner will also receive dedicated recognition and a six-month virtual solo exhibition on Arte virtual Gallery. DiversaMente Art Prize – Winter Edition welcomes contemporary artists of all nationalities. Applications are free of charge. DiversaMente Arte APS will assess all submissions, and a participation fee of €30 will be required only from selected artists. Each selected artist will receive: Inclusion of the artwork in the official DiversaMente Art Prize – Winter Edition catalogue. Publication on our websites including artwork specifications and artist references. Certificate of Merit. Promotion of both the artist and the artwork across the DiversaMente Arte social media network, reaching more than 15,000 followers worldwide. The official Italian-English bilingual catalogue will feature every selected artwork and will be published online as an interactive flipbook, available to browse, download and print independently. All materials related to the Prize will also be published on our website where they will remain accessible for one year. The video will remain permanently available on the DiversaMente Arte YouTube channel. In addition to these benefits, the winner will receive: A critical analysis dedicated to the winning artwork. A virtual solo exhibition lasting six months on Arte Virtual Gallery, featuring a maximum of 30 artworks. A dedicated exhibition video permanently available on the DiversaMente Arte YouTube channel. Additional promotion across the DiversaMente Arte social media network. Application deadline: 22 January 2027. Winner announcement: 24 January 2027. Exhibition: 26 January to 27 February 2027. The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. The winner will receive individual notification by email, followed by an announcement on our social media channels. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? Contemporary artists of all nationalities. When is the deadline? 22 January 2027. How many works can I submit? One artwork per artist. How much does it cost? Applications are free of charge. Selected artists pay a €30 participation fee. Are there payments to artists? No What are the exhibition opening hours? The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. What publicity will be provided as part of the opportunity? Artists and their selected artworks will be promoted across the DiversaMente Arte network, reaching over 15,000 followers worldwide. The DiversaMente Arte website receives 5,000+ average monthly visits, and the Aliamensarte website receives 3,000+ monthly visits. All materials will remain accessible on aliamensarte for one year, while the video will remain permanently available on YouTube. Do I need to be present? No. The entire initiative takes place online. How do you decide on proposals? DiversaMente Arte APS assesses submissions throughout the application period. What happens if my proposal is chosen? Selected artists will be invited to pay the €30 participation fee and will receive publication in the official catalogue and on our websites, a Certificate of Merit and social media promotion. What kind of proposals are you looking for? Contemporary artworks representing any artistic language. What are the selection criteria? The artistic quality of the submitted work and the strength of the artist’s visual research. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Mono Dot Gallery are looking for artworks that convey ‘Mono’; how you interpret this theme is... M A X I S M A X I S 2 0 2 7 CALL FOR SUBMISSIONS: MAXIS2027 Symposium, performance, and residency ... Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -102081,6 +103079,36 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-norshtein",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-23",
+      "time": "16:00",
+      "title": "Зимняя встреча в мастерской Юрия Норштейна",
+      "url": "https://mktravelclub.ru/holiday/23-01-2027-zimnjaja-vstrecha-v-masterskoj-jurija-norshtejna",
+      "source": "МК Travel Club",
+      "venue": "Мастерская Юрия Норштейна",
+      "address": "Москва",
+      "description": "Камерная встреча с автором «Ёжика в тумане» в мастерской.",
+      "categories": [
+        "встреча"
+      ],
+      "registration": null,
+      "price": 45000,
+      "price_text": "45000 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
       "id": "spb-2027-01-23-78e39cbad1",
       "status": "check",
       "kind": "event",
@@ -102116,6 +103144,36 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-dp-surreal",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-23",
+      "time": "18:00",
+      "title": "Лекция «Сюрреализм и психоанализ: пересекающиеся параллели»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-syurrealizm-i-psikhoanaliz-peresekayushchiesya-paralleli-/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "Москва, Старая Басманная, 15Ас4",
+      "description": "Как идеи психоанализа повлияли на художественный язык сюрреалистов.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 1600,
+      "price_text": "1600 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "international-2027-01-24-14286d9491",
@@ -102233,6 +103291,36 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-tg-moscow",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-24",
+      "time": "13:00",
+      "title": "Лекция «Москва в русской живописи XIX века»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-moskva-v-russkoy-zhivopisi-xix-veka-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Образы Москвы у русских живописцев.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "international-2027-01-25-b49c69acb6",
       "status": "rejected",
       "kind": "open_call",
@@ -102330,6 +103418,36 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-tg-miniature",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-26",
+      "time": "19:00",
+      "title": "Лекция «Иконопись и миниатюра Москвы XV века»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-ikonopis-i-miniatyura-moskvy-xv-veka-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Лекция из цикла об истории русской иконописи.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "manual-weekly-repair-rusmuseum-modern-0127",
       "status": "check",
       "kind": "event",
@@ -102402,6 +103520,36 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-tg-kokorev",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-27",
+      "time": "19:00",
+      "title": "Лекция «Василий Александрович Кокорев»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-vasiliy-aleksandrovich-kokorev-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Лекция о московском коллекционере.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
       "id": "spb-2027-01-28-de03b41001",
       "status": "check",
       "kind": "event",
@@ -102437,6 +103585,65 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-nota-sidneva",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-28",
+      "time": "18:00",
+      "title": "Встреча с художником-иллюстратором Юлией Сидневой",
+      "url": "https://notalib.ru/kniga",
+      "source": "БКЦ «НОТА» — Книжка с картинками",
+      "venue": "БКЦ «НОТА»",
+      "address": "Санкт-Петербург, пр. Косыгина, 28, корп. 1",
+      "description": "Встреча с книжным иллюстратором в рамках выставочного проекта.",
+      "categories": [
+        "встреча"
+      ],
+      "registration": null,
+      "price": null,
+      "price_text": "",
+      "price_type": "unknown",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "url_scope": "listing"
+    },
+    {
+      "id": "manual-weekly-talks-tg-polenova",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-28",
+      "time": "19:00",
+      "title": "Лекция «Елена Поленова»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-elena-polenova-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Дарья Бялик о творчестве художницы и иллюстратора.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": null,
+      "price_text": "",
+      "price_type": "unknown",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "international-2027-01-29-b9b98aea2f",
@@ -102965,6 +104172,36 @@
       "reviewed_at": ""
     },
     {
+      "id": "manual-weekly-talks-spb-lyudvig",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-31",
+      "time": "14:00",
+      "title": "Лекция «Искусство коллекционировать искусство. Собрание Людвигов в Мраморном дворце»",
+      "url": "https://osobnyak-myasnikova.ru/meropriyatiya/lekcziya-s-chaepitiem-iskusstvo-kollekczionirovat-iskusstvo-sobranie-lyudvigov-v-mramornom-dvorcze/",
+      "source": "Особняк Мясникова",
+      "venue": "Особняк Мясникова",
+      "address": "Санкт-Петербург, Восстания, 45",
+      "description": "История собрания современного искусства Людвигов.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 3500,
+      "price_text": "3500 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": true
+    },
+    {
       "id": "spb-2027-01-31-6e7fe550e0",
       "status": "check",
       "kind": "event",
@@ -103155,7 +104392,13 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2027-02-03-543a6e8056",
@@ -103195,6 +104438,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-02-03-75e5a627eb",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-02-03",
+      "time": "19:00",
+      "title": "Лекция «Всесветлейшая Eлисавет»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №12 «Русская история в шедеврах Третьяковской галереи». 11 ноября 2026 – 28 апреля 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-vsesvetleyshaya-elisavet-02-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-21",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2027-02-04-5bcd58bd90",
       "status": "check",
       "kind": "event",
@@ -103228,7 +104499,68 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": ""
+    },
+    {
+      "id": "manual-weekly-talks-dp-bakst",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-02-04",
+      "time": "19:00",
+      "title": "Лекция «Лев Бакст: художник, покоривший мир»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-s-degustatsiey-lev-bakst-khudozhnik-pokorivshiy-mir/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "Москва, Старая Басманная, 15Ас4",
+      "description": "Сценография, костюм и влияние Бакста на европейский модерн.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 2700,
+      "price_text": "2700 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
+      "id": "manual-weekly-talks-tg-yakunchikova",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-02-04",
+      "time": "19:00",
+      "title": "Лекция «Мария Якунчикова-Вебер»",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-mariya-yakunchikova-veber-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "venue": "Инженерный корпус",
+      "address": "Москва, Лаврушинский переулок, 12",
+      "description": "Живопись, графика и декоративное искусство в творчестве художницы.",
+      "categories": [
+        "лекция"
+      ],
+      "registration": null,
+      "price": 650,
+      "price_text": "650 ₽",
+      "price_type": "paid",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "review_reason": "primary_source_verified_moderation_required",
+      "editor_note": "Официальный анонс; проверить актуальность билетов перед одобрением.",
+      "checked_at": "2026-12-21",
+      "discovered_at": "2026-12-21",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "moscow-2027-02-04-0b95e6619d",
@@ -103263,7 +104595,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-05-05d514db04",

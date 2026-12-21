@@ -39184,7 +39184,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": null,
+      "registration": false,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39210,7 +39210,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": null
+        "registration": false
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41862,7 +41862,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -41889,7 +41889,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": null
+        "registration": false
       }
     },
     {
@@ -50237,7 +50237,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -50254,7 +50254,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": null
+        "registration": false
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52521,16 +52521,14 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [
-        "выставка"
-      ],
+      "categories": [],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "free",
+      "price_type": "paid",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56114,7 +56112,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58029,7 +58027,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -91822,7 +91820,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": null,
       "price_text": "",
       "price_type": "unknown",
@@ -91834,7 +91832,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-22-b57d697c0d",
@@ -93991,7 +93996,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 2700,
       "price_text": "2700 ₽",
       "price_type": "paid",
@@ -94003,7 +94008,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "manual-weekly-talks-club-gryaznova",
@@ -94256,7 +94268,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": null,
       "price_text": "",
       "price_type": "unknown",
@@ -94268,7 +94280,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-24-c2fc46dd55",
@@ -96169,7 +96188,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": null,
       "price_text": "",
       "price_type": "unknown",
@@ -96181,7 +96200,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-26-75a66a06e2",
@@ -97170,7 +97196,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 1600,
       "price_text": "1600 ₽",
       "price_type": "paid",
@@ -97182,7 +97208,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2026-12-27-e4cb45c21d",
@@ -98005,7 +98038,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -98017,7 +98050,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-29-fbe64d6f16",
@@ -99064,7 +99104,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 2600,
       "price_text": "2600 ₽",
       "price_type": "paid",
@@ -99076,7 +99116,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "kind": "open_call",
@@ -99624,7 +99671,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 1600,
       "price_text": "1600 ₽",
       "price_type": "paid",
@@ -99636,7 +99683,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-06-0e1c5c06f7",
@@ -99878,7 +99932,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 2000,
       "price_text": "2000 ₽",
       "price_type": "paid",
@@ -99890,7 +99944,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "international-2027-01-09-056d3d13a0",
@@ -100176,7 +100237,13 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-09-9abea91309",
@@ -101110,7 +101177,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -101122,7 +101189,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-12-c367a4d5c9",
@@ -101239,7 +101313,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -101251,7 +101325,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-13-d11251a153",
@@ -101551,7 +101632,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -101563,7 +101644,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-14-108d884d81",
@@ -102077,7 +102165,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -102089,7 +102177,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2027-01-16-06153f6df6",
@@ -102658,7 +102753,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -102670,7 +102765,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-20-02cddaf383",
@@ -102753,7 +102855,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 3500,
       "price_text": "3500 ₽",
       "price_type": "paid",
@@ -102765,7 +102867,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-20-d7632cfbb8",
@@ -102888,7 +102997,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -102900,7 +103009,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-21-d02ff3a3b8",
@@ -103094,7 +103210,7 @@
       "categories": [
         "встреча"
       ],
-      "registration": null,
+      "registration": false,
       "price": 45000,
       "price_text": "45000 ₽",
       "price_type": "paid",
@@ -103106,7 +103222,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2027-01-23-78e39cbad1",
@@ -103161,7 +103284,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 1600,
       "price_text": "1600 ₽",
       "price_type": "paid",
@@ -103173,7 +103296,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "international-2027-01-24-14286d9491",
@@ -103306,7 +103436,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -103318,7 +103448,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "international-2027-01-25-b49c69acb6",
@@ -103433,7 +103570,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -103445,7 +103582,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "manual-weekly-repair-rusmuseum-modern-0127",
@@ -103535,7 +103679,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -103547,7 +103691,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2027-01-28-de03b41001",
@@ -103631,7 +103782,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": null,
       "price_text": "",
       "price_type": "unknown",
@@ -103643,7 +103794,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "international-2027-01-29-b9b98aea2f",
@@ -104187,7 +104345,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 3500,
       "price_text": "3500 ₽",
       "price_type": "paid",
@@ -104199,7 +104357,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "spb-2027-01-31-6e7fe550e0",
@@ -104518,7 +104683,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 2700,
       "price_text": "2700 ₽",
       "price_type": "paid",
@@ -104530,7 +104695,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "manual-weekly-talks-tg-yakunchikova",
@@ -104548,7 +104720,7 @@
       "categories": [
         "лекция"
       ],
-      "registration": null,
+      "registration": false,
       "price": 650,
       "price_text": "650 ₽",
       "price_type": "paid",
@@ -104560,7 +104732,14 @@
       "discovered_at": "2026-12-21",
       "reviewed_at": "",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-02-04-0b95e6619d",

@@ -109,6 +109,26 @@ class CollectorTests(unittest.TestCase):
             rows=collector.extract_event_links("<html></html>",src)
         self.assertEqual({(e["date"],e["time"]) for e in rows},{("2027-01-21","19:00"),("2027-01-28","19:00")})
 
+    def test_official_talk_card_and_nota_schedule(self):
+        html='<article><a href="/lektoriy-fonda-iskusstvo-naciy/klimt/">Рождество в стиле модерн</a><div>Лекция</div><div>24 декабря</div><span>в 19:00</span></article><article><a href="/lektoriy-fonda-iskusstvo-naciy/shagal/">Лекция о Марке Шагале</a><span>05 января</span><span>в 18:00</span></article>'
+        src={"name":"Искусство наций","city":"moscow","url":"https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/"}
+        with patch.object(collector,"date",Date2026):
+            rows=collector.extract_iskusstvo_calendar(html,src)
+        self.assertEqual([(e["date"],e["time"]) for e in rows],[("2026-12-24","19:00"),("2027-01-05","18:00")])
+        html='<div>19.12, СБ 16:00 6+ МАСТЕР-КЛАСС «Зимний мастер» Регистрация</div><div>28.01, ЧТ 18:00 12+ ВСТРЕЧА С ХУДОЖНИКОМ Встреча с художником-иллюстратором Юлией Сидневой Регистрация</div>'
+        src={"name":"НОТА","city":"spb","url":"https://notalib.ru/kniga"}
+        with patch.object(collector,"date",Date2026):
+            rows=collector.extract_nota_talks(html,src)
+        self.assertEqual([(e["date"],e["time"],e["title"]) for e in rows],[("2027-01-28","18:00","Встреча с художником-иллюстратором Юлией Сидневой")])
+
+    def test_pryamaya_uses_og_title_not_ticket_faq(self):
+        html='<a href="/lecture_24_12_26">искусство 16+ Лекция Москва</a>'
+        detail='<head><meta property="og:title" content="Рождество с Эль Греко и Рубенсом"></head><body><h2>О скидках и оплате</h2><p>24 декабря, 19:30 четверг Прямая речь, Москва</p></body>'
+        src={"name":"Прямая речь","city":"moscow","url":"https://www.pryamaya.ru/","href_contains":["pryamaya.ru/"],"detail_path_regex":r"^/[^/]+_\d{2}_\d{2}_\d{2}/?$","art_listing_card":True}
+        with patch.object(collector,"date",Date2026),patch.object(collector,"fetch",return_value=detail):
+            rows=collector.extract_event_links(html,src)
+        self.assertEqual([(e["date"],e["time"],e["title"]) for e in rows],[("2026-12-24","19:30","Рождество с Эль Греко и Рубенсом")])
+
     def test_iskusstvo_detail_uses_dated_session_before_heading(self):
         html='<a href="/lektoriy-fonda-iskusstvo-naciy/shagal/">Лекция</a>'
         detail='<main><ul><li>Лекция</li><li>05 января в 18:00</li><li>06 января в 19:00</li></ul><h1>Лекция «Марк Шагал»</h1><p>История живописи художника.</p><p>Время работы с 13:00 до 20:00</p></main>'

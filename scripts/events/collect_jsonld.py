@@ -697,6 +697,8 @@ def extract_event_links(html, src):
             label=clean(a.get_text(" ",strip=True)).lower()
             if "искусств" not in label or "москва" not in label:
                 continue
+        if src.get("talk_listing_card") and not re.search(r"лекци|встреч|дискусси|презентаци|бесед",clean(a.get_text(" ",strip=True)),re.I):
+            continue
         add_link(a.get("href",""))
     if src.get("embedded_detail_links") and detail_regex:
         # Some official listings render cards in JavaScript but include their
@@ -708,11 +710,17 @@ def extract_event_links(html, src):
 
     if src.get("listing_pages"):
         for page in range(2,int(src["listing_pages"])+1):
-            page_url=src["url"]+("&" if "?" in src["url"] else "?")+f"PAGEN_1={page}"
+            page_url=src["url"]+("&" if "?" in src["url"] else "?")+f"{src.get('page_param','PAGEN_1')}={page}"
             try:
                 more=BeautifulSoup(fetch(page_url),"html.parser")
             except Exception: continue
             for a in more.find_all("a",href=True):
+                if src.get("art_listing_card"):
+                    label=clean(a.get_text(" ",strip=True)).lower()
+                    if "искусств" not in label or "москва" not in label:
+                        continue
+                if src.get("talk_listing_card") and not re.search(r"лекци|встреч|дискусси|презентаци|бесед",clean(a.get_text(" ",strip=True)),re.I):
+                    continue
                 add_link(a["href"])
     max_pages=int(src.get("max_detail_pages",60))
     if not urls:
@@ -776,6 +784,15 @@ def extract_event_links(html, src):
                 candidate=re.sub(r"\s*[|—-]\s*(?:Государственный\s+)?Эрмитаж.*$","",candidate,flags=re.I)
             if candidate and candidate.lower() not in SKIP_TITLES:
                 title=candidate
+        if host.removeprefix("www.")=="pryamaya.ru":
+            # The first headings in the DOM are ticket modal FAQs.
+            meta=dsoup.find("meta",attrs={"property":"og:title"})
+            title=clean(meta.get("content","")) if meta else ""
+            if not title and dsoup.title:
+                title=clean(dsoup.title.get_text(" ",strip=True))
+            title=re.sub(r"\s*[|—-]\s*(?:Лекторий\s*)?«?Прямая речь»?.*$","",title,flags=re.I)
+            if not title or re.search(r"скидках и оплате|^лекторий\.?\s*прямая речь",title,re.I):
+                return None
         if not title:
             for h in dsoup.find_all("h1")+dsoup.find_all(["h2","h3"]):
                 t=clean(h.get_text(" ",strip=True))
@@ -851,8 +868,19 @@ def extract_event_links(html, src):
                 dt=date(y+2000 if y<100 else y,int(matched.group(2)),int(matched.group(1)))
             except ValueError:
                 return None
-            # Only the card or detail can establish an offline session.
-            schedule_text=title_neighborhood
+            # Require Moscow venue metadata next to the explicit session date
+            # (the same detail page can also sell an online recording).
+            month_names="|".join(re.escape(k) for k,v in MONTHS.items() if v==dt.month)
+            m=re.search(rf"(?<!\d)0?{dt.day}\s+(?:{month_names})(?:\s+20\d{{2}})?\s*,?\s*([01]?\d|2[0-3]):([0-5]\d)",dtext,re.I)
+            if not m or "москва" not in dtext[m.start():m.end()+300].lower():
+                return None
+            schedule_text=dtext[m.start():m.end()+130]
+        elif host.removeprefix("www.")=="openklub.ru":
+            schedule=next((x for x in dsoup.find_all(["h4","h5","time"]) if parse_date(x.get_text(" ",strip=True),require_year=True)),None)
+            if not schedule:
+                return None
+            schedule_text=clean(schedule.get_text(" ",strip=True))
+            dt=parse_date(schedule_text,require_year=True)
         elif host.removeprefix("www.")=="iskusstvo.org":
             # Official current programme details show date and time before H1.
             heading=dsoup.find("h1")
@@ -922,9 +950,11 @@ def extract_event_links(html, src):
                 tm=f"{int(m.group(1)):02d}:{m.group(2)}"
         if host.removeprefix("www.")=="iskusstvo.org":
             tm=eligible_sessions[0][1]
-        if "svetlovka.ru" in host or host.removeprefix("www.")=="pryamaya.ru":
-            if not tm:
+        if "svetlovka.ru" in host or host.removeprefix("www.") in ("pryamaya.ru","openklub.ru"):
+            if not tm or host.removeprefix("www.") in ("pryamaya.ru","openklub.ru"):
                 tm=parse_time(schedule_text)
+            if tm=="00:00":
+                tm=""
         if is_exhibition:
             tm=""
         scoped_details=is_az or is_winzavod or "nekrasovka.ru" in host or host.removeprefix("www.")=="rsl.ru"
@@ -935,6 +965,8 @@ def extract_event_links(html, src):
             cat="лекция"
         if host.removeprefix("www.")=="pryamaya.ru":
             cat="лекция"
+        if host.removeprefix("www.")=="openklub.ru" and ("творческий вечер" in title.lower() or "встреча" in title.lower()):
+            cat="встреча"
         desc=""
         # Russian Museum exhibition pages have a reliable "О выставке" section.
         # Prefer it over generic paragraph scraping, which otherwise reaches the legal footer.
@@ -2206,12 +2238,73 @@ def extract_rusmuseum_lectures(html, src):
     return out
 
 
+def extract_iskusstvo_calendar(html,src):
+    """Use one actual official event card; no site-wide dates or modal text."""
+    soup=BeautifulSoup(html,"html.parser")
+    today=date.today()
+    months="|".join(sorted(MONTHS,key=len,reverse=True))
+    pattern=re.compile(rf"(?<!\d)(\d{{1,2}}\s+(?:{months})(?:\s+20\d{{2}})?)\s+в\s+([01]?\d|2[0-3]):([0-5]\d)",re.I)
+    def event_url(a):
+        u=urljoin(src["url"],a.get("href",""))
+        p=urlparse(u)
+        return u if p.netloc.lower().removeprefix("www.")=="iskusstvo.org" and re.fullmatch(r"/lektoriy-fonda-iskusstvo-naciy/(?!stranica-)[^/]+/?",p.path) else ""
+    rows=[]; seen=set()
+    for a in soup.find_all("a",href=True):
+        url=event_url(a)
+        title=clean(a.get_text(" ",strip=True))
+        if not url or len(title)<8 or len(title)>180 or title.lower() in SKIP_TITLES:
+            continue
+        for card in list(a.parents)[:7]:
+            txt=clean(card.get_text(" ",strip=True))
+            if len(txt)>1700 or len({event_url(x) for x in card.find_all("a",href=True)}-{""})>1:
+                break
+            matches=list(pattern.finditer(txt))
+            if not matches:
+                continue
+            cat=event_category(title) or event_category(txt[:350])
+            if not cat and re.search(r"арт-завтрак|встреча",title,re.I):
+                cat="встреча"
+            if cat not in ("лекция","встреча","презентация","мастер-класс","воркшоп","дискуссия","диалог"):
+                break
+            description=next((clean(p.get_text(" ",strip=True)) for p in card.find_all("p") if len(clean(p.get_text(" ",strip=True)))>45),"")
+            for m in matches:
+                dt=parse_listing_date(m.group(1),today)
+                tm=f"{int(m.group(2)):02d}:{m.group(3)}"
+                key=(url,dt,tm)
+                if dt and today<=dt<=today+timedelta(days=45) and key not in seen:
+                    seen.add(key)
+                    ev=make_event(src,dt.isoformat(),tm,title,url,description=description[:400],categories=[cat],status="check",reason="official_calendar_talk")
+                    rows.append(ev)
+            break
+    return rows
+
+def extract_nota_talks(html,src):
+    """Dated artist meetings on the library's official illustration project."""
+    soup=BeautifulSoup(html,"html.parser")
+    txt=clean(soup.get_text(" ",strip=True))
+    today=date.today()
+    rows=[]
+    pattern=r"(?<!\d)(\d{1,2}\.\d{1,2})\s*,?\s*[а-яё]{2}\s+(\d{1,2}:\d{2})\s*(?:\d{1,2}\+)?\s*ВСТРЕЧА С ХУДОЖНИКОМ\s+(.{12,150}?)\s*(?:Регистрация|Больше мероприятий)"
+    for m in re.finditer(pattern,txt,re.I):
+        dt=parse_listing_date(m.group(1),today)
+        title=clean(m.group(3))
+        if not dt or not today<=dt<=today+timedelta(days=45) or not re.search(r"художник|иллюстратор",title,re.I):
+            continue
+        ev=make_event(src,dt.isoformat(),m.group(2),title,src["url"],categories=["встреча","иллюстрация"],status="check",reason="official_project_schedule")
+        ev["url_scope"]="listing"
+        rows.append(ev)
+    return rows
+
 def collect_source(src):
     adapter=src.get("adapter","")
     if adapter=="ges2":
         return extract_ges2(src)
     html=fetch(src["url"])
-    candidates=[] if adapter=="exhibition_cards" else extract_jsonld(html,src)
+    candidates=[] if adapter in ("exhibition_cards","iskusstvo_calendar","nota_talks") else extract_jsonld(html,src)
+    if adapter=="iskusstvo_calendar":
+        return extract_iskusstvo_calendar(html,src)
+    if adapter=="nota_talks":
+        return extract_nota_talks(html,src)
     if adapter.startswith("sketch_"):
         from sketch_sources import extract as extract_sketch
         candidates=extract_sketch(html,src,make_event,parse_price)

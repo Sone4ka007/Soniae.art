@@ -54,7 +54,9 @@ jobs:
               "Светловка — лекции и встречи",
               "Лекторий «Прямая речь» — искусство",
               "Фонд «Искусство наций» — лекторий",
-              "МИСП — тематические лекции"
+              "МИСП — тематические лекции",
+              "Открытый клуб — лекции и встречи",
+              "БКЦ «НОТА» — Книжка с картинками"
           }
           sources=[s for s in json.load(open("events/sources.json"))["sources"] if s["name"] in names]
           def probe(src):
@@ -70,7 +72,7 @@ jobs:
                       continue
                   if rows:
                       break
-              items=[(x.get("date"),x.get("title"),x.get("end_date"),x.get("url")) for x in rows[:3]]
+              items=[(x.get("date"),x.get("time"),x.get("title"),x.get("end_date"),x.get("url")) for x in rows[:5]]
               return src["name"], selected, len(rows), items, errors
           with ThreadPoolExecutor(max_workers=4) as ex:
               futures=[ex.submit(probe,s) for s in sources]

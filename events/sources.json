@@ -1608,7 +1608,10 @@
       ],
       "detail_path_regex": "^/events/(?:lektsii|other|master-klassy)/[^/]+/?$",
       "max_detail_pages": 35,
-      "detail_workers": 5
+      "detail_workers": 5,
+      "seed_urls": [
+        "https://www.svetlovka.ru/events/other/vstrecha-aromaty-rozhdestva-prazdnik-na-polotnakh-khudozhnikov/"
+      ]
     },
     {
       "name": "Лекторий «Прямая речь» — искусство",
@@ -1625,14 +1628,16 @@
       "detail_workers": 5,
       "seed_urls": [
         "https://www.pryamaya.ru/andrej_sarab_anov_avangard_ot_marginalii_k_mejnstrimu_20_01_2027"
-      ]
+      ],
+      "listing_pages": 4,
+      "page_param": "page"
     },
     {
       "name": "Фонд «Искусство наций» — лекторий",
       "city": "moscow",
       "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/",
       "venue": "Музей «Дали и Пикассо»",
-      "adapter": "event_links",
+      "adapter": "iskusstvo_calendar",
       "href_contains": [
         "/lektoriy-fonda-iskusstvo-naciy/"
       ],
@@ -1652,7 +1657,32 @@
       ],
       "detail_path_regex": "^/(?:about/afisha|education/lektsii/tematicheskie-lektsii)/[^/]+/?$",
       "max_detail_pages": 30,
-      "detail_workers": 5
+      "detail_workers": 5,
+      "fallback_urls": [
+        "https://mispxx-xxi.ru/about/afisha/"
+      ],
+      "listing_pages": 3,
+      "talk_listing_card": true
+    },
+    {
+      "name": "Открытый клуб — лекции и встречи",
+      "city": "moscow",
+      "url": "https://openklub.ru/events",
+      "venue": "Галерея «Открытый клуб»",
+      "adapter": "event_links",
+      "href_contains": [
+        "/events/"
+      ],
+      "detail_path_regex": "^/events/[a-f0-9-]{36}/?$",
+      "max_detail_pages": 25,
+      "detail_workers": 4
+    },
+    {
+      "name": "БКЦ «НОТА» — Книжка с картинками",
+      "city": "spb",
+      "url": "https://notalib.ru/kniga",
+      "venue": "Библиотечно-культурный центр «НОТА»",
+      "adapter": "nota_talks"
     }
   ]
 }

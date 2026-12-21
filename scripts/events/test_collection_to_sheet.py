@@ -23,6 +23,11 @@ class QueueTests(unittest.TestCase):
     def test_art_lecture_category(self):
         self.assertEqual(reason(self.event(title="Ноты восстановления"),date(2026,12,20)),"")
 
+    def test_mixed_venue_talk_topic_from_description(self):
+        e=self.event(title="Творческая встреча",source="Новая библиотека",categories=["встреча"],description="Обсудим техники книжной иллюстрации и графики.")
+        self.assertEqual(reason(e,date(2026,12,20)),"")
+        self.assertEqual(reason(dict(e,title="Лекция о налоговом вычете",description="Налоговый вычет за занятия спортом"),date(2026,12,20)),"not_art_topic")
+
     def test_ongoing_exhibition_short_title(self):
         e=self.event(kind="exhibition",title="Опушка",source="ЦСИ Винзавод",
                      date="2026-12-09",end_date="2027-01-20",categories=["выставка"])
@@ -94,6 +99,23 @@ class CollectorTests(unittest.TestCase):
         ]:
             with self.subTest(text=text):
                 self.assertEqual(collector.parse_exhibition_range(text),expected)
+
+    def test_lecture_seed_and_related_links(self):
+        seed="https://www.tretyakovgallery.ru/events/o/lektsiya-test/"
+        detail='<main><h1>Лекция «Михаил Нестеров»</h1><div class="event-detail__info-date">21 января 2027 19:00</div><a href="/events/o/lektsiya-test2/">Другая лекция</a></main>'
+        other='<main><h1>Лекция «Елена Поленова»</h1><div class="event-detail__info-date">28 января 2027 19:00</div></main>'
+        src={"name":"Третьяковская галерея — лекции","city":"moscow","url":"https://www.tretyakovgallery.ru/edu/lektsii/","href_contains":["/events/o/"],"detail_path_regex":r"^/events/o/lektsiya-[^/]+/?$","seed_urls":[seed],"follow_seed_related":True}
+        with patch.object(collector,"date",Date2026),patch.object(collector,"fetch",side_effect=lambda u: detail if u==seed else other):
+            rows=collector.extract_event_links("<html></html>",src)
+        self.assertEqual({(e["date"],e["time"]) for e in rows},{("2027-01-21","19:00"),("2027-01-28","19:00")})
+
+    def test_iskusstvo_detail_uses_dated_session_before_heading(self):
+        html='<a href="/lektoriy-fonda-iskusstvo-naciy/shagal/">Лекция</a>'
+        detail='<main><ul><li>Лекция</li><li>05 января в 18:00</li><li>06 января в 19:00</li></ul><h1>Лекция «Марк Шагал»</h1><p>История живописи художника.</p><p>Время работы с 13:00 до 20:00</p></main>'
+        src={"name":"Фонд Искусство наций","city":"moscow","url":"https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/","href_contains":["/lektoriy-fonda-iskusstvo-naciy/"],"detail_path_regex":r"^/lektoriy-fonda-iskusstvo-naciy/[^/]+/?$"}
+        with patch.object(collector,"date",Date2026),patch.object(collector,"fetch",return_value=detail):
+            rows=collector.extract_event_links(html,src)
+        self.assertEqual({(e["date"],e["time"]) for e in rows},{("2027-01-05","18:00"),("2027-01-06","19:00")})
 
     def test_tretyakov_embedded_detail_link_and_range(self):
         html=r'<script>window.data={"link":"\/exhibitions\/o\/russkiy-stil\/","bad":"https://example.org/exhibitions/o/another/"}</script>'

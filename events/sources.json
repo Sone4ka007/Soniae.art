@@ -72,7 +72,7 @@
       "href_contains": [
         "/events/o/"
       ],
-      "max_detail_pages": 100,
+      "max_detail_pages": 60,
       "detail_workers": 8,
       "source_group": "museum",
       "fallback_urls": [
@@ -80,7 +80,18 @@
         "https://www.tretyakovgallery.ru/tickets/events/"
       ],
       "embedded_detail_links": true,
-      "detail_path_regex": "^/events/o/[^/]+/?$"
+      "detail_path_regex": "^/events/o/lektsiya-[^/]+/?$",
+      "seed_urls": [
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-andrey-rublev-stanovlenie-mastera-i-rannie-proizvedeniya-01-2027/",
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-viktor-vasnetsov-01-2027/",
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-mikhail-abramovich-morozov-i-ivan-abramovich-morozov-01-2027/",
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-epokha-dvortsovykh-perevorotov-01-2027/",
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-iskusstvo-pervoy-poloviny-khkh-veka-chast-1-2027/",
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-moskva-v-russkoy-zhivopisi-xix-veka-01-2027/",
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-chto-my-vidim-kogda-smotrim-po-tsiklu-skazochnykh-kartin-poema-semi-skazok/",
+        "https://www.tretyakovgallery.ru/events/o/lektsiya-ikonopis-srednerusskikh-knyazhestv-xiv-xv-vekov-12-2026/"
+      ],
+      "follow_seed_related": true
     },
     {
       "name": "Центр Вознесенского",
@@ -1583,6 +1594,65 @@
       "source_group": "official_telegram",
       "kind": "event",
       "address": "Москва, ул. Пятницкая, 71/5, строение 2, офис 503"
+    },
+    {
+      "name": "Светловка — лекции и встречи",
+      "city": "moscow",
+      "url": "https://www.svetlovka.ru/events/",
+      "venue": "Библиотека им. М. А. Светлова",
+      "adapter": "event_links",
+      "href_contains": [
+        "/events/lektsii/",
+        "/events/other/",
+        "/events/master-klassy/"
+      ],
+      "detail_path_regex": "^/events/(?:lektsii|other|master-klassy)/[^/]+/?$",
+      "max_detail_pages": 35,
+      "detail_workers": 5
+    },
+    {
+      "name": "Лекторий «Прямая речь» — искусство",
+      "city": "moscow",
+      "url": "https://www.pryamaya.ru/",
+      "venue": "Лекторий «Прямая речь»",
+      "adapter": "event_links",
+      "href_contains": [
+        "pryamaya.ru/"
+      ],
+      "detail_path_regex": "^/[^/]+_\\d{2}_\\d{2}_(?:20\\d{2}|\\d{2})/?$",
+      "art_listing_card": true,
+      "max_detail_pages": 35,
+      "detail_workers": 5,
+      "seed_urls": [
+        "https://www.pryamaya.ru/andrej_sarab_anov_avangard_ot_marginalii_k_mejnstrimu_20_01_2027"
+      ]
+    },
+    {
+      "name": "Фонд «Искусство наций» — лекторий",
+      "city": "moscow",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/",
+      "venue": "Музей «Дали и Пикассо»",
+      "adapter": "event_links",
+      "href_contains": [
+        "/lektoriy-fonda-iskusstvo-naciy/"
+      ],
+      "detail_path_regex": "^/lektoriy-fonda-iskusstvo-naciy/(?!stranica-)[^/]+/?$",
+      "max_detail_pages": 30,
+      "detail_workers": 5
+    },
+    {
+      "name": "МИСП — тематические лекции",
+      "city": "spb",
+      "url": "https://mispxx-xxi.ru/education/lektsii/tematicheskie-lektsii/",
+      "venue": "Музей искусства Санкт-Петербурга XX–XXI веков",
+      "adapter": "event_links",
+      "href_contains": [
+        "/about/afisha/",
+        "/education/lektsii/tematicheskie-lektsii/"
+      ],
+      "detail_path_regex": "^/(?:about/afisha|education/lektsii/tematicheskie-lektsii)/[^/]+/?$",
+      "max_detail_pages": 30,
+      "detail_workers": 5
     }
   ]
 }

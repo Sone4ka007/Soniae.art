@@ -666,7 +666,37 @@ def extract_event_links(html, src):
             return
         if any(p in full for p in patterns) and full not in seen_urls:
             seen_urls.add(full); urls.append(full)
+    # Explicit, verified organiser links bootstrap lecture cycles even when
+    # their JavaScript calendar does not expose a static link list.
+    seed_pages={}
+    for seed in src.get("seed_urls",[]):
+        add_link(seed)
+    if src.get("follow_seed_related"):
+        def fetch_seed(seed):
+            try:
+                return seed,fetch(seed)
+            except Exception:
+                return seed,None
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            pages=list(pool.map(fetch_seed,src.get("seed_urls",[])[:12]))
+        for seed,raw in pages:
+            try:
+                if raw is None:
+                    continue
+                seed_pages[seed]=raw
+                related=BeautifulSoup(raw,"html.parser")
+                for a in related.find_all("a",href=True):
+                    add_link(a["href"])
+                decoded=html_lib.unescape(raw).replace(r"\/","/")
+                for match in re.finditer(r"""["']((?:https?://[^/"'\s]+)?/events/o/[^"'\s<>]+)["']""",decoded):
+                    add_link(match.group(1))
+            except Exception as exc:
+                print(f"WARN {src['name']} lecture cycle {seed}: {exc}",file=sys.stderr)
     for a in soup.find_all("a",href=True):
+        if src.get("art_listing_card"):
+            label=clean(a.get_text(" ",strip=True)).lower()
+            if "искусств" not in label or "москва" not in label:
+                continue
         add_link(a.get("href",""))
     if src.get("embedded_detail_links") and detail_regex:
         # Some official listings render cards in JavaScript but include their
@@ -691,7 +721,7 @@ def extract_event_links(html, src):
 
     def parse_detail(full):
         try:
-            detail=fetch(full)
+            detail=seed_pages.get(full) or fetch(full)
         except Exception:
             return None
         dsoup=BeautifulSoup(detail,"html.parser")
@@ -807,6 +837,40 @@ def extract_event_links(html, src):
             if not start_dt:
                 start_dt,end_dt=parse_exhibition_range(dtext)
             dt=start_dt or parse_date(schedule_text or title_neighborhood,require_year=True) or parse_date(dtext,require_year=True)
+        elif "svetlovka.ru" in host:
+            # The library publishes an explicit full date in the event page,
+            # and the day/month/time adjacent to the heading.
+            dt=parse_date(context,require_year=True) or parse_date(dtext,require_year=True)
+            schedule_text=title_neighborhood
+        elif host.removeprefix("www.")=="pryamaya.ru":
+            matched=re.search(r"_(\d{2})_(\d{2})_(20\d{2}|\d{2})/?$",path_low)
+            if not matched:
+                return None
+            try:
+                y=int(matched.group(3))
+                dt=date(y+2000 if y<100 else y,int(matched.group(2)),int(matched.group(1)))
+            except ValueError:
+                return None
+            # Only the card or detail can establish an offline session.
+            schedule_text=title_neighborhood
+        elif host.removeprefix("www.")=="iskusstvo.org":
+            # Official current programme details show date and time before H1.
+            heading=dsoup.find("h1")
+            if not heading or title_pos<0:
+                return None
+            schedule_text=dtext[max(0,title_pos-350):title_pos]
+            month_pat="|".join(sorted(MONTHS,key=len,reverse=True))
+            sessions=list(re.finditer(rf"(?<!\d)(\d{{1,2}}\s+(?:{month_pat})(?:\s+20\d{{2}})?)\s+в\s+([01]?\d|2[0-3]):([0-5]\d)",schedule_text,re.I))
+            if not sessions:
+                return None
+            eligible_sessions=[]
+            for m in sessions:
+                session_date=parse_listing_date(m.group(1),today)
+                if session_date and today<=session_date<=today+timedelta(days=45):
+                    eligible_sessions.append((session_date,f"{int(m.group(2)):02d}:{m.group(3)}"))
+            if not eligible_sessions:
+                return None
+            dt=eligible_sessions[0][0]
         elif "nekrasovka.ru" in host and re.fullmatch(r"/afisha/\d{2}-\d{2}-20\d{2}/\d+/?",path_low):
             # The new official detail URLs encode the session date.
             try:
@@ -856,12 +920,21 @@ def extract_event_links(html, src):
             m=re.search(r"\b20\d{2}\s*[•·]\s*([01]?\d|2[0-3]):([0-5]\d)",schedule_text)
             if m:
                 tm=f"{int(m.group(1)):02d}:{m.group(2)}"
+        if host.removeprefix("www.")=="iskusstvo.org":
+            tm=eligible_sessions[0][1]
+        if "svetlovka.ru" in host or host.removeprefix("www.")=="pryamaya.ru":
+            if not tm:
+                tm=parse_time(schedule_text)
         if is_exhibition:
             tm=""
         scoped_details=is_az or is_winzavod or "nekrasovka.ru" in host or host.removeprefix("www.")=="rsl.ru"
         price,price_text=parse_price(context[:1600] if scoped_details else dtext)
         reg=bool(re.search(r"регистрац|зарегистр|купить билет",context[:1800] if scoped_details else dtext,re.I)) or None
-        cat="лекция" if "rusmuseum.ru" in host and path_low.startswith("/lectures/") else event_category(context[:1800])
+        cat=event_category(title) or event_category(context[:1800])
+        if "rusmuseum.ru" in host and path_low.startswith("/lectures/") or ("tretyakov" in host and "/events/o/lektsiya-" in path_low):
+            cat="лекция"
+        if host.removeprefix("www.")=="pryamaya.ru":
+            cat="лекция"
         desc=""
         # Russian Museum exhibition pages have a reliable "О выставке" section.
         # Prefer it over generic paragraph scraping, which otherwise reaches the legal footer.
@@ -985,6 +1058,8 @@ def extract_event_links(html, src):
                 ev["categories"].append("выставка")
             if start_dt: ev["start_date"]=start_dt.isoformat()
             if end_dt: ev["end_date"]=end_dt.isoformat()
+        if host.removeprefix("www.")=="iskusstvo.org" and len(eligible_sessions)>1:
+            return [dict(ev,id=stable_id(src["city"],d.isoformat(),title+" "+clock),date=d.isoformat(),time=clock) for d,clock in eligible_sessions]
         return ev
 
     workers=max(1,min(int(src.get("detail_workers",8)),12))

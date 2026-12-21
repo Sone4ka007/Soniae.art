@@ -50,7 +50,11 @@ jobs:
               "Российская государственная библиотека — афиша",
               "Музей транспорта Москвы — выставки",
               "Музей ЗИЛАРТ — официальный Telegram",
-              "Простая школа — анонсы практик"
+              "Простая школа — анонсы практик",
+              "Светловка — лекции и встречи",
+              "Лекторий «Прямая речь» — искусство",
+              "Фонд «Искусство наций» — лекторий",
+              "МИСП — тематические лекции"
           }
           sources=[s for s in json.load(open("events/sources.json"))["sources"] if s["name"] in names]
           def probe(src):
@@ -60,7 +64,7 @@ jobs:
               for url in dict.fromkeys([src["url"],*src.get("fallback_urls",[])]):
                   try:
                       selected=url
-                      rows=collect_source(dict(src,url=url,max_detail_pages=10,detail_workers=3))
+                      rows=collect_source(dict(src,url=url,max_detail_pages=20,detail_workers=4))
                   except Exception as exc:
                       errors.append(str(exc))
                       continue
@@ -79,36 +83,3 @@ jobs:
                       print("  FETCH_WARNING",error,flush=True)
           PY
 
-      - name: Inspect exhibition card markup when rendered links are absent
-        run: |
-          python - <<'PY'
-          import sys, re
-          from concurrent.futures import ThreadPoolExecutor
-          from bs4 import BeautifulSoup
-          sys.path.insert(0, "scripts/events")
-          from collect_jsonld import fetch, clean, parse_exhibition_range
-          probes=[
-            ("https://www.tretyakovgallery.ru/tickets/exhibitions/","Русский стиль"),
-            ("https://www.tretyakovgallery.ru/exhibitions/o/russkiy-stil/","Русский стиль"),
-            ("https://www.mtmuseum.ru/affiche/","Бархатный путь"),
-            ("https://www.mtmuseum.ru/affiche/barkhatnyy-put/","Бархатный путь")
-          ]
-          def inspect(item):
-              url,title=item
-              try:
-                  html=fetch(url)
-                  soup=BeautifulSoup(html,"html.parser")
-                  matches=[x for x in soup.find_all(string=True) if title.lower() in clean(x).lower() and x.parent.name not in ("script","style")]
-                  print("MARKUP",url,"bytes",len(html),"title_nodes",len(matches),"range_nodes",sum(bool(parse_exhibition_range(str(x))[0]) for x in soup.find_all(string=True) if x.parent.name not in ("script","style")),flush=True)
-                  for node in matches[:2]:
-                      for parent in list(node.parents)[:6]:
-                          value=clean(parent.get_text(" ",strip=True))
-                          links=[a.get("href") for a in parent.find_all("a",href=True)[:5]]
-                          print("  NODE",parent.name,parent.get("class"),"text",value[:650],"links",links,flush=True)
-                  for a in soup.select("a[href*='/exhibitions/o/'],a[href*='/affiche/']")[:12]:
-                      print("  LINK",a.get("href"),clean(a.get_text(" ",strip=True))[:150],flush=True)
-              except Exception as exc:
-                  print("MARKUP_ERROR",url,str(exc),flush=True)
-          with ThreadPoolExecutor(max_workers=4) as ex:
-              list(ex.map(inspect,probes))
-          PY

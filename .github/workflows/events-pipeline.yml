@@ -60,6 +60,16 @@ jobs:
           EVENTS_SHEET_ID: ${{ vars.EVENTS_SHEET_ID }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/events/pull_sheet.py
+      - name: Refresh verified curated candidates before the long collection
+        if: github.event_name == 'push'
+        env:
+          EVENTS_SHEET_ID: ${{ vars.EVENTS_SHEET_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          cp content/events.json /tmp/events-before-collection.json
+          python scripts/events/merge_remote_db.py /tmp/events-before-collection.json /tmp/events-before-collection.json content/events.json
+          python scripts/events/quality_gate.py content/events.json --fix --strict
+          python scripts/events/push_sheet.py
       - name: Collect structured events from official sources
         run: python scripts/events/collect_jsonld.py
       - name: Discover recurring festivals and design events

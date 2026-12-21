@@ -6,8 +6,7 @@ on:
     paths:
       - 'content/events.json'
       - 'content/events_time_verified.json'
-      - 'scripts/events/push_sheet.py'
-      - 'scripts/events/editor_queue.py'
+      # Collector script changes are handled by events-pipeline, which also pushes the Sheet.
       - '.github/workflows/events-sheet-sync.yml'
   workflow_dispatch:
     inputs:
@@ -18,7 +17,8 @@ on:
         type: choice
         options: [pull, push]
   schedule:
-    - cron: "*/15 * * * *"
+    # Avoid simultaneous starts with the collector at minute 30.
+    - cron: "5,20,35,50 * * * *"
 
 concurrency:
   group: events-data-sync

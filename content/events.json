@@ -629,7 +629,7 @@
     },
     {
       "id": "spb-2026-06-06-04f209345e",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-06-06",
@@ -638,7 +638,7 @@
       "venue": "Русский музей",
       "address": "",
       "price": 0,
-      "price_text": "Бесплатно",
+      "price_text": "",
       "registration": false,
       "categories": [
         "выставка"
@@ -651,7 +651,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "free",
+      "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -659,12 +659,15 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved",
+        "price_type": "paid",
+        "price_text": ""
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "status": "approved",
@@ -1021,7 +1024,7 @@
     },
     {
       "id": "moscow-2026-09-01-f6a2c80f77",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-09-01",
@@ -1052,12 +1055,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-09-30-132af53a4c",
@@ -1357,7 +1361,7 @@
     },
     {
       "id": "spb-2026-09-02-e92c046307",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-09-02",
@@ -1366,7 +1370,7 @@
       "venue": "Русский музей",
       "address": "",
       "price": 0,
-      "price_text": "Бесплатно",
+      "price_text": "",
       "registration": false,
       "categories": [
         "выставка"
@@ -1379,7 +1383,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "free",
+      "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1387,12 +1391,15 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved",
+        "price_type": "paid",
+        "price_text": ""
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-10-17-ff02d183d2",
@@ -1591,7 +1598,7 @@
     },
     {
       "id": "spb-2026-09-04-cc6399c8a5",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-09-04",
@@ -1621,12 +1628,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "status": "approved",
@@ -2131,7 +2139,7 @@
     },
     {
       "id": "moscow-2026-09-21-ce756d680f",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-09-21",
@@ -2154,7 +2162,7 @@
       "start_date": "2026-09-21",
       "end_date": "2027-02-28",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
@@ -2163,7 +2171,8 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -6263,7 +6272,7 @@
     },
     {
       "id": "moscow-2026-09-25-4a60cbba54",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-09-25",
@@ -6293,16 +6302,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "spb-2026-09-25-342900f35d",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-09-25",
@@ -6332,12 +6342,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-09-25-d5623dd3d1",
@@ -19109,7 +19120,7 @@
     },
     {
       "id": "moscow-2026-10-05-2cb50849f1",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-10-05",
@@ -19139,12 +19150,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-10-05-1e2c7582ae",
@@ -22326,7 +22338,7 @@
     },
     {
       "id": "moscow-2026-10-09-eceb4f7b9f",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-10-09",
@@ -22356,12 +22368,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-10-09-16f2958d01",
@@ -23503,7 +23516,7 @@
     },
     {
       "id": "spb-2026-10-10-475a6db784",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-10-10",
@@ -23533,12 +23546,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-10-10-e3aefd4737",
@@ -27090,7 +27104,7 @@
     },
     {
       "id": "moscow-2026-10-12-29f611f816",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-10-12",
@@ -27120,12 +27134,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-10-12-d5623dd3d1",
@@ -31502,7 +31517,7 @@
     },
     {
       "id": "spb-2026-10-16-0064250888",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-10-16",
@@ -31532,12 +31547,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "spb-2026-10-16-e96e84ce1f",
@@ -52320,7 +52336,7 @@
     },
     {
       "id": "moscow-2026-11-01-d32afcc8fd",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-11-01",
@@ -52350,12 +52366,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "title": "Золотая пчела 17 — избранные плакаты",
@@ -52598,16 +52615,14 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [
-        "выставка"
-      ],
+      "categories": [],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "free",
+      "price_type": "paid",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -54871,7 +54886,7 @@
     },
     {
       "id": "spb-2026-11-04-dac8201086",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-11-04",
@@ -54901,12 +54916,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-11-04-670f99a88f",
@@ -56191,7 +56207,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58106,7 +58122,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -59897,7 +59913,7 @@
     },
     {
       "id": "spb-2026-11-10-b745b8b269",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-11-10",
@@ -59927,12 +59943,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-11-10-b9a5fe1f3d",
@@ -73085,7 +73102,7 @@
     },
     {
       "id": "spb-2026-11-26-1405976ca7",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-11-26",
@@ -73115,12 +73132,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-11-26-734741274c",
@@ -73846,7 +73864,7 @@
     },
     {
       "id": "moscow-2026-11-27-8b2411c449",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-11-27",
@@ -73876,16 +73894,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "spb-2026-11-27-22e0a5d664",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-11-27",
@@ -73915,12 +73934,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-11-27-064491e449",
@@ -78249,7 +78269,7 @@
     },
     {
       "id": "moscow-2026-12-04-9c31e3b3c8",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-04",
@@ -78279,12 +78299,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "moscow-2026-12-04-422be2d050",
@@ -79640,7 +79661,7 @@
     },
     {
       "id": "moscow-2026-12-09-269dcb0737",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -79668,18 +79689,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-a5c083f703",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -79707,11 +79729,12 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -79746,7 +79769,7 @@
     },
     {
       "id": "moscow-2026-12-09-0270ba5ed9",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -79774,11 +79797,12 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -79823,7 +79847,7 @@
     },
     {
       "id": "moscow-2026-12-09-1949ad1741",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -79851,18 +79875,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-4fc38400e2",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -79890,18 +79915,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-11719257d8",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -79929,18 +79955,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-9c586962d4",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -79968,11 +79995,12 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -80125,7 +80153,7 @@
     },
     {
       "id": "moscow-2026-12-09-9350fe6186",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -80153,18 +80181,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-b6a4991c67",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -80192,18 +80221,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-4519edc989",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -80231,18 +80261,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-3bc34288e8",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -80270,18 +80301,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-b2a88120a2",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -80309,18 +80341,19 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
     },
     {
       "id": "moscow-2026-12-09-55d08837e8",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -80349,11 +80382,12 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -80399,7 +80433,7 @@
     },
     {
       "id": "moscow-2026-12-09-be93e1d577",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-09",
@@ -80427,11 +80461,12 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -80709,7 +80744,7 @@
     },
     {
       "id": "moscow-2026-12-10-94ec46b754",
-      "status": "new",
+      "status": "approved",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-10",
@@ -80737,11 +80772,12 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -81273,7 +81309,7 @@
     },
     {
       "id": "spb-2026-12-11-1bc0197712",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "spb",
       "date": "2026-12-11",
@@ -81303,12 +81339,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-23"
     },
     {
       "id": "spb-2026-12-11-556173ab41",
@@ -85866,7 +85903,7 @@
     },
     {
       "id": "moscow-2026-12-17-cd94857e66",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-12-17",
@@ -85894,11 +85931,12 @@
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-23",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false
@@ -99319,7 +99357,7 @@
       "address": "Литейный пр., 55",
       "price_type": "paid",
       "price_text": "200 ₽; льготный — 150 ₽",
-      "registration": null,
+      "registration": false,
       "availability": "available",
       "availability_checked_at": "2026-12-23",
       "review_reason": "ai_discovery",
@@ -99338,7 +99376,10 @@
       "start_date": "2027-01-02",
       "end_date": "2027-01-10",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false
+      }
     },
     {
       "id": "moscow-2027-01-02-71e797065b",

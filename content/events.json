@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "events": [
     {
       "id": "moscow-2024-08-01-65a88e0e64",
@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39252,7 +39252,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39278,7 +39278,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41930,7 +41930,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41957,7 +41957,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50342,7 +50342,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50359,7 +50359,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -80478,7 +80480,7 @@
       "review_reason": "",
       "discovered_at": "2026-12-02",
       "start_date": "2026-12-09",
-      "end_date": "2027-01-17",
+      "end_date": "2027-01-27",
       "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
@@ -92318,6 +92320,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-24-5995f84169",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "Государственный Эрмитаж",
+      "venue": "Государственный Эрмитаж",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
+      "source": "Государственный Эрмитаж — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-24-ba488e55c4",
       "status": "check",
       "kind": "event",
@@ -92341,7 +92369,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-fe51c77f29",
@@ -92405,7 +92435,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23",
+      "availability_checked_at": "2026-12-24",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -92577,6 +92607,62 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-24-c40e7952b7",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "воркшоп"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-24-fefbfbd35d",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "10:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -92783,6 +92869,34 @@
       "reviewed_at": "2026-12-18"
     },
     {
+      "id": "moscow-2026-12-24-9e1b4e9cb9",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "15:00",
+      "title": "Как найти Вифлеем / Музыкальный кукольный спектакль",
+      "venue": "Музей AZ",
+      "address": "",
+      "price": 1500,
+      "price_text": "1500 ₽",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "4 января в Музее AZ выступит творческое объединение «Таратумб» — лауреат Российской национальной театральной премии «Золотая Маска». Как добраться до Вифлеема с Патриарших прудов? И можно ли встретить волхвов на улицах Москвы?",
+      "url": "https://museum-az.com/event/kak-nayti-vifleem-muzykalnyy-kukolnyy-teatr-/",
+      "source": "Музей AZ — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-24-eeda65db03",
       "status": "new",
       "kind": "event",
@@ -92811,6 +92925,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-24-163c77890d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-24",
+      "time": "17:00",
+      "title": "Анатолий Зверев: экскурсия с хранителем Александрой Волковой",
+      "venue": "Музей AZ",
+      "address": "",
+      "price": 800,
+      "price_text": "800 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Вместе с хранителем Александрой Волковой вы сможете заглянуть в закрытую для посетителей часть хранения на третьем этаже Музея AZ. На экскурсии вы увидите шедевры Анатолия Зверева, в том числе произведения, ранее не представленные публике, и узнаете интересные подробности о жизни и творчестве художника.",
+      "url": "https://museum-az.com/event/anatoliy-zverev-ekskursiya-s-khranitelem-aleksandroy-volkovoy-05-01/",
+      "source": "Музей AZ — выставки и события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-24",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-24-6de6981347",
@@ -92938,7 +93080,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-98f4534d25",
@@ -93133,7 +93277,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23",
+      "availability_checked_at": "2026-12-24",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -93674,7 +93818,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23"
+      "availability_checked_at": "2026-12-24"
     },
     {
       "title": "Опен-колл «Закрой глаза и смотри»",
@@ -93899,6 +94043,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-18"
+    },
+    {
+      "id": "moscow-2026-12-25-e36a8aafac-1030",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-25",
+      "time": "10:30",
+      "title": "Наброски — Простая школа",
+      "venue": "Простая школа",
+      "address": "",
+      "price": 750,
+      "price_text": "750 ₽",
+      "registration": null,
+      "categories": [
+        "наброски"
+      ],
+      "description": "Наброски в пятницу, 25 декабря, с 10:30 до 13:00 Позирует Яна. • Мастерская открыта в 10:15. Модель на подиуме в 10:30 • Хронометраж Первый час — три по 10 минут, два по 5 минут Второй час — три по 7 минут, три по 5 минут, три по 3 минуты Третий час — три по 15 минут • Цена — 750₽ • Вопросы ведущей Ольге Дегтяревой на почту degtyareva@prostaya.ru • Адрес БЦ «Сытин», Пятницкая 71/5 стр. 2, офис 503, Простая школа. Вход со 2-го Монетчиковского, 5 этаж, по коридору налево. ❗ Возьмите с собой паспорт или водительские права для проходной. 👉 Всё про практики → praktiki.prostaya.ru В мастерской переобуваемся в тапочки или одноразовые носки. Кто хочет — возьмите свою сменку, только заберите её с собой. Илл.: рисунок Эпи Флорифере.",
+      "url": "https://t.me/prostaya_praktiki/2245",
+      "source": "Простая школа — анонсы практик",
+      "checked_at": "",
+      "review_reason": "sketch_post_verify_date_time",
+      "discovered_at": "2026-12-24",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-25-b920f54838",
@@ -94139,7 +94311,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23"
+      "availability_checked_at": "2026-12-24"
     },
     {
       "id": "moscow-2026-12-25-38ff5b71c2",
@@ -94206,7 +94378,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23",
+      "availability_checked_at": "2026-12-24",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -94518,7 +94690,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23",
+      "availability_checked_at": "2026-12-24",
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
@@ -94708,7 +94880,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-e36a8aafac-unknown",
@@ -94743,7 +94917,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-be02fa0d45",
@@ -94769,7 +94945,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23"
+      "availability_checked_at": "2026-12-24"
     },
     {
       "id": "spb-2026-12-26-80ffa23286",
@@ -95348,7 +95524,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23"
+      "availability_checked_at": "2026-12-24",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-26-38ff5b71c2",
@@ -95657,6 +95835,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-23"
+    },
+    {
+      "id": "spb-2026-12-26-4f15cd026d",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "15:30",
+      "title": "Тайный Санта",
+      "venue": "Библиотека комиксов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "В Библиотеке Комиксов (7-я Красноармейская, д.30) пройдёт тайный санта! Тайный Санта на новогодней тусовке в Библиотеке Комиксов! Давайте вместе создадим друг другу праздничное настроение! Для участия в Тайном Санте приходите с гиковским или праздничным подарком (бюджет подарка пусть будет соизмерим со стоимостью томика манги). Получите на входе номерок, а затем будет время, когда можно будет обменяться подарками с участниками с таким же номерком. Регистрация на Тайного Санту",
+      "url": "https://comix-library.timepad.ru/event/4375588/?clckid=cc2c5a33",
+      "source": "Библиотека комиксов — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-24",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-26-d517d7bfd3",
@@ -96884,7 +97088,7 @@
       "price_type": "paid",
       "registration": false,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23",
+      "availability_checked_at": "2026-12-24",
       "categories": [
         "печатная графика",
         "линогравюра",
@@ -96937,7 +97141,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23"
+      "availability_checked_at": "2026-12-24"
     },
     {
       "title": "Наброски «Декабрь _ арт»",
@@ -97489,6 +97693,35 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2026-12-28-38ff5b71c2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "title": "Вещи, идолы, бананы",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/things-idols-bananas-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Проект : Вещи, идолы, бананы. 20 000 лет скульптуры Регистрация Билеты на индивидуальный медиаторский тур Дата: 4 дек 2026– 4 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Возрастные ограничения 12+ Обсуждаем 20 000 лет скульптуры, исследуя самые разные предметы, а также отношение человека к вещам. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Можно ли поставить на постамент древние ритуальные статуэтки, а рядом музейный шедевр и провокационный объект современного искусства? Выставка « Вещи. Идолы. Бананы. 20 000 лет скульптуры » дает однозначно положительный ответ на этот вопрос и приглашает нас взглянуть на результат такого эксперимента. Так что же нам принесет эта встреча? На выставке мы увидим примеры таких предметов из десятка эпох: от палеолитических Венер до средневековых религиозных скульптур и модернистских экспериментов с формой. Мы обсудим, как на протяжении истории человек трансформировал привычные окружающие вещи в предметы культа, образы из популярной культуры и, наконец, искусство. Что связывает эти объекты, несмотря на временную и географическую дистанцию? Как изменилось наше отношение к вещам за прошедшие тысячелетия? Приглашаем вместе с нами отличить вещи от идолов, искусство от мемов, гипсы от мраморов и разобраться, как банан, приклеенный на скотч, вместо повода для штрафа за мелкое хулиганство получил статус значимого объекта современного искусства. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-28-eebb063dbc",
       "status": "rejected",
       "kind": "event",
@@ -97854,7 +98087,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23"
+      "availability_checked_at": "2026-12-24"
     },
     {
       "id": "moscow-2026-12-29-91c3c05e64",
@@ -97894,6 +98127,35 @@
       "instagram_include": false,
       "reviewed_at": "2026-12-11",
       "editor_note": ""
+    },
+    {
+      "id": "moscow-2026-12-29-38ff5b71c2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "title": "Вещи, идолы, бананы",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/things-idols-bananas-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Проект : Вещи, идолы, бананы. 20 000 лет скульптуры Регистрация Билеты на индивидуальный медиаторский тур Дата: 4 дек 2026– 4 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Возрастные ограничения 12+ Обсуждаем 20 000 лет скульптуры, исследуя самые разные предметы, а также отношение человека к вещам. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Можно ли поставить на постамент древние ритуальные статуэтки, а рядом музейный шедевр и провокационный объект современного искусства? Выставка « Вещи. Идолы. Бананы. 20 000 лет скульптуры » дает однозначно положительный ответ на этот вопрос и приглашает нас взглянуть на результат такого эксперимента. Так что же нам принесет эта встреча? На выставке мы увидим примеры таких предметов из десятка эпох: от палеолитических Венер до средневековых религиозных скульптур и модернистских экспериментов с формой. Мы обсудим, как на протяжении истории человек трансформировал привычные окружающие вещи в предметы культа, образы из популярной культуры и, наконец, искусство. Что связывает эти объекты, несмотря на временную и географическую дистанцию? Как изменилось наше отношение к вещам за прошедшие тысячелетия? Приглашаем вместе с нами отличить вещи от идолов, искусство от мемов, гипсы от мраморов и разобраться, как банан, приклеенный на скотч, вместо повода для штрафа за мелкое хулиганство получил статус значимого объекта современного искусства. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-29-0e1c5c06f7",
@@ -98127,7 +98389,7 @@
     },
     {
       "id": "moscow-2026-12-29-fbe64d6f16",
-      "status": "approved",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-29",
@@ -98156,7 +98418,7 @@
         "registration": false,
         "telegram_include": false,
         "instagram_include": false,
-        "status": "approved",
+        "status": "rejected",
         "review_reason": "duplicate_record"
       },
       "telegram_include": false,
@@ -98408,7 +98670,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-23"
+      "availability_checked_at": "2026-12-24"
     },
     {
       "kind": "open_call",
@@ -98649,6 +98911,35 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-23"
+    },
+    {
+      "id": "moscow-2026-12-30-38ff5b71c2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-30",
+      "time": "12:00",
+      "title": "Вещи, идолы, бананы",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/things-idols-bananas-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Проект : Вещи, идолы, бананы. 20 000 лет скульптуры Регистрация Билеты на индивидуальный медиаторский тур Дата: 4 дек 2026– 4 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Площадь Возрастные ограничения 12+ Обсуждаем 20 000 лет скульптуры, исследуя самые разные предметы, а также отношение человека к вещам. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Можно ли поставить на постамент древние ритуальные статуэтки, а рядом музейный шедевр и провокационный объект современного искусства? Выставка « Вещи. Идолы. Бананы. 20 000 лет скульптуры » дает однозначно положительный ответ на этот вопрос и приглашает нас взглянуть на результат такого эксперимента. Так что же нам принесет эта встреча? На выставке мы увидим примеры таких предметов из десятка эпох: от палеолитических Венер до средневековых религиозных скульптур и модернистских экспериментов с формой. Мы обсудим, как на протяжении истории человек трансформировал привычные окружающие вещи в предметы культа, образы из популярной культуры и, наконец, искусство. Что связывает эти объекты, несмотря на временную и географическую дистанцию? Как изменилось наше отношение к вещам за прошедшие тысячелетия? Приглашаем вместе с нами отличить вещи от идолов, искусство от мемов, гипсы от мраморов и разобраться, как банан, приклеенный на скотч, вместо повода для штрафа за мелкое хулиганство получил статус значимого объекта современного искусства. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_type\":\"slide\",\"transition_direction\":\"horizontal\",\"transition_look\":\"belt\",\"slides_form\":{}},\"default_font\":{\"css\":\".editor {font-family: Diagramatika Text; font-size: 20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-30-61b5865625",
@@ -99430,7 +99721,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-dp-taro",
@@ -99494,7 +99787,7 @@
       "id": "manual-weekly-ai-43e84db58b8f43b3",
       "status": "approved",
       "price_type": "free",
-      "availability_checked_at": "2026-12-23",
+      "availability_checked_at": "2026-12-24",
       "review_reason": "ai_discovery",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "checked_at": "2026-12-15",
@@ -99967,6 +100260,34 @@
       "availability_checked_at": ""
     },
     {
+      "id": "moscow-2027-01-05-bc51ff60ff",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-05",
+      "time": "11:00",
+      "title": "Зимние каникулы: Сигнальные системы и шифры",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 3300,
+      "price_text": "3300 ₽",
+      "registration": null,
+      "categories": [
+        "программа"
+      ],
+      "description": "Детский центр приглашает провести зимние каникулы с пользой и узнать, как передать важную весть, если нет интернета? Почему сигнальный костер может рассказать больше, чем длинное письмо? И как не утонуть в бесконечном потоке новостей?",
+      "url": "https://www.jewish-museum.ru/events/zimnie-kanikuly-signalnye-sistemy-i-shifry/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2027-01-05-0e1c5c06f7",
       "status": "new",
       "kind": "event",
@@ -100160,6 +100481,34 @@
       "checked_at": "",
       "review_reason": "excluded_tour_mediation",
       "discovered_at": "2026-11-20",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2027-01-05-ec1211699e",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-05",
+      "time": "18:00",
+      "title": "В мастерской Ренцо Пиано: кинопоказ",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "Внутри одного из самых известных бюро современности: как создается архитектура будущего * билет на показ можно оформить только онлайн",
+      "url": "https://www.jewish-museum.ru/events/v-masterskoy-rentso-piano-/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
@@ -100939,7 +101288,7 @@
       "city": "moscow",
       "date": "2027-01-09",
       "time": "17:00",
-      "title": "Лекция «Кащей Бессмертный», «Царевна-лягушка» и «Баба-Яга»",
+      "title": "Лекция «Кащей Бессмертный, Царевна-лягушка и Баба-Яга»",
       "venue": "Третьяковская галерея",
       "address": "",
       "price": null,
@@ -100965,7 +101314,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-09-4a2f5d3b31",
@@ -101043,6 +101394,45 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "title": "D.A.I.R. Digital Artist in Residence 2027",
+      "status": "check",
+      "date": "2027-01-10",
+      "time": "",
+      "venue": "Цифровой центр ARCHiVe, Fondazione Giorgio Cini",
+      "city": "international",
+      "kind": "open_call",
+      "categories": [
+        "open-call",
+        "резиденция",
+        "визуальное искусство",
+        "цифровое искусство"
+      ],
+      "description": "Две месячные резиденции для авторов, работающих с визуальным дизайном, мультимедийным повествованием или другими цифровыми практиками. Принимают заявки из любых стран. Предоставляют проживание и доступ к цифровым архивам и оборудованию. Форма открыта до 10 января 2027; точное время закрытия не указано.",
+      "url": "https://www.archive-venice.org/project/d-a-i-r-digital-artist-in-residence-2027/",
+      "source": "Fondazione Giorgio Cini, Digital Centre ARCHiVe",
+      "address": "остров Сан-Джорджо-Маджоре, Венеция, Италия",
+      "price_type": "unknown",
+      "price_text": "Взнос не указан",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-24",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-24",
+      "reviewed_at": "",
+      "price": null,
+      "checked_at": "2026-12-24",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-108f1b0a1495d6f6",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "international-2027-01-10-8741ac25b5",
@@ -101245,7 +101635,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-16",
-      "audience_text": "Opportunity details | TOP ART of the year | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. TOP ART of the year Deadline: 10/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator TOP ART OF THE YEAR is an international virtual group exhibition organised by DiversaMente Arte, running for one month, with three solo exhibitions awarded as prizes and special mentions. Application deadline: 10 January 2027. Participation fee: €30 for one artwork, €45 for two artworks. The initiative offers artists the opportunity to present their work to an international audience through DiversaMente Arte's exhibition and promotional channels, with over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. PRIZES AND RECOGNITION First Prize: a one-month solo exhibition featuring up to 30 artworks and a dedicated video on DiversaMente Arte's YouTube channel. Second Prize: a one-month solo exhibition featuring 10 artworks. Third Prize: a one-month solo exhibition featuring 10 artworks. Special Mentions. FOR ALL PARTICIPATING ARTISTS One-month virtual group exhibition on the Kunstmatrix platform. Exhibition video permanently available on DiversaMente Arte's YouTube channel. Bilingual digital catalogue, available to browse online and download in PDF format. Certificate of participation. Exhibition poster featuring the artists' names, published on the opening day. PARTICIPATION FEES One artwork: €30 Two artworks: €45 KEY DATES Application deadline: 10 January 2027. Announcement of winners: 13 January 2027. Exhibition opening: 15 January 2027. Exhibition closing: 15 February 2027. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? The open call is open to artists of all nationalities. All artistic techniques suitable for display in a virtual gallery are accepted. When is the deadline? 10 January 2027. How many works can I submit? One or two artworks How much does it cost? Applications are free. Only selected artists pay the participation fee of €30 for one artwork or €45 for two artworks. Are there payments to artists? No. The opportunity includes exhibition prizes and special mentions, with no monetary awards. Is there a private view / opening? The virtual group exhibition will open on Kunstmatrix on 15 January 2027 What are the exhibition opening hours? The exhibition will be accessible online 24 hours a day, from 15 January to 15 February 2027. What publicity will be provided as part of the opportunity? DiversaMente Arte has over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. All participating artists will benefit from a one-month virtual group exhibition on Kunstmatrix, a permanent exhibition video on YouTube, a bilingual digital catalogue available online and downloadable in PDF format, a certificate of participation and inclusion of their names on the exhibition opening poster. Do I need to be present? No. Participation is entirely online. Where will my venue be listed? The group exhibition will be hosted online on Kunstmatrix. How do you decide on proposals? DiversaMente Arte evaluates the artworks and supporting information submitted through CuratorSpace. What happens if my proposal is chosen? Selected artists will receive confirmation through CuratorSpace, together with instructions for paying the participation fee. What kind of proposals are you looking for? We welcome submissions from artists worldwide working in artistic media suitable for virtual exhibitions. What are the selection criteria? Selection is based on the submitted artworks and supporting information. Artworks must be suitable for display in a virtual gallery. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... Christmas & Celebration For this special edition, Collect Art invites artists to explore the theme of 'Christmas &... Loneliness Collect Art is delighted to present the open call for the upcoming curated online exhibition and... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | TOP ART of the year | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. TOP ART of the year Deadline: 10/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator TOP ART OF THE YEAR is an international virtual group exhibition organised by DiversaMente Arte, running for one month, with three solo exhibitions awarded as prizes and special mentions. Application deadline: 10 January 2027. Participation fee: €30 for one artwork, €45 for two artworks. The initiative offers artists the opportunity to present their work to an international audience through DiversaMente Arte's exhibition and promotional channels, with over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. PRIZES AND RECOGNITION First Prize: a one-month solo exhibition featuring up to 30 artworks and a dedicated video on DiversaMente Arte's YouTube channel. Second Prize: a one-month solo exhibition featuring 10 artworks. Third Prize: a one-month solo exhibition featuring 10 artworks. Special Mentions. FOR ALL PARTICIPATING ARTISTS One-month virtual group exhibition on the Kunstmatrix platform. Exhibition video permanently available on DiversaMente Arte's YouTube channel. Bilingual digital catalogue, available to browse online and download in PDF format. Certificate of participation. Exhibition poster featuring the artists' names, published on the opening day. PARTICIPATION FEES One artwork: €30 Two artworks: €45 KEY DATES Application deadline: 10 January 2027. Announcement of winners: 13 January 2027. Exhibition opening: 15 January 2027. Exhibition closing: 15 February 2027. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? The open call is open to artists of all nationalities. All artistic techniques suitable for display in a virtual gallery are accepted. When is the deadline? 10 January 2027. How many works can I submit? One or two artworks How much does it cost? Applications are free. Only selected artists pay the participation fee of €30 for one artwork or €45 for two artworks. Are there payments to artists? No. The opportunity includes exhibition prizes and special mentions, with no monetary awards. Is there a private view / opening? The virtual group exhibition will open on Kunstmatrix on 15 January 2027 What are the exhibition opening hours? The exhibition will be accessible online 24 hours a day, from 15 January to 15 February 2027. What publicity will be provided as part of the opportunity? DiversaMente Arte has over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. All participating artists will benefit from a one-month virtual group exhibition on Kunstmatrix, a permanent exhibition video on YouTube, a bilingual digital catalogue available online and downloadable in PDF format, a certificate of participation and inclusion of their names on the exhibition opening poster. Do I need to be present? No. Participation is entirely online. Where will my venue be listed? The group exhibition will be hosted online on Kunstmatrix. How do you decide on proposals? DiversaMente Arte evaluates the artworks and supporting information submitted through CuratorSpace. What happens if my proposal is chosen? Selected artists will receive confirmation through CuratorSpace, together with instructions for paying the participation fee. What kind of proposals are you looking for? We welcome submissions from artists worldwide working in artistic media suitable for virtual exhibitions. What are the selection criteria? Selection is based on the submitted artworks and supporting information. Artworks must be suitable for display in a virtual gallery. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Remembrance Collect Art invites artists to explore 'REMEMBRANCE': not just looking back, but keeping... Life/ Death Collect Art presents the open call for LIFE/DEATH: the ancient oxymoron where beginning and... Sculpture/ Special Edition This open call invites artists, working in 3-dimentional art, such as sculpture, Installation... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -101935,7 +102325,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | Under the Bed Sale 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Under the Bed Sale 2027 Deadline: 11/01/2027 City: Sheffield | Karen Sherwood Report this? Description Opportunity FAQs Make a submission Contact curator Expression of interest in the Under The Bed Sale 2027 The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is open to all. Although all works will be accepted please send an expression of interest by completing the submission form so we can message you with all details required to take part. There is no fee for taking part. The Under the Bed Sale invites artists to root out older and early works that they may have hidden under their beds, in the corner of the studio, stored in the attic or the shed and send it to us to sell off at bargain prices. It is important to understand this is not about undercutting a market price for current work it is about selling off older works you no longer hold dear or that you have never shown anyone, at bargain prices. We ask that if the work has ever been on sale it needs to be priced at 50% or less than the original selling price. However, work does not have to be of exhibition quality. We are happy to receive unframed, unmounted drawings or paintings, pages from sketchbooks, mis-prints, maquettes, mistakes, experiments, life drawings etc. Abstract , figurative and things that defy description, across all media, are all welcome. This event has been described as a 'Salon jumble sale' which I feel is a fair description. *Although we are open to all styles of work we retain the right to remove any work we deem to be offensive. In addition, works likely to leak or stain or mark other works need to be clear celophane wrapped to prevent damage to other unwrapped artworks. We cap the retail price to a maximum £350. However, prices can start from under a £1 Artists are welcome to give us up to 100 unframed items, 50 x 3D items and 25 wall pieces (canvases or framed works) each. Any items in excess of 1 metre by 1 metre need to be negotiated with the gallery. All items need to arrive labelled and priced with the retail selling price and with the relevant paperwork. Work is welcome to arrive for the sale by post and unsold items can be returned by post at the artists expense. Appointments need to be made for the delivery and collection of work. We only accept in person deliveries during the week. No payments will be made for sales until unsold work has been collected. As we regularly receive between 2-4000 items, it is essential unsold work is collected as we do not have capacity to store the work for any period of time. Although sales are regularly in excess of 1000 items in three weeks, there is still plenty of work to be returned. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... Christmas & Celebration For this special edition, Collect Art invites artists to explore the theme of 'Christmas &... Loneliness Collect Art is delighted to present the open call for the upcoming curated online exhibition and... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Under the Bed Sale 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Under the Bed Sale 2027 Deadline: 11/01/2027 City: Sheffield | Karen Sherwood Report this? Description Opportunity FAQs Make a submission Contact curator Expression of interest in the Under The Bed Sale 2027 The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is open to all. Although all works will be accepted please send an expression of interest by completing the submission form so we can message you with all details required to take part. There is no fee for taking part. The Under the Bed Sale invites artists to root out older and early works that they may have hidden under their beds, in the corner of the studio, stored in the attic or the shed and send it to us to sell off at bargain prices. It is important to understand this is not about undercutting a market price for current work it is about selling off older works you no longer hold dear or that you have never shown anyone, at bargain prices. We ask that if the work has ever been on sale it needs to be priced at 50% or less than the original selling price. However, work does not have to be of exhibition quality. We are happy to receive unframed, unmounted drawings or paintings, pages from sketchbooks, mis-prints, maquettes, mistakes, experiments, life drawings etc. Abstract , figurative and things that defy description, across all media, are all welcome. This event has been described as a 'Salon jumble sale' which I feel is a fair description. *Although we are open to all styles of work we retain the right to remove any work we deem to be offensive. In addition, works likely to leak or stain or mark other works need to be clear celophane wrapped to prevent damage to other unwrapped artworks. We cap the retail price to a maximum £350. However, prices can start from under a £1 Artists are welcome to give us up to 100 unframed items, 50 x 3D items and 25 wall pieces (canvases or framed works) each. Any items in excess of 1 metre by 1 metre need to be negotiated with the gallery. All items need to arrive labelled and priced with the retail selling price and with the relevant paperwork. Work is welcome to arrive for the sale by post and unsold items can be returned by post at the artists expense. Appointments need to be made for the delivery and collection of work. We only accept in person deliveries during the week. No payments will be made for sales until unsold work has been collected. As we regularly receive between 2-4000 items, it is essential unsold work is collected as we do not have capacity to store the work for any period of time. Although sales are regularly in excess of 1000 items in three weeks, there is still plenty of work to be returned. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Remembrance Collect Art invites artists to explore 'REMEMBRANCE': not just looking back, but keeping... Life/ Death Collect Art presents the open call for LIFE/DEATH: the ancient oxymoron where beginning and... Sculpture/ Special Edition This open call invites artists, working in 3-dimentional art, such as sculpture, Installation... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -102133,7 +102523,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-12-c367a4d5c9",
@@ -102526,7 +102918,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-14-eebb063dbc",
@@ -102562,7 +102956,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-14-422be2d050",
@@ -102627,7 +103023,8 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-14-ceca5c9467",
@@ -102702,7 +103099,8 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-14-e3fd81c1b8",
@@ -102911,7 +103309,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | CERBERUS (in three-part harmony) | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. CERBERUS (in three-part harmony) Deadline: 15/01/2027 City: London | Country: United Kingdom | Maia Shelley Report this? Description Opportunity FAQs Make a submission Contact curator A group show exploring three heads of the self. The second in the ANIMA/ exhibition series, CERBERUS seeks artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Not chaos, multiple. This choir of artists seeks to address three heads of the self. The cerberus holds multiple truths at once, sees through three pairs of eyes. Everything is repeated, in sequence, in pattern, in logic. The moon she howls to is threefold, thrice as beautiful, thrice as distant. For the second in the ANIMA/ exhibition series, we seek artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Mediums: We welcome paintings, sculptures, textiles, moving image, installations, and proposals for other forms of work Venue: Peckham Oasis Gallery Open call deadline: 15 Jan 27 Show dates: 11 – 14 Feb 27 Following their debut exhibition in Hackney last September, ANIMA/ prowls again. Exploring the lengthways body of the creatural, ANIMA/ creates pop-up artistic nests for fluid and shifting forms to inhabit. Participating artists will benefit from: Exhibiting in a vibrant London gallery space Professional photography of their work installed (free for use on websites, portfolios, etc.) Installation and technical support Opportunities for an interview and spotlight on the Instagram and TikTok accounts An optional opportunity to sell work ANIMA/ is a project by painter and curator Maia Shelley Rakovic, a current student in painting at the RCA. Make a submission Contact the curator Who is eligible for this opportunity? We accept proposals from artists of all mediums – if you have an idea, we're happy to hear it. When is the deadline? 15th January 2027 How many works can I submit? Please submit one work. When is install? Install will be the day of the 11th February. Please make sure you are available, or can make arrangements for your work to be dropped off. When do I need to collect my work? Sunday 14th February, afternoon. How much does it cost? Applying is totally free. If accepted, we ask a £60 participation fee to cover venue expenses. Is there a private view / opening? Yes, evening of the 11th February. What publicity will be provided as part of the opportunity? The event will be promoted through our social media accounts, with nearly 700 followers on Instagram over two accounts, and promotional graphics will be shared with participating artists for use on their own social media accounts. Do I need to be present? No (but we'd love to see you there) You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... Christmas & Celebration For this special edition, Collect Art invites artists to explore the theme of 'Christmas &... Loneliness Collect Art is delighted to present the open call for the upcoming curated online exhibition and... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | CERBERUS (in three-part harmony) | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. CERBERUS (in three-part harmony) Deadline: 15/01/2027 City: London | Country: United Kingdom | Maia Shelley Report this? Description Opportunity FAQs Make a submission Contact curator A group show exploring three heads of the self. The second in the ANIMA/ exhibition series, CERBERUS seeks artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Not chaos, multiple. This choir of artists seeks to address three heads of the self. The cerberus holds multiple truths at once, sees through three pairs of eyes. Everything is repeated, in sequence, in pattern, in logic. The moon she howls to is threefold, thrice as beautiful, thrice as distant. For the second in the ANIMA/ exhibition series, we seek artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Mediums: We welcome paintings, sculptures, textiles, moving image, installations, and proposals for other forms of work Venue: Peckham Oasis Gallery Open call deadline: 15 Jan 27 Show dates: 11 – 14 Feb 27 Following their debut exhibition in Hackney last September, ANIMA/ prowls again. Exploring the lengthways body of the creatural, ANIMA/ creates pop-up artistic nests for fluid and shifting forms to inhabit. Participating artists will benefit from: Exhibiting in a vibrant London gallery space Professional photography of their work installed (free for use on websites, portfolios, etc.) Installation and technical support Opportunities for an interview and spotlight on the Instagram and TikTok accounts An optional opportunity to sell work ANIMA/ is a project by painter and curator Maia Shelley Rakovic, a current student in painting at the RCA. Make a submission Contact the curator Who is eligible for this opportunity? We accept proposals from artists of all mediums – if you have an idea, we're happy to hear it. When is the deadline? 15th January 2027 How many works can I submit? Please submit one work. When is install? Install will be the day of the 11th February. Please make sure you are available, or can make arrangements for your work to be dropped off. When do I need to collect my work? Sunday 14th February, afternoon. How much does it cost? Applying is totally free. If accepted, we ask a £60 participation fee to cover venue expenses. Is there a private view / opening? Yes, evening of the 11th February. What publicity will be provided as part of the opportunity? The event will be promoted through our social media accounts, with nearly 700 followers on Instagram over two accounts, and promotional graphics will be shared with participating artists for use on their own social media accounts. Do I need to be present? No (but we'd love to see you there) You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Remembrance Collect Art invites artists to explore 'REMEMBRANCE': not just looking back, but keeping... Life/ Death Collect Art presents the open call for LIFE/DEATH: the ancient oxymoron where beginning and... Sculpture/ Special Edition This open call invites artists, working in 3-dimentional art, such as sculpture, Installation... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -102942,7 +103340,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | The Hari Art Prize Hong Kong 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hari Art Prize Hong Kong 2027 Deadline: 15/01/2027 City: Hong Kong | Country: Hong Kong | Asiimov Baker Report this? Description Opportunity FAQs Make a submission Contact curator The Hari Art Prize has been running for five years in London, four years in Hong Kong and is starting up in Singapore next year. Committed to platforming exceptional artistic talent in the cities it's based in, this initiative awards the winners and runners-up with cash prizes as well as a public exhibition for the shortlisted artists. Back for its fourth year, The Hari Art Prize Hong Kong is committed to championing the diverse and rich talent based in its home city. The winner of the prize receives cash prize of HK$100,000 and the two runners-up receive HK$20,000. On top of that, the shortlisted artists will have their works exhibited in The Hari Hotel, where we've put on shows with the likes of White Cube, Rossi Rossi, and Ben Brown Fine Art. Open to all Hong Kong-based artists - whether self-taught or art grads - and all mediums and disciplines are allowed. Dates: Deadline 15th January 2027. The awards ceremony for the art prize will take place on the 15th of April 2027. Make a submission Contact the curator Who is eligible for this opportunity? Hong Kong-based artists at any stage of their career, whether self taught or art school grad. When is the deadline? 15th January 2027 How many works can I submit? As many as you want. When is the delivery date? Artwork collections will be carried out in late March and installed in early April. How much does it cost? It is completely free to enter. Are there payments to artists? The winner and two runners-up will receive a cash prize. Is there a private view / opening? The awards ceremony for the art prize will take place on the 15th of April 2027. What publicity will be provided as part of the opportunity? Social Media Posts as well as coverage by our official media partner, Harper's Bazaar Hong Kong. What happens if my proposal is chosen? We will reach out to you for additional details and fill you in on timelines. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... Christmas & Celebration For this special edition, Collect Art invites artists to explore the theme of 'Christmas &... Loneliness Collect Art is delighted to present the open call for the upcoming curated online exhibition and... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | The Hari Art Prize Hong Kong 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. The Hari Art Prize Hong Kong 2027 Deadline: 15/01/2027 City: Hong Kong | Country: Hong Kong | Asiimov Baker Report this? Description Opportunity FAQs Make a submission Contact curator The Hari Art Prize has been running for five years in London, four years in Hong Kong and is starting up in Singapore next year. Committed to platforming exceptional artistic talent in the cities it's based in, this initiative awards the winners and runners-up with cash prizes as well as a public exhibition for the shortlisted artists. Back for its fourth year, The Hari Art Prize Hong Kong is committed to championing the diverse and rich talent based in its home city. The winner of the prize receives cash prize of HK$100,000 and the two runners-up receive HK$20,000. On top of that, the shortlisted artists will have their works exhibited in The Hari Hotel, where we've put on shows with the likes of White Cube, Rossi Rossi, and Ben Brown Fine Art. Open to all Hong Kong-based artists - whether self-taught or art grads - and all mediums and disciplines are allowed. Dates: Deadline 15th January 2027. The awards ceremony for the art prize will take place on the 15th of April 2027. Make a submission Contact the curator Who is eligible for this opportunity? Hong Kong-based artists at any stage of their career, whether self taught or art school grad. When is the deadline? 15th January 2027 How many works can I submit? As many as you want. When is the delivery date? Artwork collections will be carried out in late March and installed in early April. How much does it cost? It is completely free to enter. Are there payments to artists? The winner and two runners-up will receive a cash prize. Is there a private view / opening? The awards ceremony for the art prize will take place on the 15th of April 2027. What publicity will be provided as part of the opportunity? Social Media Posts as well as coverage by our official media partner, Harper's Bazaar Hong Kong. What happens if my proposal is chosen? We will reach out to you for additional details and fill you in on timelines. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Remembrance Collect Art invites artists to explore 'REMEMBRANCE': not just looking back, but keeping... Life/ Death Collect Art presents the open call for LIFE/DEATH: the ancient oxymoron where beginning and... Sculpture/ Special Edition This open call invites artists, working in 3-dimentional art, such as sculpture, Installation... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -103185,6 +103583,44 @@
       "reviewed_at": "2026-12-18"
     },
     {
+      "title": "Открытие выставки «Сочетаемости»",
+      "status": "check",
+      "date": "2027-01-15",
+      "time": "18:30–21:00",
+      "venue": "Арт-кластер Тыртышникова",
+      "city": "moscow",
+      "kind": "event",
+      "categories": [
+        "открытие",
+        "графика",
+        "современное искусство"
+      ],
+      "description": "Открытие групповой выставки графики, живописи, скульптуры и абстракции. В программе также заявлена лекция, её тема не уточнена. Организатор указывает свободный вход, на странице открыта форма бесплатного билета.",
+      "url": "https://fond-kira.timepad.ru/event/4374349/",
+      "source": "Фонд КИРА",
+      "address": "Велозаводская ул., 11/1",
+      "price_type": "free",
+      "price_text": "Вход свободный; доступен бесплатный билет",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-24",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-24",
+      "reviewed_at": "",
+      "price": 0,
+      "checked_at": "2026-12-24",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-6facc0576ab2dde6",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "spb-2027-01-15-038da420d1",
       "status": "approved",
       "kind": "event",
@@ -103327,6 +103763,44 @@
       "editor_overrides": {
         "status": "approved"
       }
+    },
+    {
+      "title": "Artist in Residence Summer 2027 — Neuer Kunstverein Wuppertal",
+      "status": "check",
+      "date": "2027-01-15",
+      "time": "23:59 CET",
+      "venue": "Neuer Kunstverein Wuppertal",
+      "city": "international",
+      "kind": "open_call",
+      "categories": [
+        "open-call",
+        "резиденция",
+        "визуальное искусство"
+      ],
+      "description": "Трёхнедельная резиденция для профессиональных художников и авторов медиаискусства 18–40 лет любой национальности, индивидуально или вдвоём. Организатор предоставляет проживание, стипендию 2 000 евро на проект и возмещение проезда до 500 евро на человека. Виза и страховка за счёт участника. Приём PDF по электронной почте до 15 января 2027, 23:59 CET (16 января, 01:59 МСК).",
+      "url": "https://neuer-kunstverein-wuppertal.de/exhibitions/residency/",
+      "source": "Neuer Kunstverein Wuppertal e.V.",
+      "address": "Вупперталь, Германия",
+      "price_type": "unknown",
+      "price_text": "Взнос за подачу не указан",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-24",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-24",
+      "reviewed_at": "",
+      "price": null,
+      "checked_at": "2026-12-24",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-917cc189866ac4f5",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "spb-2027-01-16-cd019963bb",
@@ -103476,7 +103950,8 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-17-5ea67f5e11",
@@ -103729,7 +104204,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-16",
-      "audience_text": "Opportunity details | ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 Deadline: 17/01/2027 City: Cardiff, Wales | Country: United Kingdom | Helen Stokes Report this? Description Opportunity FAQs Make a submission Contact curator CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. 2027 promises to be a truly special and celebratory year for the Contemporary Glass Society . From its humble beginnings 30 years ago, CGS has grown into a thriving, dynamic, and proactive organisation, proudly supporting a vibrant international membership of over 1,300 artists, makers, collectors, and enthusiasts. As part of our 30th Anniversary celebrations, CGS is delighted to be partnering with The Makers Guild Wales for this exciting exhibition opportunity. The exhibition is open to all CGS members. CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’ . This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. Artists may submit images of up to three artworks as part of their application. And we recommend applying with a range of works to suit the average selling price point of this gallery. (Average is £550, we are looking for beautifully made pieces with a variety of prices, from editions, one offs and small batch production.) The exhibition will take place at Craft in the Bay, a stunning gallery space with expansive windows that showcase glass beautifully in natural light. The gallery is able to accommodate a wide range of work, including wall-based pieces, plinth works, suspended installations, and cabinet-displayed artworks, offering exciting possibilities for presentation and display. Selection Process Selection will take place late January 2027, with all applicants being notified of the outcome by 7th February 2027. The selection panel will consist of representatives from the Contemporary Glass Society Board and the Makers Guild of Wales. The panel will be looking for: A strong and imaginative individual interpretation of the exhibition theme, ‘The Nature of Things’ Originality and creativity in concept and presentation A high level of technical skill and craftsmanship in the use of glass Professional presentation and suitability for exhibition within the gallery space Artists may submit: Up to three individual artworks, or a small related group of works as a single submission. Artworks must be at least 50% glass. Please note that all work should be professionally finished and ready for display. Artists are responsible for ensuring that suspended, wall-mounted, or complex installations can be safely installed within the gallery environment. Exhibition Opening & Closing : The Exhibition Opening will take place on Saturday 10th April from 2pm, when there will be a short meet the makers session. We would love to see you there - exhibiting artists are encouraged to attend. The show closes on Sunday the 6th June. Any unsold work must be collected week commencing 7th June 2027. We will confirm exact dates with you. Fees to submit: £15 Fees to participate To help with Private View and Marketing costs, we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2 pm on the 10th April; we hope you can join us. The gallery takes a 40% commission plus VAT on sales. Submission fees The following submission fees apply to this opportunity. Application Fee - 15.00 GBP The appropriate fee will be payable using a debit or credit card after the first submission has been completed. If the submission fee allows you to submit more than once, you will be able to make further submissions after the first. Contact the curator if you have any questions about the opportunity or the submission fee, or email help@curatorspace.com if you have any questions about the payment process. Make a submission Contact the curator Who is eligible for this opportunity? You need to be a Contemporary Glass Society Member, and include your membership number in the application form. If you aren't a member, you can join via our website, then apply for the exhibition. When is the deadline? 17th January 2027. How many works can I submit? Up to three individual artworks, or a small related group of works as a single submission. When is the delivery date? The week leading upto the 20th March 2027 by arrangement. When do I need to collect my work? The week of 7th June by arrangement How much does it cost? To help with Private View and Marketing costs we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2pm on the 10th April, we hope you can join us. Are there payments to artists? The gallery takes a commission of 40% plus VAT for sales - we hope you'll get payments through selling your work in the show! Is there a private view / opening? Show opening is on the Saturday 10th April from 2pm. We would love to see you there - exhibiting artists are encourage to attend. We would like to invite those exhibiting to share a little bit about their work in the show. Is there anything else I need to know? There is the opportunity to run a workshop whilst the exhibition is open, so please do let us know in the application if you would like to be considered for this. Can you explain the theme a little more? The exhibition title is ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... Christmas & Celebration For this special edition, Collect Art invites artists to explore the theme of 'Christmas &... Loneliness Collect Art is delighted to present the open call for the upcoming curated online exhibition and... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. ‘The Nature of Things’ CGS Exhibition at Craft in the Bay 2027 Deadline: 17/01/2027 City: Cardiff, Wales | Country: United Kingdom | Helen Stokes Report this? Description Opportunity FAQs Make a submission Contact curator CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. 2027 promises to be a truly special and celebratory year for the Contemporary Glass Society . From its humble beginnings 30 years ago, CGS has grown into a thriving, dynamic, and proactive organisation, proudly supporting a vibrant international membership of over 1,300 artists, makers, collectors, and enthusiasts. As part of our 30th Anniversary celebrations, CGS is delighted to be partnering with The Makers Guild Wales for this exciting exhibition opportunity. The exhibition is open to all CGS members. CGS members are invited to submit applications for work that responds to and creatively interprets the theme, ‘The Nature of Things’ . This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. Artists may submit images of up to three artworks as part of their application. And we recommend applying with a range of works to suit the average selling price point of this gallery. (Average is £550, we are looking for beautifully made pieces with a variety of prices, from editions, one offs and small batch production.) The exhibition will take place at Craft in the Bay, a stunning gallery space with expansive windows that showcase glass beautifully in natural light. The gallery is able to accommodate a wide range of work, including wall-based pieces, plinth works, suspended installations, and cabinet-displayed artworks, offering exciting possibilities for presentation and display. Selection Process Selection will take place late January 2027, with all applicants being notified of the outcome by 7th February 2027. The selection panel will consist of representatives from the Contemporary Glass Society Board and the Makers Guild of Wales. The panel will be looking for: A strong and imaginative individual interpretation of the exhibition theme, ‘The Nature of Things’ Originality and creativity in concept and presentation A high level of technical skill and craftsmanship in the use of glass Professional presentation and suitability for exhibition within the gallery space Artists may submit: Up to three individual artworks, or a small related group of works as a single submission. Artworks must be at least 50% glass. Please note that all work should be professionally finished and ready for display. Artists are responsible for ensuring that suspended, wall-mounted, or complex installations can be safely installed within the gallery environment. Exhibition Opening & Closing : The Exhibition Opening will take place on Saturday 10th April from 2pm, when there will be a short meet the makers session. We would love to see you there - exhibiting artists are encouraged to attend. The show closes on Sunday the 6th June. Any unsold work must be collected week commencing 7th June 2027. We will confirm exact dates with you. Fees to submit: £15 Fees to participate To help with Private View and Marketing costs, we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2 pm on the 10th April; we hope you can join us. The gallery takes a 40% commission plus VAT on sales. Submission fees The following submission fees apply to this opportunity. Application Fee - 15.00 GBP The appropriate fee will be payable using a debit or credit card after the first submission has been completed. If the submission fee allows you to submit more than once, you will be able to make further submissions after the first. Contact the curator if you have any questions about the opportunity or the submission fee, or email help@curatorspace.com if you have any questions about the payment process. Make a submission Contact the curator Who is eligible for this opportunity? You need to be a Contemporary Glass Society Member, and include your membership number in the application form. If you aren't a member, you can join via our website, then apply for the exhibition. When is the deadline? 17th January 2027. How many works can I submit? Up to three individual artworks, or a small related group of works as a single submission. When is the delivery date? The week leading upto the 20th March 2027 by arrangement. When do I need to collect my work? The week of 7th June by arrangement How much does it cost? To help with Private View and Marketing costs we will ask that selected artists pay an additional £15 towards publicity for the show. The Private View will be at 2pm on the 10th April, we hope you can join us. Are there payments to artists? The gallery takes a commission of 40% plus VAT for sales - we hope you'll get payments through selling your work in the show! Is there a private view / opening? Show opening is on the Saturday 10th April from 2pm. We would love to see you there - exhibiting artists are encourage to attend. We would like to invite those exhibiting to share a little bit about their work in the show. Is there anything else I need to know? There is the opportunity to run a workshop whilst the exhibition is open, so please do let us know in the application if you would like to be considered for this. Can you explain the theme a little more? The exhibition title is ‘The Nature of Things’. This exhibition invites artists working in glass to explore a broad range of concepts inspired by the natural world, everyday objects and the things that shape our lives. From environmental concerns and current affairs to material culture, human relationships, memory, politics and the nature of existence itself, the exhibition welcomes diverse interpretations of what “nature” and “things” might mean. Artists are encouraged to explore the familiar and the unexpected, the personal and the global, through the unique possibilities of glass. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Remembrance Collect Art invites artists to explore 'REMEMBRANCE': not just looking back, but keeping... Life/ Death Collect Art presents the open call for LIFE/DEATH: the ancient oxymoron where beginning and... Sculpture/ Special Edition This open call invites artists, working in 3-dimentional art, such as sculpture, Installation... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -103877,7 +104352,8 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-18-5c6d645726",
@@ -103909,7 +104385,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-18-62e7875e94",
@@ -104005,6 +104483,44 @@
       },
       "telegram_include": false,
       "instagram_include": false
+    },
+    {
+      "title": "«Письмо к Э.А.» — художественная резиденция Пушкинского музея",
+      "status": "check",
+      "date": "2027-01-18",
+      "time": "23:59 МСК",
+      "venue": "Мастерская Эдуарда Штейнберга",
+      "city": "russia",
+      "kind": "open_call",
+      "categories": [
+        "open-call",
+        "резиденция",
+        "современное искусство"
+      ],
+      "description": "Для граждан РФ, проживающих в России. Требуется оригинальная концепция, которая ранее не публиковалась и не показывалась. Музей предоставляет проживание в Тарусе, финансирование проекта и кураторскую поддержку. Форма принимает заявки до 18 января 2027, 23:59 МСК.",
+      "url": "https://tarusa.pushkinmuseum.art/opencall_2026",
+      "source": "ГМИИ им. А. С. Пушкина",
+      "address": "Таруса, Калужская область",
+      "price_type": "unknown",
+      "price_text": "Взнос не указан",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-24",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-24",
+      "reviewed_at": "",
+      "price": null,
+      "checked_at": "2026-12-24",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-250408d00f9e3b9e",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "international-2027-01-19-4d15b95664",
@@ -104110,7 +104626,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-20-9dfc8f92b3",
@@ -104146,7 +104664,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-20-422be2d050",
@@ -104662,7 +105182,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-19",
-      "audience_text": "Opportunity details | DiversaMente Art Prize Winter Edition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. DiversaMente Art Prize Winter Edition Deadline: 22/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator DiversaMente Art Prize – Winter Edition is an international prize for contemporary artists from around the world. Submission is free, with a €30 participation fee payable only by selected artists, who will benefit from publication in the official catalogue and on our websites. A Certificate of Merit and social media promotion reaching over 15,000 followers worldwide. The winner will also receive dedicated recognition and a six-month virtual solo exhibition on Arte virtual Gallery. DiversaMente Art Prize – Winter Edition welcomes contemporary artists of all nationalities. Applications are free of charge. DiversaMente Arte APS will assess all submissions, and a participation fee of €30 will be required only from selected artists. Each selected artist will receive: Inclusion of the artwork in the official DiversaMente Art Prize – Winter Edition catalogue. Publication on our websites including artwork specifications and artist references. Certificate of Merit. Promotion of both the artist and the artwork across the DiversaMente Arte social media network, reaching more than 15,000 followers worldwide. The official Italian-English bilingual catalogue will feature every selected artwork and will be published online as an interactive flipbook, available to browse, download and print independently. All materials related to the Prize will also be published on our website where they will remain accessible for one year. The video will remain permanently available on the DiversaMente Arte YouTube channel. In addition to these benefits, the winner will receive: A critical analysis dedicated to the winning artwork. A virtual solo exhibition lasting six months on Arte Virtual Gallery, featuring a maximum of 30 artworks. A dedicated exhibition video permanently available on the DiversaMente Arte YouTube channel. Additional promotion across the DiversaMente Arte social media network. Application deadline: 22 January 2027. Winner announcement: 24 January 2027. Exhibition: 26 January to 27 February 2027. The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. The winner will receive individual notification by email, followed by an announcement on our social media channels. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? Contemporary artists of all nationalities. When is the deadline? 22 January 2027. How many works can I submit? One artwork per artist. How much does it cost? Applications are free of charge. Selected artists pay a €30 participation fee. Are there payments to artists? No What are the exhibition opening hours? The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. What publicity will be provided as part of the opportunity? Artists and their selected artworks will be promoted across the DiversaMente Arte network, reaching over 15,000 followers worldwide. The DiversaMente Arte website receives 5,000+ average monthly visits, and the Aliamensarte website receives 3,000+ monthly visits. All materials will remain accessible on aliamensarte for one year, while the video will remain permanently available on YouTube. Do I need to be present? No. The entire initiative takes place online. How do you decide on proposals? DiversaMente Arte APS assesses submissions throughout the application period. What happens if my proposal is chosen? Selected artists will be invited to pay the €30 participation fee and will receive publication in the official catalogue and on our websites, a Certificate of Merit and social media promotion. What kind of proposals are you looking for? Contemporary artworks representing any artistic language. What are the selection criteria? The artistic quality of the submitted work and the strength of the artist’s visual research. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Emerging Weaver – Paid Creative Development Opportunity Farfield Mill is offering a 15-week paid placement for a recent graduate or early-career artist... Christmas & Celebration For this special edition, Collect Art invites artists to explore the theme of 'Christmas &... Loneliness Collect Art is delighted to present the open call for the upcoming curated online exhibition and... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | DiversaMente Art Prize Winter Edition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. DiversaMente Art Prize Winter Edition Deadline: 22/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator DiversaMente Art Prize – Winter Edition is an international prize for contemporary artists from around the world. Submission is free, with a €30 participation fee payable only by selected artists, who will benefit from publication in the official catalogue and on our websites. A Certificate of Merit and social media promotion reaching over 15,000 followers worldwide. The winner will also receive dedicated recognition and a six-month virtual solo exhibition on Arte virtual Gallery. DiversaMente Art Prize – Winter Edition welcomes contemporary artists of all nationalities. Applications are free of charge. DiversaMente Arte APS will assess all submissions, and a participation fee of €30 will be required only from selected artists. Each selected artist will receive: Inclusion of the artwork in the official DiversaMente Art Prize – Winter Edition catalogue. Publication on our websites including artwork specifications and artist references. Certificate of Merit. Promotion of both the artist and the artwork across the DiversaMente Arte social media network, reaching more than 15,000 followers worldwide. The official Italian-English bilingual catalogue will feature every selected artwork and will be published online as an interactive flipbook, available to browse, download and print independently. All materials related to the Prize will also be published on our website where they will remain accessible for one year. The video will remain permanently available on the DiversaMente Arte YouTube channel. In addition to these benefits, the winner will receive: A critical analysis dedicated to the winning artwork. A virtual solo exhibition lasting six months on Arte Virtual Gallery, featuring a maximum of 30 artworks. A dedicated exhibition video permanently available on the DiversaMente Arte YouTube channel. Additional promotion across the DiversaMente Arte social media network. Application deadline: 22 January 2027. Winner announcement: 24 January 2027. Exhibition: 26 January to 27 February 2027. The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. The winner will receive individual notification by email, followed by an announcement on our social media channels. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? Contemporary artists of all nationalities. When is the deadline? 22 January 2027. How many works can I submit? One artwork per artist. How much does it cost? Applications are free of charge. Selected artists pay a €30 participation fee. Are there payments to artists? No What are the exhibition opening hours? The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. What publicity will be provided as part of the opportunity? Artists and their selected artworks will be promoted across the DiversaMente Arte network, reaching over 15,000 followers worldwide. The DiversaMente Arte website receives 5,000+ average monthly visits, and the Aliamensarte website receives 3,000+ monthly visits. All materials will remain accessible on aliamensarte for one year, while the video will remain permanently available on YouTube. Do I need to be present? No. The entire initiative takes place online. How do you decide on proposals? DiversaMente Arte APS assesses submissions throughout the application period. What happens if my proposal is chosen? Selected artists will be invited to pay the €30 participation fee and will receive publication in the official catalogue and on our websites, a Certificate of Merit and social media promotion. What kind of proposals are you looking for? Contemporary artworks representing any artistic language. What are the selection criteria? The artistic quality of the submitted work and the strength of the artist’s visual research. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Remembrance Collect Art invites artists to explore 'REMEMBRANCE': not just looking back, but keeping... Life/ Death Collect Art presents the open call for LIFE/DEATH: the ancient oxymoron where beginning and... Sculpture/ Special Edition This open call invites artists, working in 3-dimentional art, such as sculpture, Installation... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -104893,6 +105413,44 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": "2026-12-23"
+    },
+    {
+      "title": "Скетчинг. Наброски в экспозиции",
+      "status": "check",
+      "date": "2027-01-23",
+      "time": "17:30–19:00",
+      "venue": "Музей русского импрессионизма",
+      "city": "moscow",
+      "kind": "event",
+      "categories": [
+        "наброски",
+        "рисунок",
+        "воркшоп"
+      ],
+      "description": "Полуторачасовой практикум по рисунку с натуры в залах музея. Материалы, визит в постоянную экспозицию и на выставку «Русские дикие» входят в билет. На момент проверки было девять билетов.",
+      "url": "https://msk.kassir.ru/obrazovanie/master-klass-po-grafike-sketching-nabroski-v-ekspozitsii",
+      "source": "Музей русского импрессионизма",
+      "address": "Ленинградский просп., 15, стр. 11",
+      "price_type": "paid",
+      "price_text": "2 500 ₽; материалы и вход в музей включены",
+      "registration": null,
+      "availability": "available",
+      "availability_checked_at": "2026-12-24",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-24",
+      "reviewed_at": "",
+      "price": 2500,
+      "checked_at": "2026-12-24",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-b84d4b5bbbdb4114",
+      "availability_evidence": "",
+      "ticket_required": true
     },
     {
       "id": "manual-weekly-talks-dp-surreal",
@@ -105185,6 +105743,44 @@
       "availability_checked_at": ""
     },
     {
+      "title": "«Графика — любовь моя» — встреча с Латифом Казбековым",
+      "status": "check",
+      "date": "2027-01-24",
+      "time": "16:00–17:30",
+      "venue": "Центр искусств и технологий Русского музея, Западный павильон Михайловского замка",
+      "city": "spb",
+      "kind": "event",
+      "categories": [
+        "встреча с художником",
+        "книжная графика",
+        "иллюстрация"
+      ],
+      "description": "Встреча с книжным графиком о его практике, включая авторскую технику изготовления многослойной бумаги. Дата и время сверены по кассе Русского музея. На момент проверки было 50 билетов.",
+      "url": "https://ticket.rusmuseum.ru/event/6DCAB63850F91E1D60C38F88D8BBAF5B17A690DF",
+      "source": "Государственный Русский музей",
+      "address": "Инженерная ул., 8",
+      "price_type": "paid",
+      "price_text": "500 ₽",
+      "registration": null,
+      "availability": "available",
+      "availability_checked_at": "2026-12-24",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-24",
+      "reviewed_at": "",
+      "price": 500,
+      "checked_at": "2026-12-24",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-73c9634719600ac9",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "id": "moscow-2027-01-24-c2b6330365",
       "status": "rejected",
       "kind": "event",
@@ -105345,7 +105941,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-tg-miniature",
@@ -105418,7 +106016,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-repair-rusmuseum-modern-0127",
@@ -105595,7 +106195,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-28-de03b41001",
@@ -107116,6 +107718,63 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-19"
+    },
+    {
+      "id": "spb-2027-02-07-3497c8964e",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-02-07",
+      "time": "",
+      "title": "События и выставки",
+      "venue": "РОСФОТО",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Нажимая \"Отправить\", я подтверждаю свое согласие на обработку моих персональных данных, указанных в форме This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. Правила использования материалов и изображений, размещённых на сайте РОСФОТО Тел: (812) 670 7691 Магазин: (812) 670 7691 Факс: (812) 314 6184 e-mail: office@rosphoto.org",
+      "url": "https://rosphoto.org/posetitelyam/events/7/",
+      "source": "РОСФОТО",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-24",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2027-02-07-e7e58ef820",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-02-07",
+      "time": "12:00",
+      "title": "Архитектура Петербурга",
+      "venue": "Михайловский (Инженерный) замок",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://rusmuseum.ru/lectures/",
+      "source": "Русский музей — лекторий",
+      "checked_at": "",
+      "review_reason": "official_schedule_card",
+      "discovered_at": "2026-12-24",
+      "url_scope": "listing",
+      "editor_note": "Дата по официальному расписанию; уточнить наличие билетов.",
+      "price_type": "unknown",
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "availability_evidence": ""
     },
     {
       "id": "spb-2027-02-12-f8a14b7373",

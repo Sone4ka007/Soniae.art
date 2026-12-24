@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -92171,7 +92173,7 @@
       "categories": [
         "игра"
       ],
-      "description": "ACT-Game: «Раздражение, гнев и агрессия» 18+ 24 декабря 2026 (четверг) 14:00 101 точка чтения Необходима регистрация 2026-12-24 14:00 2026-12-24 14:00 Europe/Moscow ACT-Game: «Раздражение, гнев и агрессия» Давайте поговорим об этом вместе РГБМ, 101 точка чтения РГБМ info@rgub.ru Давайте поговорим об этом вместе С каждым из нас случается такое, что внутри всё закипает — из-за мелочи, из-за слов, из-за молчания. Раздражение накапливается, гнев ищет выход, а агрессия пугает — и себя, и других. Эти чувства зачастую стыдно показывать, их пытаются подавить или спрятать. Но за ними всегда что-то стоит — усталость, нарушенные границы, невысказанная боль или потребность, которую давно не слышно. На новой встрече будем разбираться с темой раздражения, гнева и агрессии. Через игровое поле и терапевтический подход (терапия принятия и ответственности) мы вместе выясним: откуда берётся раздражение и что оно пытается сказать; как замечать гнев, не разрушая себя и других; как находить здоровые способы выражать агрессию и защищать свои границы. ACT Game — это не просто настольная игра. Это научно обоснованный метод, где мы учимся быть устойчивее в трудных чувствах и двигаться в сторону важного для себя. Ведущий: Арсений Михайловский клинический психолог, ACT-терапевт Регистрируйтесь здесь . Количество мест ограничено.",
+      "description": "ACT-Game: «Раздражение, гнев и агрессия» 18+ 24 декабря 2026 (четверг) 14:00 101 точка чтения Необходима регистрация Давайте поговорим об этом вместе С каждым из нас случается такое, что внутри всё закипает — из-за мелочи, из-за слов, из-за молчания. Раздражение накапливается, гнев ищет выход, а агрессия пугает — и себя, и других. Эти чувства зачастую стыдно показывать, их пытаются подавить или спрятать. Но за ними всегда что-то стоит — усталость, нарушенные границы, невысказанная боль или потребность, которую давно не слышно. На новой встрече будем разбираться с темой раздражения, гнева и агрессии. Через игровое поле и терапевтический подход (терапия принятия и ответственности) мы вместе выясним: откуда берётся раздражение и что оно пытается сказать; как замечать гнев, не разрушая себя и других; как находить здоровые способы выражать агрессию и защищать свои границы. ACT Game — это не просто настольная игра. Это научно обоснованный метод, где мы учимся быть устойчивее в трудных чувствах и двигаться в сторону важного для себя. Ведущий: Арсений Михайловский клинический психолог, ACT-терапевт Регистрируйтесь здесь . Количество мест ограничено.",
       "url": "https://rgub.ru/schedule/item.php?new_id=50242",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -92341,7 +92343,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-24-ba488e55c4",
@@ -92634,7 +92638,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-fefbfbd35d",
@@ -92662,7 +92668,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-e36a8aafac-1030",
@@ -92878,7 +92886,7 @@
       "address": "",
       "price": 1500,
       "price_text": "1500 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -92892,7 +92900,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-24-eeda65db03",
@@ -94054,7 +94071,7 @@
       "address": "",
       "price": 750,
       "price_text": "750 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "наброски"
       ],
@@ -94068,7 +94085,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-25-b920f54838",
@@ -95846,7 +95872,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "В Библиотеке Комиксов (7-я Красноармейская, д.30) пройдёт тайный санта! Тайный Санта на новогодней тусовке в Библиотеке Комиксов! Давайте вместе создадим друг другу праздничное настроение! Для участия в Тайном Санте приходите с гиковским или праздничным подарком (бюджет подарка пусть будет соизмерим со стоимостью томика манги). Получите на входе номерок, а затем будет время, когда можно будет обменяться подарками с участниками с таким же номерком. Регистрация на Тайного Санту",
       "url": "https://comix-library.timepad.ru/event/4375588/?clckid=cc2c5a33",
@@ -95858,7 +95884,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-26-d517d7bfd3",
@@ -97702,7 +97737,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "встреча"
       ],
@@ -97717,7 +97752,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-eebb063dbc",
@@ -97757,6 +97801,35 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-08"
+    },
+    {
+      "id": "moscow-2026-12-28-b4b0db8293",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "title": "Натюрморт. Портрет. Пейзаж. После жанра",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "медиаторский тур"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/after-genre-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Проект : Регистрация Билеты на индивидуальный медиаторский тур Дата: 15 окт 2026– 25 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Галерея С2, –1-й этаж , Галерея С3, –1-й этаж , Галерея С4, –1-й этаж , Галерея С5, –1-й этаж Возрастные ограничения 12+ Медиаторский тур, посвященный нашим взаимоотношениям с предметами, ландшафтами, людьми и самими собой. Медиаторские туры по выставкам бесплатные, однако при регистрации необходимо приобрести билет на выставку. T Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Мы привыкли воспринимать натюрморт, пейзаж и портрет как три способа изображения разных объектов — вещей, природы и человека. Но как эти жанры существуют в современности, когда изображения производят не только художники, но вообще все люди: от фотографий еды до селфи? В иллюстрации использовано: Клод Моне. Мост Ватерлоо. Эффект тумана , 1903. Государственный Эрмитаж Как натюрморт отражает нашу взаимосвязь с вещами? Что пейзаж может рассказать о связи человека прошлого и настоящего с природой, городом и нематериальными пространствами? Как человек выстраивал отношения с другими и самим собой? Насколько классические понятия искусствознания применимы к современной реальности? На медиаторском туре по выставке мы посмотрим на три ключевых жанра европейского изобразительного искусства как на три способа воспринимать и описывать мир. Мы поговорим о том, что о человеке могут сказать окружающие его вещи, как портрет становится способом конструирования идентичности и как изменились пейзажи со времен промышленной революции до эпохи компьютерной генерации. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_typ",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-28-422be2d050",
@@ -97816,6 +97889,35 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-28-98f4534d25",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-28",
+      "time": "15:00",
+      "title": "Знакомство с Домом культуры «ГЭС-2»",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "диалог"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/mediation/tour/meet-ges-2-house-of-culture",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Регистрация Билеты на индивидуальный медиаторский тур Дата: с 7 мар 2022 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 12 Тип: Медиаторский тур Место: ГЭС-2 Возрастные ограничения 12+ Тур об устройстве культурной институции, текущих программах и о том, как здание городской электростанции на Болотной набережной превратилось в Дом культуры. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Медиаторский тур «Знакомство с Домом культуры „ ГЭС-2 “» регулярно проводится с переводом на русский жестовый язык — на нем мы ждем слышащих, глухих и слабослышащих посетителей. Слышащие посетители могут зарегистрироваться через сайт. Глухие и слабослышащие посетители — оставить заявку на участие* по адресу access@ges-2.org или телефону +7 (963) 996 3687 (СМС, WhatsApp , Telegram ). * Сообщая нам свои личные данные, вы даете согласие на их обработку в соответствии с нашей Политикой в отношении обработки и защиты персональных данных . Фото: Иван Ерофеев Прогулка строится вокруг событий в истории ГЭС-2 , ее трансформации в культурную институцию и городское пространство, где в центре всех событий — творческое взаимодействие профессионалов и энтузиастов. Участники тура узнают об актуальных программах, миссии и ценностях Дома культуры, а также о проектах фонда V–A–C , предшествующих открытию « ГЭС-2 ». Мы обсудим архитектуру бывшей электростанции, принципы реконструкции, идейные сходства « ГЭС-2 » с народными домами и домами культуры 1920-х годов, а заодно — главные пространства Дома культуры и то, чем можно в них заняться людям разных возрастов и интересов. Прогулка охватывает все многообразие произвольных маршрутов: медиатор и участники выбирают точки и темы беседы в свободном и равном диалоге, делая акцент на тех или иных подробностях в зависимости от интересов группы. В турах с 5 по 25 октября на мостике между Галереями С7 и С6 мы также увидим и обсудим инсталляцию «Заоблачный дом 80/26» художницы Жени Эйснер. Это своего рода пульт управления, вдохновением для которого стали ретрофутуризм, дизайн космических аппаратов и эстетика торгов",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-28-e59c7b567d",
@@ -98138,7 +98240,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "встреча"
       ],
@@ -98153,7 +98255,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-0e1c5c06f7",
@@ -98184,6 +98295,35 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-29-b4b0db8293",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "title": "Натюрморт. Портрет. Пейзаж. После жанра",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "медиаторский тур"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/after-genre-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Проект : Регистрация Билеты на индивидуальный медиаторский тур Дата: 15 окт 2026– 25 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Галерея С2, –1-й этаж , Галерея С3, –1-й этаж , Галерея С4, –1-й этаж , Галерея С5, –1-й этаж Возрастные ограничения 12+ Медиаторский тур, посвященный нашим взаимоотношениям с предметами, ландшафтами, людьми и самими собой. Медиаторские туры по выставкам бесплатные, однако при регистрации необходимо приобрести билет на выставку. T Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Мы привыкли воспринимать натюрморт, пейзаж и портрет как три способа изображения разных объектов — вещей, природы и человека. Но как эти жанры существуют в современности, когда изображения производят не только художники, но вообще все люди: от фотографий еды до селфи? В иллюстрации использовано: Клод Моне. Мост Ватерлоо. Эффект тумана , 1903. Государственный Эрмитаж Как натюрморт отражает нашу взаимосвязь с вещами? Что пейзаж может рассказать о связи человека прошлого и настоящего с природой, городом и нематериальными пространствами? Как человек выстраивал отношения с другими и самим собой? Насколько классические понятия искусствознания применимы к современной реальности? На медиаторском туре по выставке мы посмотрим на три ключевых жанра европейского изобразительного искусства как на три способа воспринимать и описывать мир. Мы поговорим о том, что о человеке могут сказать окружающие его вещи, как портрет становится способом конструирования идентичности и как изменились пейзажи со времен промышленной революции до эпохи компьютерной генерации. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_typ",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-29-422be2d050",
@@ -98922,7 +99062,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "встреча"
       ],
@@ -98937,7 +99077,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-30-61b5865625",
@@ -98976,6 +99125,35 @@
       "reviewed_at": "2026-12-23"
     },
     {
+      "id": "moscow-2026-12-30-b4b0db8293",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "title": "Натюрморт. Портрет. Пейзаж. После жанра",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "медиаторский тур"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/after-genre-mediated-tour",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Проект : Регистрация Билеты на индивидуальный медиаторский тур Дата: 15 окт 2026– 25 апр 2027 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 16 Тип: Медиаторский тур Место: Галерея С2, –1-й этаж , Галерея С3, –1-й этаж , Галерея С4, –1-й этаж , Галерея С5, –1-й этаж Возрастные ограничения 12+ Медиаторский тур, посвященный нашим взаимоотношениям с предметами, ландшафтами, людьми и самими собой. Медиаторские туры по выставкам бесплатные, однако при регистрации необходимо приобрести билет на выставку. T Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} Мы привыкли воспринимать натюрморт, пейзаж и портрет как три способа изображения разных объектов — вещей, природы и человека. Но как эти жанры существуют в современности, когда изображения производят не только художники, но вообще все люди: от фотографий еды до селфи? В иллюстрации использовано: Клод Моне. Мост Ватерлоо. Эффект тумана , 1903. Государственный Эрмитаж Как натюрморт отражает нашу взаимосвязь с вещами? Что пейзаж может рассказать о связи человека прошлого и настоящего с природой, городом и нематериальными пространствами? Как человек выстраивал отношения с другими и самим собой? Насколько классические понятия искусствознания применимы к современной реальности? На медиаторском туре по выставке мы посмотрим на три ключевых жанра европейского изобразительного искусства как на три способа воспринимать и описывать мир. Мы поговорим о том, что о человеке могут сказать окружающие его вещи, как портрет становится способом конструирования идентичности и как изменились пейзажи со времен промышленной революции до эпохи компьютерной генерации. Официальный партнер направления медиации Дома культуры « ГЭС-2 » {\"grid\":{\"width\":963,\"column_width\":89,\"columns_n\":9,\"gutter\":20,\"margin\":0,\"line\":10},\"palette\":\"default\",\"responsive_mode\":true,\"responsive_min_width\":512,\"responsive_max_width\":1100,\"colorchanger_fullscreen\":false,\"colorchanger_overflow\":true,\"page_cropping\":false,\"global_google_analytics_id\":\"\",\"global_yandex_metrika_id\":\"\",\"article_mode\":{\"mode\":\"page\",\"transition_typ",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-30-422be2d050",
       "status": "rejected",
       "kind": "event",
@@ -99001,6 +99179,35 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-30-98f4534d25",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-30",
+      "time": "15:00",
+      "title": "Знакомство с Домом культуры «ГЭС-2»",
+      "venue": "ГЭС-2",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": true,
+      "categories": [
+        "диалог"
+      ],
+      "description": "",
+      "url": "https://ges-2.org/mediation/tour/meet-ges-2-house-of-culture",
+      "source": "Дом культуры «ГЭС-2»",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-24",
+      "audience_text": "› Медиация › Туры Регистрация Билеты на индивидуальный медиаторский тур Дата: с 7 мар 2022 Регистрация Билеты на индивидуальный медиаторский тур Возраст: от 12 Тип: Медиаторский тур Место: ГЭС-2 Возрастные ограничения 12+ Тур об устройстве культурной институции, текущих программах и о том, как здание городской электростанции на Болотной набережной превратилось в Дом культуры. Что такое «Индивидуальный медиаторский тур»?  {\"points\":[{\"id\":4,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":1,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}},{\"id\":6,\"properties\":{\"x\":0,\"y\":0,\"z\":0,\"opacity\":0.4,\"scaleX\":1,\"scaleY\":1,\"rotationX\":0,\"rotationY\":0,\"rotationZ\":0}}],\"steps\":[{\"id\":5,\"properties\":{\"duration\":0.2,\"delay\":0,\"bezier\":[],\"ease\":\"Power0.easeNone\",\"automatic_duration\":true}}],\"transform_origin\":{\"x\":0.5,\"y\":0.5}} T Медиаторский тур «Знакомство с Домом культуры „ ГЭС-2 “» регулярно проводится с переводом на русский жестовый язык — на нем мы ждем слышащих, глухих и слабослышащих посетителей. Слышащие посетители могут зарегистрироваться через сайт. Глухие и слабослышащие посетители — оставить заявку на участие* по адресу access@ges-2.org или телефону +7 (963) 996 3687 (СМС, WhatsApp , Telegram ). * Сообщая нам свои личные данные, вы даете согласие на их обработку в соответствии с нашей Политикой в отношении обработки и защиты персональных данных . Фото: Иван Ерофеев Прогулка строится вокруг событий в истории ГЭС-2 , ее трансформации в культурную институцию и городское пространство, где в центре всех событий — творческое взаимодействие профессионалов и энтузиастов. Участники тура узнают об актуальных программах, миссии и ценностях Дома культуры, а также о проектах фонда V–A–C , предшествующих открытию « ГЭС-2 ». Мы обсудим архитектуру бывшей электростанции, принципы реконструкции, идейные сходства « ГЭС-2 » с народными домами и домами культуры 1920-х годов, а заодно — главные пространства Дома культуры и то, чем можно в них заняться людям разных возрастов и интересов. Прогулка охватывает все многообразие произвольных маршрутов: медиатор и участники выбирают точки и темы беседы в свободном и равном диалоге, делая акцент на тех или иных подробностях в зависимости от интересов группы. В турах с 5 по 25 октября на мостике между Галереями С7 и С6 мы также увидим и обсудим инсталляцию «Заоблачный дом 80/26» художницы Жени Эйснер. Это своего рода пульт управления, вдохновением для которого стали ретрофутуризм, дизайн космических аппаратов и эстетика торгов",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -100283,7 +100490,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-05-0e1c5c06f7",
@@ -100511,7 +100720,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-dp-shagal",
@@ -102331,6 +102542,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2027-01-11-20596925d9",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-11",
+      "time": "",
+      "title": "зарегистрироваться по ссылке",
+      "venue": "Открытая гостиная",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Приносим свои извинения за доставленные неудобства!",
+      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4350804/",
+      "source": "Открытая гостиная — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-24",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-11-62e7875e94",
@@ -107763,7 +108002,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -107778,7 +108017,15 @@
       "price_type": "unknown",
       "availability": "unknown",
       "availability_checked_at": "",
-      "availability_evidence": ""
+      "availability_evidence": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-12-f8a14b7373",

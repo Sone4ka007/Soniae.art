@@ -4,7 +4,7 @@
 </style></head><body><main>
 <header><a href="/engineering/">ENGINEERING / LAB</a></header><h1>Физика ЕГЭ</h1><p class="muted">Текстовые карточки · несколько задач в день. Ошибки возвращаются в следующих тренировках.</p>
 <noscript><p>Для тренажёра нужен JavaScript.</p></noscript>
-<section id="load"><h2>Подключить сборник</h2><div class="row"><button id="openCloud" class="primary">Открыть банк</button><a id="cloudLogin" href="/chinese/" target="_blank" rel="noopener" hidden>Открыть вход в Китайской лаборатории ↗</a></div><p id="cloudState" role="status" class="muted">Если ты уже вошёл через Google в Китайской лаборатории, файл скачивать не нужно.</p><p>Для ручной загрузки скачай файл банка <strong>ege-fizika-2027-cards.bank.gz</strong>, который тебе прислали, и выбери его ниже. Он и твой прогресс остаются в этом браузере, ничего не отправляется на сайт.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
+<section id="load"><h2>Подключить сборник</h2><div class="row"><button id="openCloud" class="primary">Открыть банк</button></div><p id="cloudState" role="status" class="muted">Банк открыт для всех. При первом открытии браузер загрузит около 27 МБ; следующие посещения используют сохранённую копию.</p><p>Если автоматическая загрузка недоступна, можно подключить файл банка вручную. Банк и результаты тренировок сохраняются в этом браузере; вход не нужен.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
 <section id="menu" hidden><div class="eyebrow" id="stats"></div><h2>Что решаем?</h2>
 <div class="row"><label for="count">Задач за раз</label><select id="count"><option>3</option><option>4</option><option>5</option><option>6</option></select><button class="primary" id="daily">Тренировка на сегодня</button><button id="review">Повторить ошибки</button></div>
 <details><summary>Открыть конкретную задачу</summary><div class="row"><label for="variant">Вариант</label><select id="variant"></select><label for="number">№</label><select id="number"></select><button id="openTask">Открыть</button></div></details><button id="replace" class="linkbtn">Сменить источник задач</button></section>
@@ -28,8 +28,8 @@ const originalMarkup=$('oldSource');
 function readState(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x?.records)return x}catch{}return {records:{},day:null}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
 function dbOpen(){return new Promise((ok,no)=>{const req=indexedDB.open(KEY,1);req.onupgradeneeded=()=>req.result.createObjectStore('files');req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)})}
-function readBank(){return new Promise((ok,no)=>{const req=db.transaction('files').objectStore('files').get('bank');req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)})}
-function storeBank(f){return new Promise((ok,no)=>{const t=db.transaction('files','readwrite');t.objectStore('files').put(f,'bank');t.oncomplete=ok;t.onerror=()=>no(t.error);t.onabort=()=>no(t.error)})}
+function readStored(name){return new Promise((ok,no)=>{const req=db.transaction('files').objectStore('files').get(name);req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)})}
+function storeValue(name,value){return new Promise((ok,no)=>{const t=db.transaction('files','readwrite');t.objectStore('files').put(value,name);t.oncomplete=ok;t.onerror=()=>no(t.error);t.onabort=()=>no(t.error)})}
 async function decode(f){if(f.size>45e6)throw Error('Это не файл банка или он повреждён.');const data=await new Response(f.stream().pipeThrough(new DecompressionStream('gzip'))).json();if(data.schema!==1||!Array.isArray(data.tasks)||data.tasks.length!==780||!data.pages||data.tasks.some(t=>!data.pages[t.p]||!data.pages[t.k]||!Number.isInteger(t.n)||typeof t.id!=='string'))throw Error('Этот файл не подходит к тренажёру.');bank=data}
 function only(name){for(const x of ['load','menu','task','finish'])$(x).hidden=x!==name}
 function day(){const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-')}
@@ -108,9 +108,10 @@ function reveal(){if(judged)return;$('self').hidden=false;$('feedback').classNam
 $('answerForm').onsubmit=e=>{e.preventDefault();const t=queue[pos],a=$('answer').value;if(!a.trim()){$('feedback').textContent='Сначала введи ответ.';$('answer').focus();return}if(!t.aKey){reveal();return}const yes=grade(t.n,a,t.aKey);if(yes){mark('ok','Совпадает с ключом сборника.');return}if(t.v===1&&t.n<=6&&reviewed(t)){mark('bad','Ответ по ключу: '+t.aKey+'. Задача вернётся в повтор.');return}reveal();$('feedback').textContent='Ответ не совпал с ключом сборника ('+t.aKey+'). Ключ не проверен отдельно: сверь ответ и отметь результат.'};
 $('daily').onclick=openDaily;$('review').onclick=()=>start('review',mistakes().slice(0,Number($('count').value)).map(t=>t.id));$('openTask').onclick=()=>start('bank',[$('variant').value+'-'+$('number').value]);$('back').onclick=home;$('finishHome').onclick=home;$('next').onclick=advance;$('skip').onclick=()=>{mark('skip','Задача пропущена.');advance()};$('showLong').onclick=reveal;$('markOK').onclick=()=>mark('ok','Отмечено как верное.');$('markBad').onclick=()=>mark('bad','Задача добавлена в повтор.');$('replace').onclick=()=>{only('load');$('fileState').textContent='Выбери файл банка.'};
 for (const [id,max] of [['variant',30],['number',26]])for(let i=1;i<=max;i++)$(id).append(new Option(String(i),String(i)));
-$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeBank(f)}catch{}ready()}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeValue('bank',f)}catch{}await prepareCards();ready()}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
 const SB=window.CHINESE_LAB_SUPABASE;
 let cloudClient=null,cloudBusy=false;
+async function getCloudClient(){if(!SB?.url||!SB?.publishableKey)throw Error('Не удалось подключиться к банку.');if(!cloudClient){const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.90.1/+esm');cloudClient=createClient(SB.url,SB.publishableKey,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false,storageKey:'engineering-public-physics'}});}return cloudClient;}
 
 function applyReviewedRows(data){
  const byId=new Map(bank.tasks.map(t=>[t.id,t]));let applied=0;
@@ -125,45 +126,45 @@ function applyReviewedRows(data){
  return applied;
 }
 async function loadReviewedCards(){
+ const client=await getCloudClient(),rows=[];
  for(let offset=0;offset<1000;offset+=200){
-  const {data,error}=await cloudClient.from('engineering_physics_card_overrides').select('task_id,card').order('task_id').range(offset,offset+199);
+  const {data,error}=await client.from('engineering_physics_card_overrides').select('task_id,card').order('task_id').range(offset,offset+199);
   if(error)throw error;
-  applyReviewedRows(data||[]);
+  rows.push(...(data||[]));
   if(!data||data.length<200)break;
  }
+ return rows;
+}
+async function prepareCards(){
+ try{const rows=await readStored('overrides');if(Array.isArray(rows))applyReviewedRows(rows)}catch{}
+ try{
+  let timer;
+  const rows=await Promise.race([loadReviewedCards(),new Promise((_,no)=>{timer=setTimeout(()=>no(Error('timeout')),10000)})]).finally(()=>clearTimeout(timer));
+  if(rows.length){applyReviewedRows(rows);try{await storeValue('overrides',rows)}catch{}}
+ }catch{}
 }
 async function openCloudBank(){
  if(cloudBusy)return;
- cloudBusy=true;$('openCloud').disabled=true;
- $('cloudState').textContent='Проверяю вход…';
+ cloudBusy=true;$('openCloud').disabled=true;$('file').disabled=true;
+ $('cloudState').textContent='Загружаю открытый банк…';
  try{
-  if(!SB?.url||!SB?.publishableKey)throw Error('Не удалось подключиться к Китайской лаборатории.');
-  if(!cloudClient){const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.90.1/+esm');cloudClient=createClient(SB.url,SB.publishableKey,{auth:{detectSessionInUrl:false}});}
-  const {data:sessionInfo,error:sessionError}=await cloudClient.auth.getSession();
-  if(sessionError)throw sessionError;
-  if(!sessionInfo.session){
-   $('cloudState').textContent='Войди через Google в Китайской лаборатории, вернись сюда и нажми «Открыть банк» ещё раз.';
-   $('cloudLogin').hidden=false;return;
-  }
-  $('cloudState').textContent='Загружаю банк…';
-  const {data,error}=await cloudClient.storage.from('engineering-physics-bank').download('ege-fizika-2027-cards.bank.gz');
-  if(error){
-    $('cloudState').textContent='Этот аккаунт не получил доступ к банку. Можно открыть Китайскую лабораторию и проверить, под каким аккаунтом ты вошёл.';
-    $('cloudLogin').hidden=false;return;
-  }
-  await decode(data);cachedImgs.clear();try{await loadReviewedCards()}catch{}ready();
- }catch(e){$('cloudState').textContent='Не удалось открыть банк. Попробуй ещё раз или выбери файл вручную.';}
- finally{cloudBusy=false;$('openCloud').disabled=false;}
+  const client=await getCloudClient();
+  const {data,error}=await client.storage.from('engineering-physics-bank').download('ege-fizika-2027-cards.bank.gz');
+  if(error)throw error;
+  await decode(data);cachedImgs.clear();
+  try{await storeValue('bank',data)}catch{}
+  $('cloudState').textContent='Обновляю карточки…';await prepareCards();ready();
+ }catch(e){$('cloudState').textContent='Не удалось загрузить банк. Попробуй ещё раз или выбери файл вручную.';}
+ finally{cloudBusy=false;$('openCloud').disabled=false;$('file').disabled=false;}
 }
 $('openCloud').onclick=openCloudBank;
-let waitingForChineseLogin=false;
-$('cloudLogin').onclick=()=>{waitingForChineseLogin=true;};
-window.addEventListener?.('focus',()=>{
- if(!waitingForChineseLogin||$('load').hidden)return;
- waitingForChineseLogin=false;
- void openCloudBank();
-});
-
-
-(async()=>{try{db=await dbOpen();const f=await readBank();if(f){await decode(f);ready();return}}catch{}$('fileState').textContent='Выбери скачанный файл банка.';if(pendingTask)void openCloudBank()})();
+(async()=>{
+ $('openCloud').disabled=true;$('file').disabled=true;
+ try{
+  db=await dbOpen();const f=await readStored('bank');
+  if(f){await decode(f);$('cloudState').textContent='Обновляю карточки…';await prepareCards();ready();return}
+ }catch{}finally{$('openCloud').disabled=false;$('file').disabled=false;}
+ $('fileState').textContent='Если загрузка не удалась, можно выбрать файл банка вручную.';
+ await openCloudBank();
+})();
 </script></body></html>

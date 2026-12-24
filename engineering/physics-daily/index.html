@@ -39,6 +39,8 @@ function mistakes(){return bank.tasks.filter(t=>reviewed(t)&&rec(t).wrong).sort(
 function home(){only('menu');const e=mistakes();$('stats').textContent=bank.tasks.length+' задач · сверено условий: '+bank.tasks.filter(t=>t.card?.reviewed).length+' · к повтору: '+e.length;$('review').disabled=!e.length;const d=state.day;$('daily').textContent=d?.date===day()?(d.done?'Результат за сегодня':'Продолжить тренировку'):'Тренировка на сегодня';$('daily').disabled=d?.date!==day()&&!bank.tasks.some(t=>reviewed(t)&&t.n<=20);$('count').disabled=d?.date===day()}
 function makeDay(){const count=Number($('count').value);const wr=mistakes();const newTasks=bank.tasks.filter(t=>reviewed(t)&&t.n<=20&&!rec(t).attempted).sort((a,b)=>a.v-b.v||a.n-b.n);const least=bank.tasks.filter(t=>reviewed(t)&&t.n<=20&&!rec(t).wrong).sort((a,b)=>(rec(a).time||0)-(rec(b).time||0));return [...new Set([...wr.slice(0,Math.floor(count/2)),...newTasks,...wr,...least])].slice(0,count).map(t=>t.id)}
 function fromId(id){return bank.tasks.find(t=>t.id===id)}
+const requestedTask=new URLSearchParams(location.search).get('task');let pendingTask=/^(?:[1-9]|[12]\d|30)-(?:[1-9]|1\d|2[0-6])$/.test(requestedTask||'')?requestedTask:null;
+function ready(){const id=pendingTask;pendingTask=null;if(id&&fromId(id)){const [v,n]=id.split('-');$('variant').value=v;$('number').value=n;start('bank',[id]);}else home();}
 function start(m, ids, i=0, counter={ok:0,bad:0,skip:0}){mode=m;queue=ids.map(fromId).filter(Boolean);pos=i;stats=counter;if(pos>=queue.length)finish();else showTask()}
 function openDaily(){if(state.day?.date!==day()){state.day={date:day(),ids:makeDay(),i:0,s:{ok:0,bad:0,skip:0},done:false,pending:null};save()}const d=state.day;if(!d.done){const cut=d.i+(d.pending?.id===d.ids[d.i]&&d.pending?1:0);const tail=d.ids.slice(cut);const kept=tail.filter(id=>reviewed(fromId(id)));if(kept.length!==tail.length){const used=new Set([...d.ids.slice(0,cut),...kept]);const extra=makeDay().filter(id=>!used.has(id)).slice(0,tail.length-kept.length);d.ids=[...d.ids.slice(0,cut),...kept,...extra];d.done=d.i>=d.ids.length;save()}}start('daily',d.ids,d.i,d.s)}
 function imageURL(n){if(cachedImgs.has(n))return cachedImgs.get(n);const u='data:image/webp;base64,'+bank.pages[n];cachedImgs.set(n,u);return u}
@@ -106,7 +108,7 @@ function reveal(){if(judged)return;$('self').hidden=false;$('feedback').classNam
 $('answerForm').onsubmit=e=>{e.preventDefault();const t=queue[pos],a=$('answer').value;if(!a.trim()){$('feedback').textContent='Сначала введи ответ.';$('answer').focus();return}if(!t.aKey){reveal();return}const yes=grade(t.n,a,t.aKey);if(yes){mark('ok','Совпадает с ключом сборника.');return}if(t.v===1&&t.n<=6&&reviewed(t)){mark('bad','Ответ по ключу: '+t.aKey+'. Задача вернётся в повтор.');return}reveal();$('feedback').textContent='Ответ не совпал с ключом сборника ('+t.aKey+'). Ключ не проверен отдельно: сверь ответ и отметь результат.'};
 $('daily').onclick=openDaily;$('review').onclick=()=>start('review',mistakes().slice(0,Number($('count').value)).map(t=>t.id));$('openTask').onclick=()=>start('bank',[$('variant').value+'-'+$('number').value]);$('back').onclick=home;$('finishHome').onclick=home;$('next').onclick=advance;$('skip').onclick=()=>{mark('skip','Задача пропущена.');advance()};$('showLong').onclick=reveal;$('markOK').onclick=()=>mark('ok','Отмечено как верное.');$('markBad').onclick=()=>mark('bad','Задача добавлена в повтор.');$('replace').onclick=()=>{only('load');$('fileState').textContent='Выбери файл банка.'};
 for (const [id,max] of [['variant',30],['number',26]])for(let i=1;i<=max;i++)$(id).append(new Option(String(i),String(i)));
-$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeBank(f)}catch{}home()}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeBank(f)}catch{}ready()}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
 const SB=window.CHINESE_LAB_SUPABASE;
 let cloudClient=null,cloudBusy=false;
 
@@ -149,7 +151,7 @@ async function openCloudBank(){
     $('cloudState').textContent='Этот аккаунт не получил доступ к банку. Можно открыть Китайскую лабораторию и проверить, под каким аккаунтом ты вошёл.';
     $('cloudLogin').hidden=false;return;
   }
-  await decode(data);cachedImgs.clear();try{await loadReviewedCards()}catch{}home();
+  await decode(data);cachedImgs.clear();try{await loadReviewedCards()}catch{}ready();
  }catch(e){$('cloudState').textContent='Не удалось открыть банк. Попробуй ещё раз или выбери файл вручную.';}
  finally{cloudBusy=false;$('openCloud').disabled=false;}
 }
@@ -163,5 +165,5 @@ window.addEventListener?.('focus',()=>{
 });
 
 
-(async()=>{try{db=await dbOpen();const f=await readBank();if(f){await decode(f);home();return}}catch{}$('fileState').textContent='Выбери скачанный файл банка.'})();
+(async()=>{try{db=await dbOpen();const f=await readBank();if(f){await decode(f);ready();return}}catch{}$('fileState').textContent='Выбери скачанный файл банка.';if(pendingTask)void openCloudBank()})();
 </script></body></html>

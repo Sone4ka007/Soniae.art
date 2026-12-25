@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -93219,6 +93221,34 @@
       "reviewed_at": "2026-12-23"
     },
     {
+      "id": "spb-2026-12-25-8d6766cb05",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-25",
+      "time": "",
+      "title": "«Приходите невзнаЧай»: в петербургском Союзе художников напоят чаем и оживят котов и овечек",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Авторы изображений: Ольга Ивлева, Ирина Бибик-Чколян и Калина Ивлева. Правообладатель: пресс-служба Санкт-Петербургского Союза художников. Спасибо, что оставляете обратную связь!",
+      "url": "https://spbcult.ru/news/anonsy/prikhodite-nevznachay-v-peterburgskom-soyuze-khudozhnikov-napoyat-chaem-i-ozhivyat-kotov-i-ovechek/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-25",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-25-5995f84169",
       "status": "new",
       "kind": "event",
@@ -93242,7 +93272,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-25-a68da4bd32",
@@ -93347,6 +93379,32 @@
       "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "2026-12-24"
+    },
+    {
+      "id": "spb-2026-12-25-ad361627bc",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-25",
+      "time": "",
+      "title": "Олег Каравайчук заедет в «Келломяки-Комарово».",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "28 декабря Музейный комплекс в Разливе откроет выставку-инсталляцию «Небесный тапёр» в «Келломяки-Комарово». Она посвящена Олегу Каравайчуку и приурочена к двум датам: в этом году – десять лет со дня его смерти, а в следующем — столетие со дня его рождения. 28 декабря Музейный комплекс в Разливе откроет выставку-инсталляцию «Небесный тапёр» в «Келломяки-Комарово».",
+      "url": "https://spbcult.ru/news/anonsy/oleg-karavaychuk-zaedet-v-kellomyaki-komarovo-/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-25",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "title": "Опен-колл «Закрой глаза и смотри»",
@@ -93598,7 +93656,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-25-fefbfbd35d",
@@ -93626,7 +93686,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-25-e36a8aafac-1030",
@@ -94618,7 +94680,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "26 декабря в 16:00 в Большом зале кинотеатра «Иллюзион» в рамках цикла «Забытый немой» покажут фильм 1924 года «Четыре и пять» Владимира Гардина — одну из первых отечественных картин жанра, где погоням и трюкам американского кино соседствуют статичные позы балерин, интриги многосерийных драм и атмосфера московского НЭПа. Картину представит главный искусствовед Госфильмофонда России Александра Устюжанина, а живое музыкальное сопровождение исполнит Ансамбль культурологов Школы дизайна — Борис Ривчун, Евгений Вороновский, Пётр Сковородников и Александр Бару. Подробнее о событии — на sound.mediiia. 26 декабря 2026",
       "url": "https://design.hse.ru/news/7549",
@@ -94630,7 +94692,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-26-6f26d00fd9",
@@ -98200,6 +98271,34 @@
       "reviewed_at": "2026-12-24"
     },
     {
+      "id": "spb-2026-12-29-d840639c9f",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "Шахматный клуб в «Сообществе»",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "В рамках шахматного клуба проводятся лекции, мастер-классы, и, конечно, открытые турниры в разных форматах. Встречи проходят совместно со Школой Сергея Мкртычанца. Встречи проходят в пространстве «Сообщество» .",
+      "url": "https://www.newhollandsp.ru/events/education/chess-club-2026/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-25",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-29-7407c23243",
       "status": "rejected",
       "kind": "event",
@@ -99418,7 +99517,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "спецпоказ"
       ],
@@ -99432,7 +99531,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "Голова-нога",
@@ -100288,7 +100396,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-05-00ff903d2c",
@@ -102322,7 +102432,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "выставка"
       ],
@@ -102338,7 +102448,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-11-20596925d9",
@@ -102494,6 +102613,32 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-10-25"
+    },
+    {
+      "id": "spb-2027-01-12-e67cd97edb",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-12",
+      "time": "",
+      "title": "Кино и театр",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://www.newhollandsp.ru/events/cinema-and-theatre/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-25",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "manual-weekly-talks-tg-rublev",
@@ -102688,7 +102833,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-13-586abd2c92",
@@ -103244,6 +103391,34 @@
       "instagram_include": false
     },
     {
+      "id": "moscow-2027-01-14-758e90e8a7",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "title": "Лекция «Реклама в искусстве и искусство в рекламе»",
+      "venue": "Библиотека им. М. А. Светлова",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.svetlovka.ru/events/lektsii/lektsiya-reklama-v-iskusstve-i-iskusstvo-v-reklame/",
+      "source": "Светловка — лекции и встречи",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2027-01-14-9552b3fa9e",
       "status": "new",
       "kind": "event",
@@ -103267,7 +103442,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-14-108d884d81",
@@ -103996,7 +104173,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-16-06153f6df6",
@@ -104359,7 +104538,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-17-50b526d8cb",
@@ -104452,7 +104633,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-17-24455eb592",
@@ -104518,7 +104701,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-17-96265ba19c",
@@ -104546,7 +104731,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-17-749f97d808",
@@ -104810,7 +104997,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "russia-2027-01-20-8d72df4418",
@@ -104984,7 +105173,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-20-586abd2c92",
@@ -105012,7 +105203,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-20-26b2709e7b",
@@ -105262,7 +105455,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-20-d7632cfbb8",
@@ -105634,7 +105829,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-22-26bfd00382",
@@ -106568,7 +106765,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-27-586abd2c92",
@@ -106596,7 +106795,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-tg-kokorev",
@@ -106880,7 +107081,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-29-b9b98aea2f",
@@ -107001,7 +107204,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-29-f0cfeed6f6",
@@ -107105,7 +107310,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-30-259f7253c5",
@@ -107503,7 +107710,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-31-164c61619b",
@@ -107567,7 +107776,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-31-ee573aa1de",
@@ -107691,7 +107902,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-31-96265ba19c",
@@ -107719,7 +107932,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-31-6e7fe550e0",
@@ -108066,7 +108281,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-01-9795583c43",
@@ -108094,7 +108311,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-01-8dbd20fda7",
@@ -108159,7 +108378,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-03-543a6e8056",
@@ -108225,7 +108446,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-03-75e5a627eb",
@@ -108441,7 +108664,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "REPLAY — 15-я Международная биеннале графики в Познани",
@@ -108585,7 +108810,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-06-af67438f36",
@@ -108787,7 +109014,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-07-e7e58ef820",
@@ -108850,7 +109079,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-07-586abd2c92",
@@ -108878,7 +109109,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-08-62e7875e94",
@@ -108904,7 +109137,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-08-9795583c43",
@@ -108932,7 +109167,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-12-f8a14b7373",

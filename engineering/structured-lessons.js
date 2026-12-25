@@ -59,7 +59,7 @@ function motionPractice(kind){
 function referenceModel(parent,walk){const cv=el('canvas');cv.width=640;cv.height=250;cv.style.width='100%';cv.style.height='auto';const g=cv.getContext('2d'),out=el('div'),label=el('label','Время: '),val=el('strong','0 с'),slider=el('input');slider.type='range';slider.min=0;slider.max=walk?9:5;slider.step=0.1;slider.value=0;slider.style.width='100%';let frame=0;function draw(){const t=Number(slider.value),x=walk?(t<=6?2+t:14-t):3,train=10*t;val.textContent=t.toFixed(1)+' с';g.clearRect(0,0,640,250);g.fillStyle='#f8faf7';g.fillRect(0,0,640,250);const k=walk?42:8,base=walk?70:60,origin=frame&&!walk?train:0;const X=n=>base+(n-origin)*k;g.strokeStyle='#34483e';g.beginPath();g.moveTo(20,185);g.lineTo(620,185);g.stroke();g.font='17px sans-serif';g.fillStyle='#34483e';for(let n=0;n<=(walk?12:65);n+=walk?1:10){const p=base+n*k;g.fillText(n,p,210);g.beginPath();g.moveTo(p,180);g.lineTo(p,190);g.stroke()}const start=walk?0:train;g.fillStyle='#dbeafe';g.fillRect(X(start),65,10*k,90);g.strokeRect(X(start),65,10*k,90);g.fillStyle='#28785e';g.beginPath();g.arc(X(start+x),110,10,0,Math.PI*2);g.fill();g.fillStyle='#192525';g.fillText('Пассажир',Math.min(530,Math.max(10,X(start+x)-35)),45);out.textContent=walk?'Координата: '+x.toFixed(1)+' м; путь: '+t.toFixed(1)+' м; перемещение: '+(x-2).toFixed(1)+' м':'Система: '+(frame?'вагон':'станция')+'; координата: '+(frame?x:train+x).toFixed(1)+' м'}parent.append(cv);if(!walk)parent.append(button('Относительно станции',()=>{frame=0;draw()}),button('Относительно вагона',()=>{frame=1;draw()}));label.append(val,slider);parent.append(label,out);slider.oninput=draw;draw()}
 async function reference(){sectionStart('learn','Механическое движение');root.replaceChildren(el('p','Загрузка урока…'));const marker=root.firstChild;try{const [lesson,tasks]=await Promise.all([get('lessons/gm-lesson-reference.json'),get('tasks/gm-reference.json')]);if(root.firstChild!==marker)return;root.replaceChildren();const h=card();h.append(el('h2','2. '+lesson.title),el('p','Глава «Графики и движение» · 10 класс · 30–40 минут'),button('Повторить координаты — урок 1',open));root.append(h);for(const section of lesson.sections){const c=card();c.append(el('h3',section.title));prose(c,section.markdown);if(section.id==='model')referenceModel(c,false);if(section.id==='example')referenceModel(c,true);if(section.id==='check'){for(const t of tasks){const q=el('div'),o=el('p');q.append(el('p',t.question));if(typeof t.answer==='number'){const i=el('input');i.type='text';i.inputMode='decimal';q.append(i,button('Проверить',()=>{const n=parseStudentNumber(i.value);o.textContent=!Number.isFinite(n)?'Введите число.':(Math.abs(n-t.answer)<1e-8?'Верно. ':'Неверно. ')+t.explanation}))}else{const opts=t.id==='gm-ref-01'?['Относительно вагона','Относительно станции']:['Да','Нет'];for(const opt of opts)q.append(button(opt,()=>{o.textContent=(opt===t.answer?'Верно. ':'Неверно. ')+t.explanation}))}q.append(o);c.append(q)}}root.append(c)}motionPractice('displacement');root.append(button('← Урок 1. Координаты',open),button('Следующий урок: функции и графики',functionsLesson))}catch(e){if(root.firstChild===marker)root.replaceChildren(el('p','Не удалось загрузить урок.'),button('Повторить',reference))}}
 function functionModel(parent,measured=false){const cv=el('canvas');cv.width=640;cv.height=measured?390:480;cv.style.width='100%';cv.style.height='auto';cv.setAttribute('aria-label','График координаты от времени');const g=cv.getContext('2d'),out=el('p'),v=el('input'),target=el('input');v.type=target.type='range';v.min=0;v.max=6;v.step=.1;v.value=1;target.min=0;target.max=7;target.step=.5;target.value=4;const x=t=>t<=2?2+2*t:t<=4?6:14-2*t;function draw(){const t=Number(v.value),z=Number(target.value),X=t=>65+t*85,Y=n=>330-n*(measured?15:38);g.clearRect(0,0,640,cv.height);g.fillStyle='#f8faf7';g.fillRect(0,0,640,cv.height);g.font='17px sans-serif';function line(a,b,c,d,color,w=1){g.strokeStyle=color;g.lineWidth=w;g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.stroke()}for(let i=0;i<=6;i++){line(X(i),25,X(i),330,'#d5ded8');g.fillStyle='#34483e';g.fillText(i,X(i)-5,352)}for(let i=0;i<=(measured?18:8);i+=measured?2:1){line(65,Y(i),575,Y(i),'#d5ded8');g.fillText(i,30,Y(i)+5)}line(65,25,65,330,'#34483e',2);line(65,330,590,330,'#34483e',2);g.fillText('x, м',12,20);g.fillText('t, с',580,355);function dot(a,b,color){g.fillStyle=color;g.beginPath();g.arc(X(a),Y(b),6,0,Math.PI*2);g.fill()}if(measured){[2,3,5,8,12,17].forEach((n,i)=>dot(i,n,'#28785e'));return}for(const [a,b] of [[0,2],[2,4],[4,6]])line(X(a),Y(x(a)),X(b),Y(x(b)),'#28785e',4);line(X(0),Y(z),X(6),Y(z),'#b45309',2);line(X(t),330,X(t),Y(x(t)),'#2563eb',2);line(65,Y(x(t)),X(t),Y(x(t)),'#2563eb',2);dot(t,x(t),'#2563eb');if(z>=2&&z<6){dot((z-2)/2,z,'#b45309');dot((14-z)/2,z,'#b45309')}if(z===6)line(X(2),Y(6),X(4),Y(6),'#b45309',5);line(65,420,575,420,'#34483e',2);for(let n=0;n<=7;n++){const p=65+n*70;line(p,415,p,425,'#34483e');g.fillStyle='#34483e';g.fillText(n,p,448)}g.fillStyle='#2563eb';g.fillRect(65+x(t)*70-12,388,24,28);g.fillText('Прямая траектория робота',65,380);out.textContent='t = '+t.toFixed(1)+' с; x = '+x(t).toFixed(1)+' м. Координата '+z+' м: '+(z===6?'весь интервал 2–4 с':z>=2&&z<6?'t = '+((z-2)/2)+' и '+((14-z)/2)+' с':'не достигается')}parent.append(cv);if(!measured){const l=el('label','Момент времени, с'),l2=el('label','Найти моменты достижения координаты, м');v.style.width=target.style.width='100%';l.append(v);l2.append(target);parent.append(l,l2,out);v.oninput=target.oninput=draw}draw()}
-async function functionsLesson(){sectionStart('learn','Функции, графики и скорость');root.replaceChildren(el('p','Загрузка урока…'));const marker=root.firstChild;try{const [lesson,tasks]=await Promise.all([get('lessons/gm-lesson-functions.json'),get('tasks/gm-functions.json')]);if(root.firstChild!==marker)return;root.replaceChildren();const h=card();h.append(el('h2','3. '+lesson.title),el('p','Глава «Графики и движение» · 10 класс · Математика + физика · 30–40 минут'),button('Повторить системы отсчёта — урок 2',reference));root.append(h);for(const section of lesson.sections){const c=card();c.append(el('h3',section.title));prose(c,section.markdown);if(section.id==='intro')functionModel(c,true);if(section.id==='model'||section.id==='check')functionModel(c);if(section.id==='check')for(const t of tasks){const q=el('div'),i=el('input'),o=el('p');i.type='text';i.inputMode='decimal';i.placeholder='Числовой ответ';q.append(el('p',t.question),i,button('Проверить',()=>{const n=parseStudentNumber(i.value);o.textContent=!Number.isFinite(n)?'Введите число.':(Math.abs(n-t.answer)<1e-8?'Верно. ':'Неверно. ')+t.explanation}),o);c.append(q)}root.append(c)}motionPractice('velocity');root.append(button('← Урок 2. Системы отсчёта',reference),button('Следующий урок: ускорение',accelerationLesson),button('Квадратичная функция',()=>openBookEntry({id:'quadratic',micro:false})))}catch(e){if(root.firstChild===marker)root.replaceChildren(el('p','Не удалось загрузить урок.'),button('Повторить',functionsLesson))}}
+async function functionsLesson(){sectionStart('learn','Функции, графики и скорость');root.replaceChildren(el('p','Загрузка урока…'));const marker=root.firstChild;try{const [lesson,tasks]=await Promise.all([get('lessons/gm-lesson-functions.json'),get('tasks/gm-functions.json')]);if(root.firstChild!==marker)return;root.replaceChildren();const h=card();h.append(el('h2','3. '+lesson.title),el('p','Глава «Графики и движение» · 10 класс · Математика + физика · 30–40 минут'),button('Повторить системы отсчёта — урок 2',reference));root.append(h);for(const section of lesson.sections){const c=card();c.append(el('h3',section.title));prose(c,section.markdown);if(section.id==='intro')functionModel(c,true);if(section.id==='model'||section.id==='check')functionModel(c);if(section.id==='check')for(const t of tasks){const q=el('div'),i=el('input'),o=el('p');i.type='text';i.inputMode='decimal';i.placeholder='Числовой ответ';q.append(el('p',t.question),i,button('Проверить',()=>{const n=parseStudentNumber(i.value);o.textContent=!Number.isFinite(n)?'Введите число.':(Math.abs(n-t.answer)<1e-8?'Верно. ':'Неверно. ')+t.explanation}),o);c.append(q)}root.append(c)}motionPractice('velocity');root.append(button('← Урок 2. Системы отсчёта',reference),button('Дальше · равномерное движение и погоня',()=>microOpen('mech3')),button('Квадратичная функция',()=>openBookEntry({id:'quadratic',micro:false})))}catch(e){if(root.firstChild===marker)root.replaceChildren(el('p','Не удалось загрузить урок.'),button('Повторить',functionsLesson))}}
 function accelerationLesson(){
  sectionStart('learn','Ускорение: скорость изменения скорости');root.replaceChildren();
  const add=(title,body)=>{const c=card();c.append(el('h3',title));prose(c,body);root.append(c);return c};
@@ -103,7 +103,31 @@ function withTopicPractice(original,idSelector){return function(...args){
  return result;
 }}
 open=withTopicPractice(open,'mech1');reference=withTopicPractice(reference,'mech2');functionsLesson=withTopicPractice(functionsLesson,'functions');accelerationLesson=withTopicPractice(accelerationLesson,'mech4');
-microOpen=withTopicPractice(microOpen,id=>id);window.lesson=withTopicPractice(window.lesson,id=>id);
+// Only the experiment draft lives here. The textbook progress format stays unchanged.
+const pursuitKey='engineering-pursuit-v1';
+let pursuitDraft;
+try { pursuitDraft=JSON.parse(localStorage.getItem(pursuitKey)) } catch {}
+function rememberPursuit(draft) {
+  pursuitDraft=draft;
+  try { localStorage.setItem(pursuitKey,JSON.stringify(draft)) } catch { storageWarning() }
+}
+const originalMicro = microOpen;
+microOpen=withTopicPractice(function(id) {
+  originalMicro(id);
+  if(id!=='mech3' || typeof pursuitLesson!=='function')return;
+  const extra=el('details');
+  extra.className='pu-extra';
+  extra.append(el('summary','Дополнительная практика и разбор встречного движения'),...root.children);
+  const lab=card();
+  root.append(lab,extra);
+  if(activeLessonPosition?.id===id && activeLessonPosition.root) {
+    activeLessonPosition.root.addEventListener('click',()=>{extra.open=true});
+  }
+  pursuitLesson(lab,pursuitDraft,rememberPursuit,{
+    bank:task=>'./physics-daily/?v=12&task='+task,
+    next:accelerationLesson,back:functionsLesson
+  });
+},id=>id);window.lesson=withTopicPractice(window.lesson,id=>id);
 const expandedLessons={
  mech1:{name:'Положение тела и координаты',open},
  mech2:{name:'Механическое движение: путь и перемещение',open:reference},
@@ -112,7 +136,7 @@ const expandedLessons={
 };
 const motionIds=unifiedGroups[1][1];
 if(motionIds.includes('mech1')&&motionIds.includes('mech2')&&motionIds.includes('functions')){
- const first=['mech1','mech2','functions'];motionIds.splice(0,motionIds.length,...first,...motionIds.filter(id=>!first.includes(id)));
+ const first=['mech1','mech2','functions','mech3','mech4'];motionIds.splice(0,motionIds.length,...first,...motionIds.filter(id=>!first.includes(id)));
 }
 const legacyOpen=openBookEntry;
 openBookEntry=function(entry){return expandedLessons[entry.id]?expandedLessons[entry.id].open():legacyOpen(entry)};
@@ -132,14 +156,25 @@ pageMark=function(section,sub=''){practiceTicket++;oldMark(section,sub);const cr
 unifiedTextbook=function(){
  sectionStart('learn');root.replaceChildren();
  const head=card();head.classList.add('bookHeader');head.append(el('h2','Учебник'),el('p','Математика и физика в одном маршруте. Открой главу или найди урок.'));
- const search=el('input');search.type='search';search.placeholder='Найти урок или тему';search.setAttribute('aria-label','Поиск по учебнику');head.append(search);root.append(head);
+ const search=el('input');search.type='search';search.placeholder='Найти урок или тему';search.setAttribute('aria-label','Поиск по учебнику');head.append(search);
+ if(typeof pursuitLesson==='function' && !pursuitDraft?.done) {
+   const progress=[1,2,3].includes(pursuitDraft?.step)?pursuitDraft:null;
+   const start=button('',()=>{bookChapterOpen=1;microOpen('mech3')});
+   start.className='pu-entry';
+   const label=el('span',progress?'Продолжить опыт · Погоня':'Догони велосипедиста за 5 секунд');
+   label.append(el('small',progress?'Шаг '+progress.step+' из 3 · графики и движение':'Короткий опыт · линейная функция и скорость'));
+   start.append(label,el('b','→'));
+   head.append(start);
+   search.addEventListener('input',()=>{start.hidden=!!search.value.trim()});
+ }
+ root.append(head);
  const list=el('div');list.className='bookChapters';root.append(list);
  const entries=bookEntries();
  function draw(){
   list.replaceChildren();const q=search.value.trim().toLowerCase();
   for(const [chapter,[group,ids]] of unifiedGroups.entries()){
    const rows=entries.filter(e=>ids.includes(e.id)).map(entry=>{
-    const p=expandedLessons[entry.id],u=entry.micro?mechanicsMicro.find(it=>it.id===entry.id):topics.find(it=>it.id===entry.id);
+    const p=entry.id==='mech3'?{name:'Равномерное движение и линейная функция · Погоня'}:expandedLessons[entry.id],u=entry.micro?mechanicsMicro.find(it=>it.id===entry.id):topics.find(it=>it.id===entry.id);
     return {entry,name:p?.name||(entry.micro?u.title:u.name),subject:p?'Математика + физика':entry.micro?'Физика':u.subject};
    }).filter(row=>!q||[row.name,row.subject,group].some(v=>v.toLowerCase().includes(q)));
    if(!rows.length)continue;

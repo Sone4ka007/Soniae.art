@@ -4,7 +4,7 @@ const root=document.getElementById('app');
 const el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
 const button=(t,f)=>{const b=el('button',t);b.type='button';b.onclick=f;return b};
 const card=()=>{const n=el('article');n.className='card';return n};
-const get=async p=>{const r=await fetch('./content/'+p+'?v=058');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+const get=async p=>{const r=await fetch('./content/'+p+'?v=059');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
 function inline(parent,line){for(const [i,part] of line.split('$').entries()){if(i%2){const m=el('span');if(window.katex){try{window.katex.render(part,m,{throwOnError:true,trust:false,displayMode:line.trim()==='$'+part+'$'})}catch(e){m.textContent=part;m.title='Ошибка отображения формулы'}}else{m.textContent=part;m.title='Математический модуль не загрузился'}parent.append(m)}else parent.append(document.createTextNode(part))}}
 function prose(parent,s){let table=null;for(const line of s.split(/\n+/)){if(line.startsWith('|')){const first=!table;if(first){table=el('table');table.style.width='100%';table.style.borderCollapse='collapse';parent.append(table)}const row=el('tr');for(const part of line.slice(1,-1).split('|')){const cell=el(first?'th':'td');cell.style.padding='8px';cell.style.borderBottom='1px solid #d5ded8';cell.style.textAlign='left';inline(cell,part.trim());row.append(cell)}table.append(row)}else{table=null;const p=el('p');inline(p,line);parent.append(p)}}}
 function pythagoras(parent){
@@ -51,7 +51,7 @@ function motionPractice(kind){
   exercise('velocity','Найди vₓ на участке от 7 до 11 с.',-2,'Прочти координаты на концах выбранного участка. Найди Δx и Δt.','vₓ = (−2 − 6)/(11 − 7) = −2 м/с.',n=>n===2?'Модуль верен, но тело движется против оси Ox: учти знак.':n===-8?'Это изменение координаты. Раздели его на время.':'Проверь две точки и длительность интервала.','м/с');
  }
  const a=el('a',kind==='displacement'?'Решить задачу ЕГЭ: вариант 29, № 1 →':'Решить задачу ЕГЭ: вариант 30, № 1 →');
- a.href='./physics-daily/?v=8&task='+(kind==='displacement'?'29-1':'30-1');a.style.display='inline-block';a.style.marginTop='12px';a.style.fontWeight='700';
+ a.href='./physics-daily/?v=9&task='+(kind==='displacement'?'29-1':'30-1');a.style.display='inline-block';a.style.marginTop='12px';a.style.fontWeight='700';
  c.append(el('p','Теперь перенеси навык на проверенную задачу в банке ЕГЭ. Вход не требуется.'),a);
  root.append(c);
 }
@@ -78,7 +78,7 @@ function accelerationLesson(){
  check('negative','Тележка движется влево: v₀ₓ = −1 м/с, через 4 с vₓ = −7 м/с. Найди aₓ.',-1.5,'Вычти −1 из −7, затем раздели на 4.','(−7 − (−1))/4 = −1,5 м/с². Модуль скорости растёт.');
  check('fast','По прямой движется поезд с постоянной скоростью 30 м/с. Найди aₓ за 5 с.',0,'Скорость не меняется.','(30 − 30)/5 = 0 м/с².');
  const transfer=add('6. Перенос в ЕГЭ','Реши задачу на наклон графика проекции скорости. Условие, график и ответ варианта 2 № 1 сверены с оригинальным сборником и независимым расчётом. В банке будет отдельная проверка ответа.');
- const link=el('a','Решить задачу ЕГЭ: вариант 2, № 1 →');link.href='./physics-daily/?v=8&task=2-1';link.style.fontWeight='700';transfer.append(link);const source=add('Источники','П. Г. Хьюитт, Conceptual Physics, 12-е изд., гл. 3, §3.4 (сверено по цифровому оригиналу): различие скорости и ускорения.\nГ. Я. Мякишев, Б. Б. Буховцев, Н. Н. Сотский, Физика. 10 класс, 19-е изд., 2010, §§11–13: векторное определение, единицы, линейная зависимость скорости. Примеры и графики этого урока авторские.');
+ const link=el('a','Решить задачу ЕГЭ: вариант 2, № 1 →');link.href='./physics-daily/?v=9&task=2-1';link.style.fontWeight='700';transfer.append(link);const source=add('Источники','П. Г. Хьюитт, Conceptual Physics, 12-е изд., гл. 3, §3.4 (сверено по цифровому оригиналу): различие скорости и ускорения.\nГ. Я. Мякишев, Б. Б. Буховцев, Н. Н. Сотский, Физика. 10 класс, 19-е изд., 2010, §§11–13: векторное определение, единицы, линейная зависимость скорости. Примеры и графики этого урока авторские.');
  root.append(button('← Учебник',routeResources),button('Следующий урок: координата при постоянном ускорении',()=>openBookEntry({id:'mech5',micro:true})));
 }
 
@@ -95,7 +95,7 @@ if(motionIds.includes('mech1')&&motionIds.includes('mech2')&&motionIds.includes(
 }
 const legacyOpen=openBookEntry;
 openBookEntry=function(entry){return expandedLessons[entry.id]?expandedLessons[entry.id].open():legacyOpen(entry)};
-function openBank(){location.href='./physics-daily/?v=8'}
+function openBank(){location.href='./physics-daily/?v=9'}
 const oldMark=pageMark;
 pageMark=function(section,sub=''){oldMark(section,sub);const crumb=document.getElementById('breadcrumbs');if(!sub){crumb.replaceChildren();return}const back=button('Учебник',routeResources);crumb.replaceChildren(back,document.createTextNode(' / '+sub))};
 unifiedTextbook=function(){

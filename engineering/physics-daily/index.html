@@ -2,9 +2,9 @@
 <style>
 :root{color-scheme:light;--green:#183b32;--muted:#4b625b;--line:#d5dfd8;--paper:#f5f7f3}*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#142c25;background:var(--paper)}main{max-width:760px;margin:auto;padding:20px 14px 36px}header{font-weight:750;letter-spacing:.14em;font-size:.81rem}a{color:var(--green)}h1{font-size:clamp(1.7rem,6vw,2.7rem);line-height:1.12;margin:18px 0 10px}h2{font-size:1.35rem;margin:4px 0 10px}p{margin:8px 0 14px}.muted{color:var(--muted)}section{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(14px,4vw,25px);margin-top:16px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}button,select,input{font:inherit;min-height:44px;border:1px solid #879e95;border-radius:9px;padding:7px 12px;color:inherit;background:white;max-width:100%}button{cursor:pointer;font-weight:650}button[disabled]{opacity:.5;cursor:default}.primary{background:var(--green);color:white;border-color:var(--green)}input[type=file]{width:100%;margin:7px 0}input:not([type=file]){width:12em}textarea{width:100%;min-height:75px;font:inherit;border:1px solid #879e95;border-radius:9px;padding:9px}figure{margin:12px 0}img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:white}summary{cursor:pointer;padding:9px 0;font-weight:650}.ok{color:#14563a}.bad{color:#8e2821}label{font-weight:620}.eyebrow{font-size:.875rem;font-weight:700;color:var(--muted)}[hidden]{display:none!important}.linkbtn{border:0;padding:0 6px;text-decoration:underline;text-underline-offset:3px;background:none;color:var(--green)}.stem{white-space:pre-line;font-size:1.04rem;line-height:1.64;margin:14px 0}.draft-note{border-left:3px solid #9a6b22;padding-left:9px;color:#684c1c;font-size:.92rem}.paper-figure figcaption{font-size:.85rem;color:var(--muted);margin:4px 0}.paper-figure figure{max-width:570px}.paper-figure img{width:auto;max-width:100%;margin:auto}.choices{padding-left:1.55rem}.choices li{padding-left:.2rem;margin:.5rem 0}.answer-unit{font-weight:550;margin-left:4px}.pagezoom{display:block}.pagezoom:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #175a47;outline-offset:3px}
 .labnav{display:flex;gap:8px;margin:12px 0}.labnav a{flex:1;text-align:center;padding:11px 8px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:700;background:white}.labnav [aria-current=page]{background:var(--green);color:white}</style></head><body><main>
-<header>ENGINEERING / LAB</header><nav class="labnav" aria-label="Основные разделы"><a href="/engineering/?v=058&from=bank">Учебник</a><a href="/engineering/physics-daily/?v=8" aria-current="page">Банк заданий</a></nav><h1>Банк заданий</h1><p class="muted">Физика ЕГЭ · 30 вариантов. Выбирай отдельные задачи или решай несколько за день.</p>
+<header>ENGINEERING / LAB</header><nav class="labnav" aria-label="Основные разделы"><a href="/engineering/?v=059&from=bank">Учебник</a><a href="/engineering/physics-daily/?v=9" aria-current="page">Банк заданий</a></nav><h1>Банк заданий</h1><p class="muted">Физика ЕГЭ · 30 вариантов. Выбирай отдельные задачи или решай несколько за день.</p>
 <noscript><p>Для тренажёра нужен JavaScript.</p></noscript>
-<section id="load"><h2>Подключить сборник</h2><div class="row"><button id="openCloud" class="primary">Открыть банк</button></div><p id="cloudState" role="status" class="muted">Банк открыт для всех. При первом открытии браузер загрузит около 27 МБ; следующие посещения используют сохранённую копию.</p><p>Если автоматическая загрузка недоступна, можно подключить файл банка вручную. Банк и результаты тренировок сохраняются в этом браузере; вход не нужен.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
+<section id="load"><h2>Подключить сборник</h2><div class="row"><button id="openCloud" class="primary">Открыть банк</button></div><p id="cloudState" role="status" class="muted">Банк открыт для всех. Список задач — около 90 КБ. Рисунки подгружаются отдельно.</p><p>Если автоматическая загрузка недоступна, можно подключить файл банка вручную. Банк и результаты тренировок сохраняются в этом браузере; вход не нужен.</p><label for="file">Файл банка</label><input id="file" type="file"><p id="fileState" class="muted" role="status">Проверяю, подключён ли банк…</p></section>
 <section id="menu" hidden><div class="eyebrow" id="stats"></div><h2>Что решаем?</h2>
 <div class="row"><label for="count">Задач за раз</label><select id="count"><option>3</option><option>4</option><option>5</option><option>6</option></select><button class="primary" id="daily">Тренировка на сегодня</button><button id="review">Повторить ошибки</button></div>
 <details><summary>Открыть конкретную задачу</summary><div class="row"><label for="variant">Вариант</label><select id="variant"></select><label for="number">№</label><select id="number"></select><button id="openTask">Открыть</button></div></details><button id="replace" class="linkbtn">Сменить источник задач</button></section>
@@ -23,14 +23,14 @@
 'use strict';
 const $=s=>document.getElementById(s), SET=new Set([5,9,14,18,20]), SEQ=new Set([6,10,15,17]), KEY='engineering-fizika-2027-v1';
 let bank, state=readState(), mode='', queue=[], pos=0, judged=false, currentPage, currentKey, stats, db;
-let cachedImgs=new Map();
+let cachedImgs=new Map(), pageGroups=new Map(), fastPages=null;
 const originalMarkup=$('oldSource');
 function readState(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x?.records)return x}catch{}return {records:{},day:null}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
-function dbOpen(){return new Promise((ok,no)=>{const req=indexedDB.open(KEY,1);req.onupgradeneeded=()=>req.result.createObjectStore('files');req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)})}
-function readStored(name){return new Promise((ok,no)=>{const req=db.transaction('files').objectStore('files').get(name);req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error)})}
+function dbOpen(){return new Promise((ok,no)=>{const req=indexedDB.open(KEY,1),timer=setTimeout(()=>no(Error('Хранилище недоступно')),2500);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('files'))req.result.createObjectStore('files')};req.onsuccess=()=>{clearTimeout(timer);ok(req.result)};req.onerror=req.onblocked=()=>{clearTimeout(timer);no(req.error)}})}
+function readStored(name){return new Promise((ok,no)=>{if(!db){no(Error('Хранилище недоступно'));return}const req=db.transaction('files').objectStore('files').get(name),timer=setTimeout(()=>no(Error('timeout')),2500);req.onsuccess=()=>{clearTimeout(timer);ok(req.result)};req.onerror=()=>{clearTimeout(timer);no(req.error)}})}
 function storeValue(name,value){return new Promise((ok,no)=>{const t=db.transaction('files','readwrite');t.objectStore('files').put(value,name);t.oncomplete=ok;t.onerror=()=>no(t.error);t.onabort=()=>no(t.error)})}
-async function decode(f){if(f.size>45e6)throw Error('Это не файл банка или он повреждён.');const data=await new Response(f.stream().pipeThrough(new DecompressionStream('gzip'))).json();if(data.schema!==1||!Array.isArray(data.tasks)||data.tasks.length!==780||!data.pages||data.tasks.some(t=>!data.pages[t.p]||!data.pages[t.k]||!Number.isInteger(t.n)||typeof t.id!=='string'))throw Error('Этот файл не подходит к тренажёру.');bank=data}
+async function decode(f){if(f.size>45e6)throw Error('Это не файл банка или он повреждён.');const data=await new Response(f.stream().pipeThrough(new DecompressionStream('gzip'))).json();if(data.schema!==1||!Array.isArray(data.tasks)||data.tasks.length!==780||!data.pages||data.tasks.some(t=>!data.pages[t.p]||!data.pages[t.k]||!Number.isInteger(t.n)||typeof t.id!=='string'))throw Error('Этот файл не подходит к тренажёру.');bank=data;fastPages=null;pageGroups.clear()}
 function only(name){for(const x of ['load','menu','task','finish'])$(x).hidden=x!==name}
 function day(){const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-')}
 function rec(t){return state.records[t.id]||{}}
@@ -43,8 +43,43 @@ const requestedTask=new URLSearchParams(location.search).get('task');let pending
 function ready(){const id=pendingTask;pendingTask=null;if(id&&fromId(id)){const [v,n]=id.split('-');$('variant').value=v;$('number').value=n;start('bank',[id]);}else home();}
 function start(m, ids, i=0, counter={ok:0,bad:0,skip:0}){mode=m;queue=ids.map(fromId).filter(Boolean);pos=i;stats=counter;if(pos>=queue.length)finish();else showTask()}
 function openDaily(){if(state.day?.date!==day()){state.day={date:day(),ids:makeDay(),i:0,s:{ok:0,bad:0,skip:0},done:false,pending:null};save()}const d=state.day;if(!d.done){const cut=d.i+(d.pending?.id===d.ids[d.i]&&d.pending?1:0);const tail=d.ids.slice(cut);const kept=tail.filter(id=>reviewed(fromId(id)));if(kept.length!==tail.length){const used=new Set([...d.ids.slice(0,cut),...kept]);const extra=makeDay().filter(id=>!used.has(id)).slice(0,tail.length-kept.length);d.ids=[...d.ids.slice(0,cut),...kept,...extra];d.done=d.i>=d.ids.length;save()}}start('daily',d.ids,d.i,d.s)}
-function imageURL(n){if(cachedImgs.has(n))return cachedImgs.get(n);const u='data:image/webp;base64,'+bank.pages[n];cachedImgs.set(n,u);return u}
-function showPicture(n,image,anchor,alt){const p=imageURL(n);$(image).src=p;$(image).alt=alt;$(anchor).href=p;$(anchor).onclick=e=>{e.preventDefault();const w=window.open('','_blank');if(!w)return;w.opener=null;const im=w.document.createElement('img');im.alt=alt;im.src=p;im.style.maxWidth='100%';w.document.body.append(im)}}
+function hasPage(n){return !!bank.pages?.[n]||fastPages?.has(Number(n))}
+async function decodeIndex(f){
+ if(f.size>2e6)throw Error('Неверный список задач.');
+ const data=await new Response(f.stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ if(data.schema!==2||!Array.isArray(data.tasks)||data.tasks.length!==780||!Array.isArray(data.pageNumbers))throw Error('Неверный список задач.');
+ const p=new Set(data.pageNumbers.map(Number));if(data.tasks.some(t=>!p.has(t.p)||!p.has(t.k)||!Number.isInteger(t.n)||typeof t.id!=='string'))throw Error('Неверный список задач.');
+ bank={...data,pages:{}};fastPages=p;cachedImgs.clear();pageGroups.clear()
+}
+async function smallFetch(url,timeout=20000){
+ if(!SB?.url||!SB?.publishableKey)throw Error('Нет подключения к банку.');
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeout);
+ try{const r=await fetch(url,{headers:{apikey:SB.publishableKey},signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.blob()}finally{clearTimeout(timer)}
+}
+function cloudFile(name,timeout){return smallFetch(SB.url.replace(/\/$/,'')+'/storage/v1/object/authenticated/engineering-physics-bank/'+encodeURIComponent(name),timeout)}
+async function groupFor(n){
+ const g=String(Math.floor((Number(n)-1)/8)).padStart(2,'0'),key='fast-v1-p'+g+'.json.gz';
+ if(pageGroups.has(g))return pageGroups.get(g);
+ const task=(async()=>{let f;try{f=await readStored(key)}catch{}let data;
+  const parse=async b=>{const x=await new Response(b.stream().pipeThrough(new DecompressionStream('gzip'))).json();if(x.schema!==2||!x.pages||!Object.keys(x.pages).length)throw Error('Неверный рисунок');return x};
+  if(f)try{data=await parse(f)}catch{}
+  if(!data){f=await cloudFile(key,25000);data=await parse(f);if(f.size<=2e6)void storeValue(key,f).catch(()=>{})}
+  return data.pages;
+ })();pageGroups.set(g,task);
+ try{return await task}catch(err){pageGroups.delete(g);throw err}
+}
+async function imageURL(n){
+ if(cachedImgs.has(n))return cachedImgs.get(n);
+ let str=bank.pages?.[n];if(!str&&fastPages?.has(Number(n)))str=(await groupFor(n))[n];
+ if(!str)throw Error('Страница не найдена.');
+ const u='data:image/webp;base64,'+str;cachedImgs.set(n,u);return u
+}
+let pictureTokens={};
+async function showPicture(n,image,anchor,alt){
+ const token=Symbol();pictureTokens[image]=token;const im=$(image),a=$(anchor);im.removeAttribute('src');im.alt='Загрузка: '+alt;a.removeAttribute('href');
+ try{const p=await imageURL(n);if(pictureTokens[image]===token)zoomImage(a,im,p,alt)}
+ catch{if(pictureTokens[image]===token){im.alt='Не удалось загрузить. Нажми, чтобы повторить.';a.href='#';a.onclick=e=>{e.preventDefault();showPicture(n,image,anchor,alt)}}}
+}
 function pages(id, p, a, b, cb){const root=$(id);root.replaceChildren();if(a===b)return;for(const [label,i] of [['← Пред. стр.',p-1],['След. стр. →',p+1]]){const el=document.createElement('button');el.textContent=label;el.disabled=i<a||i>b;el.onclick=()=>cb(i);root.append(el)}}
 let cardDraw=0;
 function zoomImage(anchor,img,p,alt){
@@ -52,8 +87,8 @@ function zoomImage(anchor,img,p,alt){
  anchor.onclick=e=>{e.preventDefault();const w=window.open('','_blank');if(!w)return;w.opener=null;const im=w.document.createElement('img');im.alt=alt;im.src=p;im.style.maxWidth='100%';w.document.body.append(im)};
 }
 async function cropURL(page,box){
- if(!Array.isArray(box)||box.length!==4||box.some(x=>!Number.isFinite(x)||x<0||x>1))return imageURL(page);
- const src=new Image();src.src=imageURL(page);await src.decode();
+ if(!Array.isArray(box)||box.length!==4||box.some(x=>!Number.isFinite(x)||x<0||x>1))return await imageURL(page);
+ const src=new Image();src.src=await imageURL(page);await src.decode();
  const [x,y,r,b]=box,w=(r-x)*src.naturalWidth,h=(b-y)*src.naturalHeight;
  if(!(w>0&&h>0))return imageURL(page);
  const can=document.createElement('canvas');can.width=Math.round(w);can.height=Math.round(h);
@@ -63,10 +98,10 @@ async function cropURL(page,box){
 }
 async function renderSourceCrop(t,token){
  try{
-   const url=t.card.text?.trim().length>=24?await cropURL(t.p,t.card.crop):imageURL(t.p);
+   const url=t.card.text?.trim().length>=24?await cropURL(t.p,t.card.crop):await imageURL(t.p);
    if(token!==cardDraw)return;
    zoomImage($('sourceZoom'),$('sourceCrop'),url,'Фрагмент страницы '+t.p+', задача '+t.n);
- }catch{if(token===cardDraw)zoomImage($('sourceZoom'),$('sourceCrop'),imageURL(t.p),'Оригинал, страница '+t.p);}
+ }catch{if(token===cardDraw){$('sourceCrop').alt='Не удалось загрузить. Нажми, чтобы повторить.';$('sourceZoom').href='#';$('sourceZoom').onclick=e=>{e.preventDefault();void renderSourceCrop(t,token)}}}
 }
 function renderCard(t){
  const token=++cardDraw,c=t.card;
@@ -75,10 +110,10 @@ function renderCard(t){
  $('fullOriginal').hidden=!!c;$('fullSourceButton').hidden=false;
  $('cardText').textContent='';$('cardChoices').replaceChildren();$('cardFigures').replaceChildren();
  $('sourceCrop').removeAttribute('src');$('sourceZoom').removeAttribute('href');
- $('reference').hidden=!bank.pages[11];$('reference').open=false;
+ $('reference').hidden=!hasPage(11);$('reference').open=false;
  $('reference').ontoggle=()=>{
    if(!$('reference').open||token!==cardDraw)return;
-   for(const n of [11,12])if(bank.pages[n])zoomImage($('refZoom'+n),$('refImg'+n),imageURL(n),'Справочные данные, страница '+n);
+   for(const n of [11,12])if(hasPage(n))void showPicture(n,'refImg'+n,'refZoom'+n,'Справочные данные, страница '+n);
  };
  if(!c){if(originalMarkup.parentNode!==$('task'))$('task').insertBefore(originalMarkup,$('reference'));showQPage(t.p);return;}
  $('cardStatus').textContent=c.reviewed?'Условие сверено с оригиналом':'Черновая оцифровка. Формулы, числа и рисунки сверяй с оригиналом.';
@@ -89,7 +124,7 @@ function renderCard(t){
    const fig=document.createElement('figure'),a=document.createElement('a'),caption=document.createElement('figcaption'),img=document.createElement('img');
    img.alt=f.label;a.target='_blank';a.rel='noopener';caption.textContent=f.label;
    a.append(img);fig.append(a,caption);$('cardFigures').append(fig);
-   cropURL(t.p,f.crop).then(url=>{if(token===cardDraw)zoomImage(a,img,url,f.label);}).catch(()=>{if(token===cardDraw)caption.textContent=f.label+' (см. оригинал)';});
+   const loadFigure=()=>{img.alt='Загрузка рисунка: '+f.label;cropURL(t.p,f.crop).then(url=>{if(token===cardDraw){caption.textContent=f.label;zoomImage(a,img,url,f.label);}}).catch(()=>{if(token===cardDraw){caption.textContent=f.label+' — не удалось загрузить; нажми для повтора';img.alt='Повторить загрузку';a.href='#';a.onclick=e=>{e.preventDefault();loadFigure()}}})};loadFigure();
  }
  $('sourceDetails').ontoggle=()=>{if($('sourceDetails').open&&!$('sourceCrop').getAttribute('src'))void renderSourceCrop(t,token);};
  $('fullSourceButton').onclick=()=>{$('fullSourceButton').hidden=true;$('fullOriginal').hidden=false;$('fullOriginal').append(originalMarkup);originalMarkup.hidden=false;showQPage(t.p);};
@@ -108,10 +143,9 @@ function reveal(){if(judged)return;$('self').hidden=false;$('feedback').classNam
 $('answerForm').onsubmit=e=>{e.preventDefault();const t=queue[pos],a=$('answer').value;if(!a.trim()){$('feedback').textContent='Сначала введи ответ.';$('answer').focus();return}if(!t.aKey){reveal();return}const yes=grade(t.n,a,t.aKey);if(yes){mark('ok','Совпадает с ключом сборника.');return}if(t.v===1&&t.n<=6&&reviewed(t)){mark('bad','Ответ по ключу: '+t.aKey+'. Задача вернётся в повтор.');return}reveal();$('feedback').textContent='Ответ не совпал с ключом сборника ('+t.aKey+'). Ключ не проверен отдельно: сверь ответ и отметь результат.'};
 $('daily').onclick=openDaily;$('review').onclick=()=>start('review',mistakes().slice(0,Number($('count').value)).map(t=>t.id));$('openTask').onclick=()=>start('bank',[$('variant').value+'-'+$('number').value]);$('back').onclick=home;$('finishHome').onclick=home;$('next').onclick=advance;$('skip').onclick=()=>{mark('skip','Задача пропущена.');advance()};$('showLong').onclick=reveal;$('markOK').onclick=()=>mark('ok','Отмечено как верное.');$('markBad').onclick=()=>mark('bad','Задача добавлена в повтор.');$('replace').onclick=()=>{only('load');$('fileState').textContent='Выбери файл банка.'};
 for (const [id,max] of [['variant',30],['number',26]])for(let i=1;i<=max;i++)$(id).append(new Option(String(i),String(i)));
-$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeValue('bank',f)}catch{}await prepareCards();ready()}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('file').disabled=true;$('fileState').textContent='Подключаю банк…';try{await decode(f);cachedImgs.clear();try{await storeValue('bank',f);await storeValue('fast-index-v1',null)}catch{}await prepareCards();ready();setTimeout(()=>void refreshCards(),3000)}catch(err){$('fileState').textContent=err.message||'Не получилось прочитать этот файл.'}finally{$('file').disabled=false;e.target.value=''}};
 const SB=window.CHINESE_LAB_SUPABASE;
-let cloudClient=null,cloudBusy=false;
-async function getCloudClient(){if(!SB?.url||!SB?.publishableKey)throw Error('Не удалось подключиться к банку.');if(!cloudClient){const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.90.1/+esm');cloudClient=createClient(SB.url,SB.publishableKey,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false,storageKey:'engineering-public-physics'}});}return cloudClient;}
+let cloudBusy=false;
 
 function applyReviewedRows(data){
  const byId=new Map(bank.tasks.map(t=>[t.id,t]));let applied=0;
@@ -126,10 +160,10 @@ function applyReviewedRows(data){
  return applied;
 }
 async function loadReviewedCards(){
- const client=await getCloudClient(),rows=[];
+ const rows=[];
  for(let offset=0;offset<1000;offset+=200){
-  const {data,error}=await client.from('engineering_physics_card_overrides').select('task_id,card').order('task_id').range(offset,offset+199);
-  if(error)throw error;
+  const url=SB.url.replace(/\/$/,'')+'/rest/v1/engineering_physics_card_overrides?select=task_id,card&order=task_id&offset='+offset+'&limit=200';
+  const data=JSON.parse(await (await smallFetch(url,10000)).text());
   rows.push(...(data||[]));
   if(!data||data.length<200)break;
  }
@@ -137,32 +171,32 @@ async function loadReviewedCards(){
 }
 async function prepareCards(){
  try{const rows=await readStored('overrides');if(Array.isArray(rows))applyReviewedRows(rows)}catch{}
+}
+async function refreshCards(){
+ try{if(Date.now()-Number(await readStored('overrides-at')||0)<86400000)return}catch{}
  try{
   let timer;
   const rows=await Promise.race([loadReviewedCards(),new Promise((_,no)=>{timer=setTimeout(()=>no(Error('timeout')),10000)})]).finally(()=>clearTimeout(timer));
-  if(rows.length){applyReviewedRows(rows);try{await storeValue('overrides',rows)}catch{}}
+  if(rows.length){applyReviewedRows(rows);try{await storeValue('overrides',rows);await storeValue('overrides-at',Date.now())}catch{}}
  }catch{}
 }
 async function openCloudBank(){
  if(cloudBusy)return;
  cloudBusy=true;$('openCloud').disabled=true;$('file').disabled=true;
- $('cloudState').textContent='Загружаю открытый банк…';
+ $('cloudState').textContent='Загружаю список задач (около 90 КБ)…';
  try{
-  const client=await getCloudClient();
-  const {data,error}=await client.storage.from('engineering-physics-bank').download('ege-fizika-2027-cards.bank.gz');
-  if(error)throw error;
-  await decode(data);cachedImgs.clear();
-  try{await storeValue('bank',data)}catch{}
-  $('cloudState').textContent='Обновляю карточки…';await prepareCards();ready();
- }catch(e){$('cloudState').textContent='Не удалось загрузить банк. Попробуй ещё раз или выбери файл вручную.';}
+  const data=await cloudFile('fast-v1-index.json.gz',15000);
+  await decodeIndex(data);void storeValue('fast-index-v1',data).catch(()=>{})
+  await prepareCards();ready();setTimeout(()=>void refreshCards(),3000);
+ }catch(e){$('cloudState').textContent='Не удалось загрузить список. Проверь сеть, попробуй ещё раз или выбери файл вручную.';}
  finally{cloudBusy=false;$('openCloud').disabled=false;$('file').disabled=false;}
 }
 $('openCloud').onclick=openCloudBank;
 (async()=>{
  $('openCloud').disabled=true;$('file').disabled=true;
  try{
-  db=await dbOpen();const f=await readStored('bank');
-  if(f){await decode(f);$('cloudState').textContent='Обновляю карточки…';await prepareCards();ready();return}
+  db=await dbOpen();const lite=await readStored('fast-index-v1');if(lite){await decodeIndex(lite);await prepareCards();ready();setTimeout(()=>void refreshCards(),3000);return}
+  const f=await readStored('bank');if(f){await decode(f);await prepareCards();ready();setTimeout(()=>void refreshCards(),3000);return}
  }catch{}finally{$('openCloud').disabled=false;$('file').disabled=false;}
  $('fileState').textContent='Если загрузка не удалась, можно выбрать файл банка вручную.';
  await openCloudBank();

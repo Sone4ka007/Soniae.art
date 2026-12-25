@@ -4,7 +4,7 @@ const root=document.getElementById('app');
 const el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
 const button=(t,f)=>{const b=el('button',t);b.type='button';b.onclick=f;return b};
 const card=()=>{const n=el('article');n.className='card';return n};
-const get=async p=>{const r=await fetch('./content/'+p+'?v=061');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+const get=async p=>{const r=await fetch('./content/'+p+'?v=062');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
 function inline(parent,line){for(const [i,part] of line.split('$').entries()){if(i%2){const m=el('span');if(window.katex){try{window.katex.render(part,m,{throwOnError:true,trust:false,displayMode:line.trim()==='$'+part+'$'})}catch(e){m.textContent=part;m.title='Ошибка отображения формулы'}}else{m.textContent=part;m.title='Математический модуль не загрузился'}parent.append(m)}else parent.append(document.createTextNode(part))}}
 function prose(parent,s){let table=null;for(const line of s.split(/\n+/)){if(line.startsWith('|')){const first=!table;if(first){table=el('table');table.style.width='100%';table.style.borderCollapse='collapse';parent.append(table)}const row=el('tr');for(const part of line.slice(1,-1).split('|')){const cell=el(first?'th':'td');cell.style.padding='8px';cell.style.borderBottom='1px solid #d5ded8';cell.style.textAlign='left';inline(cell,part.trim());row.append(cell)}table.append(row)}else{table=null;const p=el('p');inline(p,line);parent.append(p)}}}
 function pythagoras(parent){
@@ -51,7 +51,7 @@ function motionPractice(kind){
   exercise('velocity','Найди vₓ на участке от 7 до 11 с.',-2,'Прочти координаты на концах выбранного участка. Найди Δx и Δt.','vₓ = (−2 − 6)/(11 − 7) = −2 м/с.',n=>n===2?'Модуль верен, но тело движется против оси Ox: учти знак.':n===-8?'Это изменение координаты. Раздели его на время.':'Проверь две точки и длительность интервала.','м/с');
  }
  const a=el('a',kind==='displacement'?'Решить задачу ЕГЭ: вариант 29, № 1 →':'Решить задачу ЕГЭ: вариант 30, № 1 →');
- a.href='./physics-daily/?v=11&task='+(kind==='displacement'?'29-1':'30-1');a.style.display='inline-block';a.style.marginTop='12px';a.style.fontWeight='700';
+ a.href='./physics-daily/?v=12&task='+(kind==='displacement'?'29-1':'30-1');a.style.display='inline-block';a.style.marginTop='12px';a.style.fontWeight='700';
  c.append(el('p','Теперь перенеси навык на проверенную задачу в банке ЕГЭ. Вход не требуется.'),a);
  root.append(c);
 }
@@ -78,11 +78,32 @@ function accelerationLesson(){
  check('negative','Тележка движется влево: v₀ₓ = −1 м/с, через 4 с vₓ = −7 м/с. Найди aₓ.',-1.5,'Вычти −1 из −7, затем раздели на 4.','(−7 − (−1))/4 = −1,5 м/с². Модуль скорости растёт.');
  check('fast','По прямой движется поезд с постоянной скоростью 30 м/с. Найди aₓ за 5 с.',0,'Скорость не меняется.','(30 − 30)/5 = 0 м/с².');
  const transfer=add('6. Перенос в ЕГЭ','Реши задачу на наклон графика проекции скорости. Условие, график и ответ варианта 2 № 1 сверены с оригинальным сборником и независимым расчётом. В банке будет отдельная проверка ответа.');
- const link=el('a','Решить задачу ЕГЭ: вариант 2, № 1 →');link.href='./physics-daily/?v=11&task=2-1';link.style.fontWeight='700';transfer.append(link);const source=add('Источники','П. Г. Хьюитт, Conceptual Physics, 12-е изд., гл. 3, §3.4 (сверено по цифровому оригиналу): различие скорости и ускорения.\nГ. Я. Мякишев, Б. Б. Буховцев, Н. Н. Сотский, Физика. 10 класс, 19-е изд., 2010, §§11–13: векторное определение, единицы, линейная зависимость скорости. Примеры и графики этого урока авторские.');
+ const link=el('a','Решить задачу ЕГЭ: вариант 2, № 1 →');link.href='./physics-daily/?v=12&task=2-1';link.style.fontWeight='700';transfer.append(link);const source=add('Источники','П. Г. Хьюитт, Conceptual Physics, 12-е изд., гл. 3, §3.4 (сверено по цифровому оригиналу): различие скорости и ускорения.\nГ. Я. Мякишев, Б. Б. Буховцев, Н. Н. Сотский, Физика. 10 класс, 19-е изд., 2010, §§11–13: векторное определение, единицы, линейная зависимость скорости. Примеры и графики этого урока авторские.');
  root.append(button('← Учебник',routeResources),button('Следующий урок: координата при постоянном ускорении',()=>openBookEntry({id:'mech5',micro:true})));
 }
 
 // One table of contents; updated lessons replace older duplicate entries.
+// The same ID-only association index is used by the textbook and bank.
+const EGE=window.ENGINEERING_TASK_LINKS||{names:{},byLesson:{}};
+let practiceTicket=0;
+function appendTopicPractice(id){
+ const tasks=EGE.byLesson[id]||[];
+ if(!tasks.length)return;
+ if(root.querySelector('#ege-topic-practice'))return;
+ const c=card();c.id='ege-topic-practice';c.append(el('h3','Задачи ЕГЭ по этой теме'));
+ const p=el('p',tasks.length+' '+ruPlural(tasks.length,'задача','задачи','задач')+' из разных вариантов. В тренировке они идут последовательно; можно вернуться к теории и продолжить.');
+ const note=el('small','Подборка по связанным темам; часть уроков пока даёт только базу для решения.');
+ const a=el('a','Решать все задачи по теме · '+tasks.length+' →');a.href='./physics-daily/?v=12&topic='+encodeURIComponent(id);a.className='primary';a.style.display='block';a.style.textAlign='center';a.style.borderRadius='10px';a.style.padding='12px';a.style.margin='10px 0';a.style.color='white';a.style.background='#183b32';a.style.textDecoration='none';c.append(p,a,note);root.append(c);
+}
+function withTopicPractice(original,idSelector){return function(...args){
+ const id=typeof idSelector==='function'?idSelector(...args):idSelector;
+ const result=original.apply(this,args),ticket=++practiceTicket;
+ const append=()=>{if(ticket===practiceTicket&&!root.textContent.includes('Не удалось загрузить урок'))appendTopicPractice(id)};
+ if(result&&typeof result.then==='function')result.then(append);else append();
+ return result;
+}}
+open=withTopicPractice(open,'mech1');reference=withTopicPractice(reference,'mech2');functionsLesson=withTopicPractice(functionsLesson,'functions');accelerationLesson=withTopicPractice(accelerationLesson,'mech4');
+microOpen=withTopicPractice(microOpen,id=>id);window.lesson=withTopicPractice(window.lesson,id=>id);
 const expandedLessons={
  mech1:{name:'Положение тела и координаты',open},
  mech2:{name:'Механическое движение: путь и перемещение',open:reference},
@@ -95,9 +116,19 @@ if(motionIds.includes('mech1')&&motionIds.includes('mech2')&&motionIds.includes(
 }
 const legacyOpen=openBookEntry;
 openBookEntry=function(entry){return expandedLessons[entry.id]?expandedLessons[entry.id].open():legacyOpen(entry)};
-function openBank(){location.href='./physics-daily/?v=11'}
+const lessonParams=new URLSearchParams(location.search);
+const bankTask=lessonParams.get('bankTask'),bankVariant=lessonParams.get('bankVariant'),bankTopic=lessonParams.get('bankTopic');
+function bankReturnURL(){
+ const p=new URLSearchParams({v:'12'});
+ if(bankTopic&&Object.hasOwn(EGE.byLesson,bankTopic))p.set('topic',bankTopic);
+ else if(/^(?:[1-9]|[12]\d|30)$/.test(bankVariant||''))p.set('variant',bankVariant);
+ else if(lessonParams.get('bankDaily')==='1')p.set('resume','daily');
+ else if(/^(?:[1-9]|[12]\d|30)-(?:[1-9]|1\d|2[0-6])$/.test(bankTask||''))p.set('task',bankTask);
+ return './physics-daily/?'+p;
+}
+function openBank(){location.href=bankReturnURL()}
 const oldMark=pageMark;
-pageMark=function(section,sub=''){oldMark(section,sub);const crumb=document.getElementById('breadcrumbs');if(!sub){crumb.replaceChildren();return}const back=button('Учебник',routeResources);crumb.replaceChildren(back,document.createTextNode(' / '+sub))};
+pageMark=function(section,sub=''){practiceTicket++;oldMark(section,sub);const crumb=document.getElementById('breadcrumbs');if(!sub){crumb.replaceChildren();return}const back=button('Учебник',routeResources);crumb.replaceChildren(back,document.createTextNode(' / '+sub))};
 unifiedTextbook=function(){
  sectionStart('learn');root.replaceChildren();
  const head=card();head.classList.add('bookHeader');head.append(el('h2','Учебник'),el('p','Математика и физика в одном маршруте. Открой главу или найди урок.'));
@@ -129,10 +160,11 @@ for(const btn of document.querySelectorAll('#mainNav button')){
  else if(btn.dataset.page==='learn'){btn.textContent='Учебник';btn.onclick=routeResources;btn.setAttribute('aria-current','page')}
  else btn.remove();
 }
-const lesson=new URLSearchParams(location.search).get('lesson');
-if(lesson==='coordinates'){bookChapterOpen=1;open()}
-else if(lesson==='reference'){bookChapterOpen=1;reference()}
-else if(lesson==='functions'){bookChapterOpen=1;functionsLesson()}
-else if(lesson==='acceleration'){bookChapterOpen=1;accelerationLesson()}
+const requestedLesson=lessonParams.get('lesson'),lessonId=({coordinates:'mech1',reference:'mech2',acceleration:'mech4'})[requestedLesson]||requestedLesson;
+const entry=bookEntries().find(e=>e.id===lessonId);
+if(bankTask&&/^(?:[1-9]|[12]\d|30)-(?:[1-9]|1\d|2[0-6])$/.test(bankTask)){
+ const back=el('a','← Вернуться к задаче '+bankTask.replace('-',' · №'));back.href=bankReturnURL();back.style.display='block';back.style.fontWeight='700';back.style.padding='10px 0';root.before(back);
+}
+if(entry){bookChapterOpen=unifiedGroups.findIndex(([,ids])=>ids.includes(entry.id));openBookEntry(entry)}
 else routeResources();
 })();

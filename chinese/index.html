@@ -2219,6 +2219,150 @@ const italkiWords = [
     "pinyin": "shàncháng",
     "ru": "хорошо уметь что-либо",
     "origin": "italki · 17.12.2026"
+  },
+  {
+    "hanzi": "头晕",
+    "pinyin": "tóuyūn",
+    "ru": "головокружение; кружится голова",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "检查结果",
+    "pinyin": "jiǎnchá jiéguǒ",
+    "ru": "результаты обследования",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "提前",
+    "pinyin": "tíqián",
+    "ru": "заранее; досрочно",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "礼物",
+    "pinyin": "lǐwù",
+    "ru": "подарок",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "红包",
+    "pinyin": "hóngbāo",
+    "ru": "красный конверт с деньгами",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "羊年",
+    "pinyin": "yángnián",
+    "ru": "год Козы (Овцы)",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "选择",
+    "pinyin": "xuǎnzé",
+    "ru": "выбирать",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "放假",
+    "pinyin": "fàngjià",
+    "ru": "уходить на каникулы; иметь выходные",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "假期",
+    "pinyin": "jiàqī",
+    "ru": "каникулы; отпуск",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "羡慕",
+    "pinyin": "xiànmù",
+    "ru": "завидовать; восхищаться",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "好像",
+    "pinyin": "hǎoxiàng",
+    "ru": "кажется; похоже",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "排队",
+    "pinyin": "páiduì",
+    "ru": "стоять в очереди",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "派对",
+    "pinyin": "pàiduì",
+    "ru": "вечеринка",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "惊讶",
+    "pinyin": "jīngyà",
+    "ru": "удивляться; удивлённый",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "电子支付",
+    "pinyin": "diànzǐ zhīfù",
+    "ru": "электронная оплата",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "现金",
+    "pinyin": "xiànjīn",
+    "ru": "наличные",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "安全",
+    "pinyin": "ānquán",
+    "ru": "безопасный; безопасность",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "银行卡",
+    "pinyin": "yínhángkǎ",
+    "ru": "банковская карта",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "担心",
+    "pinyin": "dānxīn",
+    "ru": "беспокоиться",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "风险",
+    "pinyin": "fēngxiǎn",
+    "ru": "риск",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "有风险",
+    "pinyin": "yǒu fēngxiǎn",
+    "ru": "быть рискованным",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "检查",
+    "pinyin": "jiǎnchá",
+    "ru": "проверять; обследовать",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "结果",
+    "pinyin": "jiéguǒ",
+    "ru": "результат",
+    "origin": "italki · 24.12.2026"
+  },
+  {
+    "hanzi": "对……来说",
+    "pinyin": "duì … lái shuō",
+    "ru": "для кого-либо; с чьей-либо точки зрения",
+    "origin": "italki · 24.12.2026"
   }
 ];
 function italkiVocabulary(){return italkiWords.map(w=>({...w,...(state.progress.saved?.[w.hanzi]||{}),hanzi:w.hanzi,origin:w.origin,pinyin:state.progress.saved?.[w.hanzi]?.pinyin||w.pinyin,ru:state.progress.saved?.[w.hanzi]?.ru||w.ru}));}
@@ -3312,6 +3456,86 @@ function sentenceAction(action,id){
 }
 const italkiNotes = [
   [
+    "24 декабря",
+    "提前 / 还没有",
+    "提前 — заранее; 还没有 — ещё не совершённое действие.",
+    [
+      [
+        "请提前十分钟到教室。",
+        "Qǐng tíqián shí fēnzhōng dào jiàoshì.",
+        "Пожалуйста, приходите в класс на десять минут раньше."
+      ],
+      [
+        "还没有买礼物。",
+        "Hái méiyǒu mǎi lǐwù.",
+        "Подарки ещё не куплены."
+      ]
+    ]
+  ],
+  [
+    "24 декабря",
+    "Выбор подарка",
+    "Преподаватель отмечает, что 选择对的礼物 звучит менее естественно, и предлагает конкретизировать выбор.",
+    [
+      [
+        "选择他喜欢的礼物",
+        "xuǎnzé tā xǐhuan de lǐwù",
+        "Выбрать подарок, который ему нравится."
+      ]
+    ]
+  ],
+  [
+    "24 декабря",
+    "放假 / 假期 / 好像",
+    "放假 — начало или наличие выходных; 假期 — период отдыха. 好像 выражает предположение.",
+    [
+      [
+        "今天好像会下雨。",
+        "Jīntiān hǎoxiàng huì xiàyǔ.",
+        "Кажется, сегодня будет дождь."
+      ]
+    ]
+  ],
+  [
+    "24 декабря",
+    "排队 / 派对 / 对……来说",
+    "排队 — очередь, 派对 — вечеринка. 对……来说 вводит точку зрения.",
+    [
+      [
+        "我们排队等公交车。",
+        "Wǒmen páiduì děng gōngjiāochē.",
+        "Мы стоим в очереди в ожидании автобуса."
+      ],
+      [
+        "对中国人来说，50多个人不多。",
+        "Duì Zhōngguórén lái shuō, wǔshí duō ge rén bù duō.",
+        "Для китайцев чуть больше пятидесяти человек — немного."
+      ]
+    ]
+  ],
+  [
+    "24 декабря",
+    "比 / 还是 / 更 / 有风险",
+    "比 вводит сравнение, 更 усиливает сравнительную характеристику, 还是 предлагает выбор в вопросе.",
+    [
+      [
+        "你觉得电子支付比现金方便，还是现金支付更安全？",
+        "Nǐ juéde diànzǐ zhīfù bǐ xiànjīn fāngbiàn, háishi xiànjīn zhīfù gèng ānquán?",
+        "Как ты думаешь, электронная оплата удобнее наличных или наличные безопаснее?"
+      ],
+      [
+        "电子支付有风险。",
+        "Diànzǐ zhīfù yǒu fēngxiǎn.",
+        "Электронная оплата сопряжена с риском."
+      ],
+      [
+        "晚上一个人出门有风险。",
+        "Wǎnshang yí ge rén chūmén yǒu fēngxiǎn.",
+        "Выходить вечером одному рискованно."
+      ]
+    ]
+  ],
+  [
     "17 декабря",
     "什么 + 都 / 也 + 不",
     "Полное отрицание: вопросительное слово в сочетании с 都 или 也 и отрицанием означает «ничего».",
@@ -3547,7 +3771,7 @@ const italkiNotes = [
   ]
 ];
 function renderItalkiNotes(tabs){
- const groups=['17 декабря','9 декабря'].map(date=>'<h3>'+esc(date)+' 2026</h3>'+italkiNotes.filter(n=>n[0]===date).map(n=>`<details class="italki-note" data-search="${esc(n.flat(3).join(' ').toLowerCase())}" style="border:1px solid currentColor;border-radius:12px;padding:12px;margin:10px 0"><summary style="cursor:pointer;font-weight:600">${esc(n[1])}</summary><p>${esc(n[2])}</p>${n[3].map(([zh,py,ru])=>`<div style="padding:8px 0"><button type="button" class="action-btn secondary" data-action="note-audio" data-zh="${esc(zh)}">◖)) ${esc(zh)}</button><p class="pinyin">${esc(py)}</p><p>${esc(ru)}</p></div>`).join('')}</details>`).join('')).join('');
+ const groups=['24 декабря','17 декабря','9 декабря'].map(date=>'<h3>'+esc(date)+' 2026</h3>'+italkiNotes.filter(n=>n[0]===date).map(n=>`<details class="italki-note" data-search="${esc(n.flat(3).join(' ').toLowerCase())}" style="border:1px solid currentColor;border-radius:12px;padding:12px;margin:10px 0"><summary style="cursor:pointer;font-weight:600">${esc(n[1])}</summary><p>${esc(n[2])}</p>${n[3].map(([zh,py,ru])=>`<div style="padding:8px 0"><button type="button" class="action-btn secondary" data-action="note-audio" data-zh="${esc(zh)}">◖)) ${esc(zh)}</button><p class="pinyin">${esc(py)}</p><p>${esc(ru)}</p></div>`).join('')}</details>`).join('')).join('');
  $('#game-panel').innerHTML=header('ЗАМЕТКИ С УРОКОВ','Грамматика и разговорные выражения. Объяснения и адаптированные примеры.','ITALKI')+'<div class="dictionary-tabs">'+tabs+'</div><input class="words-search" id="words-search" placeholder="Поиск по заметкам…" aria-label="Поиск по заметкам" autocomplete="off">'+groups;
 }
 

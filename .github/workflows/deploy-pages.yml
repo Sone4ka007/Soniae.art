@@ -48,6 +48,22 @@ jobs:
             --exclude='site_optimized_for_github (1)/' \
             ./ "$RUNNER_TEMP/site/"
 
+      # Materialize only the already-public immutable physics bank in the deployed
+      # website artifact (not in the repository). Each object is verified and
+      # anonymous access is re-checked before copying. No private key is used.
+      - name: Restore physics bank download cache
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/engineering-public-bank-cache
+          key: engineering-public-bank-fast-v1-${{ hashFiles('scripts/stage-engineering-bank.py') }}
+
+      - name: Stage same-origin public physics bank
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          python3 scripts/stage-engineering-bank.py --dest "$RUNNER_TEMP/site/engineering/physics-daily/data" --cache "$RUNNER_TEMP/engineering-public-bank-cache"
+
       # Keep audio generation independent of publication: a missing optional
       # fallback must never prevent updates to the main website.
       - name: Restore Mandarin audio cache

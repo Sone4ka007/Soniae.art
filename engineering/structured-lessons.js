@@ -4,7 +4,7 @@ const root=document.getElementById('app');
 const el=(tag,t)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;return n};
 const button=(t,f)=>{const b=el('button',t);b.type='button';b.onclick=f;return b};
 const card=()=>{const n=el('article');n.className='card';return n};
-const get=async p=>{const r=await fetch('./content/'+p+'?v=062');if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+const get=async p=>{const r=await fetch('./content/'+p+'?v='+(['lessons/gm-lesson-reference.json','lessons/gm-lesson-functions.json'].includes(p)?'064':'062'));if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
 function inline(parent,line){for(const [i,part] of line.split('$').entries()){if(i%2){const m=el('span');if(window.katex){try{window.katex.render(part,m,{throwOnError:true,trust:false,displayMode:line.trim()==='$'+part+'$'})}catch(e){m.textContent=part;m.title='Ошибка отображения формулы'}}else{m.textContent=part;m.title='Математический модуль не загрузился'}parent.append(m)}else parent.append(document.createTextNode(part))}}
 function prose(parent,s){let table=null;for(const line of s.split(/\n+/)){if(line.startsWith('|')){const first=!table;if(first){table=el('table');table.style.width='100%';table.style.borderCollapse='collapse';parent.append(table)}const row=el('tr');for(const part of line.slice(1,-1).split('|')){const cell=el(first?'th':'td');cell.style.padding='8px';cell.style.borderBottom='1px solid #d5ded8';cell.style.textAlign='left';inline(cell,part.trim());row.append(cell)}table.append(row)}else{table=null;const p=el('p');inline(p,line);parent.append(p)}}}
 function pythagoras(parent){
@@ -66,20 +66,20 @@ function accelerationLesson(){
  const h=card();h.append(el('h2','Ускорение: скорость изменения скорости'),el('p','Глава «Графики и движение» · 10 класс · Математика + физика · 20–30 минут'),button('Повторить наклон графика x(t)',functionsLesson));root.append(h);
  const pred=add('1. Кто быстрее меняет скорость?','Две тележки движутся по прямой в положительном направлении оси. А разгоняется с 0 до 4 м/с за 2 с, В тормозит с 8 до 4 м/с за те же 2 с. Изменения скорости равномерны. В середине опыта В движется быстрее. Но у кого больше модуль ускорения?');
  const feedback=el('p');feedback.setAttribute('aria-live','polite');for(const [label,msg] of [['А','Не совсем: сравни изменения скоростей, а не их значения.'],['В','Большая скорость не означает большее ускорение. Сравни изменения за 2 с.'],['Одинаковый','Верно! Изменения +4 и −4 м/с за одинаковые 2 с дают равные модули.']])pred.append(button(label,()=>{feedback.textContent=msg}));pred.append(feedback);
- const theory=add('2. От изменения к формуле','Скорость — вектор: он имеет модуль и направление. Ускорение характеризует изменение этого вектора. Если машина поворачивает, вектор скорости меняется даже при неизменном показании спидометра.\nНа прямой выберем ось Ox. Знак vₓ говорит о направлении движения, знак aₓ — о направлении изменения скорости.\nСредняя проекция ускорения на интервале от t₁ до t₂: $a_{x,\\text{ср}}=\\frac{v_{2x}-v_{1x}}{t_2-t_1}$. При постоянном ускорении это также его значение в каждый момент.\nЕдиница: (м/с)/с = м/с². Если aₓ = +2 м/с², каждую секунду проекция скорости растёт на 2 м/с; при aₓ = −2 м/с² она уменьшается на 2 м/с.\nВ предыдущем уроке наклон x(t) давал vₓ. Теперь наклон vₓ(t) даёт aₓ. Высота линии — скорость, а наклон — ускорение. Из равенства vₓ − v₀ₓ = aₓt следует $v_x(t)=v_{0x}+a_xt$ (при t₀ = 0). Это линейная функция: начальная скорость задаёт свободный член, ускорение — коэффициент наклона.');
+ const theory=add('2. От изменения к формуле','В опыте с тележкой, которая едет задним ходом, разворот можно было увидеть дважды. На дорожке тележка на мгновение остановилась. На графике проекции скорости прямая пересекла ось времени. А на графике координаты в тот момент был бы минимум. Почему? До разворота координата убывает, а после него растёт.\nСкорость — вектор: он имеет модуль и направление. Ускорение характеризует изменение этого вектора. Если машина поворачивает, вектор скорости меняется даже при неизменном показании спидометра.\nНа прямой выберем ось Ox. Знак vₓ говорит о направлении движения, знак aₓ — о направлении изменения скорости.\nСредняя проекция ускорения на интервале от t₁ до t₂: $a_{x,\\text{ср}}=\\frac{v_{2x}-v_{1x}}{t_2-t_1}$. При постоянном ускорении это также его значение в каждый момент.\nЕдиница: (м/с)/с = м/с². Если aₓ = +2 м/с², каждую секунду проекция скорости растёт на 2 м/с; при aₓ = −2 м/с² она уменьшается на 2 м/с.\nВ предыдущем уроке наклон x(t) давал vₓ. Теперь наклон vₓ(t) даёт aₓ. Высота линии — скорость, а наклон — ускорение. Из равенства vₓ − v₀ₓ = aₓt следует $v_x(t)=v_{0x}+a_xt$ (при t₀ = 0). Это линейная функция: начальная скорость задаёт свободный член, ускорение — коэффициент наклона.');
  const compare=add('3. Сравни два графика','Изменяй конечную скорость тележки В. Линии построены на одной шкале, поэтому наклоны можно сравнивать. Перемести ползунок времени и проверь, что скорость тележки А и её ускорение — разные величины.');
  const graph=document.createElementNS('http://www.w3.org/2000/svg','svg');graph.setAttribute('viewBox','0 0 360 260');graph.setAttribute('role','img');graph.setAttribute('aria-label','Два графика проекции скорости от времени');graph.style.width='100%';graph.style.maxWidth='560px';compare.append(graph);
  const end=el('input'),time=el('input'),endLabel=el('label','Конечная скорость В: '),timeLabel=el('label','Момент времени: '),endValue=el('strong'),timeValue=el('strong'),read=el('p');end.type=time.type='range';end.id='accel-end';time.id='accel-time';endLabel.htmlFor=end.id;timeLabel.htmlFor=time.id;end.min=-8;end.max=12;end.step=1;end.value=4;time.min=0;time.max=2;time.step=.25;time.value=1;end.style.width=time.style.width='100%';read.setAttribute('aria-live','polite');endLabel.append(endValue,end);timeLabel.append(timeValue,time);compare.append(endLabel,timeLabel,read);
  const fmt=n=>Number(n.toFixed(2)).toLocaleString('ru-RU');function draw(){const e=Number(end.value),t=Number(time.value),a=(e-8)/2;endValue.textContent=fmt(e)+' м/с';timeValue.textContent=fmt(t)+' с';drawFreeGraph(graph,{lines:[{pts:[[0,0],[2,4]]},{pts:[[0,8],[2,e]]}],bounds:[0,2,-8,12],mark:null},['','','','','','','','t, с','vₓ, м/с']);const X=48+298*t/2,Y=v=>217-201*(v+8)/20;const cursor=document.createElementNS('http://www.w3.org/2000/svg','path');cursor.setAttribute('d','M'+X+' 16V217');cursor.setAttribute('stroke','#43574e');cursor.setAttribute('stroke-dasharray','4 3');graph.append(cursor);for(const [v,color] of [[2*t,'#215c49'],[8+a*t,'#c58235']]){const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');dot.setAttribute('cx',X);dot.setAttribute('cy',Y(v));dot.setAttribute('r','5');dot.setAttribute('fill',color);dot.setAttribute('stroke','white');graph.append(dot)}read.textContent='Зелёная А: vₓ = '+fmt(2*t)+' м/с, aₓ = +2 м/с². Оранжевая В: vₓ = '+fmt(8+a*t)+' м/с, aₓ = '+fmt(a)+' м/с².'};end.oninput=time.oninput=draw;draw();
- const modelCard=add('4. Опыт: минус не всегда означает торможение','Выбери положительное направление вправо. Запусти тележку, движущуюся влево: v₀ₓ = −2 м/с, v₂ₓ = −6 м/с. Предскажи, становятся ли расстояния между равноотстоящими по времени отметками больше или меньше.\nУскорение отрицательно, но модуль скорости растёт: тележка разгоняется влево. Если знаки vₓ и aₓ одинаковы, модуль скорости растёт; если противоположны — уменьшается до возможной остановки. Если vₓ = 0, знак ускорения определяет направление последующего движения.');
+ const modelCard=add('4. Опыт: минус не всегда означает торможение','Выбери положительное направление вправо. Запусти тележку, движущуюся влево: v₀ₓ = −2 м/с, v₂ₓ = −6 м/с. Предскажи, становятся ли расстояния между равноотстоящими по времени отметками больше или меньше.\nУскорение отрицательно, но модуль скорости растёт: тележка разгоняется влево. Если знаки vₓ и aₓ одинаковы, модуль скорости растёт; если противоположны — уменьшается до возможной остановки. В момент остановки при постоянном ненулевом ускорении знак aₓ определяет направление последующего движения.');
  const modelBox=el('div');modelBox.className='mechanicsModel';modelCard.append(modelBox);engineeringMotion('a',[-2,-6],modelBox);
  const practice=add('5. Самостоятельная практика','Это авторские задачи. Вводи проекцию ускорения со знаком, без единицы измерения.');
  function check(id,prompt,answer,hint,solution){const form=el('form'),l=el('label',prompt),i=el('input'),sign=button('±',()=>{i.value=/^[-−]/.test(i.value.trim())?i.value.trim().slice(1):'−'+i.value.trim().replace(/^\+/,'');i.focus()}),b=el('button','Проверить'),o=el('p'),d=el('details');i.id='accel-'+id;i.type='text';i.inputMode='decimal';i.autocomplete='off';i.placeholder='Ответ, м/с²';i.style.maxWidth='12em';l.htmlFor=i.id;b.type='submit';sign.setAttribute('aria-label','Поставить или убрать знак минус');o.setAttribute('aria-live','polite');d.append(el('summary','Подсказка'),el('p',hint));form.append(l,el('br'),i,sign,b);practice.append(form,o,d);const key='engineering-accel-'+id;try{if(localStorage.getItem(key)==='ok')o.textContent='Упражнение уже решено.'}catch{}form.onsubmit=e=>{e.preventDefault();const raw=i.value.trim().replace(/[−–]/g,'-').replace(',','.');if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw)){o.textContent='Введи число без единицы измерения.';return}const n=Number(raw);if(Math.abs(n-answer)<1e-8){o.textContent='Верно! '+solution;try{localStorage.setItem(key,'ok')}catch{}}else o.textContent=n===-answer&&answer!==0?'Модуль верен. Теперь проверь знак: конечная проекция минус начальная.':'Проверь изменение проекции скорости и раздели на время.'}}
  check('negative','Тележка движется влево: v₀ₓ = −1 м/с, через 4 с vₓ = −7 м/с. Найди aₓ.',-1.5,'Вычти −1 из −7, затем раздели на 4.','(−7 − (−1))/4 = −1,5 м/с². Модуль скорости растёт.');
  check('fast','По прямой движется поезд с постоянной скоростью 30 м/с. Найди aₓ за 5 с.',0,'Скорость не меняется.','(30 − 30)/5 = 0 м/с².');
- const transfer=add('6. Перенос в ЕГЭ','Реши задачу на наклон графика проекции скорости. Условие, график и ответ варианта 2 № 1 сверены с оригинальным сборником и независимым расчётом. В банке будет отдельная проверка ответа.');
+ const transfer=add('6. Перенос в ЕГЭ','Прежде чем считать, прочти подпись вертикальной оси. Если отложена координата, наклон даёт проекцию скорости. В этой задаче отложена сама проекция скорости. Какую величину теперь показывает наклон?');
  const link=el('a','Решить задачу ЕГЭ: вариант 2, № 1 →');link.href='./physics-daily/?v=12&task=2-1';link.style.fontWeight='700';transfer.append(link);const source=add('Источники','П. Г. Хьюитт, Conceptual Physics, 12-е изд., гл. 3, §3.4 (сверено по цифровому оригиналу): различие скорости и ускорения.\nГ. Я. Мякишев, Б. Б. Буховцев, Н. Н. Сотский, Физика. 10 класс, 19-е изд., 2010, §§11–13: векторное определение, единицы, линейная зависимость скорости. Примеры и графики этого урока авторские.');
- root.append(button('← Учебник',routeResources),button('Следующий урок: координата при постоянном ускорении',()=>openBookEntry({id:'mech5',micro:true})));
+ root.append(button('← Учебник',routeResources),button('Дальше · как рассчитать тормозной путь',()=>openBookEntry({id:'mech5',micro:true})));
 }
 
 // One table of contents; updated lessons replace older duplicate entries.
@@ -95,39 +95,55 @@ function appendTopicPractice(id){
  const note=el('small','Подборка по связанным темам; часть уроков пока даёт только базу для решения.');
  const a=el('a','Решать все задачи по теме · '+tasks.length+' →');a.href='./physics-daily/?v=12&topic='+encodeURIComponent(id);a.className='primary';a.style.display='block';a.style.textAlign='center';a.style.borderRadius='10px';a.style.padding='12px';a.style.margin='10px 0';a.style.color='white';a.style.background='#183b32';a.style.textDecoration='none';c.append(p,a,note);root.append(c);
 }
+// Keep each experiment in its own existing lesson and preserve bank return links.
+let nextIntent='';
+function readMotionLesson(id,intent=''){
+ const e=bookEntries().find(entry=>entry.id===id);
+ if(!e)return;
+ bookChapterOpen=unifiedGroups.findIndex(([,ids])=>ids.includes(id));
+ nextIntent=intent;
+ try{return openBookEntry(e)}finally{nextIntent=''}
+}
+window.readMotionLesson=readMotionLesson;
+const motion=window.MotionInline?.create({
+ open:readMotionLesson,
+ bank:task=>'./physics-daily/?v=12&task='+encodeURIComponent(task),
+ warning:storageWarning
+});
+function rememberLessonURL(id){
+ try{
+   const url=new URL(location.href);
+   if(id)url.searchParams.set('lesson',id);
+   else url.searchParams.delete('lesson');
+   if(url.href!==location.href)history.replaceState(history.state,'',url);
+ }catch{}
+}
 function withTopicPractice(original,idSelector){return function(...args){
  const id=typeof idSelector==='function'?idSelector(...args):idSelector;
- const result=original.apply(this,args),ticket=++practiceTicket;
- const append=()=>{if(ticket===practiceTicket&&!root.textContent.includes('Не удалось загрузить урок'))appendTopicPractice(id)};
+ const linked=motion?.knows(id), intent=nextIntent;
+ const ownNav=linked && navDepth===0;
+ if(ownNav){
+   if(!navRestoring){rememberBeforeLeaving();recordNav('readMotionLesson',[id])}
+   navDepth++;
+ }
+ let result;
+ try{result=original.apply(this,args)}
+ finally{if(ownNav){navDepth--;updateBack()}}
+ const ticket=++practiceTicket;
+ if(linked)rememberLessonURL(id);
+ else if(new URLSearchParams(location.search).has('lesson'))rememberLessonURL(id);
+ const append=()=>{
+   if(ticket!==practiceTicket || root.textContent.includes('Не удалось загрузить урок'))return;
+   if(linked && root.firstElementChild && !root.querySelector('.mc-inline')){
+     motion.attach(root.firstElementChild,id,intent);
+   }
+   appendTopicPractice(id);
+ };
  if(result&&typeof result.then==='function')result.then(append);else append();
  return result;
 }}
 open=withTopicPractice(open,'mech1');reference=withTopicPractice(reference,'mech2');functionsLesson=withTopicPractice(functionsLesson,'functions');accelerationLesson=withTopicPractice(accelerationLesson,'mech4');
-// Only the experiment draft lives here. The textbook progress format stays unchanged.
-const pursuitKey='engineering-pursuit-v1';
-let pursuitDraft;
-try { pursuitDraft=JSON.parse(localStorage.getItem(pursuitKey)) } catch {}
-function rememberPursuit(draft) {
-  pursuitDraft=draft;
-  try { localStorage.setItem(pursuitKey,JSON.stringify(draft)) } catch { storageWarning() }
-}
-const originalMicro = microOpen;
-microOpen=withTopicPractice(function(id) {
-  originalMicro(id);
-  if(id!=='mech3' || typeof pursuitLesson!=='function')return;
-  const extra=el('details');
-  extra.className='pu-extra';
-  extra.append(el('summary','Дополнительная практика и разбор встречного движения'),...root.children);
-  const lab=card();
-  root.append(lab,extra);
-  if(activeLessonPosition?.id===id && activeLessonPosition.root) {
-    activeLessonPosition.root.addEventListener('click',()=>{extra.open=true});
-  }
-  pursuitLesson(lab,pursuitDraft,rememberPursuit,{
-    bank:task=>'./physics-daily/?v=12&task='+task,
-    next:accelerationLesson,back:functionsLesson
-  });
-},id=>id);window.lesson=withTopicPractice(window.lesson,id=>id);
+microOpen=withTopicPractice(microOpen,id=>id);window.lesson=withTopicPractice(window.lesson,id=>id);
 const expandedLessons={
  mech1:{name:'Положение тела и координаты',open},
  mech2:{name:'Механическое движение: путь и перемещение',open:reference},
@@ -136,7 +152,7 @@ const expandedLessons={
 };
 const motionIds=unifiedGroups[1][1];
 if(motionIds.includes('mech1')&&motionIds.includes('mech2')&&motionIds.includes('functions')){
- const first=['mech1','mech2','functions','mech3','mech4'];motionIds.splice(0,motionIds.length,...first,...motionIds.filter(id=>!first.includes(id)));
+ const first=['mech1','mech2','functions','mech3','mech4','mech5','mech6'];motionIds.splice(0,motionIds.length,...first,...motionIds.filter(id=>!first.includes(id)));
 }
 const legacyOpen=openBookEntry;
 openBookEntry=function(entry){return expandedLessons[entry.id]?expandedLessons[entry.id].open():legacyOpen(entry)};
@@ -157,16 +173,12 @@ unifiedTextbook=function(){
  sectionStart('learn');root.replaceChildren();
  const head=card();head.classList.add('bookHeader');head.append(el('h2','Учебник'),el('p','Математика и физика в одном маршруте. Открой главу или найди урок.'));
  const search=el('input');search.type='search';search.placeholder='Найти урок или тему';search.setAttribute('aria-label','Поиск по учебнику');head.append(search);
- if(typeof pursuitLesson==='function' && !pursuitDraft?.done) {
-   const progress=[1,2,3].includes(pursuitDraft?.step)?pursuitDraft:null;
-   const start=button('',()=>{bookChapterOpen=1;microOpen('mech3')});
-   start.className='pu-entry';
-   const label=el('span',progress?'Продолжить опыт · Погоня':'Догони велосипедиста за 5 секунд');
-   label.append(el('small',progress?'Шаг '+progress.step+' из 3 · графики и движение':'Короткий опыт · линейная функция и скорость'));
-   start.append(label,el('b','→'));
+ if(motion) {
+   const start=motion.resumeButton();
    head.append(start);
    search.addEventListener('input',()=>{start.hidden=!!search.value.trim()});
  }
+ if(new URLSearchParams(location.search).has('lesson'))rememberLessonURL('');
  root.append(head);
  const list=el('div');list.className='bookChapters';root.append(list);
  const entries=bookEntries();
@@ -174,14 +186,16 @@ unifiedTextbook=function(){
   list.replaceChildren();const q=search.value.trim().toLowerCase();
   for(const [chapter,[group,ids]] of unifiedGroups.entries()){
    const rows=entries.filter(e=>ids.includes(e.id)).map(entry=>{
-    const p=entry.id==='mech3'?{name:'Равномерное движение и линейная функция · Погоня'}:expandedLessons[entry.id],u=entry.micro?mechanicsMicro.find(it=>it.id===entry.id):topics.find(it=>it.id===entry.id);
-    return {entry,name:p?.name||(entry.micro?u.title:u.name),subject:p?'Математика + физика':entry.micro?'Физика':u.subject};
+    const p=entry.id==='mech3'?{name:'Равномерное движение и линейная функция'}:expandedLessons[entry.id],u=entry.micro?mechanicsMicro.find(it=>it.id===entry.id):topics.find(it=>it.id===entry.id);
+    const title=p?.name||(entry.micro?u.title:u.name);
+    const example=motion?.knows(entry.id)?window.MotionCourse.units[entry.id].name:'';
+    return {entry,name:example?title+' · '+example:title,subject:(p||motion?.knows(entry.id))?'Математика + физика':entry.micro?'Физика':u.subject};
    }).filter(row=>!q||[row.name,row.subject,group].some(v=>v.toLowerCase().includes(q)));
    if(!rows.length)continue;
    const d=el('details');d.className='card bookChapter';d.open=!!q||chapter===bookChapterOpen;
    const sum=el('summary'),title=el('span',(chapter+1)+'. '+group),count=el('small',rows.length+' '+ruPlural(rows.length,'урок','урока','уроков'));sum.append(title,count);d.append(sum);
    d.addEventListener('toggle',()=>{if(d.open&&!q){bookChapterOpen=chapter;for(const other of list.querySelectorAll('details'))if(other!==d)other.open=false}});
-   for(const row of rows){const btn=button('',()=>{bookChapterOpen=chapter;openBookEntry(row.entry)});btn.className='bookRow bookLessonRow';const n=el('span',String(entries.findIndex(e=>e.id===row.entry.id)+1).padStart(2,'0'));n.className='bookNumber';const label=el('span');label.className='bookLessonLabel';const subject=el('small',row.subject);subject.dataset.subject=row.subject;label.append(el('span',row.name),subject);btn.append(n,label);d.append(btn)}
+   for(const row of rows){const btn=button('',()=>{bookChapterOpen=chapter;openBookEntry(row.entry)});btn.className='bookRow bookLessonRow';const n=el('span',String(entries.findIndex(e=>e.id===row.entry.id)+1).padStart(2,'0'));n.className='bookNumber';const label=el('span');label.className='bookLessonLabel';const subject=el('small',row.subject);subject.dataset.subject=row.subject;const status=motion?.rowHint(row.entry.id);if(status)subject.textContent+=' · '+status;label.append(el('span',row.name),subject);btn.append(n,label);d.append(btn)}
    list.append(d);
   }
   if(!list.children.length)list.textContent='Ничего не найдено.';

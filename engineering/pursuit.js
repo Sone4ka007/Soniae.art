@@ -1,5 +1,5 @@
 // One-dimensional model. Rates in m/s, positions in m, time in s.
-function pursuitLesson(host, saved, persist, {bank, next, back}) {
+function pursuitLesson(host, saved, persist, {bank, next, back, embedded=false}) {
   const number = n => String(+n.toFixed(2)).replace('.', ',');
   const valid = n => Number.isInteger(n) && n >= 2 && n <= 8;
   const s = {
@@ -247,8 +247,10 @@ function pursuitLesson(host, saved, persist, {bank, next, back}) {
         link('30-1','Вариант 30 · № 1 →',true);
         link('5-5','Сложнее · вариант 5, № 5 →');
         $('.pu-actions').append(Object.assign(document.createElement('small'),{textContent:'В № 5 сравни два графика. Для части утверждений понадобятся ускорение и кинетическая энергия.'}));
-        $('.pu-actions').append(Object.assign(document.createElement('p'),{textContent:'А если Б начнёт тормозить? На следующем опыте проверь, могут ли разгон и торможение дать одинаковый модуль ускорения.'}));
-        button('.pu-actions','Дальше · ускорение →',next);
+        if(!embedded){
+          $('.pu-actions').append(Object.assign(document.createElement('p'),{textContent:'А если Б начнёт тормозить? На следующем опыте проверь, могут ли разгон и торможение дать одинаковый модуль ускорения.'}));
+          button('.pu-actions','Дальше · ускорение →',next);
+        }
         button('.pu-actions','Пройти опыт заново',()=>{
           Object.assign(s,{guess:'',speed:5,solved:false,draft:'',done:false});
           show(1,true);

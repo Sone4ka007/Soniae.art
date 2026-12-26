@@ -51,7 +51,7 @@ function motionPractice(kind){
   exercise('velocity','Найди vₓ на участке от 7 до 11 с.',-2,'Прочти координаты на концах выбранного участка. Найди Δx и Δt.','vₓ = (−2 − 6)/(11 − 7) = −2 м/с.',n=>n===2?'Модуль верен, но тело движется против оси Ox: учти знак.':n===-8?'Это изменение координаты. Раздели его на время.':'Проверь две точки и длительность интервала.','м/с');
  }
  const a=el('a',kind==='displacement'?'Решить задачу ЕГЭ: вариант 29, № 1 →':'Решить задачу ЕГЭ: вариант 30, № 1 →');
- a.href='./physics-daily/?v=12&task='+(kind==='displacement'?'29-1':'30-1');a.style.display='inline-block';a.style.marginTop='12px';a.style.fontWeight='700';
+ a.href='./physics-daily/?v=13&task='+(kind==='displacement'?'29-1':'30-1');a.style.display='inline-block';a.style.marginTop='12px';a.style.fontWeight='700';
  c.append(el('p','Теперь перенеси навык на проверенную задачу в банке ЕГЭ. Вход не требуется.'),a);
  root.append(c);
 }
@@ -78,7 +78,7 @@ function accelerationLesson(){
  check('negative','Тележка движется влево: v₀ₓ = −1 м/с, через 4 с vₓ = −7 м/с. Найди aₓ.',-1.5,'Вычти −1 из −7, затем раздели на 4.','(−7 − (−1))/4 = −1,5 м/с². Модуль скорости растёт.');
  check('fast','По прямой движется поезд с постоянной скоростью 30 м/с. Найди aₓ за 5 с.',0,'Скорость не меняется.','(30 − 30)/5 = 0 м/с².');
  const transfer=add('6. Перенос в ЕГЭ','Прежде чем считать, прочти подпись вертикальной оси. Если отложена координата, наклон даёт проекцию скорости. В этой задаче отложена сама проекция скорости. Какую величину теперь показывает наклон?');
- const link=el('a','Решить задачу ЕГЭ: вариант 2, № 1 →');link.href='./physics-daily/?v=12&task=2-1';link.style.fontWeight='700';transfer.append(link);const source=add('Источники','П. Г. Хьюитт, Conceptual Physics, 12-е изд., гл. 3, §3.4 (сверено по цифровому оригиналу): различие скорости и ускорения.\nГ. Я. Мякишев, Б. Б. Буховцев, Н. Н. Сотский, Физика. 10 класс, 19-е изд., 2010, §§11–13: векторное определение, единицы, линейная зависимость скорости. Примеры и графики этого урока авторские.');
+ const link=el('a','Решить задачу ЕГЭ: вариант 2, № 1 →');link.href='./physics-daily/?v=13&task=2-1';link.style.fontWeight='700';transfer.append(link);const source=add('Источники','П. Г. Хьюитт, Conceptual Physics, 12-е изд., гл. 3, §3.4 (сверено по цифровому оригиналу): различие скорости и ускорения.\nГ. Я. Мякишев, Б. Б. Буховцев, Н. Н. Сотский, Физика. 10 класс, 19-е изд., 2010, §§11–13: векторное определение, единицы, линейная зависимость скорости. Примеры и графики этого урока авторские.');
  root.append(button('← Учебник',routeResources),button('Дальше · как рассчитать тормозной путь',()=>openBookEntry({id:'mech5',micro:true})));
 }
 
@@ -93,7 +93,7 @@ function appendTopicPractice(id){
  const c=card();c.id='ege-topic-practice';c.append(el('h3','Задачи ЕГЭ по этой теме'));
  const p=el('p',tasks.length+' '+ruPlural(tasks.length,'задача','задачи','задач')+' из разных вариантов. В тренировке они идут последовательно; можно вернуться к теории и продолжить.');
  const note=el('small','Подборка по связанным темам; часть уроков пока даёт только базу для решения.');
- const a=el('a','Решать все задачи по теме · '+tasks.length+' →');a.href='./physics-daily/?v=12&topic='+encodeURIComponent(id);a.className='primary';a.style.display='block';a.style.textAlign='center';a.style.borderRadius='10px';a.style.padding='12px';a.style.margin='10px 0';a.style.color='white';a.style.background='#183b32';a.style.textDecoration='none';c.append(p,a,note);root.append(c);
+ const a=el('a','Решать все задачи по теме · '+tasks.length+' →');a.href='./physics-daily/?v=13&topic='+encodeURIComponent(id);a.className='primary';a.style.display='block';a.style.textAlign='center';a.style.borderRadius='10px';a.style.padding='12px';a.style.margin='10px 0';a.style.color='white';a.style.background='#183b32';a.style.textDecoration='none';c.append(p,a,note);root.append(c);
 }
 // Keep each experiment in its own existing lesson and preserve bank return links.
 let nextIntent='';
@@ -107,7 +107,7 @@ function readMotionLesson(id,intent=''){
 window.readMotionLesson=readMotionLesson;
 const motion=window.MotionInline?.create({
  open:readMotionLesson,
- bank:task=>'./physics-daily/?v=12&task='+encodeURIComponent(task),
+ bank:task=>'./physics-daily/?v=13&task='+encodeURIComponent(task),
  warning:storageWarning
 });
 function rememberLessonURL(id){
@@ -159,7 +159,7 @@ openBookEntry=function(entry){return expandedLessons[entry.id]?expandedLessons[e
 const lessonParams=new URLSearchParams(location.search);
 const bankTask=lessonParams.get('bankTask'),bankVariant=lessonParams.get('bankVariant'),bankTopic=lessonParams.get('bankTopic');
 function bankReturnURL(){
- const p=new URLSearchParams({v:'12'});
+ const p=new URLSearchParams({v:'13'});
  if(bankTopic&&Object.hasOwn(EGE.byLesson,bankTopic))p.set('topic',bankTopic);
  else if(/^(?:[1-9]|[12]\d|30)$/.test(bankVariant||''))p.set('variant',bankVariant);
  else if(lessonParams.get('bankDaily')==='1')p.set('resume','daily');

@@ -45,8 +45,11 @@ jobs:
             --exclude='tests/' \
             --exclude='scripts/' \
             --exclude='worker/' \
+            --include='/assets/site_optimized_for_github (1)/' \
             --exclude='site_optimized_for_github (1)/' \
             ./ "$RUNNER_TEMP/site/"
+          # Fail before publication if the portfolio assets were filtered out.
+          diff -qr "assets/site_optimized_for_github (1)" "$RUNNER_TEMP/site/assets/site_optimized_for_github (1)"
 
       # Materialize only the already-public immutable physics bank in the deployed
       # website artifact (not in the repository). Each object is verified and

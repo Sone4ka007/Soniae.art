@@ -45,6 +45,7 @@ jobs:
             --exclude='tests/' \
             --exclude='scripts/' \
             --exclude='worker/' \
+            --include='/assets/site_optimized_for_github (1)/' \
             --exclude='site_optimized_for_github (1)/' \
             ./ "$RUNNER_TEMP/site/"
 

@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "free",
+      "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "free",
+      "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -52629,16 +52629,14 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [
-        "выставка"
-      ],
+      "categories": [],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "free",
+      "price_type": "paid",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56224,7 +56222,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58139,7 +58137,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -104784,7 +104782,7 @@
       "address": "Дербеневская наб., 5",
       "price_type": "paid",
       "price_text": "3 500 ₽; материалы включены",
-      "registration": null,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "2026-12-26",
       "review_reason": "ai_discovery",
@@ -104801,7 +104799,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-ceebc55cd38b0508",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false
+      }
     },
     {
       "id": "moscow-2027-01-18-5c6d645726",
@@ -105266,7 +105267,7 @@
       "address": "Литейный просп., 55",
       "price_type": "unknown",
       "price_text": "Цена и наличие мест в кассе не подтверждены",
-      "registration": null,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "2026-12-26",
       "review_reason": "ai_discovery",
@@ -105283,7 +105284,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-ee5b9bb85106f759",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false
+      }
     },
     {
       "id": "moscow-2027-01-20-586abd2c92",

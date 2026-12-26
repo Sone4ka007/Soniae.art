@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39252,7 +39252,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39278,7 +39278,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41930,7 +41930,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41957,7 +41957,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50342,7 +50342,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50359,7 +50359,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -93911,6 +93913,34 @@
       "start_date": "2026-11-20"
     },
     {
+      "id": "spb-2026-12-26-26974a3145",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-26",
+      "time": "",
+      "title": "«Зимние сказки Ёжика» по мотивам сказок С.Козлова",
+      "venue": "Пушкинская-10",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "Обратите внимание, что в указанный день показы пройдут в 13:00 и в 16:00 Добрая и трогательная история о том, как Ёжик вместе со своими друзьями готовится встречать Новый год. А это такой волшебный праздник, во время которого могут случиться самые невероятные чудеса. История о дружбе, вере в чудо и тёплых воспоминаниях о самом удивительном зимнем празднике.",
+      "url": "https://p-10.ru/events/zimnie-skazki-jozhika-po-motivam-skazok-s-kozlova-5/",
+      "source": "Пушкинская-10 — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-26",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-26-a43f6e243f",
       "status": "approved",
       "kind": "event",
@@ -94440,7 +94470,7 @@
       "discovered_at": "2026-12-26",
       "price_type": "free",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100096,7 +100126,7 @@
       "city": "spb",
       "date": "2027-01-05",
       "time": "07:01",
-      "title": "«Разговор есть»: беседа с Игорем Кузьмичевым в Шалмане",
+      "title": "«Разговор есть»: беседа, еда и выпивка с Игорем Кузьмичевым в Шалмане",
       "venue": "Музей «Полторы комнаты» Иосифа Бродского",
       "address": "",
       "price": null,
@@ -100670,7 +100700,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-06-90c0efe092",
@@ -110190,13 +110222,7 @@
       "checked_at": "2026-12-26",
       "discovered_at": "2026-12-26",
       "reviewed_at": "",
-      "availability_checked_at": "2026-12-26",
-      "editor_overrides": {
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false
+      "availability_checked_at": "2026-12-26"
     }
   ]
 }

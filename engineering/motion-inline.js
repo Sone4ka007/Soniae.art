@@ -280,6 +280,8 @@ window.MotionInline = (() => {
     },'mc-pick')));
     const panel=node('div',undefined,'mc-panel'),graphic=node('div',undefined,'mc-graphic'),metrics=node('div',undefined,'mc-values');
     const slider=node('input'),time=node('strong'),label=node('label','Момент времени: ','mc-knob');
+    panel.style.maxWidth=label.style.maxWidth='510px';
+    panel.style.marginInline=label.style.marginInline='auto';
     slider.type='range';slider.min=0;slider.max=3;slider.step=0.25;slider.value=0;
     slider.setAttribute('aria-label','Время опыта разворота, с');
     label.append(time,slider);panel.append(graphic,metrics);
@@ -294,7 +296,7 @@ window.MotionInline = (() => {
         ${t>2?`<polygon points="${X(2)},132 ${xt},${yt} ${xt},132" fill="#f3c08e"/>`:''}
         <g stroke="#263b36" stroke-width="1.5"><path d="M43 25V188 M36 132H307" fill="none"/><path d="M43 36L295 180" stroke="#284ed4" stroke-width="2.5"/><path d="M${xt} 132V${yt}" stroke-dasharray="4 3"/></g>
         <circle cx="${xt}" cy="${yt}" r="4" fill="#284ed4"/>
-        <g fill="#263b36" font-size="12" font-family="system-ui,sans-serif"><text x="8" y="18">vₓ, м/с</text><text x="281" y="155">t, с</text>${[-2,0,2,4].map(n=>'<text x="14" y="'+(Y(n)+4)+'">'+fmt(n)+'</text>').join('')}${[0,1,2,3].map(s=>'<text x="'+(X(s)-3)+'" y="203">'+s+'</text>').join('')}
+        <g fill="#263b36" font-size="12" font-family="system-ui,sans-serif"><text x="8" y="18">vₓ, м/с</text><text x="277" y="117">t, с</text>${[-2,0,2,4].map(n=>'<text x="14" y="'+(Y(n)+4)+'">'+fmt(n)+'</text>').join('')}${[0,1,2,3].map(s=>'<text x="'+(X(s)-3)+'" y="203">'+s+'</text>').join('')}
         <text x="46" y="226">Синий: +</text><text x="173" y="226">Оранжевый: −</text></g></svg>`;
       time.textContent=fmt(t)+' с';slider.setAttribute('aria-valuetext',time.textContent);
       metrics.replaceChildren();

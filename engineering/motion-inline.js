@@ -257,11 +257,60 @@ window.MotionInline = (() => {
       }else{
         experiment(body,id,data.lessons[id],remember,solved);
       }
+      if(id==='mech5')signedArea(host,bank);
       const extra=id==='mech5'?bonus(host,intent==='bonus'):null;
       if(intent==='recall' && reminder)focus(reminder,'start');
       if(intent==='bonus' && extra)focus(extra,'start');
     }
     return {attach,resumeButton,rowHint,knows};
+  }
+
+  // Optional transfer experiment: kept outside the saved three-step assessment.
+  function signedArea(host,bank){
+    const d=details('Ещё один опыт · разворот и площадь со знаком');
+    d.className='mc-bonus';
+    d.append(node('p','На горизонтальной дорожке робот стартует с отметки 0 м, едет вправо со скоростью 4 м/с. Двигатель создаёт постоянное ускорение −2 м/с² все 3 с, даже после остановки. Предскажи: путь за 3 с будет больше перемещения, меньше или равен ему?'));
+    const controls=node('div',undefined,'mc-controls'), feedback=status();
+    const experimentBox=node('div');experimentBox.hidden=true;
+    const picks=['Больше','Меньше','Равен'];
+    picks.forEach((s,i)=>controls.append(button(s,()=>{
+      feedback.textContent=i===0?'Верно: после разворота каждый метр добавляется к пути, но отнимается от координаты.':'Путь всегда накапливается. Если робот развернулся, проекция перемещения уменьшится, а путь продолжит расти.';
+      experimentBox.hidden=false;
+      [...controls.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+    },'mc-pick')));
+    const panel=node('div',undefined,'mc-panel'),graphic=node('div',undefined,'mc-graphic'),metrics=node('div',undefined,'mc-values');
+    const slider=node('input'),time=node('strong'),label=node('label','Момент времени: ','mc-knob');
+    slider.type='range';slider.min=0;slider.max=3;slider.step=0.25;slider.value=0;
+    slider.setAttribute('aria-label','Время опыта разворота, с');
+    label.append(time,slider);panel.append(graphic,metrics);
+    const explanation=node('p','');
+    function paint(){
+      const t=+slider.value,v=4-2*t,x=4*t-t*t, tp=Math.min(t,2), positive=4*tp-tp*tp,negative=t>2?(t-2)**2:0;
+      const X=s=>43+84*s,Y=v=>132-24*v;
+      const x0=X(0),xt=X(t),xp=X(tp),yt=Y(v),yp=Y(4-2*tp);
+      graphic.innerHTML=`<svg viewBox="0 0 320 246" role="img" aria-label="График проекции скорости от плюс четырёх до минус двух метров в секунду, остановка при двух секундах. Синий участок над осью, оранжевый под осью.">
+        <g stroke="#cfdad4" stroke-width="1">${[0,1,2,3].map(s=>'<line x1="'+X(s)+'" y1="30" x2="'+X(s)+'" y2="188"/>').join('')}${[-2,2,4].map(n=>'<line x1="43" y1="'+Y(n)+'" x2="295" y2="'+Y(n)+'"/>').join('')}</g>
+        <polygon points="${x0},132 ${x0},36 ${xp},${yp} ${xp},132" fill="#a5d6e0"/>
+        ${t>2?`<polygon points="${X(2)},132 ${xt},${yt} ${xt},132" fill="#f3c08e"/>`:''}
+        <g stroke="#263b36" stroke-width="1.5"><path d="M43 25V188 M36 132H307" fill="none"/><path d="M43 36L295 180" stroke="#284ed4" stroke-width="2.5"/><path d="M${xt} 132V${yt}" stroke-dasharray="4 3"/></g>
+        <circle cx="${xt}" cy="${yt}" r="4" fill="#284ed4"/>
+        <g fill="#263b36" font-size="12" font-family="system-ui,sans-serif"><text x="8" y="18">vₓ, м/с</text><text x="281" y="155">t, с</text>${[-2,0,2,4].map(n=>'<text x="14" y="'+(Y(n)+4)+'">'+fmt(n)+'</text>').join('')}${[0,1,2,3].map(s=>'<text x="'+(X(s)-3)+'" y="203">'+s+'</text>').join('')}
+        <text x="46" y="226">Синий: +</text><text x="173" y="226">Оранжевый: −</text></g></svg>`;
+      time.textContent=fmt(t)+' с';slider.setAttribute('aria-valuetext',time.textContent);
+      metrics.replaceChildren();
+      for(const [k,val] of [['Скорость',fmt(v)+' м/с'],['Перемещение',fmt(x)+' м'],['Путь',fmt(positive+negative)+' м']]){
+        const m=node('div');m.append(node('small',k),node('strong',val));metrics.append(m);
+      }
+      explanation.textContent=t<2?'Робот движется вправо. Положительная площадь: '+fmt(positive)+' м. Путь и проекция перемещения совпадают.':t===2?'Разворот: скорость 0, координата +4 м. Ускорение всё ещё −2 м/с².': 'Робот движется влево. Площади: +4 м и −'+fmt(negative)+' м. Перемещение: 4 − '+fmt(negative)+' = '+fmt(x)+' м; путь: 4 + '+fmt(negative)+' = '+fmt(positive+negative)+' м.';
+    }
+    slider.oninput=paint;paint();
+    experimentBox.append(node('p','Доведи ползунок до 2 с, затем до 3 с. Следи за двумя площадями и за показаниями пути и перемещения.'),panel,label,explanation,
+      node('p','Проверка алгеброй: x(t) = 4t − t² = 4 − (t − 2)². При t = 2 с координата максимальна (4 м), а при t = 3 с она равна 3 м. Робот проехал 4 + 1 = 5 м. Средняя путевая скорость равна 5/3 м/с, средняя проекция скорости — 3/3 = 1 м/с.'));
+    const a=node('a','Проверь знак площади · ЕГЭ 4–1 →','mc-exam');a.href=bank('4-1');
+    const b=node('a','Найди путь по графику модуля скорости · ЕГЭ 5–1 →','mc-exam');b.href=bank('5-1');
+    experimentBox.append(a,b);
+    d.append(controls,feedback,experimentBox);
+    host.append(d);
   }
 
   function experiment(host,id,old,remember,finish){

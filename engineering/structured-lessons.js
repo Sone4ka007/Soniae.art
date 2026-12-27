@@ -159,7 +159,7 @@ openBookEntry=function(entry){return expandedLessons[entry.id]?expandedLessons[e
 const lessonParams=new URLSearchParams(location.search);
 const bankTask=lessonParams.get('bankTask'),bankVariant=lessonParams.get('bankVariant'),bankTopic=lessonParams.get('bankTopic');
 function bankReturnURL(){
- const p=new URLSearchParams({v:'13'});
+ const p=new URLSearchParams({v:'14'});
  if(bankTopic&&Object.hasOwn(EGE.byLesson,bankTopic))p.set('topic',bankTopic);
  else if(/^(?:[1-9]|[12]\d|30)$/.test(bankVariant||''))p.set('variant',bankVariant);
  else if(lessonParams.get('bankDaily')==='1')p.set('resume','daily');

@@ -97949,7 +97949,7 @@
       "address": "",
       "price": 60,
       "price_text": "60 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "игра"
       ],
@@ -97963,7 +97963,14 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2026-12-30-2c88d8996c",

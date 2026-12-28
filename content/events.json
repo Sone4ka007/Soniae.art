@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39252,7 +39252,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39278,7 +39278,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41930,7 +41930,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41957,7 +41957,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50342,7 +50342,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50359,7 +50359,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -96073,6 +96075,35 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-28-a45e9e547b",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "В Эрмитаже покажут шедевр севрского фарфора",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "В Георгиевском зале Зимнего дворца в Новый год начнёт работу выставка «Шедевр Севрской императорской мануфактуры». По традиции последняя экспозиция года в Эрмитаже представляет значимые дары, пополнившие собрание музея за прошедший год. В Георгиевском зале Зимнего дворца в Новый год начнёт работу выставка «Шедевр Севрской императорской мануфактуры».",
+      "url": "https://spbcult.ru/news/anonsy/v-ermitazhe-pokazhut-shedevr-sevrskogo-farfora/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-28"
+    },
+    {
       "id": "spb-2026-12-28-74b70f0a23",
       "status": "new",
       "kind": "exhibition",
@@ -96084,13 +96115,51 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "выставка"
       ],
       "description": "Ксения Истомина родилась в Ленинграде. Училась в школе искусств им. Свиридова, затем в Санкт-Петербургском художественном училище им.",
       "url": "https://spbcult.ru/news/anonsy/v-tsentre-rossiya-moya-istoriya-predstavyat-raboty-ksenii-istominoy/",
       "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "start_date": "2026-12-28",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-28-ab00de4d30",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "moscow",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "Видеовыставка «Зимняя сказка: история балов и праздников»",
+      "venue": "Российская государственная библиотека",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "В преддверии Нового года и Рождества Российская государственная библиотека подготовила специальную цифровую выставку, посвящённую истории балов и праздников.",
+      "url": "https://www.rsl.ru/events/zimnyaya-skazka-istoriya-balov-i-prazdnikov/",
+      "source": "Российская государственная библиотека — афиша",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-12-28",
@@ -96125,7 +96194,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-26d1e37cc7",
@@ -96179,7 +96250,7 @@
       "categories": [
         "встреча"
       ],
-      "description": "Купеческая гостиная. Под звездой Рождества — мастерим, играем, узнаём купеческие семейные традиции 6+ 28 декабря 2026 (понедельник) 15:00 Особняк Носова Стоимость: 350 руб. 2026-12-28 15:00 2026-12-28 15:00 Europe/Moscow Купеческая гостиная. Под звездой Рождества — мастерим, играем, узнаём купеческие семейные традиции Интерактивная встреча для юных исследователей 6–10 лет РГБМ, Особняк Носова РГБМ info@rgub.ru Интерактивная встреча для юных исследователей 6–10 лет Приглашаем юных исследователей в уютный зал старинного купеческого особняка. На интерактивной встрече перенесёмся в атмосферу праздника и узнаем, как встречали Рождество в купеческой семье больше ста лет назад. Вы услышите рассказ о тёплых семейных традициях: как ждали первую звезду в сочельник, как наряжали ёлку и почему подарки под ней были особенными, а ещё — как купеческие семьи заботились о тех, кто больше всего нуждался в празднике. А потом начнётся самое интересное: сыграем в весёлые игры, в которые играли дети 100–150 лет назад, — гостей ждут подвижные забавы, загадки и задания на смекалку. Ненадолго почувствуем себя жителями купеческого дома — будет шумно, дружно и по-праздничному весело. И конечно, юных гостей ждет мастер‑класс: своими руками они создадут ёлочную игрушку — бумажного ангела. Мы покажем, как из простой бумаги, ножниц и клея рождается маленькое рождественское чудо, ведь раньше каждое украшение делали с любовью и верили, что оно хранит тепло семьи. Приходите за праздничным настроением — пусть Рождество будет по-настоящему волшебным! Стоимость участия для ребёнка — 350 рублей, один взрослый сопровождающий — бесплатно. Билеты проданы",
+      "description": "Купеческая гостиная. Под звездой Рождества — мастерим, играем, узнаём купеческие семейные традиции 6+ 28 декабря 2026 (понедельник) 15:00 Особняк Носова Стоимость: 350 руб. Интерактивная встреча для юных исследователей 6–10 лет Приглашаем юных исследователей в уютный зал старинного купеческого особняка. На интерактивной встрече перенесёмся в атмосферу праздника и узнаем, как встречали Рождество в купеческой семье больше ста лет назад. Вы услышите рассказ о тёплых семейных традициях: как ждали первую звезду в сочельник, как наряжали ёлку и почему подарки под ней были особенными, а ещё — как купеческие семьи заботились о тех, кто больше всего нуждался в празднике. А потом начнётся самое интересное: сыграем в весёлые игры, в которые играли дети 100–150 лет назад, — гостей ждут подвижные забавы, загадки и задания на смекалку. Ненадолго почувствуем себя жителями купеческого дома — будет шумно, дружно и по-праздничному весело. И конечно, юных гостей ждет мастер‑класс: своими руками они создадут ёлочную игрушку — бумажного ангела. Мы покажем, как из простой бумаги, ножниц и клея рождается маленькое рождественское чудо, ведь раньше каждое украшение делали с любовью и верили, что оно хранит тепло семьи. Приходите за праздничным настроением — пусть Рождество будет по-настоящему волшебным! Стоимость участия для ребёнка — 350 рублей, один взрослый сопровождающий — бесплатно. Билеты проданы",
       "url": "https://rgub.ru/schedule/item.php?new_id=50256",
       "source": "Российская государственная библиотека для молодёжи — афиша",
       "checked_at": "",
@@ -96192,6 +96263,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-28-19ecb2b493",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "Музыка",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://www.newhollandsp.ru/events/concerts/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2026-12-28-adf138a782",
@@ -96217,7 +96314,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-28-b6b2650d4f",
@@ -96231,7 +96330,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "выставка"
       ],
@@ -96246,7 +96345,16 @@
       "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": "",
-      "start_date": "2026-12-28"
+      "start_date": "2026-12-28",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-c40e7952b7",
@@ -96274,7 +96382,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-fefbfbd35d",
@@ -96302,7 +96412,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-28-91c3c05e64",
@@ -97144,6 +97256,36 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-29-378b993b6a",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "title": "Лекция «Рождество в европейской культуре: странные, забавные и страшные персонажи и традиции» / События на TimePad.ru",
+      "venue": "Открытая гостиная",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "На этой лекции мы продолжим разбираться в истории одного из самых значимых праздников западной культуры и убедимся сами, насколько многогранными, неожиданными и даже пугающими могут быть связанные с ним обычаи. Нам предстоит выяснить, при чём же здесь козлы и черти, что там было в Древнем Риме, кто приносит детям подарки (нет, это не Санта-Клаус), что у него за странный спутник, почему в рождественских традициях зачастую так мало библейского и так много откровенно обескураживающего, что нужно делать, чтобы был хороший урожай, где на Рождество можно повстречаться с котиком и почему эта встреча",
+      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364271/",
+      "source": "Открытая гостиная — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-18",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
       "id": "spb-2026-12-29-4f5cb4bff0",
       "status": "rejected",
       "kind": "event",
@@ -97180,36 +97322,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
-    },
-    {
-      "id": "spb-2026-12-29-378b993b6a",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "18:00",
-      "title": "Проверка браузера перед переходом на otkrytaya-gostinaya.timepad.ru",
-      "venue": "Открытая гостиная",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "На этой лекции мы продолжим разбираться в истории одного из самых значимых праздников западной культуры и убедимся сами, насколько многогранными, неожиданными и даже пугающими могут быть связанные с ним обычаи. Нам предстоит выяснить, при чём же здесь козлы и черти, что там было в Древнем Риме, кто приносит детям подарки (нет, это не Санта-Клаус), что у него за странный спутник, почему в рождественских традициях зачастую так мало библейского и так много откровенно обескураживающего, что нужно делать, чтобы был хороший урожай, где на Рождество можно повстречаться с котиком и почему эта встреча",
-      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364271/",
-      "source": "Открытая гостиная — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-18",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-2e4a55f395",
@@ -97361,6 +97473,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2026-12-29-44f20fa967",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "и 21:00",
+      "venue": "Музей Москвы",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://t.me/mosmuseum/7790",
+      "source": "Музей Москвы — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "official_telegram_fallback_needs_primary_event_link",
+      "discovered_at": "2026-12-28",
+      "editor_note": "",
+      "reviewed_at": "",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-29-7407c23243",
@@ -98389,6 +98529,32 @@
       "reviewed_at": "2026-12-08"
     },
     {
+      "id": "moscow-2026-12-31-829cbbf6d9",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-31",
+      "time": "10:00",
+      "title": "и 12:00",
+      "venue": "Музей Москвы",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://t.me/mosmuseum/7790",
+      "source": "Музей Москвы — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "official_telegram_fallback_needs_primary_event_link",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-31-14803ff23c",
       "status": "rejected",
       "kind": "event",
@@ -98783,7 +98949,7 @@
       "address": "",
       "price": 500,
       "price_text": "500 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "кинопоказ"
       ],
@@ -98797,7 +98963,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-02-5f03d50b43",
@@ -98811,7 +98986,7 @@
       "address": "",
       "price": 500,
       "price_text": "500 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "кинопоказ"
       ],
@@ -98825,7 +99000,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-02-71e797065b",
@@ -98991,7 +99175,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "мастер-класс"
       ],
@@ -99005,7 +99189,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-03-969d432754",
@@ -99033,7 +99226,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-28"
+      "availability_checked_at": "2026-12-28",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-03-73f7da4d90",
@@ -99047,7 +99242,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "спецпоказ"
       ],
@@ -99061,7 +99256,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-03-c0a037e630",
@@ -99075,7 +99279,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "спецпоказ"
       ],
@@ -99089,7 +99293,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-dp-taro",
@@ -99168,6 +99381,46 @@
       "instagram_include": false,
       "availability_evidence": "",
       "ticket_required": false
+    },
+    {
+      "id": "telegram-open-call-f7fe5190df3563b3",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-04",
+      "start_date": "",
+      "end_date": "",
+      "time": "",
+      "title": "Post Wave Prize for Illustration 2027 — международный конкурс для начинающих книжных иллюстраторов 18+. Дедлайн 4 января, понедельник, 20:30 МСК. Нужны цветная обложка и разворот на тему A Bridge to Another World. Подача",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "Бесплатная подача",
+      "price_type": "free",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "open-call",
+        "книжная иллюстрация",
+        "иллюстрация"
+      ],
+      "description": "Post Wave Prize for Illustration 2027 — международный конкурс для начинающих книжных иллюстраторов 18+. Дедлайн 4 января, понедельник, 20:30 МСК. Нужны цветная обложка и разворот на тему A Bridge to Another World. Подача бесплатна и открыта, денежный приз — £3 000. Условия · Подать заявку https://postwavepublishing.com/about/post-wave-prize-for-illustration/",
+      "url": "https://postwavepublishing.com/about/post-wave-prize-for-illustration/",
+      "source": "Соня — Telegram open calls",
+      "checked_at": "2026-12-28",
+      "review_reason": "telegram_manual_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-28",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      }
     },
     {
       "id": "moscow-2027-01-04-e6d50d4583",
@@ -100163,7 +100416,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-05-ec1211699e",
@@ -100539,7 +100794,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-07-0e1c5c06f7",
@@ -100663,7 +100920,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-07-90eba607a6",
@@ -100690,6 +100949,36 @@
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "spb-2027-01-07-0de481a821",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-07",
+      "time": "19:00",
+      "title": "Едва ли не первые наблюдатели в иконографии Рождества – вол и осел. Они остаются рядом с Младенцем даже в современных вертепах.",
+      "venue": "Дом Радио",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://domradio.timepad.ru/event/4373648/",
+      "source": "Дом Радио",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -102464,6 +102753,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2027-01-12-e79efb86cb",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-12",
+      "time": "19:00",
+      "title": "Лаборатория современного зрителя. Куратор: Анна Фефелова. Продюсер, ассистент куратора: Ксеня Яснюк. Продолжительность 1,5 часа.",
+      "venue": "Дом Радио",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лаборатория"
+      ],
+      "description": "",
+      "url": "https://musicaeterna-org.timepad.ru/event/4375799/",
+      "source": "Дом Радио",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "manual-weekly-talks-tg-rublev",
       "status": "approved",
       "kind": "event",
@@ -102656,7 +102973,15 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-13-19415a148f",
@@ -103722,7 +104047,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "Мероприятие цикла «Книжный клуб» в рамках выставки «Русский стиль». Продолжительность – 45 минут. Место проведения – пресс-центр в Корпусе на Кадашёвской набережной (Кадашёвская набережная, д. 12, 4 этаж).",
       "url": "https://www.tretyakovgallery.ru/events/o/religioznye-syuzhety-russkogo-avangarda-nataliya-goncharova/",
@@ -103734,7 +104059,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "Открытие выставки «Сочетаемости»",
@@ -103907,6 +104241,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-23"
+    },
+    {
+      "id": "spb-2027-01-15-86291b5958",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-15",
+      "time": "19:00",
+      "title": "Название требует проверки",
+      "venue": "Дом Радио",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://domradio.timepad.ru/event/4373655/",
+      "source": "Дом Радио",
+      "checked_at": "",
+      "review_reason": "invalid_title_from_description",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "title": "Наброски с Кирой Волковой",
@@ -104895,6 +105257,71 @@
       "editor_overrides": {
         "registration": false
       }
+    },
+    {
+      "id": "moscow-2027-01-17-8755d01301",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-17",
+      "time": "19:00",
+      "title": "Лекция «Как смотреть на современное искусство»",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция «Как смотреть на современное искусство»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-kak-smotret-na-sovremennoe-iskusstvo/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "checked_at": "",
+      "review_reason": "official_calendar_talk",
+      "discovered_at": "2026-12-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "telegram-open-call-6125c50ba874b226",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-01-18",
+      "start_date": "",
+      "end_date": "",
+      "time": "",
+      "title": "Calabria Movie Film Festival, конкурс плаката — до 18 января 2027, 23:59 по времени Италии. Бесплатно для авторов 18+ любой национальности. Нужен вертикальный плакат с Медузой. Приз €300 до налогов, работа станет официал",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "Бесплатно",
+      "price_type": "free",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "open-call",
+        "иллюстрация",
+        "плакат",
+        "графический дизайн"
+      ],
+      "description": "Calabria Movie Film Festival, конкурс плаката — до 18 января 2027, 23:59 по времени Италии. Бесплатно для авторов 18+ любой национальности. Нужен вертикальный плакат с Медузой. Приз €300 до налогов, работа станет официальным плакатом фестиваля. Условия · Форма открыта. https://calabriamovie.it/creative-contest-disegna-la-locandina-dell8a-edizione-del-calabria-movie-film-festival/",
+      "url": "https://calabriamovie.it/creative-contest-disegna-la-locandina-dell8a-edizione-del-calabria-movie-film-festival/",
+      "source": "Соня — Telegram open calls",
+      "checked_at": "2026-12-26",
+      "review_reason": "telegram_manual_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-28",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "moscow-2027-01-18-9f703f36f1",
@@ -105936,6 +106363,34 @@
       "reviewed_at": "2026-12-23"
     },
     {
+      "id": "moscow-2027-01-21-c3c2e300c7",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-21",
+      "time": "19:30",
+      "title": "Лекция с дегустацией «Искусство быть музой: Лиля Брик и Гала Дали»",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция с дегустацией «Искусство быть музой: Лиля Брик и Гала Дали»",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-s-degustatsiey-iskusstvo-byt-muzoy-lilya-brik-i-gala-dali/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "checked_at": "",
+      "review_reason": "official_calendar_talk",
+      "discovered_at": "2026-12-28",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "international-2027-01-22-7314bc54e9",
       "status": "check",
       "kind": "open_call",
@@ -106367,6 +106822,34 @@
       "instagram_include": false
     },
     {
+      "id": "moscow-2027-01-23-710d15bd93",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-23",
+      "time": "20:00",
+      "title": "Лекция с дегустацией «Ван Гог и его музы»",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Женщины в жизни Ван Гога — кто они? Искусствовед Кристина О’Крейн о музах гения, которые оставили след на его письмах, холстах и судьбе.",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-s-degustatsiey-van-gog-i-ego-muzy/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "checked_at": "",
+      "review_reason": "official_calendar_talk",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "international-2027-01-24-14286d9491",
       "status": "rejected",
       "kind": "open_call",
@@ -106553,6 +107036,32 @@
       "reviewed_at": "2026-12-23"
     },
     {
+      "id": "spb-2027-01-24-9571ee4510",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-24",
+      "time": "12:30",
+      "title": "Создаём комьюнити вышивальщиц и вышивальщиков, где будет много ниток, канвы и пялец",
+      "venue": "Маяковка в Севкабель Порту",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://line-lib.timepad.ru/event/4381495/",
+      "source": "Маяковка в Севкабель Порту",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "manual-weekly-talks-tg-moscow",
       "status": "rejected",
       "kind": "event",
@@ -106616,7 +107125,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "«Графика — любовь моя» — встреча с Латифом Казбековым",
@@ -106658,6 +107169,34 @@
       "editor_overrides": {
         "registration": false
       }
+    },
+    {
+      "id": "spb-2027-01-24-819857fbde",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-24",
+      "time": "17:00",
+      "title": "Встречи любителей настольных игр!",
+      "venue": "Маяковка в Севкабель Порту",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://line-lib.timepad.ru/event/4381493/",
+      "source": "Маяковка в Севкабель Порту",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-24-c2b6330365",
@@ -108216,7 +108755,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-31-4674446d20",
@@ -109494,6 +110035,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2027-02-07-ee573aa1de",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-02-07",
+      "time": "14:00",
+      "title": "Встречаемся в библиотеке, чтобы открывать новую детскую классику",
+      "venue": "Маяковка в Севкабель Порту",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "",
+      "url": "https://line-lib.timepad.ru/event/4381506/",
+      "source": "Маяковка в Севкабель Порту",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-28",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2027-02-07-586abd2c92",
       "status": "new",
       "kind": "event",
@@ -109798,7 +110367,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-12-f8a14b7373",
@@ -110401,6 +110972,42 @@
       "id": "manual-weekly-ai-bf24eae5a3a4a2ef",
       "availability_evidence": "",
       "ticket_required": false
+    },
+    {
+      "id": "telegram-open-call-9bcc2c519b813fd1",
+      "status": "check",
+      "kind": "open_call",
+      "city": "international",
+      "date": "2027-02-28",
+      "start_date": "",
+      "end_date": "",
+      "time": "",
+      "title": "Plot 01, The Invisible Plot — до 28 февраля 2027. Бесплатный конкурс дизайна для авторов 18+ из любых стран. Победивший в голосовании дизайн используют для одежды, автор получает 20% чистой маржи. Условия и открытая форм",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "Бесплатно",
+      "price_type": "free",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "",
+      "categories": [
+        "open-call",
+        "иллюстрация",
+        "графический дизайн"
+      ],
+      "description": "Plot 01, The Invisible Plot — до 28 февраля 2027. Бесплатный конкурс дизайна для авторов 18+ из любых стран. Победивший в голосовании дизайн используют для одежды, автор получает 20% чистой маржи. Условия и открытая форма. https://theinvisibleplot.com/open-call/",
+      "url": "https://theinvisibleplot.com/open-call/",
+      "source": "Соня — Telegram open calls",
+      "checked_at": "2026-12-26",
+      "review_reason": "telegram_manual_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-28",
+      "reviewed_at": "",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "telegram_include": false,
+      "instagram_include": false
     },
     {
       "id": "russia-2027-02-28-3e67064d7a",

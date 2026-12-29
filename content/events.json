@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39252,7 +39252,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39278,7 +39278,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41930,7 +41930,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41957,7 +41957,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50342,7 +50342,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50359,7 +50359,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -71211,7 +71213,7 @@
     },
     {
       "id": "moscow-2026-11-24-50f0ba25cc",
-      "status": "check",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2026-11-24",
@@ -71241,12 +71243,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2026-11-24-a81010b7e9",
@@ -96465,164 +96468,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "spb-2026-12-29-5995f84169",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "Государственный Эрмитаж",
-      "venue": "Государственный Эрмитаж",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
-      "source": "Государственный Эрмитаж — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-29-e8b5ab04e0",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "Дети представили свой взгляд на Рождество и Новый год в Петропавловке",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
-      "url": "https://spbcult.ru/news/anonsy/detskaya-vystavka-rozhdestvo-v-peterburge-otkrylas-v-petropavlovke/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-29-97567d3081",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "Дни открытых дверей в Санкт-Петербургской академии художеств",
-      "venue": "Санкт-Петербургская академия художеств имени Ильи Репина",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://www.artsacademy.ru/additionally/news/2039/",
-      "source": "Академия художеств имени Репина — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-29-3cb7cd9b82",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "Зоопарк рассыплет «Новогодние конфетти»",
-      "venue": "",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
-      "url": "https://spbcult.ru/news/anonsy/zoopark-rassypet-novogodnie-konfetti/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
-    },
-    {
-      "id": "moscow-2026-12-29-28442e77e5",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "Мировые пингвины / ПЕРФОРМАНС И МАСТЕР-КЛАСС",
-      "venue": "Музей AZ",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "Семейный перформанс и мастер-класс с художниками Мариной Беловой и Алексеем Политовым. В Арктике можно встретить белого медведя, северного оленя, моржа, кита и даже снежного барана. Но есть один, на наш взгляд, существенный недостаток — в Арктике нет пингвинов!",
-      "url": "https://museum-az.com/event/mirovye-pingviny-05-01/",
-      "source": "Музей AZ — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-29-2d4f0e5edc",
       "status": "rejected",
       "kind": "event",
@@ -96705,203 +96550,6 @@
       "availability_checked_at": "2026-12-24"
     },
     {
-      "id": "spb-2026-12-29-f632db3b20",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "ОНИ ЧТО-ТО ДОБАВЛЯЮТ В БИБЛИОТЕКУ КОМИКСОВ, ОТ ЧЕГО В НЕЕ ПОСТОЯННО ПРИЕЗЖАЮТ НОВИНКИ!",
-      "venue": "Библиотека комиксов",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [],
-      "description": "Праздники уже на носу, а под нашей елкой — образовался мощный комикс-дроп! Новинок комиксов и манги настолько много, что они заняли целый отдельный стол. Чего тут только нет: Манга и манхва: от классического «Боксера» и романтичного исекая до «Bluelock» и «Психопаспорта»! Marvel! Cвежие «Современные Люди Икс» и «Росомаха: Чёрный, белый и кровавый» . Космос зовет: от комиксов по вселенным «Чужого» и «Хищника» до «HALO». Классика! Наконец-то до нас добрался Усаги Ёдзимбо. И щепотка французской манги «LastMan. Последний мужик»",
-      "url": "https://t.me/comix_library/2969",
-      "source": "Библиотека комиксов — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-29",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-29-7f60282907",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "Президентская библиотека рассказывает об истории празднования Нового года",
-      "venue": "",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "Совсем скоро в каждый дом придёт самый желанный и долгожданный праздник — Новый год, история которого началась ещё в Древней Руси. Об этом рассказывают материалы коллекции « Новый год и Рождество в России » на портале Президентской библиотеки.",
-      "url": "https://spbcult.ru/news/anonsy/prezidentskaya-biblioteka-rasskazala-ob-istorii-prazdnovaniya-novogo-goda/",
-      "source": "Петербургский дневник культуры — анонсы",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2026-12-29-41fede704d",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "",
-      "title": "С Новым 2027 годом! Время вдохновения и новых возможностей",
-      "venue": "Международная школа дизайна — Петербург",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": false,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "Международная Школа Дизайна (Санкт-Петербург) поздравляет студентов, выпускников, преподавателей, партнёров и всех, кто увлечён дизайном, с наступающим Новым годом! Пусть 2027 год станет временем смелых идей, профессиональных открытий, интересных проектов и творческих достижений.",
-      "url": "https://spb.designschool.ru/2026/12/29/s-novym-2027-godom-vremya-vdoxnoveniya-i-novyx-vozmozhnostej/",
-      "source": "Международная школа дизайна — Петербург",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-29-c40e7952b7",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-29",
-      "time": "10:00",
-      "title": "Воркшопы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "воркшоп"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/workshops/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-29-fefbfbd35d",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-29",
-      "time": "10:00",
-      "title": "Курсы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/course/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-29-e36a8aafac-1030",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-29",
-      "time": "10:30",
-      "title": "Наброски — Простая школа",
-      "venue": "Простая школа",
-      "address": "",
-      "price": 750,
-      "price_text": "750 ₽",
-      "registration": false,
-      "categories": [
-        "наброски"
-      ],
-      "description": "Тематические наброски во вторник, 29 декабря, с 10:30 до 13:00 Графическая тема: новогодние атрибуты Позирует Маруся • Мастерская открыта в 10:00. Модель на подиуме в 10:30 • Хронометраж Первый час — четыре по 5, две по 10 Второй час — три по 15 Третий час — две по 20 • Цена — 750 руб • Вопросы ведущей Анастасии Прокофьевой на anastas.prokofyeva@prostaya.ru • Адрес БЦ «Сытин», Пятницкая 71/5 стр. 2, офис 503, Простая школа. Вход со 2-го Монетчиковского, 5 этаж, по коридору налево. ❗ Возьмите с собой паспорт или водительские права для проходной. 👉 Всё про практики → praktiki.prostaya.ru В мастерской переобуваемся в тапочки или одноразовые носки. Кто хочет — возьмите свою сменку, только заберите её с собой. Илл.: рисунок Анри Матисса #пш_наброски",
-      "url": "https://t.me/prostaya_praktiki/2249",
-      "source": "Простая школа — анонсы практик",
-      "checked_at": "",
-      "review_reason": "sketch_post_verify_date_time",
-      "discovered_at": "2026-12-29",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-29-91c3c05e64",
       "status": "rejected",
       "kind": "event",
@@ -96978,36 +96626,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-24"
-    },
-    {
-      "id": "moscow-2026-12-29-0e1c5c06f7",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-29",
-      "time": "13:00",
-      "title": "«Привет, Антарктида!» Новогодний спектакль",
-      "venue": "Библиотека им. Н. А. Некрасова",
-      "address": "",
-      "price": 2800,
-      "price_text": "2800 ₽",
-      "registration": true,
-      "categories": [
-        "диалог"
-      ],
-      "description": "Родители Антона — учёные-исследователи. Папа изучает лёд, а мама пингвинов. Сейчас мама уже 4 месяца в командировке в далёкой и снежной Антарктиде.",
-      "url": "https://nekrasovka.ru/afisha/29-12-2026/9258",
-      "source": "Библиотека им. Н. А. Некрасова",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-20",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-b4b0db8293",
@@ -97096,43 +96714,6 @@
       "availability_checked_at": ""
     },
     {
-      "id": "moscow-2026-12-29-9e1b4e9cb9",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-29",
-      "time": "15:00",
-      "title": "Как найти Вифлеем / Музыкальный кукольный спектакль",
-      "venue": "Музей AZ",
-      "address": "",
-      "price": 1500,
-      "price_text": "1500 ₽",
-      "registration": false,
-      "categories": [
-        "лекция"
-      ],
-      "description": "4 января в Музее AZ выступит творческое объединение «Таратумб» — лауреат Российской национальной театральной премии «Золотая Маска». Как добраться до Вифлеема с Патриарших прудов? И можно ли встретить волхвов на улицах Москвы?",
-      "url": "https://museum-az.com/event/kak-nayti-vifleem-muzykalnyy-kukolnyy-teatr-/",
-      "source": "Музей AZ — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2026-12-29-163c77890d",
       "status": "rejected",
       "kind": "event",
@@ -97197,36 +96778,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-11"
-    },
-    {
-      "id": "spb-2026-12-29-378b993b6a",
-      "status": "check",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "18:00",
-      "title": "Проверка браузера перед переходом на otkrytaya-gostinaya.timepad.ru",
-      "venue": "Открытая гостиная",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "На этой лекции мы продолжим разбираться в истории одного из самых значимых праздников западной культуры и убедимся сами, насколько многогранными, неожиданными и даже пугающими могут быть связанные с ним обычаи. Нам предстоит выяснить, при чём же здесь козлы и черти, что там было в Древнем Риме, кто приносит детям подарки (нет, это не Санта-Клаус), что у него за странный спутник, почему в рождественских традициях зачастую так мало библейского и так много откровенно обескураживающего, что нужно делать, чтобы был хороший урожай, где на Рождество можно повстречаться с котиком и почему эта встреча",
-      "url": "https://otkrytaya-gostinaya.timepad.ru/event/4364271/",
-      "source": "Открытая гостиная — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "curated_telegram_source",
-      "discovered_at": "2026-12-18",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-2e4a55f395",
@@ -97341,71 +96892,6 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-24"
-    },
-    {
-      "id": "spb-2026-12-29-d840639c9f",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2026-12-29",
-      "time": "19:00",
-      "title": "Шахматный клуб в «Сообществе»",
-      "venue": "Новая Голландия",
-      "address": "",
-      "price": 300,
-      "price_text": "300 ₽",
-      "registration": false,
-      "categories": [
-        "мастер-класс"
-      ],
-      "description": "В рамках шахматного клуба проводятся лекции, мастер-классы, и, конечно, открытые турниры в разных форматах. Встречи проходят совместно со Школой Сергея Мкртычанца. Встречи проходят в пространстве «Сообщество» .",
-      "url": "https://www.newhollandsp.ru/events/education/chess-club-2026/",
-      "source": "Новая Голландия — Сообщество и образование",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-25",
-      "price_type": "paid",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_overrides": {
-        "registration": false,
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false,
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2026-12-29-44f20fa967",
-      "status": "check",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2026-12-29",
-      "time": "19:00",
-      "title": "и 21:00",
-      "venue": "Музей Москвы",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://t.me/mosmuseum/7790",
-      "source": "Музей Москвы — официальный Telegram",
-      "checked_at": "",
-      "review_reason": "official_telegram_fallback_needs_primary_event_link",
-      "discovered_at": "2026-12-28",
-      "editor_note": "",
-      "reviewed_at": "",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-29-7407c23243",
@@ -97759,7 +97245,7 @@
     },
     {
       "id": "spb-2026-12-30-7f128ee14a",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2026-12-30",
@@ -97787,12 +97273,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2026-12-30-2c88d8996c",
@@ -97959,8 +97446,64 @@
       "reviewed_at": "2026-12-23"
     },
     {
+      "id": "moscow-2026-12-30-c40e7952b7",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "воркшоп"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-30-fefbfbd35d",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-30-e36a8aafac-1030",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2026-12-30",
@@ -97988,12 +97531,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2026-12-30-38ff5b71c2",
@@ -98354,7 +97898,7 @@
     },
     {
       "id": "spb-2026-12-31-1c5dfaa55c",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "spb",
       "date": "2026-12-31",
@@ -98380,12 +97924,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "title": "Опен-колл «12 историй из детства» — третий сезон",
@@ -98837,7 +98382,7 @@
     },
     {
       "id": "moscow-2027-01-01-54842eb494",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-01",
@@ -98865,12 +98410,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "title": "Голова-нога",
@@ -98974,7 +98520,7 @@
     },
     {
       "id": "moscow-2027-01-02-5fae950893",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-02",
@@ -99002,16 +98548,45 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "id": "moscow-2027-01-02-c387d62477",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "title": "Щелкунчик",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "спецпоказ"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/zimnie-kanikuly-v-czentre-zotov-2026-2027/theatrehd-h-zotov/shhelkunchik/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-02-5f03d50b43",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-02",
@@ -99039,12 +98614,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-02-71e797065b",
@@ -99200,7 +98776,7 @@
     },
     {
       "id": "moscow-2027-01-03-1523b6cbda",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-03",
@@ -99228,12 +98804,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-03-969d432754",
@@ -99267,7 +98844,7 @@
     },
     {
       "id": "moscow-2027-01-03-73f7da4d90",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-03",
@@ -99295,16 +98872,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-03-c0a037e630",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-03",
@@ -99332,12 +98910,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "manual-weekly-talks-dp-taro",
@@ -99419,7 +98998,7 @@
     },
     {
       "id": "telegram-open-call-f7fe5190df3563b3",
-      "status": "check",
+      "status": "approved",
       "kind": "open_call",
       "city": "international",
       "date": "2027-01-04",
@@ -99447,14 +99026,15 @@
       "review_reason": "telegram_manual_discovery",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "discovered_at": "2026-12-28",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-30",
       "availability_evidence": "",
       "ticket_required": false,
       "telegram_include": false,
       "instagram_include": false,
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       }
     },
     {
@@ -99575,7 +99155,7 @@
     },
     {
       "id": "moscow-2027-01-04-a1cc79ec28",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-04",
@@ -99603,12 +99183,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-04-5d1790a5a5",
@@ -99650,7 +99231,7 @@
     },
     {
       "title": "Просто о цветных карандашах",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-04",
       "time": "15:00–18:00",
       "venue": "Простая школа",
@@ -99684,7 +99265,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-506b1f6b1d0f3a67",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "moscow-2027-01-04-3feffcfca8",
@@ -99717,8 +99301,36 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-01-04-92702c04b5",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-04",
+      "time": "18:10",
+      "title": "Нуреев: Щелкунчик / Rudolf Nureyev: The Nutcracker",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "спецпоказ"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/zimnie-kanikuly-v-czentre-zotov-2026-2027/theatrehd-h-zotov/nureev-shhelkunchik-rudolf-nureyev-the-nutcracker/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "title": "Post Wave Prize for Illustration 2027",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-04",
       "time": "20:30 МСК (17:30 GMT)",
       "venue": "Онлайн",
@@ -99755,7 +99367,8 @@
       "ticket_required": false,
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       }
     },
     {
@@ -100114,7 +99727,7 @@
     },
     {
       "id": "spb-2027-01-05-8073e61279",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-05",
@@ -100142,12 +99755,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "spb-2027-01-05-020d3b2f98",
@@ -100240,6 +99854,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-01-05-28f84a88ad",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-05",
+      "time": "12:00",
+      "title": "Мастер-класс «Дизайн зимнего шоппера»",
+      "venue": "Центр Зотов",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "",
+      "url": "https://centrezotov.ru/events/zimnie-kanikuly-v-czentre-zotov-2026-2027/novogodnyaya-masterskaya/master-klass-dizajn-zimnego-shoppera/",
+      "source": "Центр Зотов",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2027-01-05-0703baf9d1",
       "status": "rejected",
       "kind": "event",
@@ -100276,6 +99918,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "moscow-2027-01-05-28442e77e5",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-05",
+      "time": "12:00",
+      "title": "Мировые пингвины / ПЕРФОРМАНС И МАСТЕР-КЛАСС",
+      "venue": "Музей AZ",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Семейный перформанс и мастер-класс с художниками Мариной Беловой и Алексеем Политовым. В Арктике можно встретить белого медведя, северного оленя, моржа, кита и даже снежного барана. Но есть один, на наш взгляд, существенный недостаток — в Арктике нет пингвинов!",
+      "url": "https://museum-az.com/event/mirovye-pingviny-05-01/",
+      "source": "Музей AZ — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-05-2d4c276381",
@@ -100346,6 +100016,34 @@
       "editor_note": ""
     },
     {
+      "id": "moscow-2027-01-05-c236efd523",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-05",
+      "time": "14:00",
+      "title": "Бесплатная лекция-экскурсия «“Рождество” сестры Иоанны»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "5 января 2027 года в 14 часов приглашаем на бесплатную лекцию-экскурсию «“Рождество” сестры Иоанны». Сестра Иоанна (Юлия Николаевна Рейтлингер; 1898–1988) — один из ведущих мастеров-иконописцев русского зарубежья.",
+      "url": "https://www.domrz.ru/event/71700_besplatnaya_lektsiya_ekskursiya_rozhdestvo_sestry_ioanny/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-29",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-29"
+    },
+    {
       "id": "spb-2027-01-05-819857fbde",
       "status": "new",
       "kind": "event",
@@ -100413,7 +100111,7 @@
     },
     {
       "title": "Открытие выставки «Восточный ветер»",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-05",
       "time": "15:00–16:30",
       "venue": "Библиотека имени К. А. Тимирязева",
@@ -100447,11 +100145,14 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-7c7896cf2ca9dc61",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "title": "Построй свой город",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-05",
       "time": "16:00–17:30",
       "venue": "Центр британской книги",
@@ -100487,7 +100188,8 @@
       "ticket_required": false,
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       }
     },
     {
@@ -100757,6 +100459,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-01-06-b2e9c83787",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-06",
+      "time": "13:00",
+      "title": "Лекция «Рождественские и новогодние традиции Дома Романовых»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 300,
+      "price_text": "300 ₽",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "6 января 2027 года в 13 часов приглашаем на лекцию «Рождественские и новогодние традиции Дома Романовых». Лекция посвящается рождественским и новогодним традициям России и императорской семьи. В дореволюционной России Рождество имело большее значение, нежели Новый год.",
+      "url": "https://www.domrz.ru/event/71723_lektsiya_rozhdestvenskie_i_novogodnie_traditsii_doma_romanovykh/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-29"
+    },
+    {
       "id": "moscow-2027-01-06-00ff903d2c",
       "status": "rejected",
       "kind": "event",
@@ -100824,7 +100554,7 @@
     },
     {
       "title": "Тираж: 1 экз. — коллажный мастер-класс",
-      "status": "check",
+      "status": "rejected",
       "date": "2027-01-06",
       "time": "15:30–16:30",
       "venue": "Библиотечный центр общения «Современник»",
@@ -100858,7 +100588,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-f9f72ab7780ad106",
       "availability_evidence": "На странице организатора Timepad регистрация закрыта. Причина закрытия и наличие свободных мест не указаны.",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "rejected"
+      }
     },
     {
       "id": "moscow-2027-01-06-90c0efe092",
@@ -101233,6 +100966,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-01-08-98eb53e506",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-08",
+      "time": "14:00",
+      "title": "Тематическая экскурсия с мастер-классом «Дети русского зарубежья»",
+      "venue": "Дом русского зарубежья им. А. Солженицына",
+      "address": "",
+      "price": 400,
+      "price_text": "400 ₽",
+      "registration": true,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "8 января 2027 года в 14 часов приглашаем на тематическую экскурсию с мастер-классом «Дети русского зарубежья». Жизнь русских эмигрантов была наполнена мыслями о России и родном доме. Они оказались на чужбине вместе со своими детьми, надеясь когда-нибудь вернуться обратно… Мероприятие состоит из двух частей.",
+      "url": "https://www.domrz.ru/event/71742_tematicheskaya_ekskursiya_s_master_klassom_deti_russkogo_zarubezhya/",
+      "source": "Дом русского зарубежья — афиша",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "sold_out",
+      "availability_checked_at": "2026-12-29"
+    },
+    {
       "id": "moscow-2027-01-08-1ff954f111",
       "status": "rejected",
       "kind": "event",
@@ -101463,7 +101224,7 @@
     },
     {
       "id": "moscow-2027-01-09-1a071a4ef1",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-09",
@@ -101491,10 +101252,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": "2026-12-30",
+      "editor_note": ""
     },
     {
       "title": "FIO 2027 — международный конкурс иллюстрации птиц",
@@ -101642,6 +101406,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2027-01-09-28442e77e5",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "title": "Мировые пингвины / ПЕРФОРМАНС И МАСТЕР-КЛАСС",
+      "venue": "Музей AZ",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Семейный перформанс и мастер-класс с художниками Мариной Беловой и Алексеем Политовым. В Арктике можно встретить белого медведя, северного оленя, моржа, кита и даже снежного барана. Но есть один, на наш взгляд, существенный недостаток — в Арктике нет пингвинов!",
+      "url": "https://museum-az.com/event/mirovye-pingviny-09-01/",
+      "source": "Музей AZ — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2027-01-09-75c1cd4008",
@@ -101851,7 +101643,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-09-bc64e1fad4",
@@ -101992,7 +101786,7 @@
     },
     {
       "title": "D.A.I.R. Digital Artist in Residence 2027",
-      "status": "check",
+      "status": "rejected",
       "date": "2027-01-10",
       "time": "",
       "venue": "Цифровой центр ARCHiVe, Fondazione Giorgio Cini",
@@ -102027,7 +101821,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-108f1b0a1495d6f6",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "rejected"
+      }
     },
     {
       "id": "international-2027-01-10-8741ac25b5",
@@ -102302,7 +102099,7 @@
     },
     {
       "id": "moscow-2027-01-10-d15aba8803",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-10",
@@ -102330,10 +102127,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": "2026-12-30",
+      "editor_note": ""
     },
     {
       "id": "spb-2027-01-10-75d0c97b24",
@@ -102376,7 +102176,7 @@
     },
     {
       "id": "moscow-2027-01-11-a23f1a793b",
-      "status": "new",
+      "status": "rejected",
       "kind": "exhibition",
       "city": "moscow",
       "date": "2027-01-10",
@@ -102406,12 +102206,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "russia-2027-01-10-c72d7265f1",
@@ -102492,8 +102293,36 @@
       "reviewed_at": "2026-12-23"
     },
     {
-      "id": "moscow-2027-01-10-32f009caf2",
+      "id": "spb-2027-01-10-682baa3674",
       "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "title": "Лазерный каток в Брусницыне",
+      "venue": "Брусницын",
+      "address": "",
+      "price": 290,
+      "price_text": "290 ₽",
+      "registration": null,
+      "categories": [
+        "перформанс"
+      ],
+      "description": "",
+      "url": "https://brusnitsyn.spb.ru/icerink/#ticket",
+      "source": "Брусницын — культурный квартал",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2027-01-10-32f009caf2",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-10",
@@ -102521,12 +102350,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-10-dcfd92587f",
@@ -102670,6 +102500,62 @@
       },
       "telegram_include": false,
       "instagram_include": false
+    },
+    {
+      "id": "moscow-2027-01-10-412323e610",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Большая арка: кинопоказ",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "«Особый взгляд» Каннского кинофестиваля, «Люмьер» и «Сезар»: Клас Банг и Ксавье Долан в архитектурной драме о творческих амбициях и политических играх",
+      "url": "https://www.jewish-museum.ru/events/bolshaya-arka-kinopokaz/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2027-01-10-fab8504f58",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Многоликий Китай – кино Гонконга и Тайваня",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "программа"
+      ],
+      "description": "",
+      "url": "https://www.jewish-museum.ru/events/mnogolikiy-kitay-kino-gonkonga-i-tayvanya-/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "status": "approved",
@@ -103225,7 +103111,7 @@
     },
     {
       "id": "spb-2027-01-12-e79efb86cb",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-12",
@@ -103253,10 +103139,12 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "manual-weekly-talks-tg-rublev",
@@ -103427,7 +103315,7 @@
     },
     {
       "id": "moscow-2027-01-13-c9c133ce97",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-13",
@@ -103454,12 +103342,13 @@
       "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-13-19415a148f",
@@ -103790,7 +103679,7 @@
     },
     {
       "id": "moscow-2027-01-14-38ff5b71c2",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-14",
@@ -103819,12 +103708,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-14-eebb063dbc",
@@ -103925,7 +103815,7 @@
     },
     {
       "id": "moscow-2027-01-14-98f4534d25",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-14",
@@ -103953,16 +103843,17 @@
       "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "spb-2027-01-14-5741bbd7f4",
-      "status": "check",
+      "status": "rejected",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-14",
@@ -103991,11 +103882,12 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-14-ceca5c9467",
@@ -104038,7 +103930,7 @@
     },
     {
       "id": "spb-2027-01-14-33fff8bc30",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-14",
@@ -104067,11 +103959,12 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "spb-2027-01-14-e3fd81c1b8",
@@ -104150,7 +104043,7 @@
     },
     {
       "id": "moscow-2027-01-14-758e90e8a7",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-14",
@@ -104177,12 +104070,13 @@
       "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-14-9552b3fa9e",
@@ -104619,7 +104513,7 @@
     },
     {
       "id": "spb-2027-01-15-7b76a7186f",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-15",
@@ -104647,16 +104541,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-15-04d29b4b7b",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-15",
@@ -104682,16 +104577,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "title": "Открытие выставки «Сочетаемости»",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-15",
       "time": "18:30–21:00",
       "venue": "Арт-кластер Тыртышникова",
@@ -104725,7 +104621,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-6facc0576ab2dde6",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "spb-2027-01-15-038da420d1",
@@ -104931,7 +104830,7 @@
     },
     {
       "title": "Artist in Residence Summer 2027 — Neuer Kunstverein Wuppertal",
-      "status": "check",
+      "status": "rejected",
       "date": "2027-01-15",
       "time": "23:59 CET",
       "venue": "Neuer Kunstverein Wuppertal",
@@ -104965,7 +104864,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-917cc189866ac4f5",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "rejected"
+      }
     },
     {
       "id": "moscow-2027-01-16-d609eeef80",
@@ -105029,7 +104931,7 @@
     },
     {
       "title": "Рисование на свободную тему",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-16",
       "time": "12:10–14:30",
       "venue": "Библиотека книжной графики",
@@ -105065,7 +104967,8 @@
       "ticket_required": false,
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       }
     },
     {
@@ -105244,7 +105147,7 @@
     },
     {
       "id": "spb-2027-01-16-ab9b96f1c0",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-16",
@@ -105273,11 +105176,12 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "international-2027-01-17-5ea67f5e11",
@@ -105794,7 +105698,7 @@
     },
     {
       "title": "«Картинки» — сессия быстрых зарисовок",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-17",
       "time": "15:00–17:00",
       "venue": "Читай-клуб Лермонтовки, Vokzal 1853",
@@ -105827,11 +105731,14 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-ebe1f756e72f14fb",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "spb-2027-01-17-749f97d808",
-      "status": "check",
+      "status": "rejected",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-17",
@@ -105860,15 +105767,16 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "title": "Северные сказки глазами российских художников — вернисаж",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-17",
       "time": "16:00–17:00",
       "venue": "Библиотека иностранной литературы, 2-й этаж, детский зал",
@@ -105902,11 +105810,14 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-065c7c4b0947cf8e",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "title": "Наброски «Фэшн-скетч»",
-      "status": "check",
+      "status": "rejected",
       "date": "2027-01-17",
       "time": "16:00–18:00",
       "venue": "Oldich Art & Sculpture",
@@ -105942,12 +105853,13 @@
       "availability_evidence": "",
       "ticket_required": false,
       "editor_overrides": {
-        "registration": false
+        "registration": false,
+        "status": "rejected"
       }
     },
     {
       "id": "moscow-2027-01-17-8755d01301",
-      "status": "check",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-17",
@@ -105975,16 +105887,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "telegram-open-call-6125c50ba874b226",
-      "status": "check",
+      "status": "approved",
       "kind": "open_call",
       "city": "international",
       "date": "2027-01-18",
@@ -106013,11 +105926,14 @@
       "review_reason": "telegram_manual_discovery",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "discovered_at": "2026-12-28",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-30",
       "availability_evidence": "",
       "ticket_required": false,
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "moscow-2027-01-18-9f703f36f1",
@@ -106181,7 +106097,7 @@
     },
     {
       "title": "«Письмо к Э.А.» — художественная резиденция Пушкинского музея",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-18",
       "time": "23:59 МСК",
       "venue": "Мастерская Эдуарда Штейнберга",
@@ -106215,11 +106131,14 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-250408d00f9e3b9e",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "title": "Calabria Movie Film Festival — конкурс официального плаката",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-18",
       "time": "23:59 по времени Италии",
       "venue": "Онлайн",
@@ -106254,7 +106173,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-6861af8217d2e4ef",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "international-2027-01-19-4d15b95664",
@@ -106465,7 +106387,7 @@
     },
     {
       "id": "moscow-2027-01-20-a326a11dfc",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-20",
@@ -106491,10 +106413,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": "2026-12-30",
+      "editor_note": ""
     },
     {
       "id": "moscow-2027-01-20-499119a24d",
@@ -106528,7 +106453,7 @@
     },
     {
       "title": "«Официоз. Границы полезного» — лекция Светланы Ершовой",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-20",
       "time": "19:00",
       "venue": "Санкт-Петербургский Центр книги и графики",
@@ -106564,7 +106489,8 @@
       "availability_evidence": "",
       "ticket_required": false,
       "editor_overrides": {
-        "registration": false
+        "registration": false,
+        "status": "approved"
       }
     },
     {
@@ -106751,7 +106677,7 @@
     },
     {
       "id": "moscow-2027-01-20-55e1b005de",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-20",
@@ -106776,12 +106702,13 @@
       "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "manual-weekly-talks-pr-avant",
@@ -107093,7 +107020,7 @@
     },
     {
       "id": "moscow-2027-01-21-c3c2e300c7",
-      "status": "check",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-21",
@@ -107121,12 +107048,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "international-2027-01-22-7314bc54e9",
@@ -107445,7 +107373,7 @@
     },
     {
       "id": "moscow-2027-01-23-394eff45a5",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-23",
@@ -107473,16 +107401,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "title": "Скетчинг. Наброски в экспозиции",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-23",
       "time": "17:30–19:00",
       "venue": "Музей русского импрессионизма",
@@ -107518,7 +107447,8 @@
       "availability_evidence": "",
       "ticket_required": true,
       "editor_overrides": {
-        "registration": false
+        "registration": false,
+        "status": "approved"
       }
     },
     {
@@ -107561,7 +107491,7 @@
     },
     {
       "id": "moscow-2027-01-23-710d15bd93",
-      "status": "check",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-23",
@@ -107589,12 +107519,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "international-2027-01-24-14286d9491",
@@ -107784,7 +107715,7 @@
     },
     {
       "id": "spb-2027-01-24-9571ee4510",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-01-24",
@@ -107810,10 +107741,12 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "manual-weekly-talks-tg-moscow",
@@ -107855,7 +107788,7 @@
     },
     {
       "id": "moscow-2027-01-24-1908511e8f",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-24",
@@ -107873,7 +107806,7 @@
       "url": "http://www.tretyakovgallery.ru/events/o/lektsiya-moskva-v-russkoy-zhivopisi-xix-veka-01-2027/",
       "source": "Третьяковская галерея — лекции",
       "checked_at": "",
-      "review_reason": "possible_duplicate",
+      "review_reason": "",
       "discovered_at": "2026-12-29",
       "price_type": "paid",
       "availability_evidence": "",
@@ -107883,12 +107816,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "spb-2027-01-24-ee573aa1de",
@@ -107922,7 +107856,7 @@
     },
     {
       "id": "moscow-2027-01-24-2807e15c6b",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-24",
@@ -107950,16 +107884,17 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "title": "«Графика — любовь моя» — встреча с Латифом Казбековым",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-24",
       "time": "16:00–17:30",
       "venue": "Центр искусств и технологий Русского музея, Западный павильон Михайловского замка",
@@ -107995,7 +107930,8 @@
       "availability_evidence": "",
       "ticket_required": false,
       "editor_overrides": {
-        "registration": false
+        "registration": false,
+        "status": "approved"
       }
     },
     {
@@ -108299,7 +108235,7 @@
     },
     {
       "id": "moscow-2027-01-26-756832bcf8",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-26",
@@ -108326,16 +108262,17 @@
       "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-26-d7632cfbb8",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-26",
@@ -108364,12 +108301,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "international-2027-01-27-1de2845e0f",
@@ -108607,7 +108545,7 @@
     },
     {
       "title": "Иллюстрация. Коллажная среда",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-27",
       "time": "19:00–20:00",
       "venue": "Маяковка. Молодёжная библиотека",
@@ -108642,7 +108580,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-48834da48b180ea0",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "kind": "event",
@@ -108978,7 +108919,7 @@
     },
     {
       "id": "moscow-2027-01-29-9281b2bdba",
-      "status": "check",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-01-29",
@@ -109006,12 +108947,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-01-29-f0cfeed6f6",
@@ -109296,7 +109238,7 @@
     },
     {
       "title": "grid next 2027 — Emerging Artists Showcase",
-      "status": "check",
+      "status": "rejected",
       "date": "2027-01-31",
       "time": "",
       "venue": "biscuit gallery",
@@ -109330,11 +109272,14 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-c2ab42d3a32a6309",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "rejected"
+      }
     },
     {
       "title": "«Искусство болеть» — мейл-арт проект музея Свияжска",
-      "status": "check",
+      "status": "approved",
       "date": "2027-01-31",
       "time": "",
       "venue": "Музей-заповедник «Остров-град Свияжск»",
@@ -109369,7 +109314,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-c919e055e9ff171c",
       "availability_evidence": "",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "russia-2027-01-31-ab3b3143b1",
@@ -109822,7 +109770,7 @@
     },
     {
       "title": "Книжная иллюстрация акварелью",
-      "status": "check",
+      "status": "rejected",
       "date": "2027-01-31",
       "time": "16:00–17:30",
       "venue": "Библиотека № 146",
@@ -109858,7 +109806,8 @@
       "availability_evidence": "",
       "ticket_required": false,
       "editor_overrides": {
-        "registration": false
+        "registration": false,
+        "status": "rejected"
       }
     },
     {
@@ -110516,7 +110465,7 @@
     },
     {
       "title": "REPLAY — 15-я Международная биеннале графики в Познани",
-      "status": "check",
+      "status": "approved",
       "date": "2027-02-05",
       "time": "",
       "venue": "Galeria Miejska Arsenał",
@@ -110550,7 +110499,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-859c17e16bbe1f76",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "spb-2027-02-05-05d514db04",
@@ -110894,7 +110846,7 @@
     },
     {
       "id": "spb-2027-02-07-e7e58ef820",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-02-07",
@@ -110923,15 +110875,16 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-02-07-43b608bd34",
-      "status": "new",
+      "status": "approved",
       "kind": "event",
       "city": "moscow",
       "date": "2027-02-07",
@@ -110959,12 +110912,13 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-02-07-9552b3fa9e",
@@ -111172,7 +111126,7 @@
     },
     {
       "id": "spb-2027-02-10-b78a2c6fc1",
-      "status": "check",
+      "status": "approved",
       "kind": "event",
       "city": "spb",
       "date": "2027-02-10",
@@ -111201,11 +111155,12 @@
       "editor_overrides": {
         "registration": false,
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       },
       "telegram_include": false,
       "instagram_include": false,
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-02-10-586abd2c92",
@@ -111269,7 +111224,7 @@
     },
     {
       "id": "moscow-2027-02-10-a92637388d",
-      "status": "new",
+      "status": "rejected",
       "kind": "event",
       "city": "moscow",
       "date": "2027-02-10",
@@ -111296,12 +111251,13 @@
       "availability_checked_at": "",
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "rejected"
       },
       "telegram_include": false,
       "instagram_include": false,
       "editor_note": "",
-      "reviewed_at": ""
+      "reviewed_at": "2026-12-30"
     },
     {
       "id": "moscow-2027-02-10-d087afd6f4",
@@ -111467,6 +111423,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-02-13-0b5892a534",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-02-13",
+      "time": "14:30",
+      "title": "Разговорный клуб на французском языке «Coucou, chouchou»",
+      "venue": "Библиотека им. Н. А. Некрасова",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "встреча"
+      ],
+      "description": "На встречах клуба можно поговорить и разговориться на французском языке в дружеской атмосфере, познакомиться с франкофонами и влиться в сообщество любителей французского языка. Комфортнее всего будет участникам, чей уровень владения языком А2–В1, но будем рады видеть всех желающих попробовать свои силы в французском. Пожалуйста, не забудьте зарегистрироваться.",
+      "url": "https://nekrasovka.ru/afisha/13-02-2027/9297",
+      "source": "Библиотека им. Н. А. Некрасова",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "title": "Apila Primera Impresión 2027 — конкурс дебютной иллюстрированной книги",
       "status": "approved",
       "date": "2027-02-14",
@@ -111581,7 +111565,7 @@
     },
     {
       "title": "Lucca Junior — премия книжной иллюстрации Livio Sossi 2027",
-      "status": "check",
+      "status": "approved",
       "date": "2027-02-15",
       "time": "23:59 по времени Италии",
       "venue": "Онлайн",
@@ -111616,7 +111600,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-b197488ac28d7507",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "international-2027-02-16-d1c8acf662",
@@ -111721,7 +111708,7 @@
     },
     {
       "title": "Красное смещение",
-      "status": "check",
+      "status": "approved",
       "date": "2027-02-19",
       "time": "",
       "venue": "Гоголь Арт, Большой зал",
@@ -111760,7 +111747,8 @@
       "ticket_required": false,
       "editor_overrides": {
         "telegram_include": false,
-        "instagram_include": false
+        "instagram_include": false,
+        "status": "approved"
       }
     },
     {
@@ -111804,7 +111792,7 @@
     },
     {
       "title": "CHILEMONOS 2027 — международный конкурс анимации",
-      "status": "check",
+      "status": "approved",
       "date": "2027-02-26",
       "time": "23:59 по времени Чили (UTC−3)",
       "venue": "Онлайн",
@@ -111838,7 +111826,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-579a4331ddaf8ea6",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "international-2027-02-28-c5e9fdb093",
@@ -111955,7 +111946,7 @@
     },
     {
       "title": "Plot 01 — The Invisible Plot",
-      "status": "check",
+      "status": "approved",
       "date": "2027-02-28",
       "time": "",
       "venue": "Онлайн",
@@ -111989,11 +111980,14 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-bf24eae5a3a4a2ef",
       "availability_evidence": "",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "status": "approved"
+      }
     },
     {
       "id": "telegram-open-call-9bcc2c519b813fd1",
-      "status": "check",
+      "status": "rejected",
       "kind": "open_call",
       "city": "international",
       "date": "2027-02-28",
@@ -112021,11 +112015,14 @@
       "review_reason": "telegram_manual_discovery",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "discovered_at": "2026-12-28",
-      "reviewed_at": "",
+      "reviewed_at": "2026-12-30",
       "availability_evidence": "",
       "ticket_required": false,
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_overrides": {
+        "status": "rejected"
+      }
     },
     {
       "kind": "open_call",
@@ -112048,7 +112045,7 @@
       "url": "https://2x2tv.ru/aanimation2x2/",
       "source": "Телеканал 2х2",
       "id": "manual-weekly-ai-ebb1192806e60a8a",
-      "status": "check",
+      "status": "approved",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "review_reason": "ai_discovery",
       "checked_at": "2026-12-29",
@@ -112056,7 +112053,13 @@
       "reviewed_at": "",
       "availability_checked_at": "2026-12-29",
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_overrides": {
+        "status": "approved"
+      },
+      "audience_text": "Конкурс авторской анимации «ААнимация 2х2» — конкурс | Эверт Перейти к содержимому Эверт Афиша Журнал Конкурсы Эверт Конкурсы Конкурс авторской анимации «ААнимация 2х2» конкурс Конкурс авторской анимации «ААнимация 2х2» Приём заявок до 28 февраля 2027 ↓ Телеканал 2х2 принимает авторскую анимацию в разных техниках и жанрах. О конкурсе Кто может участвовать Телеканал 2х2 принимает авторскую анимацию от граждан России от 16 лет. Тема и техника свободные. Можно подать новую работу или фильм, который уже показывали на фестивале или публиковали в интернете. Номинации разделены по хронометражу — меньше 60 секунд и от 60 секунд. Призы, показы и права В категории от минуты призы составляют 100 000, 50 000 и 30 000 ₽, в короткой — 50 000, 30 000 и 20 000 ₽. Работы финалистов покажут в эфире. Автор сохраняет права на фильм и предоставляет телеканалу безвозмездную неисключительную лицензию на пять лет. Что подготовить Для подачи подготовьте видео в MP4 с кодеком H.264. Убедитесь, что у вас есть права на музыку и другие материалы. Анкета и правила размещены на странице телеканала. Для кого аниматоры Как подать заявку Приём заявок до 28 февраля 2027 Перейти к конкурсу → Все конкурсы Афиша на почту Раз в неделю, без спама. Сайт Email Подписаться Согласен на обработку персональных данных и получение писем. Эверт Афиша, карта и журнал современного искусства. О проекте Институции Художники и кураторы Контакты Политика конфиденциальности",
+      "availability_evidence": "",
+      "ticket_required": false
     },
     {
       "id": "russia-2027-02-28-3e67064d7a",
@@ -112325,13 +112328,7 @@
       "checked_at": "2026-12-26",
       "discovered_at": "2026-12-26",
       "reviewed_at": "",
-      "availability_checked_at": "2026-12-26",
-      "editor_overrides": {
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false
+      "availability_checked_at": "2026-12-26"
     }
   ]
 }

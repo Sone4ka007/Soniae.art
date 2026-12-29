@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39252,7 +39252,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39278,7 +39278,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41930,7 +41930,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41957,7 +41957,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50342,7 +50342,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50359,7 +50359,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -96437,6 +96439,34 @@
       "reviewed_at": "2026-12-04"
     },
     {
+      "id": "spb-2026-12-29-4e52de86de",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "В новогодние каникулы Музей Арктики и Антарктики отметит юбилей",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
+      "url": "https://spbcult.ru/news/anonsy/v-novogodnie-kanikuly-muzey-arktiki-i-antarktiki-otmetit-yubiley/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-29-5995f84169",
       "status": "new",
       "kind": "event",
@@ -96476,11 +96506,11 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "мастер-класс"
       ],
-      "description": "Фотографии предоставлены пресс-службой Государственного музея истории Санкт-Петербурга. Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами!",
+      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
       "url": "https://spbcult.ru/news/anonsy/detskaya-vystavka-rozhdestvo-v-peterburge-otkrylas-v-petropavlovke/",
       "source": "Петербургский дневник культуры — анонсы",
       "checked_at": "",
@@ -96490,7 +96520,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-29-97567d3081",
@@ -96516,6 +96555,36 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-29-3cb7cd9b82",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "Зоопарк рассыплет «Новогодние конфетти»",
+      "venue": "",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами! Также вы можете отправить статью в социальной сети или мессенджере Если у вас есть чем поделиться с нашими читателями, вы можете предложить свою статью.",
+      "url": "https://spbcult.ru/news/anonsy/zoopark-rassypet-novogodnie-konfetti/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
       "availability_checked_at": ""
     },
     {
@@ -96530,7 +96599,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "мастер-класс"
       ],
@@ -96544,7 +96613,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-2d4f0e5edc",
@@ -96687,7 +96765,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-29-41fede704d",
@@ -96701,7 +96781,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "мастер-класс"
       ],
@@ -96715,7 +96795,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-c40e7952b7",
@@ -97020,7 +97109,7 @@
       "address": "",
       "price": 1500,
       "price_text": "1500 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -97034,7 +97123,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-163c77890d",
@@ -97516,7 +97614,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2026-12-30-8b565ea911",
@@ -97872,7 +97972,7 @@
       "address": "",
       "price": 750,
       "price_text": "750 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "наброски"
       ],
@@ -97886,7 +97986,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-30-38ff5b71c2",
@@ -98257,7 +98366,7 @@
       "address": "",
       "price": 220000,
       "price_text": "220000 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [],
       "description": "",
       "url": "https://spb.designschool.ru/feed/",
@@ -98269,7 +98378,16 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "Опен-колл «12 историй из детства» — третий сезон",
@@ -98671,7 +98789,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "Animayo 2027 — международный конкурс плаката",
@@ -101344,6 +101464,34 @@
       "reviewed_at": "2026-12-04"
     },
     {
+      "id": "moscow-2027-01-09-1a071a4ef1",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-09",
+      "time": "",
+      "title": "Сады забвения: когда время становится искусством",
+      "venue": "Фонд Ruarts",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "9 января в 16:00 в Фонде Ruarts состоится лекция Елены Цихон «Сады забвения: когда время становится искусством». Лекция посвящена исследованию категории времени в искусстве — от философии парков романтизма до поэтики ленинградского авангарда к современной визуальной практике.",
+      "url": "https://ruarts.foundation/ru/events/lecture/138",
+      "source": "Фонд Ruarts — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "title": "FIO 2027 — международный конкурс иллюстрации птиц",
       "status": "approved",
       "date": "2027-01-09",
@@ -101489,6 +101637,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2027-01-09-75c1cd4008",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-09",
+      "time": "12:00",
+      "title": "Экскурсия по Новой Голландии: знакомство с островом",
+      "venue": "Новая Голландия",
+      "address": "",
+      "price": 700,
+      "price_text": "700 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "За триста лет остров Новая Голландия успел побыть болотистой окраиной, адмиралтейской слободой, складом корабельного леса, закрытой территорией Морского ведомства и даже научной лабораторией. Сегодня это не только городской парк, но и открытое культурное пространство, где выставки, лекции, спектакли и образовательные программы существуют внутри исторической среды.",
+      "url": "https://www.newhollandsp.ru/events/education/meet-new-holland/",
+      "source": "Новая Голландия — Сообщество и образование",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "manual-weekly-talks-svet-09",
@@ -101647,6 +101823,32 @@
       "reviewed_at": "2026-12-24"
     },
     {
+      "id": "spb-2027-01-09-bb6cce4861",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-09",
+      "time": "17:00",
+      "title": "Ловушки мозга",
+      "venue": "Библиотека Маяковского",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "Что если сказать вам, что реальность не реальна? Что мы воспринимаем мир не таким, какой он есть на самом деле. И виноват в этом наш головной мозг, который слишком ленив и боится нового? Между тем, практически всё сказанное — правда. С теми или иными оговорками и уточнениями. На январской лекции врача и научного журналиста Алексея Водовозова мы не только разберём наиболее известные примеры искажений восприятия, но и убедимся в ходе экспериментов на людях, что верить своим глазам и ушам можно только в самом крайнем случае.",
+      "url": "https://pl.spb.ru/events/detail.php?ELEMENT_ID=eaf8fba906cd98034c5d58eff966f535",
+      "source": "Библиотека Маяковского — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2027-01-09-bc64e1fad4",
       "status": "new",
       "kind": "event",
@@ -101672,7 +101874,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-09-4a2f5d3b31",
@@ -101738,7 +101942,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-10-4eb0e92397",
@@ -102090,6 +102296,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-01-10-d15aba8803",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-10",
+      "time": "",
+      "title": "Авторская экскурсия и артист-ток",
+      "venue": "Фонд Ruarts",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "10 января в 18:00 в Фонде Ruarts состоится экскурсия и артист-ток с художницей выставки «Процессы выздоровления» Настей Криулиной. «Процессы выздоровления» — это проект о человеческой хрупкости, опыте изоляции и поиске внутренней опоры.",
+      "url": "https://ruarts.foundation/ru/events/meeting/139",
+      "source": "Фонд Ruarts — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2027-01-10-75d0c97b24",
       "status": "approved",
       "kind": "exhibition",
@@ -102257,7 +102491,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -102271,7 +102505,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-10-dcfd92587f",
@@ -106209,6 +106452,32 @@
       "availability_checked_at": ""
     },
     {
+      "id": "moscow-2027-01-20-a326a11dfc",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-20",
+      "time": "16:00",
+      "title": "Лев Бакст и семья Третьяковых",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "Мероприятие в рамках выставки «Лев Бакст». Продолжительность – 90 минут. Место проведения – Конференц-зал Инженерного корпуса (Лаврушинский переулок, д. 12).",
+      "url": "https://www.tretyakovgallery.ru/events/o/lev-bakst-i-semya-tretyakovykh/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2027-01-20-499119a24d",
       "status": "new",
       "kind": "event",
@@ -107577,7 +107846,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -107591,7 +107860,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-24-ee573aa1de",
@@ -107635,7 +107913,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -107649,7 +107927,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "«Графика — любовь моя» — встреча с Латифом Казбековым",
@@ -108682,7 +108969,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -108696,7 +108983,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-29-f0cfeed6f6",
@@ -110626,7 +110922,7 @@
       "address": "",
       "price": null,
       "price_text": "",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -110640,7 +110936,16 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_overrides": {
+        "registration": false,
+        "telegram_include": false,
+        "instagram_include": false
+      },
+      "telegram_include": false,
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-07-9552b3fa9e",

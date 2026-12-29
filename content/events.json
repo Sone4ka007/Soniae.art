@@ -652,7 +652,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1384,7 +1384,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39252,7 +39252,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39278,7 +39278,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -41930,7 +41930,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -41957,7 +41957,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50342,7 +50342,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50359,7 +50359,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52629,14 +52629,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56222,7 +56224,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58137,7 +58139,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -71244,7 +71246,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-11-24-a81010b7e9",
@@ -96458,6 +96462,90 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-29-e8b5ab04e0",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "Дети представили свой взгляд на Рождество и Новый год в Петропавловке",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Фотографии предоставлены пресс-службой Государственного музея истории Санкт-Петербурга. Спасибо, что оставляете обратную связь! После проверки мы опубликуем ваш комментарий Спасибо, что делитесь нашими материалами!",
+      "url": "https://spbcult.ru/news/anonsy/detskaya-vystavka-rozhdestvo-v-peterburge-otkrylas-v-petropavlovke/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-29-97567d3081",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "Дни открытых дверей в Санкт-Петербургской академии художеств",
+      "venue": "Санкт-Петербургская академия художеств имени Ильи Репина",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://www.artsacademy.ru/additionally/news/2039/",
+      "source": "Академия художеств имени Репина — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-29-28442e77e5",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "Мировые пингвины / ПЕРФОРМАНС И МАСТЕР-КЛАСС",
+      "venue": "Музей AZ",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Семейный перформанс и мастер-класс с художниками Мариной Беловой и Алексеем Политовым. В Арктике можно встретить белого медведя, северного оленя, моржа, кита и даже снежного барана. Но есть один, на наш взгляд, существенный недостаток — в Арктике нет пингвинов!",
+      "url": "https://museum-az.com/event/mirovye-pingviny-05-01/",
+      "source": "Музей AZ — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
       "availability_checked_at": ""
     },
     {
@@ -96482,6 +96570,34 @@
       "checked_at": "",
       "review_reason": "excluded_tour_mediation",
       "discovered_at": "2026-12-08",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-29-39e247098d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "Наши события",
+      "venue": "Международная школа дизайна — Петербург",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Международная Школа Дизайна (Санкт-Петербург) поздравляет студентов, выпускников, преподавателей, партнёров и всех, кто увлечён дизайном, с наступающим Новым годом! Пусть 2027 год станет временем смелых идей, профессиональных открытий, интересных проектов и творческих достижений.",
+      "url": "https://spb.designschool.ru/category/lifeschool/",
+      "source": "Международная школа дизайна — Петербург",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-29",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -96545,7 +96661,63 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-29-7f60282907",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "Президентская библиотека рассказывает об истории празднования Нового года",
+      "venue": "",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "Совсем скоро в каждый дом придёт самый желанный и долгожданный праздник — Новый год, история которого началась ещё в Древней Руси. Об этом рассказывают материалы коллекции « Новый год и Рождество в России » на портале Президентской библиотеки.",
+      "url": "https://spbcult.ru/news/anonsy/prezidentskaya-biblioteka-rasskazala-ob-istorii-prazdnovaniya-novogo-goda/",
+      "source": "Петербургский дневник культуры — анонсы",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "spb-2026-12-29-41fede704d",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "С Новым 2027 годом! Время вдохновения и новых возможностей",
+      "venue": "Международная школа дизайна — Петербург",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "мастер-класс"
+      ],
+      "description": "Международная Школа Дизайна (Санкт-Петербург) поздравляет студентов, выпускников, преподавателей, партнёров и всех, кто увлечён дизайном, с наступающим Новым годом! Пусть 2027 год станет временем смелых идей, профессиональных открытий, интересных проектов и творческих достижений.",
+      "url": "https://spb.designschool.ru/2026/12/29/s-novym-2027-godom-vremya-vdoxnoveniya-i-novyx-vozmozhnostej/",
+      "source": "Международная школа дизайна — Петербург",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2026-12-29-c40e7952b7",
@@ -96573,7 +96745,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-fefbfbd35d",
@@ -96601,7 +96775,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-e36a8aafac-1030",
@@ -96636,7 +96812,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-29-91c3c05e64",
@@ -96826,6 +97004,62 @@
       "checked_at": "",
       "review_reason": "excluded_tour_mediation",
       "discovered_at": "2026-12-16",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-29-9e1b4e9cb9",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "15:00",
+      "title": "Как найти Вифлеем / Музыкальный кукольный спектакль",
+      "venue": "Музей AZ",
+      "address": "",
+      "price": 1500,
+      "price_text": "1500 ₽",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "4 января в Музее AZ выступит творческое объединение «Таратумб» — лауреат Российской национальной театральной премии «Золотая Маска». Как добраться до Вифлеема с Патриарших прудов? И можно ли встретить волхвов на улицах Москвы?",
+      "url": "https://museum-az.com/event/kak-nayti-vifleem-muzykalnyy-kukolnyy-teatr-/",
+      "source": "Музей AZ — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2026-12-29-163c77890d",
+      "status": "rejected",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-29",
+      "time": "17:00",
+      "title": "Анатолий Зверев: экскурсия с хранителем Александрой Волковой",
+      "venue": "Музей AZ",
+      "address": "",
+      "price": 800,
+      "price_text": "800 ₽",
+      "registration": null,
+      "categories": [
+        "экскурсия"
+      ],
+      "description": "Вместе с хранителем Александрой Волковой вы сможете заглянуть в закрытую для посетителей часть хранения на третьем этаже Музея AZ. На экскурсии вы увидите шедевры Анатолия Зверева, в том числе произведения, ранее не представленные публике, и узнаете интересные подробности о жизни и творчестве художника.",
+      "url": "https://museum-az.com/event/anatoliy-zverev-ekskursiya-s-khranitelem-aleksandroy-volkovoy-05-01/",
+      "source": "Музей AZ — выставки и события",
+      "checked_at": "",
+      "review_reason": "excluded_tour_mediation",
+      "discovered_at": "2026-12-29",
       "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
@@ -97261,6 +97495,32 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2026-12-30-f6f753c9a6",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "Название требует проверки",
+      "venue": "Открытая гостиная",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://t.me/open_living/3293",
+      "source": "Открытая гостиная — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source, invalid_title_from_description",
+      "discovered_at": "2026-12-29",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-30-8b565ea911",
       "status": "rejected",
       "kind": "exhibition",
@@ -97603,6 +97863,34 @@
       "reviewed_at": "2026-12-23"
     },
     {
+      "id": "moscow-2026-12-30-e36a8aafac-1030",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "title": "Наброски — Простая школа",
+      "venue": "Простая школа",
+      "address": "",
+      "price": 750,
+      "price_text": "750 ₽",
+      "registration": null,
+      "categories": [
+        "наброски"
+      ],
+      "description": "Наброски в среду, 30 декабря, с 10:30 до 13:00 Позирует Варя • Мастерская открыта в 10:00. Модель на подиуме в 10:30 • Хронометраж Первый час — 15 15 15 Второй час — 20 20 Третий час — 45 • Цена — 750₽ • Вопросы ведущей Анастасии Прокофьевой на anastas.prokofyeva@prostaya.ru • Адрес БЦ «Сытин», Пятницкая 71/5 стр. 2, офис 503, Простая школа. Вход со 2-го Монетчиковского, 5 этаж, по коридору налево. ❗ Возьмите с собой паспорт или водительские права для проходной. 👉 Всё про практики → praktiki.prostaya.ru В мастерской переобуваемся в тапочки или одноразовые носки. Кто хочет — возьмите свою сменку, только заберите её с собой. Илл.: Марино Марини #пш_наброски",
+      "url": "https://t.me/prostaya_praktiki/2250",
+      "source": "Простая школа — анонсы практик",
+      "checked_at": "",
+      "review_reason": "sketch_post_verify_date_time",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2026-12-30-38ff5b71c2",
       "status": "rejected",
       "kind": "event",
@@ -97812,13 +98100,13 @@
       "title": "Клуб игры в Го",
       "venue": "Библиотека им. Н. А. Некрасова",
       "address": "",
-      "price": 0,
+      "price": null,
       "price_text": "Бесплатно",
       "registration": true,
       "categories": [
         "игра"
       ],
-      "description": "Го — логическая игра с глубоким стратегическим анализом, сочетающая в себе элементы искусства и философии. Её история уходит корнями в прошлые тысячелетия. Возможно, это первая стратегическая игра в истории человечества.",
+      "description": "Просим прощение за возможные неудобства. Го — логическая игра с глубоким стратегическим анализом, сочетающая в себе элементы искусства и философии. Её история уходит корнями в прошлые тысячелетия.",
       "url": "https://nekrasovka.ru/afisha/30-12-2026/9150",
       "source": "Библиотека им. Н. А. Некрасова",
       "checked_at": "",
@@ -97958,6 +98246,32 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2026-12-31-1c5dfaa55c",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "Международная Школа Дизайна в Санкт-Петербурге",
+      "venue": "Международная школа дизайна — Петербург",
+      "address": "",
+      "price": 220000,
+      "price_text": "220000 ₽",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://spb.designschool.ru/feed/",
+      "source": "Международная школа дизайна — Петербург",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "title": "Опен-колл «12 историй из детства» — третий сезон",
@@ -99049,7 +99363,7 @@
       "discovered_at": "2026-12-05",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -99107,7 +99421,7 @@
       "discovered_at": "2026-12-23",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -99176,7 +99490,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-04-5d1790a5a5",
@@ -99278,7 +99594,7 @@
       "discovered_at": "2026-12-23",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -99609,7 +99925,7 @@
       "discovered_at": "2026-12-24",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": ""
     },
@@ -99771,7 +100087,7 @@
       "discovered_at": "2026-12-24",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -99869,7 +100185,7 @@
       "discovered_at": "2026-12-25",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100166,7 +100482,7 @@
       "discovered_at": "2026-12-24",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100260,7 +100576,7 @@
       "discovered_at": "2026-12-26",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100391,6 +100707,44 @@
       "reviewed_at": ""
     },
     {
+      "title": "Тираж: 1 экз. — коллажный мастер-класс",
+      "status": "check",
+      "date": "2027-01-06",
+      "time": "15:30–16:30",
+      "venue": "Библиотечный центр общения «Современник»",
+      "city": "spb",
+      "kind": "event",
+      "categories": [
+        "зины",
+        "коллаж",
+        "мастер-класс"
+      ],
+      "description": "Практикум 16+ по созданию зина из фотографий, записей и памятных мелочей. Регистрация закрыта.",
+      "url": "https://sovremennik-events.timepad.ru/event/4331582/",
+      "source": "Библиотечный центр общения «Современник»",
+      "address": "Заневский просп., 28",
+      "price_type": "free",
+      "price_text": "Бесплатно по регистрации",
+      "registration": true,
+      "availability": "unknown",
+      "availability_checked_at": "2026-12-29",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-29",
+      "reviewed_at": "",
+      "price": 0,
+      "checked_at": "2026-12-29",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-f9f72ab7780ad106",
+      "availability_evidence": "На странице организатора Timepad регистрация закрыта. Причина закрытия и наличие свободных мест не указаны.",
+      "ticket_required": false
+    },
+    {
       "id": "moscow-2027-01-06-90c0efe092",
       "status": "new",
       "kind": "event",
@@ -100414,7 +100768,7 @@
       "discovered_at": "2026-12-26",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100514,7 +100868,7 @@
       "discovered_at": "2026-12-28",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100640,7 +100994,7 @@
       "discovered_at": "2026-12-28",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100670,7 +101024,7 @@
       "discovered_at": "2026-12-28",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -100728,7 +101082,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-08-9487e13ac2",
@@ -100756,7 +101112,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-08-1ff954f111",
@@ -101291,6 +101649,34 @@
       "reviewed_at": "2026-12-24"
     },
     {
+      "id": "moscow-2027-01-09-bc64e1fad4",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "title": "План Ле Корбюзье: Буэнос-Айрес: кинопоказ",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "Урбанистическая утопия в Аргентине, которая так и осталась на чертежах",
+      "url": "https://www.jewish-museum.ru/events/plan-le-korbyuze-buenos-ayres-kinopokaz/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "moscow-2027-01-09-4a2f5d3b31",
       "status": "rejected",
       "kind": "event",
@@ -101327,6 +101713,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-23"
+    },
+    {
+      "id": "moscow-2027-01-09-6adc6a00bb",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-09",
+      "time": "20:30",
+      "title": "Сила утопии: Ле Корбюзье в Чандигархе: кинопоказ",
+      "venue": "Еврейский музей и центр толерантности",
+      "address": "",
+      "price": 600,
+      "price_text": "600 ₽",
+      "registration": null,
+      "categories": [
+        "кинопоказ"
+      ],
+      "description": "Город-сказка, город-мечта. Смотрим фильм про индийский эксперимент Ле Корбюзье по проектированию нового общества через архитектуру * билет на показ можно оформить только онлайн",
+      "url": "https://www.jewish-museum.ru/events/sila-utopii-le-korbyuze-v-chandigarkhe-kinopokaz/",
+      "source": "Еврейский музей и центр толерантности",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "international-2027-01-10-4eb0e92397",
@@ -101832,6 +102246,34 @@
       "instagram_include": false,
       "editor_note": "",
       "reviewed_at": "2026-12-23"
+    },
+    {
+      "id": "moscow-2027-01-10-32f009caf2",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-10",
+      "time": "13:00",
+      "title": "Лекция «Москва в произведениях художников XVIII - начала XIX веков»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №20 «Москва». 10 января 2027 — 18 апреля 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-moskva-v-proizvedeniyakh-khudozhnikov-xviii-nachala-xix-vekov-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-10-dcfd92587f",
@@ -103127,7 +103569,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-14-eebb063dbc",
@@ -103259,7 +103703,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-14-5741bbd7f4",
@@ -103951,7 +104397,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-15-04d29b4b7b",
@@ -104276,13 +104724,13 @@
       "title": "«Археология Кремля и его окрестностей». Лекция археолога Татьяны Пановой",
       "venue": "Библиотека им. Н. А. Некрасова",
       "address": "",
-      "price": 0,
+      "price": null,
       "price_text": "Бесплатно",
       "registration": true,
       "categories": [
         "лекция"
       ],
-      "description": "На лекции вы узнаете о древностях Московского Кремля, найденных на его территории в XV — начале XXI века. Наблюдения и раскопки археологов в крепости Москвы, начавшиеся в 1956 году, только эпизодически давали возможность проводить исследования культурного слоя по полной научной программе.",
+      "description": "Просим прощение за возможные неудобства. На лекции вы узнаете о древностях Московского Кремля, найденных на его территории в XV — начале XXI века. Наблюдения и раскопки археологов в крепости Москвы, начавшиеся в 1956 году, только эпизодически давали возможность проводить исследования культурного слоя по полной научной программе.",
       "url": "https://nekrasovka.ru/afisha/16-01-2027/9356",
       "source": "Библиотека им. Н. А. Некрасова",
       "checked_at": "",
@@ -104794,7 +105242,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-17-f7a3b9cf73",
@@ -105164,6 +105614,44 @@
       "reviewed_at": ""
     },
     {
+      "title": "Северные сказки глазами российских художников — вернисаж",
+      "status": "check",
+      "date": "2027-01-17",
+      "time": "16:00–17:00",
+      "venue": "Библиотека иностранной литературы, 2-й этаж, детский зал",
+      "city": "moscow",
+      "kind": "event",
+      "categories": [
+        "вернисаж",
+        "книжная графика",
+        "иллюстрация"
+      ],
+      "description": "Открытие с участием художниц и переводчиков. Покажут иллюстрации Дарьи Антоновой и Татьяны Балашовой к норвежским и датским народным сказкам из серии «НордБук» издательства «Городец». Срок работы экспозиции после вернисажа не указан.",
+      "url": "https://detilibfl.timepad.ru/event/4377762/",
+      "source": "Библиотека иностранной литературы и издательство «Городец»",
+      "address": "Николоямская ул., 1",
+      "price_type": "free",
+      "price_text": "Бесплатно по регистрации",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-29",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-29",
+      "reviewed_at": "",
+      "price": 0,
+      "checked_at": "2026-12-29",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-065c7c4b0947cf8e",
+      "availability_evidence": "",
+      "ticket_required": false
+    },
+    {
       "title": "Наброски «Фэшн-скетч»",
       "status": "check",
       "date": "2027-01-17",
@@ -105228,7 +105716,7 @@
       "discovered_at": "2026-12-28",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -105237,7 +105725,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "telegram-open-call-6125c50ba874b226",
@@ -105300,7 +105790,7 @@
       "discovered_at": "2026-12-27",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_note": "",
@@ -106339,7 +106829,7 @@
       "discovered_at": "2026-12-28",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -106348,7 +106838,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-22-7314bc54e9",
@@ -106805,7 +107297,7 @@
       "discovered_at": "2026-12-28",
       "price_type": "unknown",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -106814,7 +107306,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-01-24-14286d9491",
@@ -107074,6 +107568,34 @@
       "instagram_include": false
     },
     {
+      "id": "moscow-2027-01-24-1908511e8f",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-24",
+      "time": "13:00",
+      "title": "Лекция «Москва в русской живописи XIX века»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №20 «Москва». 10 января 2027 — 18 апреля 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "http://www.tretyakovgallery.ru/events/o/lektsiya-moskva-v-russkoy-zhivopisi-xix-veka-01-2027/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "possible_duplicate",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2027-01-24-ee573aa1de",
       "status": "new",
       "kind": "event",
@@ -107102,6 +107624,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2027-01-24-2807e15c6b",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-24",
+      "time": "15:00",
+      "title": "Лекция «Сильвестр Щедрин. Александр Иванов»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №21 «Мастера русского пейзажа». 10 января 2027 — 18 апреля 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-silvestr-shchedrin-aleksandr-ivanov-01-2027/",
+      "source": "Третьяковская галерея — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "title": "«Графика — любовь моя» — встреча с Латифом Казбековым",
@@ -107401,7 +107951,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-tg-miniature",
@@ -108119,6 +108671,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2027-01-29-9281b2bdba",
+      "status": "check",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "title": "Лекция «Дали и мода»",
+      "venue": "Музей «Дали и Пикассо»",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Гениальный провокатор и мастер сюрреализма Сальвадор Дали доказал, что мода может быть не менее дерзкой, чем живопись. На лекции поговорим о его сотрудничестве с кутюрье, превращении арт-объектов в предметы стиля и о том, где проходит грань между эпатажем и гениальностью. Будет ярко, неожиданно и очень красиво.",
+      "url": "https://iskusstvo.org/lektoriy-fonda-iskusstvo-naciy/lektsiya-dali-i-moda/",
+      "source": "Фонд «Искусство наций» — лекторий",
+      "checked_at": "",
+      "review_reason": "official_calendar_talk",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-29-f0cfeed6f6",
@@ -109829,7 +110409,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-02-06-b39a33035b",
@@ -110033,6 +110615,34 @@
       "telegram_include": false,
       "instagram_include": false,
       "reviewed_at": ""
+    },
+    {
+      "id": "moscow-2027-02-07-43b608bd34",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-02-07",
+      "time": "13:00",
+      "title": "Лекция «Москва Серебряного века»",
+      "venue": "Третьяковская галерея",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Лекция к абонементу №20 «Москва». 10 января 2027 — 18 апреля 2027 Лекция будет проходить в Лекционном зале Инженерного корпуса (Лаврушинский переулок, д. 12, вход с Малого Толмачёвского переулка) и в режиме реального времени на платформе МТС Линк в формате онлайн. Продолжительность лекции: 1 час 30 минут.",
+      "url": "https://www.tretyakovgallery.ru/events/o/lektsiya-moskva-serebryanogo-veka-/",
+      "source": "Третьяковская галерея — лекции",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-29",
+      "price_type": "paid",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-02-07-9552b3fa9e",
@@ -110331,7 +110941,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-10-a92637388d",
@@ -110528,7 +111140,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "Apila Primera Impresión 2027 — конкурс дебютной иллюстрированной книги",
@@ -111092,6 +111706,37 @@
       "instagram_include": false
     },
     {
+      "kind": "open_call",
+      "city": "russia",
+      "date": "2027-02-28",
+      "time": "",
+      "title": "ААнимация 2х2 — конкурс авторской анимации",
+      "venue": "Онлайн",
+      "address": "",
+      "price": null,
+      "price_text": "Взнос не указан",
+      "price_type": "unknown",
+      "registration": true,
+      "availability": "available",
+      "categories": [
+        "open-call",
+        "анимация"
+      ],
+      "description": "Принимают новые и ранее опубликованные фильмы в любой технике от граждан России 16+. Две номинации по хронометражу: меньше 60 секунд и от 60 секунд. Денежные призы до 100 000 ₽, работы финалистов покажут в эфире. Точное время окончания приёма заявок не указано.",
+      "url": "https://2x2tv.ru/aanimation2x2/",
+      "source": "Телеканал 2х2",
+      "id": "manual-weekly-ai-ebb1192806e60a8a",
+      "status": "check",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "review_reason": "ai_discovery",
+      "checked_at": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "reviewed_at": "",
+      "availability_checked_at": "2026-12-29",
+      "telegram_include": false,
+      "instagram_include": false
+    },
+    {
       "id": "russia-2027-02-28-3e67064d7a",
       "status": "approved",
       "kind": "open_call",
@@ -111358,13 +112003,7 @@
       "checked_at": "2026-12-26",
       "discovered_at": "2026-12-26",
       "reviewed_at": "",
-      "availability_checked_at": "2026-12-26",
-      "editor_overrides": {
-        "telegram_include": false,
-        "instagram_include": false
-      },
-      "telegram_include": false,
-      "instagram_include": false
+      "availability_checked_at": "2026-12-26"
     }
   ]
 }

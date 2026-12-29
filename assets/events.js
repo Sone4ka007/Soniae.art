@@ -59,6 +59,7 @@
   function kindOf(e) {
     const cats = Array.isArray(e.categories) ? e.categories : [];
     if (e.kind === 'open_call') return 'open_call';
+    if (/^(?:(?:кураторская|авторская|сборная)\s+)?(?:экскурсия|лекция|встреча|мастер-класс|параллельная программа)(?:\s|[:.«—]|$)/i.test(String(e.title || '').trim())) return 'event';
     if (e.kind === 'exhibition' || cats.includes('выставка')) return 'exhibition';
     const source = String(e.source || '') + ' ' + String(e.venue || '');
     const sketchSource = /простая школа|pick.?me|наброски на покровке|sketching biro|олеси федоренко|nabroski/i.test(source);
@@ -511,7 +512,14 @@
             }
           }
         }
-        return normalizeLegacyEvent(e);
+        e = normalizeLegacyEvent(e);
+        // Each session has its own row. The range can belong to the host exhibition.
+        const kind = kindOf(e);
+        if (kind === 'event' || kind === 'sketch') {
+          const day = e.date || e.start_date;
+          return {...e, date: day, start_date: day, end_date: day};
+        }
+        return e;
       });
       render();
       showSharedEvent();

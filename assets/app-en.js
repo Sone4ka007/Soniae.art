@@ -63,7 +63,9 @@ const setOrientation=img=>{
   img.closest('.work').classList.add(img.naturalWidth>img.naturalHeight?'landscape':'portrait');
 };
 
-fetch('../content/series.json?v=20261213-artist-body',{cache:'no-cache'})
+const escapeHtml=value=>String(value||'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+
+fetch('../content/series.json?v=20261230-zines3',{cache:'no-cache'})
   .then(r=>r.json())
   .then(series=>{
     const visibleSeries=series.filter(s=>!s.hidden).map(s=>({...s,works:s.works.filter(w=>w.id!=='market-03'&&Boolean(s.archived||w.archived)===archiveView)})).filter(s=>s.works.length);
@@ -78,9 +80,14 @@ fetch('../content/series.json?v=20261213-artist-body',{cache:'no-cache'})
         const title=workTitles[w.id]||w.titleEn||w.title;
         const meta=[w.year,w.materialsEn||translateMaterials(w.materials),w.size].filter(Boolean).join(' · ');
         const media=isChunked
-          ? `<img data-chunk-id="${w.id}" alt="${title}" loading="lazy">`
-          : `<img src="${image}" alt="${title}" loading="lazy">`;
-        return `<article class="work"><button data-img="${isChunked?'':image}" data-chunk-id="${isChunked?w.id:''}" data-title="${title}" data-meta="${meta}">${media}</button><div class="caption"><span>${title}</span><span>${meta}</span></div></article>`;
+          ? `<img data-chunk-id="${w.id}" alt="${escapeHtml(title)}" loading="lazy">`
+          : `<img src="${image}" alt="${escapeHtml(title)}" loading="lazy">`;
+        const description=(w.descriptionEn||w.description)?`<p class="work-description">${escapeHtml(w.descriptionEn||w.description)}</p>`:'';
+        const technique=(w.techniqueEn||w.technique)?`<p class="work-technique">${escapeHtml(w.techniqueEn||w.technique)}</p>`:'';
+        if(w.kind==='zine'&&(w.hrefEn||w.href)){
+          return `<article class="work zine"><a href="${w.hrefEn||w.href}">${media}</a><div class="caption"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></div>${technique}${description}</article>`;
+        }
+        return `<article class="work"><button data-img="${isChunked?'':image}" data-chunk-id="${isChunked?w.id:''}" data-title="${escapeHtml(title)}" data-meta="${escapeHtml(meta)}">${media}</button><div class="caption"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></div>${description}</article>`;
       }).join('')}</div></div>`;
       list.appendChild(row);
 

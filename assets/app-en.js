@@ -70,84 +70,144 @@ const escapeHtml=value=>String(value||'').replace(/[&<>"']/g,char=>({'&':'&amp;'
 
 const coverWork=works=>works.find(w=>w.featured)||works[0];
 
-const setSeriesOpen=(card,open,year)=>{
-  const content=card.querySelector('.series-content');
-  const toggle=card.querySelector('.series-toggle');
-  content.classList.toggle('open',open);
-  toggle.setAttribute('aria-expanded',open?'true':'false');
-  toggle.innerHTML=`${year}<br>${open?'−':'＋'}`;
+const shortIntro=text=>{
+  const clean=String(text||'').replace(/\s+/g,' ').trim();
+  if(clean.length<=160) return clean;
+  const cut=clean.slice(0,157);
+  const stop=Math.max(cut.lastIndexOf('. '),cut.lastIndexOf('! '),cut.lastIndexOf('? '));
+  return (stop>80?cut.slice(0,stop+1):cut).trim()+'…';
 };
 
-fetch('../content/series.json?v=20261230-portfolio1',{cache:'no-cache'})
+const workTitle=w=>workTitles[w.id]||w.titleEn||w.title;
+
+const bindWorkImages=root=>{
+  root.querySelectorAll('.work img:not([data-chunk-id])').forEach(img=>{
+    img.complete?setOrientation(img):img.addEventListener('load',()=>setOrientation(img),{once:true});
+  });
+  root.querySelectorAll('img[data-chunk-id]').forEach(img=>{
+    loadChunkedImage(img.dataset.chunkId)
+      .then(src=>{
+        img.addEventListener('load',()=>setOrientation(img),{once:true});
+        img.src=src;
+        if(img.complete&&img.naturalWidth) setOrientation(img);
+      })
+      .catch(error=>{
+        console.error(error);
+        img.alt=`Could not load ${img.alt}`;
+      });
+  });
+};
+
+const galleryHtml=(works,eager)=>works.map(w=>{
+  const image=resolveImage(w);
+  const isChunked=Boolean(chunkSets[w.id]);
+  const title=workTitle(w);
+  const meta=[w.year,w.materialsEn||translateMaterials(w.materials),w.size].filter(Boolean).join(' · ');
+  const media=isChunked
+    ? `<img data-chunk-id="${w.id}" alt="${escapeHtml(title)}" loading="${eager?'eager':'lazy'}">`
+    : `<img src="${image}" alt="${escapeHtml(title)}" loading="${eager?'eager':'lazy'}">`;
+  const description=(w.descriptionEn||w.description)?`<p class="work-description">${escapeHtml(w.descriptionEn||w.description)}</p>`:'';
+  const technique=(w.techniqueEn||w.technique)?`<p class="work-technique">${escapeHtml(w.techniqueEn||w.technique)}</p>`:'';
+  if(w.kind==='zine'&&(w.hrefEn||w.href)){
+    return `<article class="work zine"><a href="${w.hrefEn||w.href}">${media}</a><div class="caption"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></div>${technique}${description}</article>`;
+  }
+  return `<article class="work"><button data-img="${isChunked?'':image}" data-chunk-id="${isChunked?w.id:''}" data-title="${escapeHtml(title)}" data-meta="${escapeHtml(meta)}">${media}</button><div class="caption"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></div>${description}</article>`;
+}).join('');
+
+const bindLightbox=()=>{
+  document.querySelectorAll('.work button').forEach(b=>b.addEventListener('click',async()=>{
+    try{
+      const src=b.dataset.img||await loadChunkedImage(b.dataset.chunkId);
+      if(!src) return;
+      dimg.src=src;
+      dtitle.textContent=b.dataset.title;
+      dmeta.textContent=b.dataset.meta;
+      dialog.showModal();
+    }catch(error){
+      console.error(error);
+    }
+  }));
+};
+
+fetch('../content/series.json?v=20261230-portfolio2',{cache:'no-cache'})
   .then(r=>r.json())
   .then(series=>{
     const visibleSeries=series.filter(s=>!s.hidden).map(s=>({...s,works:s.works.filter(w=>!w.hidden&&w.id!=='market-03'&&Boolean(s.archived||w.archived)===archiveView)})).filter(s=>s.works.length);
-    visibleSeries.forEach((s,index)=>{
+    const featured=!archiveView?visibleSeries.find(s=>s.id==='artist-body'):null;
+    const cardSeries=visibleSeries.filter(s=>s!==featured);
+
+    if(featured){
+      const translated=seriesTranslations[featured.id]||{title:featured.titleEn||featured.title,description:featured.descriptionEn||featured.description};
+      const block=document.createElement('section');
+      block.className='series-feature';
+      block.id=featured.id;
+      block.innerHTML=`<div class="series-feature-head"><span class="number">01</span><h3>${escapeHtml(translated.title)}</h3><p>${escapeHtml(translated.description||'')}</p></div><div class="series-content open" id="series-works-${featured.id}"><div class="gallery gallery-three">${galleryHtml(featured.works,true)}</div></div>`;
+      list.appendChild(block);
+      bindWorkImages(block);
+    }
+
+    const grid=document.createElement('div');
+    grid.className='series-grid';
+    const panels=document.createElement('div');
+    panels.className='series-panels';
+    list.appendChild(grid);
+    list.appendChild(panels);
+
+    const closePanels=exceptId=>{
+      panels.querySelectorAll('.series-panel').forEach(panel=>{
+        const open=panel.dataset.seriesId===exceptId;
+        panel.hidden=!open;
+        panel.classList.toggle('open',open);
+      });
+      grid.querySelectorAll('.series-card').forEach(card=>{
+        const open=card.dataset.seriesId===exceptId;
+        card.classList.toggle('is-open',open);
+        card.setAttribute('aria-expanded',open?'true':'false');
+      });
+    };
+
+    cardSeries.forEach((s,index)=>{
       const translatedSeries=seriesTranslations[s.id]||{title:s.titleEn||s.title,description:s.descriptionEn||s.description};
-      const card=document.createElement('section');
+      const number=String((featured?index+2:index+1)).padStart(2,'0');
+      const cover=coverWork(s.works);
+      const coverImage=resolveImage(cover);
+      const card=document.createElement('button');
+      card.type='button';
       card.className='series-card';
       card.id=s.id;
-      const visibleWorks=s.works;
-      const number=String(index+1).padStart(2,'0');
-      const cover=coverWork(visibleWorks);
-      const coverImage=resolveImage(cover);
-      const coverTitle=workTitles[cover.id]||cover.titleEn||cover.title;
-      const startOpen=!archiveView;
-      card.innerHTML=`<div class="series-card-head"><div class="series-cover"><img src="${coverImage}" alt="${escapeHtml(coverTitle)}" loading="${index===0?'eager':'lazy'}"></div><div class="series-card-copy"><span class="number">${number}</span><h3>${escapeHtml(translatedSeries.title)}</h3><p>${escapeHtml(translatedSeries.description||'')}</p><button type="button" class="series-toggle" aria-expanded="${startOpen?'true':'false'}" aria-controls="series-works-${s.id}">${s.year}<br>${startOpen?'−':'＋'}</button></div></div><div class="series-content${startOpen?' open':''}" id="series-works-${s.id}"><div class="gallery">${visibleWorks.map(w=>{
-        const image=resolveImage(w);
-        const isChunked=Boolean(chunkSets[w.id]);
-        const title=workTitles[w.id]||w.titleEn||w.title;
-        const meta=[w.year,w.materialsEn||translateMaterials(w.materials),w.size].filter(Boolean).join(' · ');
-        const media=isChunked
-          ? `<img data-chunk-id="${w.id}" alt="${escapeHtml(title)}" loading="lazy">`
-          : `<img src="${image}" alt="${escapeHtml(title)}" loading="lazy">`;
-        const description=(w.descriptionEn||w.description)?`<p class="work-description">${escapeHtml(w.descriptionEn||w.description)}</p>`:'';
-        const technique=(w.techniqueEn||w.technique)?`<p class="work-technique">${escapeHtml(w.techniqueEn||w.technique)}</p>`:'';
-        if(w.kind==='zine'&&(w.hrefEn||w.href)){
-          return `<article class="work zine"><a href="${w.hrefEn||w.href}">${media}</a><div class="caption"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></div>${technique}${description}</article>`;
+      card.dataset.seriesId=s.id;
+      card.setAttribute('aria-expanded','false');
+      card.setAttribute('aria-controls',`series-works-${s.id}`);
+      card.innerHTML=`<span class="series-cover"><img src="${coverImage}" alt="" loading="eager"></span><span class="series-card-copy"><span class="number">${number}</span><span class="series-card-title">${escapeHtml(translatedSeries.title)}</span><span class="series-card-intro">${escapeHtml(shortIntro(translatedSeries.description||''))}</span></span>`;
+      grid.appendChild(card);
+
+      const panel=document.createElement('section');
+      panel.className='series-panel';
+      panel.id=`series-works-${s.id}`;
+      panel.dataset.seriesId=s.id;
+      panel.hidden=true;
+      panel.innerHTML=`<div class="series-panel-head"><span class="number">${number}</span><h3>${escapeHtml(translatedSeries.title)}</h3><p>${escapeHtml(translatedSeries.description||'')}</p></div><div class="gallery">${galleryHtml(s.works,false)}</div>`;
+      panels.appendChild(panel);
+
+      card.addEventListener('click',()=>{
+        const open=card.getAttribute('aria-expanded')!=='true';
+        closePanels(open?s.id:null);
+        if(open){
+          bindWorkImages(panel);
+          panel.querySelectorAll('.work img[loading="lazy"]').forEach(img=>{img.loading='eager';});
+          panel.scrollIntoView({block:'start'});
         }
-        return `<article class="work"><button data-img="${isChunked?'':image}" data-chunk-id="${isChunked?w.id:''}" data-title="${escapeHtml(title)}" data-meta="${escapeHtml(meta)}">${media}</button><div class="caption"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></div>${description}</article>`;
-      }).join('')}</div></div>`;
-      list.appendChild(card);
-
-      card.querySelectorAll('.work img:not([data-chunk-id])').forEach(img=>{
-        img.complete?setOrientation(img):img.addEventListener('load',()=>setOrientation(img),{once:true});
-      });
-      card.querySelectorAll('img[data-chunk-id]').forEach(img=>{
-        loadChunkedImage(img.dataset.chunkId)
-          .then(src=>{
-            img.addEventListener('load',()=>setOrientation(img),{once:true});
-            img.src=src;
-            if(img.complete&&img.naturalWidth) setOrientation(img);
-          })
-          .catch(error=>{
-            console.error(error);
-            img.alt=`Could not load ${img.alt}`;
-          });
-      });
-
-      card.querySelector('.series-toggle').addEventListener('click',()=>{
-        const open=!card.querySelector('.series-content').classList.contains('open');
-        setSeriesOpen(card,open,s.year);
       });
     });
 
-    document.querySelectorAll('.work button').forEach(b=>b.addEventListener('click',async()=>{
-      try{
-        const src=b.dataset.img||await loadChunkedImage(b.dataset.chunkId);
-        if(!src) return;
-        dimg.src=src;
-        dtitle.textContent=b.dataset.title;
-        dmeta.textContent=b.dataset.meta;
-        dialog.showModal();
-      }catch(error){
-        console.error(error);
-      }
-    }));
+    bindLightbox();
 
     if(location.hash){
       const target=document.querySelector(location.hash);
-      if(target) target.scrollIntoView();
+      if(target){
+        if(target.classList.contains('series-card')) target.click();
+        else target.scrollIntoView();
+      }
     }
   });
 

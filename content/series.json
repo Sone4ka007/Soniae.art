@@ -300,8 +300,8 @@
     "title": "Книги и зины",
     "titleEn": "Artist Books and Zines",
     "year": "2026",
-    "description": "Зины и книги-гармошки: личные истории, дневниковые рисунки и графические конспекты выставок.",
-    "descriptionEn": "Zines and accordion books: personal stories, diary drawings and graphic notes from exhibitions.",
+    "description": "Зины о семье, памяти и творческой практике.",
+    "descriptionEn": "Zines about family, memory and artistic practice.",
     "works": [
       {
         "id": "zine-grandma-sonya",
@@ -316,7 +316,7 @@
         "techniqueEn": "Stamp ink rolled through hand-cut stencils, and pencil. A5 zine, 16 pages, fold-outs approximately 42 × 21 cm. The original was scanned and digitally printed in an edition of 5.",
         "size": "А5",
         "image": "assets/works/zines/grandma/01.jpg",
-        "featured": false,
+        "featured": true,
         "status": "not_for_sale",
         "price": "",
         "description": "«Бабушка и Соня» — зин о моих детских поездках с бабушкой: мы ездим на электричке и метро, бываем в гостях у её сестры и слушаем бабушкины сказки. Я сделала его в лаборатории иллюстрированных зинов Музея «Гараж», вырезая трафареты вручную и повторяя подписи, как рефрен. У бабушки лёгкая деменция, и эта медленная ручная работа стала для меня способом сохранить её истории. Зин вошёл в выпуск Haus-a-rest Zine #76.",
@@ -357,7 +357,8 @@
         "materials": "",
         "size": "",
         "image": "assets/works/2026-autumn/book-shterenberg.jpg",
-        "featured": true,
+        "featured": false,
+        "hidden": true,
         "status": "not_for_sale",
         "price": "",
         "description": ""
@@ -373,6 +374,7 @@
         "size": "",
         "image": "assets/works/2026-autumn/book-serov-korovin.jpg",
         "featured": false,
+        "hidden": true,
         "status": "not_for_sale",
         "price": "",
         "description": ""
@@ -388,6 +390,7 @@
         "size": "",
         "image": "assets/works/2026-autumn/book-diary.jpg",
         "featured": false,
+        "hidden": true,
         "status": "not_for_sale",
         "price": "",
         "description": ""

@@ -9,6 +9,9 @@ const chunkSets={};
 const imageCache=new Map();
 
 const seriesTranslations={
+  'artist-books':{title:'Zines',description:'Zines about family, memory and artistic practice.'},
+  'parents':{title:'Home and Loved Ones',description:'Family, home and familiar things.'},
+  'houses-courtyards-gardens':{title:'Houses, Courtyards and Gardens',description:'Drawings of houses, courtyards and gardens in Saint Petersburg, Tarusa and Moscow.'},
   'duck-stories':{title:'Duck Stories',description:'Spanish slugs once appeared in my parents’ garden. They tried to get rid of them for years without much success, and eventually decided on a more radical solution: a flock of Indian Runner ducks, a breed known for its distinctive upright posture.\n\nThe ducks are incredibly funny. They live closely together, do everything as a group, and when startled, they run off without paying much attention to where they are going. They are, however, very good at dealing with slugs.'},
   'cats':{title:'Cats',description:'The Cats series grew out of an experiment with ink. When applied to wet paper, ink spreads unpredictably and becomes difficult to control. What was supposed to become a herd of piebald horses first turned into a cheetah, Cat, and the next attempt became an entire Handful of Cats.\n\nI still haven’t given up on making a painting with horses, so the cat series will most likely continue to grow.'},
   'route':{title:'Creative Route',description:'The works in the Creative Route series were created specifically for an exhibition of the same name in Moscow. I really enjoyed working with stencils and treating the buildings almost like portraits. At the same time, small signs of life begin to appear in their windows.\n\nThe series won the Creative Route competition.'},
@@ -65,16 +68,32 @@ const setOrientation=img=>{
 
 const escapeHtml=value=>String(value||'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
-fetch('../content/series.json?v=20261230-zines4',{cache:'no-cache'})
+const coverWork=works=>works.find(w=>w.featured)||works[0];
+
+const setSeriesOpen=(card,open,year)=>{
+  const content=card.querySelector('.series-content');
+  const toggle=card.querySelector('.series-toggle');
+  content.classList.toggle('open',open);
+  toggle.setAttribute('aria-expanded',open?'true':'false');
+  toggle.innerHTML=`${year}<br>${open?'−':'＋'}`;
+};
+
+fetch('../content/series.json?v=20261230-portfolio1',{cache:'no-cache'})
   .then(r=>r.json())
   .then(series=>{
     const visibleSeries=series.filter(s=>!s.hidden).map(s=>({...s,works:s.works.filter(w=>!w.hidden&&w.id!=='market-03'&&Boolean(s.archived||w.archived)===archiveView)})).filter(s=>s.works.length);
     visibleSeries.forEach((s,index)=>{
       const translatedSeries=seriesTranslations[s.id]||{title:s.titleEn||s.title,description:s.descriptionEn||s.description};
-      const row=document.createElement('section');
+      const card=document.createElement('section');
+      card.className='series-card';
+      card.id=s.id;
       const visibleWorks=s.works;
-      const number=String(index).padStart(2,'0');
-      row.innerHTML=`<div class="series-row"><span class="number">${number}</span><h3>${translatedSeries.title}</h3><p>${translatedSeries.description||''}</p><span class="year">${s.year}<br>＋</span></div><div class="series-content"><div class="gallery">${visibleWorks.map(w=>{
+      const number=String(index+1).padStart(2,'0');
+      const cover=coverWork(visibleWorks);
+      const coverImage=resolveImage(cover);
+      const coverTitle=workTitles[cover.id]||cover.titleEn||cover.title;
+      const startOpen=!archiveView;
+      card.innerHTML=`<div class="series-card-head"><div class="series-cover"><img src="${coverImage}" alt="${escapeHtml(coverTitle)}" loading="${index===0?'eager':'lazy'}"></div><div class="series-card-copy"><span class="number">${number}</span><h3>${escapeHtml(translatedSeries.title)}</h3><p>${escapeHtml(translatedSeries.description||'')}</p><button type="button" class="series-toggle" aria-expanded="${startOpen?'true':'false'}" aria-controls="series-works-${s.id}">${s.year}<br>${startOpen?'−':'＋'}</button></div></div><div class="series-content${startOpen?' open':''}" id="series-works-${s.id}"><div class="gallery">${visibleWorks.map(w=>{
         const image=resolveImage(w);
         const isChunked=Boolean(chunkSets[w.id]);
         const title=workTitles[w.id]||w.titleEn||w.title;
@@ -89,12 +108,12 @@ fetch('../content/series.json?v=20261230-zines4',{cache:'no-cache'})
         }
         return `<article class="work"><button data-img="${isChunked?'':image}" data-chunk-id="${isChunked?w.id:''}" data-title="${escapeHtml(title)}" data-meta="${escapeHtml(meta)}">${media}</button><div class="caption"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></div>${description}</article>`;
       }).join('')}</div></div>`;
-      list.appendChild(row);
+      list.appendChild(card);
 
-      row.querySelectorAll('.work img:not([data-chunk-id])').forEach(img=>{
+      card.querySelectorAll('.work img:not([data-chunk-id])').forEach(img=>{
         img.complete?setOrientation(img):img.addEventListener('load',()=>setOrientation(img),{once:true});
       });
-      row.querySelectorAll('img[data-chunk-id]').forEach(img=>{
+      card.querySelectorAll('img[data-chunk-id]').forEach(img=>{
         loadChunkedImage(img.dataset.chunkId)
           .then(src=>{
             img.addEventListener('load',()=>setOrientation(img),{once:true});
@@ -107,9 +126,9 @@ fetch('../content/series.json?v=20261230-zines4',{cache:'no-cache'})
           });
       });
 
-      row.querySelector('.series-row').addEventListener('click',()=>{
-        row.querySelector('.series-content').classList.toggle('open');
-        row.querySelector('.year').innerHTML=row.querySelector('.series-content').classList.contains('open')?`${s.year}<br>−`:`${s.year}<br>＋`;
+      card.querySelector('.series-toggle').addEventListener('click',()=>{
+        const open=!card.querySelector('.series-content').classList.contains('open');
+        setSeriesOpen(card,open,s.year);
       });
     });
 
@@ -125,6 +144,11 @@ fetch('../content/series.json?v=20261230-zines4',{cache:'no-cache'})
         console.error(error);
       }
     }));
+
+    if(location.hash){
+      const target=document.querySelector(location.hash);
+      if(target) target.scrollIntoView();
+    }
   });
 
 dialog.querySelector('button').addEventListener('click',()=>dialog.close());

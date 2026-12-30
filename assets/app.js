@@ -41,16 +41,31 @@ const setOrientation=img=>{
 
 const escapeHtml=value=>String(value||'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
-fetch('content/series.json?v=20261230-zines4',{cache:'no-cache'})
+const coverWork=works=>works.find(w=>w.featured)||works[0];
+
+const setSeriesOpen=(card,open,year)=>{
+  const content=card.querySelector('.series-content');
+  const toggle=card.querySelector('.series-toggle');
+  content.classList.toggle('open',open);
+  toggle.setAttribute('aria-expanded',open?'true':'false');
+  toggle.innerHTML=`${year}<br>${open?'−':'＋'}`;
+};
+
+fetch('content/series.json?v=20261230-portfolio1',{cache:'no-cache'})
   .then(r=>r.json())
   .then(series=>{
     const visibleSeries=series.filter(s=>!s.hidden).map(s=>({...s,works:s.works.filter(w=>!w.hidden&&w.id!=='market-03'&&Boolean(s.archived||w.archived)===archiveView)})).filter(s=>s.works.length);
     visibleSeries.forEach((s,index)=>{
-      const row=document.createElement('section');
+      const card=document.createElement('section');
+      card.className='series-card';
+      card.id=s.id;
       const visibleWorks=s.works;
-      const number=String(index).padStart(2,'0');
+      const number=String(index+1).padStart(2,'0');
       const description=seriesDescriptions[s.id]||s.description||'';
-      row.innerHTML=`<div class="series-row"><span class="number">${number}</span><h3>${s.title}</h3><p>${description}</p><span class="year">${s.year}<br>＋</span></div><div class="series-content"><div class="gallery">${visibleWorks.map(w=>{
+      const cover=coverWork(visibleWorks);
+      const coverImage=resolveImage(cover);
+      const startOpen=!archiveView;
+      card.innerHTML=`<div class="series-card-head"><div class="series-cover"><img src="${coverImage}" alt="${escapeHtml(cover.title)}" loading="${index===0?'eager':'lazy'}"></div><div class="series-card-copy"><span class="number">${number}</span><h3>${escapeHtml(s.title)}</h3><p>${escapeHtml(description)}</p><button type="button" class="series-toggle" aria-expanded="${startOpen?'true':'false'}" aria-controls="series-works-${s.id}">${s.year}<br>${startOpen?'−':'＋'}</button></div></div><div class="series-content${startOpen?' open':''}" id="series-works-${s.id}"><div class="gallery">${visibleWorks.map(w=>{
         const image=resolveImage(w);
         const isChunked=Boolean(chunkSets[w.id]);
         const meta=[w.year,w.materials,w.size].filter(Boolean).join(' · ');
@@ -64,12 +79,12 @@ fetch('content/series.json?v=20261230-zines4',{cache:'no-cache'})
         }
         return `<article class="work"><button data-img="${isChunked?'':image}" data-chunk-id="${isChunked?w.id:''}" data-title="${escapeHtml(w.title)}" data-meta="${escapeHtml(meta)}">${media}</button><div class="caption"><span>${escapeHtml(w.title)}</span><span>${escapeHtml(meta)}</span></div>${description}</article>`;
       }).join('')}</div></div>`;
-      list.appendChild(row);
+      list.appendChild(card);
 
-      row.querySelectorAll('.work img:not([data-chunk-id])').forEach(img=>{
+      card.querySelectorAll('.work img:not([data-chunk-id])').forEach(img=>{
         img.complete?setOrientation(img):img.addEventListener('load',()=>setOrientation(img),{once:true});
       });
-      row.querySelectorAll('img[data-chunk-id]').forEach(img=>{
+      card.querySelectorAll('img[data-chunk-id]').forEach(img=>{
         loadChunkedImage(img.dataset.chunkId)
           .then(src=>{
             img.addEventListener('load',()=>setOrientation(img),{once:true});
@@ -82,9 +97,9 @@ fetch('content/series.json?v=20261230-zines4',{cache:'no-cache'})
           });
       });
 
-      row.querySelector('.series-row').addEventListener('click',()=>{
-        row.querySelector('.series-content').classList.toggle('open');
-        row.querySelector('.year').innerHTML=row.querySelector('.series-content').classList.contains('open')?`${s.year}<br>−`:`${s.year}<br>＋`;
+      card.querySelector('.series-toggle').addEventListener('click',()=>{
+        const open=!card.querySelector('.series-content').classList.contains('open');
+        setSeriesOpen(card,open,s.year);
       });
     });
 
@@ -100,6 +115,11 @@ fetch('content/series.json?v=20261230-zines4',{cache:'no-cache'})
         console.error(error);
       }
     }));
+
+    if(location.hash){
+      const target=document.querySelector(location.hash);
+      if(target) target.scrollIntoView();
+    }
   });
 
 dialog.querySelector('button').addEventListener('click',()=>dialog.close());

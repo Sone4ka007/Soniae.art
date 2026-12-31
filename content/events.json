@@ -726,7 +726,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "free",
+      "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1532,7 +1532,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "free",
+      "price_type": "paid",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39400,7 +39400,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": null,
+      "registration": false,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39426,7 +39426,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": null
+        "registration": false
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -42078,7 +42078,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -42105,7 +42105,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": null
+        "registration": false
       }
     },
     {
@@ -50527,7 +50527,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": null,
+      "registration": false,
       "categories": [
         "лекция"
       ],
@@ -50544,7 +50544,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": null
+        "registration": false
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52814,16 +52814,14 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [
-        "выставка"
-      ],
+      "categories": [],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "free",
+      "price_type": "paid",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56409,7 +56407,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58324,7 +58322,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": true,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -100882,7 +100880,7 @@
       "address": "Александровский парк, 4, корп. 3",
       "price_type": "paid",
       "price_text": "От 2 500 ₽",
-      "registration": null,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "2026-12-31",
       "review_reason": "ai_discovery",
@@ -100899,7 +100897,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-b60a6b4a9140d52e",
       "availability_evidence": "В кассах указаны сеансы и доступен переход к выбору билетов. Остаток мест на конкретную дату не подтверждён.",
-      "ticket_required": false
+      "ticket_required": false,
+      "editor_overrides": {
+        "registration": false
+      }
     },
     {
       "title": "Портрет с характером",
@@ -111422,7 +111423,7 @@
       "address": "Крымский Вал, 10",
       "price_type": "paid",
       "price_text": "2 750 ₽ за абонемент. Цена разового билета не подтверждена.",
-      "registration": null,
+      "registration": false,
       "availability": "unknown",
       "availability_checked_at": "2026-12-31",
       "review_reason": "ai_discovery",
@@ -111439,7 +111440,10 @@
       "instagram_image": "",
       "id": "manual-weekly-ai-0ccfa8dd1cbf496e",
       "availability_evidence": "Открыты официальный анонс, раздел билетов музея и карточка разового билета. Наличие мест на первую лекцию не подтверждено.",
-      "ticket_required": true
+      "ticket_required": true,
+      "editor_overrides": {
+        "registration": false
+      }
     },
     {
       "id": "manual-weekly-talks-dp-bakst",

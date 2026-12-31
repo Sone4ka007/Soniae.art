@@ -38,9 +38,39 @@ function day(){const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDa
 function rec(t){return state.records[t.id]||{}}
 // Only IDs independently solved against the source condition, diagram and printed key.
 // Re-audit an ID if its source card or key is changed; condition review is separate.
-const VERIFIED_ANSWER_IDS=new Set(['1-1','1-2','1-3','1-4','1-5','1-6','2-1','3-1','4-1','5-1','5-5','6-1','6-6','7-1','7-6','8-1','8-6','9-1','10-1','11-1','12-1','13-1','14-1','15-1','15-6','16-1','16-6','17-1','18-1','19-1','20-1','21-1','22-1','23-1','24-1','25-1','26-1','27-1','27-6','28-1','28-6','29-1','30-1']);
+const VERIFIED_ANSWER_IDS=new Set(['1-1','1-2','1-3','1-4','1-5','1-6','2-1','2-2','3-1','3-2','4-1','4-2','5-1','5-2','5-5','6-1','6-2','6-6','7-1','7-2','7-6','8-1','8-2','8-6','9-1','9-2','10-1','10-2','11-1','11-2','12-1','12-2','13-1','13-2','14-1','14-2','15-1','15-2','15-6','16-1','16-2','16-6','17-1','17-2','18-1','18-2','19-1','19-2','20-1','20-2','21-1','21-2','22-1','22-2','23-1','23-2','24-1','24-2','25-1','25-2','26-1','26-2','27-1','27-2','27-6','28-1','28-2','28-6','29-1','29-2','30-1','30-2']);
 // Original concept explanations, not copied from the answer table.
 const VERIFIED_EXPLANATIONS=Object.freeze({
+ '1-2':'При неизменных массах F ∝ 1/r²: расстояние увеличилось в 2 раза, а сила уменьшилась в 2² = 4 раза. 12/4 = 3 пН.',
+ '2-2':'Расстояние между центрами уменьшилось вдвое. По закону всемирного тяготения сила обратно пропорциональна квадрату расстояния, значит увеличилась в 4 раза: 12·4 = 48 пН.',
+ '3-2':'По второму закону Ньютона a = F/m. Сила стала в 2 раза меньше, масса — в 1,5 раза больше. Новый модуль ускорения 2,4·0,5/1,5 = 0,8 м/с².',
+ '4-2':'Из a = F/m получаем отношение ускорений a₂/a₁ = 1,2/0,6 = 2. Поэтому a₂ = 2·1,8 = 3,6 м/с².',
+ '5-2':'Закон Гука: F = kΔl. Для одной и той же пружины сила пропорциональна удлинению, так что F₂ = 9·3/4,5 = 6 Н. В отношении сантиметры сокращаются.',
+ '6-2':'Нас интересует удлинение, а не полная длина пружины. Из F = kΔl следует, что уменьшение силы с 18 до 6 Н уменьшает удлинение втрое: 4,5/3 = 1,5 см.',
+ '7-2':'Удлинение вырастает с 2 до 6 см (втрое), значит нужна сила 5·3 = 15 Н. Для покоящегося груза mg = F, а g = 10 м/с² по справочным данным. m = 15/10 = 1,5 кг.',
+ '8-2':'По закону Гука при упругих деформациях модуль силы пропорционален модулю изменения длины и при сжатии, и при растяжении. 6 см в 3 раза больше 2 см, поэтому сила 5·3 = 15 Н.',
+ '9-2':'Расстояние уменьшили в 120/30 = 4 раза. Закон тяготения даёт обратную квадратичную зависимость: сила увеличится в 4² = 16 раз. 5·16 = 80 нН.',
+ '10-2':'Сначала приведи расстояния к одной единице: 2 м = 200 см. Расстояние выросло в 200/50 = 4 раза, сила уменьшилась в 16 раз: 8/16 = 0,5 нН.',
+ '11-2':'При скольжении Fтр = μN. Раздели силу трения на нормальную реакцию опоры, например 10/50 = 0,2. Остальные пары дают то же отношение; у коэффициента единиц измерения нет.',
+ '12-2':'Коэффициент μ = Fтр/N. Например, 9/60 = 0,15; 12/80 тоже даёт 0,15. Это безразмерная величина, не сила.',
+ '13-2':'В формуле F = Gm₁m₂/r² произведение масс увеличилось в 3·3 = 9 раз. Расстояние уменьшилось втрое, поэтому множитель 1/r² вырос ещё в 9 раз. Суммарный множитель 81; 6·81 = 486 пН. Независимый расчёт совпадает с печатным ответом, в прежней цифровой карточке была опечатка.',
+ '14-2':'Каждая масса стала вдвое меньше, значит произведение масс уменьшилось в 4 раза. Расстояние удвоилось, что уменьшает силу ещё в 4 раза. Итого 8/(4·4) = 0,5 пН.',
+ '15-2':'Первоначальная сила F₁ = ma = 5·4 = 20 Н. Новая сила вдвое больше — 40 Н. При a₂ = 1 м/с² масса m₂ = F₂/a₂ = 40 кг.',
+ '16-2':'Сила одна и та же: F = 2,5·6 = 15 Н. При массе 7,5 кг ускорение a = 15/7,5 = 2 м/с².',
+ '17-2':'Жёсткость k = Fупр/Δx (удлинение в метрах). Возьми любую пару из таблицы: 2,5/0,01 = 250 Н/м. Проверка: 10/0,04 = 250 Н/м.',
+ '18-2':'Нужно выразить удлинение в метрах: 0,5 см = 0,005 м. По закону Гука k = 1,0/0,005 = 200 Н/м. Другие пары дают то же значение.',
+ '19-2':'По закону трения скольжения μ = Fтр/N. Например, 0,8/2,0 = 0,4; 3,2/8,0 = 0,4. Коэффициент не имеет единицы измерения.',
+ '20-2':'На горизонтальной поверхности без вертикального ускорения N = mg. Возьми первую пару: 200 г = 0,2 кг, N = 0,2·10 = 2 Н. Тогда μ = Fтр/N = 0,4/2 = 0,2.',
+ '21-2':'Сравни две шкалы: показанию 1 Н соответствует удлинение 10 см = 0,1 м (или 0,5 Н при 5 см). По закону Гука k = F/Δx = 1/0,1 = 10 Н/м.',
+ '22-2':'По шкалам 1 Н соответствует удлинению 10 см = 0,1 м, поэтому k = 10 Н/м. При 7,5 см = 0,075 м сила упругости 0,75 Н. В равновесии mg = 0,75 Н, значит m = 0,075 кг = 75 г.',
+ '23-2':'По второму закону Ньютона исходное ускорение 35/5 = 7 м/с². Для тела массой 9 кг с тем же ускорением нужна сила F = 9·7 = 63 Н.',
+ '24-2':'Первое ускорение a₁ = 70/10 = 7 м/с². Новое ускорение 14 м/с², поэтому масса m = F/a₂ = 56/14 = 4 кг.',
+ '25-2':'В законе тяготения расстояние измеряется от центра Луны. У поверхности r = R, на орбите r = 2R, сила становится в 2² = 4 раза меньше: 120/4 = 30 Н.',
+ '26-2':'Высота над Марсом равна его радиусу R, значит расстояние от центра планеты r = R + R = 2R. Сила тяготения уменьшается в 4 раза: 370/4 = 92,5 Н.',
+ '27-2':'Расстояние уменьшилось вдвое при тех же массах. По обратной квадратичной зависимости сила возрастает в 4 раза: 16·4 = 64 нН.',
+ '28-2':'Расстояние выросло в 6/2 = 3 раза. Сила тяготения уменьшилась в 3² = 9 раз: 9/9 = 1 нН.',
+ '29-2':'Здесь по вертикальной оси отложено ускорение, по горизонтальной сила. При F = 6 Н график даёт a = 0,25 м/с². Из F = ma получаем массу m = 6/0,25 = 24 кг. Наклон графика a(F) — величина 1/m, а не m.',
+ '30-2':'Теперь по вертикали сила, по горизонтали ускорение. Выбери точку (0,6 м/с²; 15 Н). По F = ma масса равна наклону графика F(a): 15/0,6 = 25 кг.',
  '3-1':'Путь — сумма площадей между графиком и осью времени без учёта знака. С 12 до 16 с скорость отрицательна: треугольник 4·10/2 = 20 м. С 16 до 18 с скорость положительна: 2·5/2 = 5 м. Складываем: 25 м.',
  '4-1':'Нужна проекция перемещения, а не путь: площадь над осью берём со знаком плюс, под осью — со знаком минус. На участке 5–8 с получаем 3·15/2 = 22,5 м, на 8–10 с — −2·10/2 = −10 м. Итого +12,5 м.',
  '5-1':'Путь равен площади под графиком модуля скорости. Первые 10 с: треугольник 10·10/2 = 50 м. Следующие 20 с: прямоугольник 20·10 = 200 м. Сумма 250 м.',
@@ -84,22 +114,37 @@ function explainResult(t,outcome){
 }
 
 function reviewed(t){return t?.card?.reviewed===true}
-function answerVerified(t){return !!t?.aKey&&VERIFIED_ANSWER_IDS.has(t.id)}
+// One independently derived correction to the mis-digitized key, applied only to the exact reviewed condition.
+const CORRECTED_TASK='13-2', CORRECTED_REV='20261231-gravity';
+function reviewedSignature(t){
+ const s=[t.id,t.p,t.card?.unit||'',t.card?.text?.trim().replace(/\s+/g,' ')||''].join('|');let h=2166136261;
+ for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;
+ return h.toString(16).padStart(8,'0');
+}
+function effectiveKey(t){
+ if(t?.id!==CORRECTED_TASK)return t?.aKey;
+ // Derive using F2/F1=(m2/m1)^2*(r1/r2)^2. If the source/card changes, don't auto-grade before re-audit.
+ return reviewed(t)&&reviewedSignature(t)==='c599120f'?String(6*3**2*3**2):null;
+}
+function answerVerified(t){return !!effectiveKey(t)&&VERIFIED_ANSWER_IDS.has(t.id)}
+function needsKeyReview(t){return t?.id===CORRECTED_TASK&&rec(t).attempted&&rec(t).keyRevision!==CORRECTED_REV}
+function retryNeeded(t){return !!t&&(rec(t).wrong||needsKeyReview(t))}
+function correctedRevision(t){return t?.id===CORRECTED_TASK&&answerVerified(t)?{keyRevision:CORRECTED_REV}:{}}
 function mistakeFeedback(t){return reviewed(t)?'Задача добавлена в повтор.':'Ошибка сохранена. Автоматический повтор станет доступен после сверки условия.'}
-function mistakes(){return bank.tasks.filter(t=>reviewed(t)&&rec(t).wrong).sort((a,b)=>(rec(a).time||0)-(rec(b).time||0))}
+function mistakes(){return bank.tasks.filter(t=>reviewed(t)&&retryNeeded(t)).sort((a,b)=>(rec(a).time||0)-(rec(b).time||0))}
 function paintCatalog(){
  const v=Number($('variant').value)||1;
  for(const b of $('taskList').querySelectorAll('button[data-number]')){
   const n=Number(b.dataset.number),id=v+'-'+n,t=bank?.tasks.find(t=>t.id===id),r=state.records[id]||{};
-  const label=n<=20?'Краткий ответ':'Развёрнутый ответ';
+  const label=n<=20?'Краткий ответ':'Развёрнутый ответ',retry=r.wrong||needsKeyReview(t);
   const snippet=t?.card?.text?.trim().replace(/\s+/g,' ')||label;
   b.querySelector('.preview').textContent=snippet;
-  b.setAttribute('aria-label','Вариант '+v+', задача '+n+' · '+label+(r.attempted?(r.wrong?(reviewed(t)?' · к повтору':' · ошибка'):' · решена'):''));
-  b.dataset.result=r.attempted?(r.wrong?'bad':'ok'):'';
+  b.setAttribute('aria-label','Вариант '+v+', задача '+n+' · '+label+(r.attempted?(retry?(reviewed(t)?' · к повтору':' · ошибка'):' · решена'):''));
+  b.dataset.result=r.attempted?(retry?'bad':'ok'):'';
  }
 }
 function home(){only('menu');paintCatalog();paintVariant();if(!bank){$('review').disabled=!Object.values(state.records).some(r=>r.wrong);return}const e=mistakes();$('stats').textContent=bank.tasks.length+' задач · сверено условий: '+bank.tasks.filter(t=>t.card?.reviewed).length+' · независимо проверено ответов: '+bank.tasks.filter(answerVerified).length+' · к повтору: '+e.length;$('review').disabled=!e.length;const d=state.day;$('daily').textContent=d?.date===day()?(d.done?'Результат за сегодня':'Продолжить тренировку'):'Тренировка на сегодня';$('daily').disabled=d?.date!==day()&&!bank.tasks.some(t=>reviewed(t)&&t.n<=20);$('count').disabled=d?.date===day()}
-function makeDay(){const count=Number($('count').value);const wr=mistakes();const newTasks=bank.tasks.filter(t=>reviewed(t)&&t.n<=20&&!rec(t).attempted).sort((a,b)=>a.v-b.v||a.n-b.n);const least=bank.tasks.filter(t=>reviewed(t)&&t.n<=20&&!rec(t).wrong).sort((a,b)=>(rec(a).time||0)-(rec(b).time||0));return [...new Set([...wr.slice(0,Math.floor(count/2)),...newTasks,...wr,...least])].slice(0,count).map(t=>t.id)}
+function makeDay(){const count=Number($('count').value);const wr=mistakes();const newTasks=bank.tasks.filter(t=>reviewed(t)&&t.n<=20&&!rec(t).attempted).sort((a,b)=>a.v-b.v||a.n-b.n);const least=bank.tasks.filter(t=>reviewed(t)&&t.n<=20&&!retryNeeded(t)).sort((a,b)=>(rec(a).time||0)-(rec(b).time||0));return [...new Set([...wr.slice(0,Math.floor(count/2)),...newTasks,...wr,...least])].slice(0,count).map(t=>t.id)}
 function fromId(id){return bank.tasks.find(t=>t.id===id)}
 const params=new URLSearchParams(location.search),requestedTask=params.get('task');let pendingTask=/^(?:[1-9]|[12]\d|30)-(?:[1-9]|1\d|2[0-6])$/.test(requestedTask||'')?requestedTask:null;
 function validVariant(v){return /^(?:[1-9]|[12]\d|30)$/.test(String(v||''))}
@@ -269,11 +314,17 @@ function renderCard(t){
 
 function showQPage(n){const t=queue[pos];currentPage=n;showPicture(n,'questionImage','zoom','Страница '+n+' из сборника');$('pageHint').textContent='Стр. '+n+' · решай задание № '+t.n+'. Нажми на страницу, чтобы увеличить.';pages('questionPages',n,t.a,t.b,showQPage)}
 function showKPage(n){const t=queue[pos];currentKey=n;showPicture(n,'keyImage','keyZoom','Ключ, страница '+n);$('keyHint').textContent=t.n<=20?'Сверь строку № '+t.n+' и столбец варианта '+t.v+'.':'Сверь решение с критериями для варианта '+t.v+', № '+t.n+'. Стр. '+n+'.';pages('keyPages',n,t.n<=20?t.k:t.ka,t.n<=20?t.k:t.kb,showKPage)}
-function showTask(){only('task');const t=queue[pos];judged=false;$('step').textContent=mode==='bank'?'Банк задач':(mode==='variant'?'Весь вариант · ':mode==='topic'?'Тема · ':'')+(pos+1)+' из '+queue.length;$('runProgress').hidden=mode==='bank';$('runProgress').max=queue.length;$('runProgress').value=pos;$('taskTitle').textContent='Вариант '+t.v+' · задача '+t.n;$('taskTitle').focus();renderCard(t);renderTheory(t);$('variant').value=String(t.v);$('answerUnit').textContent=t.card?.unit||'';$('answerForm').hidden=t.n>20;$('longAnswer').hidden=t.n<=20;$('answer').value=state.drafts[t.id]?.answer||'';$('answer').disabled=false;$('notes').disabled=false;$('notes').value=state.drafts[t.id]?.notes??(rec(t).note||'');$('check').disabled=false;$('showLong').disabled=false;$('answerLabel').textContent=t.n===19?'Ответ, как записал бы в бланк':'Твой ответ';$('check').textContent=t.aKey?'Проверить':'Сверить с ключом';$('feedback').textContent='';explainResult(t,'skip');$('self').hidden=true;$('next').hidden=true;$('skip').hidden=false;const pending=currentRun()?.pending;if(pending?.id===t.id)paintResult(pending.outcome,pending.feedback)}
+function showTask(){only('task');const t=queue[pos];judged=false;$('step').textContent=mode==='bank'?'Банк задач':(mode==='variant'?'Весь вариант · ':mode==='topic'?'Тема · ':'')+(pos+1)+' из '+queue.length;$('runProgress').hidden=mode==='bank';$('runProgress').max=queue.length;$('runProgress').value=pos;$('taskTitle').textContent='Вариант '+t.v+' · задача '+t.n;$('taskTitle').focus();renderCard(t);renderTheory(t);$('variant').value=String(t.v);$('answerUnit').textContent=t.card?.unit||'';$('answerForm').hidden=t.n>20;$('longAnswer').hidden=t.n<=20;$('answer').value=state.drafts[t.id]?.answer||'';$('answer').disabled=false;$('notes').disabled=false;$('notes').value=state.drafts[t.id]?.notes??(rec(t).note||'');$('check').disabled=false;$('showLong').disabled=false;$('answerLabel').textContent=t.n===19?'Ответ, как записал бы в бланк':'Твой ответ';$('check').textContent=effectiveKey(t)?'Проверить':'Сверить с ключом';$('feedback').textContent='';explainResult(t,'skip');$('self').hidden=true;$('next').hidden=true;$('skip').hidden=false;const run=currentRun(),pending=run?.pending;
+ if(pending?.id===t.id&&t.id===CORRECTED_TASK&&pending.outcome!=='skip'&&pending.keyRevision!==CORRECTED_REV){
+  stats[pending.outcome]=Math.max(0,stats[pending.outcome]-1);if(run.results)delete run.results[t.id];run.pending=null;save();
+  $('feedback').textContent='Ключ этой задачи уточнён. Введи ответ заново.';
+ }else if(pending?.id===t.id)paintResult(pending.outcome,pending.feedback);
+ else if(needsKeyReview(t))$('feedback').textContent='Ключ этой задачи уточнён. Реши её ещё раз.';
+}
 function normalize(s){return s.trim().replace(/[\s\u00a0]/g,'').replace(/[−–]/g,'-').replace(/,/g,'.')}
 function grade(n,value,expected){const a=normalize(value),b=normalize(expected);if(SET.has(n))return /^\d+$/.test(a)&&[...a].sort().join('')===[...b].sort().join('');if(SEQ.has(n))return a===b;return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(a)&&Number(a)===Number(b)}
 function paintResult(outcome, feedback){judged=true;$('answer').disabled=true;$('check').disabled=true;$('notes').disabled=true;$('showLong').disabled=true;$('self').hidden=true;$('skip').hidden=true;$('next').hidden=false;$('next').textContent=pos+1===queue.length?'К результату →':'Дальше →';$('feedback').className=outcome==='ok'?'ok':outcome==='bad'?'bad':'muted';$('feedback').textContent=feedback;explainResult(queue[pos],outcome)}
-function mark(outcome, feedback){if(judged)return;const t=queue[pos];if(outcome!=='skip')state.records[t.id]={attempted:true,wrong:outcome==='bad',time:Date.now(),note:t.n>20?$('notes').value.slice(0,4000):''};stats[outcome]++;const run=currentRun();if(run){run.pending={id:t.id,outcome,feedback};if(mode==='variant'||mode==='topic')run.results[t.id]=outcome}delete state.drafts[t.id];paintResult(outcome,feedback);save()}
+function mark(outcome, feedback){if(judged)return;const t=queue[pos];if(outcome!=='skip')state.records[t.id]={attempted:true,wrong:outcome==='bad',time:Date.now(),note:t.n>20?$('notes').value.slice(0,4000):'',...correctedRevision(t)};stats[outcome]++;const run=currentRun();if(run){run.pending={id:t.id,outcome,feedback,...correctedRevision(t)};if(mode==='variant'||mode==='topic')run.results[t.id]=outcome}delete state.drafts[t.id];paintResult(outcome,feedback);save()}
 function advance(){if(!judged)return;pos++;const run=currentRun();if(run){run.i=pos;run.pending=null;run.done=pos>=queue.length;save()}if(pos===queue.length)finish();else showTask()}
 function finish(){
  only('finish');const r=currentRun(),whole=mode==='variant'||mode==='topic';
@@ -286,7 +337,7 @@ function finish(){
  }
 }
 function reveal(){if(judged)return;$('self').hidden=false;$('markBad').textContent=reviewed(queue[pos])?'Повторить':'Отметить ошибку';$('feedback').className='muted';$('feedback').textContent='Сверь свой ответ и отметь результат.';showKPage(queue[pos].k);$('self').scrollIntoView({block:'nearest'})}
-$('answerForm').onsubmit=e=>{e.preventDefault();const t=queue[pos],a=$('answer').value;if(!a.trim()){$('feedback').textContent='Сначала введи ответ.';$('answer').focus();return}if(!t.aKey){reveal();return}const yes=grade(t.n,a,t.aKey);if(yes){mark('ok',answerVerified(t)?'Верно. Ответ проверен независимым решением.':'Совпадает с ключом сборника. Ключ пока не проверен отдельным решением.');return}if(answerVerified(t)&&reviewed(t)){mark('bad','Ответ по проверенному ключу: '+t.aKey+'. '+mistakeFeedback(t));return}reveal();$('feedback').textContent='Ответ не совпал с ключом сборника ('+t.aKey+'). '+(answerVerified(t)?'Условие пока не сверено в текущей карточке.':'Ключ не проверен отдельно:')+' сверь ответ и отметь результат.'};
+$('answerForm').onsubmit=e=>{e.preventDefault();const t=queue[pos],a=$('answer').value,key=effectiveKey(t);if(!a.trim()){$('feedback').textContent='Сначала введи ответ.';$('answer').focus();return}if(!key){reveal();return}const yes=grade(t.n,a,key);if(yes){mark('ok',answerVerified(t)?'Верно. Ответ проверен независимым решением.':'Совпадает с ключом сборника. Ключ пока не проверен отдельным решением.');return}if(answerVerified(t)&&reviewed(t)){mark('bad','Ответ по проверенному ключу: '+key+'. '+mistakeFeedback(t));return}reveal();$('feedback').textContent='Ответ не совпал с ключом сборника ('+key+'). '+(answerVerified(t)?'Условие пока не сверено в текущей карточке.':'Ключ не проверен отдельно:')+' сверь ответ и отметь результат.'};
 function chooseTask(n){
  const id=$('variant').value+'-'+n;
  if(bank){start('bank',[id]);return}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "events": [
     {
       "id": "moscow-2024-08-01-65a88e0e64",
@@ -726,7 +726,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1532,7 +1532,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39400,7 +39400,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39426,7 +39426,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -42078,7 +42078,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -42105,7 +42105,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50527,7 +50527,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50544,7 +50544,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52814,14 +52814,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56407,7 +56409,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58322,7 +58324,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -97974,6 +97976,32 @@
       "availability_checked_at": ""
     },
     {
+      "id": "spb-2026-12-31-5995f84169",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "Государственный Эрмитаж",
+      "venue": "Государственный Эрмитаж",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [],
+      "description": "",
+      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
+      "source": "Государственный Эрмитаж — выставки и события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2026-12-31",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2026-12-31-93bcaa4e4c",
       "status": "new",
       "kind": "event",
@@ -98209,7 +98237,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-31-fefbfbd35d",
@@ -98237,7 +98267,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2026-12-31-829cbbf6d9",
@@ -98753,7 +98785,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30"
+      "availability_checked_at": "2026-12-31"
     },
     {
       "id": "moscow-2027-01-02-561580d49d",
@@ -98781,7 +98813,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30"
+      "availability_checked_at": "2026-12-31"
     },
     {
       "id": "moscow-2027-01-02-5fae950893",
@@ -99046,7 +99078,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30"
+      "availability_checked_at": "2026-12-31"
     },
     {
       "id": "moscow-2027-01-03-4f2fea65ef",
@@ -99140,7 +99172,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30",
+      "availability_checked_at": "2026-12-31",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -99282,7 +99314,7 @@
       "id": "manual-weekly-ai-43e84db58b8f43b3",
       "status": "approved",
       "price_type": "free",
-      "availability_checked_at": "2026-12-30",
+      "availability_checked_at": "2026-12-31",
       "review_reason": "ai_discovery",
       "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
       "checked_at": "2026-12-15",
@@ -99633,7 +99665,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-04-3feffcfca8",
@@ -99991,7 +100025,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30"
+      "availability_checked_at": "2026-12-31"
     },
     {
       "id": "russia-2027-01-05-21c584468a",
@@ -100093,7 +100127,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "russia-2027-01-05-2a3de13dfb",
@@ -100496,7 +100532,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30"
+      "availability_checked_at": "2026-12-31"
     },
     {
       "id": "spb-2027-01-05-819857fbde",
@@ -100828,6 +100864,44 @@
       "reviewed_at": ""
     },
     {
+      "title": "Синим по белому — гжельская роспись для начинающих",
+      "status": "check",
+      "date": "2027-01-05",
+      "time": "19:00–21:00",
+      "venue": "Музей «Изба-Забава»",
+      "city": "spb",
+      "kind": "event",
+      "categories": [
+        "мастер-класс",
+        "роспись",
+        "декоративно-прикладное искусство"
+      ],
+      "description": "Практикум 18+ по гжельскому мазку и построению растительного узора на бумаге. Ближайший сеанс 5 января; следующие по вторникам до 23 февраля в 19:00.",
+      "url": "https://spb.ticketland.ru/muzei/muzey-izba-zabava/sinim-po-belomu-gzhelskaya-rospis-dlya-nachinayuschikh/",
+      "source": "Музей «Изба-Забава»",
+      "address": "Александровский парк, 4, корп. 3",
+      "price_type": "paid",
+      "price_text": "От 2 500 ₽",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "2026-12-31",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-31",
+      "reviewed_at": "",
+      "price": 2500,
+      "checked_at": "2026-12-31",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-b60a6b4a9140d52e",
+      "availability_evidence": "В кассах указаны сеансы и доступен переход к выбору билетов. Остаток мест на конкретную дату не подтверждён.",
+      "ticket_required": false
+    },
+    {
       "title": "Портрет с характером",
       "status": "check",
       "date": "2027-01-05",
@@ -100919,7 +100993,9 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-06-df185b801a",
@@ -100954,7 +101030,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-06-d4f6927bd5",
@@ -101040,7 +101118,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30",
+      "availability_checked_at": "2026-12-31",
       "editor_note": "",
       "reviewed_at": ""
     },
@@ -101115,7 +101193,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-06-7e0b815e66",
@@ -101219,7 +101299,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-06-90c0efe092",
@@ -101647,7 +101729,7 @@
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "sold_out",
-      "availability_checked_at": "2026-12-30"
+      "availability_checked_at": "2026-12-31"
     },
     {
       "id": "moscow-2027-01-08-1ff954f111",
@@ -101949,7 +102031,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "FIO 2027 — международный конкурс иллюстрации птиц",
@@ -102410,7 +102494,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-09-4a2f5d3b31",
@@ -102762,7 +102848,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-16",
-      "audience_text": "Opportunity details | TOP ART of the year | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. TOP ART of the year Deadline: 10/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator TOP ART OF THE YEAR is an international virtual group exhibition organised by DiversaMente Arte, running for one month, with three solo exhibitions awarded as prizes and special mentions. Application deadline: 10 January 2027. Participation fee: €30 for one artwork, €45 for two artworks. The initiative offers artists the opportunity to present their work to an international audience through DiversaMente Arte's exhibition and promotional channels, with over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. PRIZES AND RECOGNITION First Prize: a one-month solo exhibition featuring up to 30 artworks and a dedicated video on DiversaMente Arte's YouTube channel. Second Prize: a one-month solo exhibition featuring 10 artworks. Third Prize: a one-month solo exhibition featuring 10 artworks. Special Mentions. FOR ALL PARTICIPATING ARTISTS One-month virtual group exhibition on the Kunstmatrix platform. Exhibition video permanently available on DiversaMente Arte's YouTube channel. Bilingual digital catalogue, available to browse online and download in PDF format. Certificate of participation. Exhibition poster featuring the artists' names, published on the opening day. PARTICIPATION FEES One artwork: €30 Two artworks: €45 KEY DATES Application deadline: 10 January 2027. Announcement of winners: 13 January 2027. Exhibition opening: 15 January 2027. Exhibition closing: 15 February 2027. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? The open call is open to artists of all nationalities. All artistic techniques suitable for display in a virtual gallery are accepted. When is the deadline? 10 January 2027. How many works can I submit? One or two artworks How much does it cost? Applications are free. Only selected artists pay the participation fee of €30 for one artwork or €45 for two artworks. Are there payments to artists? No. The opportunity includes exhibition prizes and special mentions, with no monetary awards. Is there a private view / opening? The virtual group exhibition will open on Kunstmatrix on 15 January 2027 What are the exhibition opening hours? The exhibition will be accessible online 24 hours a day, from 15 January to 15 February 2027. What publicity will be provided as part of the opportunity? DiversaMente Arte has over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. All participating artists will benefit from a one-month virtual group exhibition on Kunstmatrix, a permanent exhibition video on YouTube, a bilingual digital catalogue available online and downloadable in PDF format, a certificate of participation and inclusion of their names on the exhibition opening poster. Do I need to be present? No. Participation is entirely online. Where will my venue be listed? The group exhibition will be hosted online on Kunstmatrix. How do you decide on proposals? DiversaMente Arte evaluates the artworks and supporting information submitted through CuratorSpace. What happens if my proposal is chosen? Selected artists will receive confirmation through CuratorSpace, together with instructions for paying the participation fee. What kind of proposals are you looking for? We welcome submissions from artists worldwide working in artistic media suitable for virtual exhibitions. What are the selection criteria? Selection is based on the submitted artworks and supporting information. Artworks must be suitable for display in a virtual gallery. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Artists Around Wetherby 2027 Open Studios Open Call Calling all Yorkshire based Artists: Artists Around Wetherby 2027 Open Studios: 15th; 16th... Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | TOP ART of the year | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. TOP ART of the year Deadline: 10/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator TOP ART OF THE YEAR is an international virtual group exhibition organised by DiversaMente Arte, running for one month, with three solo exhibitions awarded as prizes and special mentions. Application deadline: 10 January 2027. Participation fee: €30 for one artwork, €45 for two artworks. The initiative offers artists the opportunity to present their work to an international audience through DiversaMente Arte's exhibition and promotional channels, with over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. PRIZES AND RECOGNITION First Prize: a one-month solo exhibition featuring up to 30 artworks and a dedicated video on DiversaMente Arte's YouTube channel. Second Prize: a one-month solo exhibition featuring 10 artworks. Third Prize: a one-month solo exhibition featuring 10 artworks. Special Mentions. FOR ALL PARTICIPATING ARTISTS One-month virtual group exhibition on the Kunstmatrix platform. Exhibition video permanently available on DiversaMente Arte's YouTube channel. Bilingual digital catalogue, available to browse online and download in PDF format. Certificate of participation. Exhibition poster featuring the artists' names, published on the opening day. PARTICIPATION FEES One artwork: €30 Two artworks: €45 KEY DATES Application deadline: 10 January 2027. Announcement of winners: 13 January 2027. Exhibition opening: 15 January 2027. Exhibition closing: 15 February 2027. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? The open call is open to artists of all nationalities. All artistic techniques suitable for display in a virtual gallery are accepted. When is the deadline? 10 January 2027. How many works can I submit? One or two artworks How much does it cost? Applications are free. Only selected artists pay the participation fee of €30 for one artwork or €45 for two artworks. Are there payments to artists? No. The opportunity includes exhibition prizes and special mentions, with no monetary awards. Is there a private view / opening? The virtual group exhibition will open on Kunstmatrix on 15 January 2027 What are the exhibition opening hours? The exhibition will be accessible online 24 hours a day, from 15 January to 15 February 2027. What publicity will be provided as part of the opportunity? DiversaMente Arte has over 15,000 social media followers, over 80,000 monthly social media views and over 30,000 YouTube views. All participating artists will benefit from a one-month virtual group exhibition on Kunstmatrix, a permanent exhibition video on YouTube, a bilingual digital catalogue available online and downloadable in PDF format, a certificate of participation and inclusion of their names on the exhibition opening poster. Do I need to be present? No. Participation is entirely online. Where will my venue be listed? The group exhibition will be hosted online on Kunstmatrix. How do you decide on proposals? DiversaMente Arte evaluates the artworks and supporting information submitted through CuratorSpace. What happens if my proposal is chosen? Selected artists will receive confirmation through CuratorSpace, together with instructions for paying the participation fee. What kind of proposals are you looking for? We welcome submissions from artists worldwide working in artistic media suitable for virtual exhibitions. What are the selection criteria? Selection is based on the submitted artworks and supporting information. Artworks must be suitable for display in a virtual gallery. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Free Virtual Exhibition Opportunity for University Students Exhibily invites university students studying painting, fine arts, photography, graphic design,... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -103119,7 +103205,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-10-dcfd92587f",
@@ -103722,7 +103810,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | Under the Bed Sale 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Under the Bed Sale 2027 Deadline: 11/01/2027 City: Sheffield | Karen Sherwood Report this? Description Opportunity FAQs Make a submission Contact curator Expression of interest in the Under The Bed Sale 2027 The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is open to all. Although all works will be accepted please send an expression of interest by completing the submission form so we can message you with all details required to take part. There is no fee for taking part. The Under the Bed Sale invites artists to root out older and early works that they may have hidden under their beds, in the corner of the studio, stored in the attic or the shed and send it to us to sell off at bargain prices. It is important to understand this is not about undercutting a market price for current work it is about selling off older works you no longer hold dear or that you have never shown anyone, at bargain prices. We ask that if the work has ever been on sale it needs to be priced at 50% or less than the original selling price. However, work does not have to be of exhibition quality. We are happy to receive unframed, unmounted drawings or paintings, pages from sketchbooks, mis-prints, maquettes, mistakes, experiments, life drawings etc. Abstract , figurative and things that defy description, across all media, are all welcome. This event has been described as a 'Salon jumble sale' which I feel is a fair description. *Although we are open to all styles of work we retain the right to remove any work we deem to be offensive. In addition, works likely to leak or stain or mark other works need to be clear celophane wrapped to prevent damage to other unwrapped artworks. We cap the retail price to a maximum £350. However, prices can start from under a £1 Artists are welcome to give us up to 100 unframed items, 50 x 3D items and 25 wall pieces (canvases or framed works) each. Any items in excess of 1 metre by 1 metre need to be negotiated with the gallery. All items need to arrive labelled and priced with the retail selling price and with the relevant paperwork. Work is welcome to arrive for the sale by post and unsold items can be returned by post at the artists expense. Appointments need to be made for the delivery and collection of work. We only accept in person deliveries during the week. No payments will be made for sales until unsold work has been collected. As we regularly receive between 2-4000 items, it is essential unsold work is collected as we do not have capacity to store the work for any period of time. Although sales are regularly in excess of 1000 items in three weeks, there is still plenty of work to be returned. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Artists Around Wetherby 2027 Open Studios Open Call Calling all Yorkshire based Artists: Artists Around Wetherby 2027 Open Studios: 15th; 16th... Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Under the Bed Sale 2027 | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Under the Bed Sale 2027 Deadline: 11/01/2027 City: Sheffield | Karen Sherwood Report this? Description Opportunity FAQs Make a submission Contact curator Expression of interest in the Under The Bed Sale 2027 The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is a famous and extremely popular sale of older and early original work that artists no longer hold dear. We invite artists, across all media to send us older and early work, sketches, mistakes, glaze tests, cracked pots, misprinted original printmaking, damaged work, experiments etc to sell off at bargain prices. The Under the Bed Sale is open to all. Although all works will be accepted please send an expression of interest by completing the submission form so we can message you with all details required to take part. There is no fee for taking part. The Under the Bed Sale invites artists to root out older and early works that they may have hidden under their beds, in the corner of the studio, stored in the attic or the shed and send it to us to sell off at bargain prices. It is important to understand this is not about undercutting a market price for current work it is about selling off older works you no longer hold dear or that you have never shown anyone, at bargain prices. We ask that if the work has ever been on sale it needs to be priced at 50% or less than the original selling price. However, work does not have to be of exhibition quality. We are happy to receive unframed, unmounted drawings or paintings, pages from sketchbooks, mis-prints, maquettes, mistakes, experiments, life drawings etc. Abstract , figurative and things that defy description, across all media, are all welcome. This event has been described as a 'Salon jumble sale' which I feel is a fair description. *Although we are open to all styles of work we retain the right to remove any work we deem to be offensive. In addition, works likely to leak or stain or mark other works need to be clear celophane wrapped to prevent damage to other unwrapped artworks. We cap the retail price to a maximum £350. However, prices can start from under a £1 Artists are welcome to give us up to 100 unframed items, 50 x 3D items and 25 wall pieces (canvases or framed works) each. Any items in excess of 1 metre by 1 metre need to be negotiated with the gallery. All items need to arrive labelled and priced with the retail selling price and with the relevant paperwork. Work is welcome to arrive for the sale by post and unsold items can be returned by post at the artists expense. Appointments need to be made for the delivery and collection of work. We only accept in person deliveries during the week. No payments will be made for sales until unsold work has been collected. As we regularly receive between 2-4000 items, it is essential unsold work is collected as we do not have capacity to store the work for any period of time. Although sales are regularly in excess of 1000 items in three weeks, there is still plenty of work to be returned. Make a submission Contact the curator Who is eligible for this opportunity? Anyone. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Free Virtual Exhibition Opportunity for University Students Exhibily invites university students studying painting, fine arts, photography, graphic design,... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -105043,7 +105131,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-17",
-      "audience_text": "Opportunity details | CERBERUS (in three-part harmony) | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. CERBERUS (in three-part harmony) Deadline: 15/01/2027 City: London | Country: United Kingdom | Maia Shelley Report this? Description Opportunity FAQs Make a submission Contact curator A group show exploring three heads of the self. The second in the ANIMA/ exhibition series, CERBERUS seeks artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Not chaos, multiple. This choir of artists seeks to address three heads of the self. The cerberus holds multiple truths at once, sees through three pairs of eyes. Everything is repeated, in sequence, in pattern, in logic. The moon she howls to is threefold, thrice as beautiful, thrice as distant. For the second in the ANIMA/ exhibition series, we seek artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Mediums: We welcome paintings, sculptures, textiles, moving image, installations, and proposals for other forms of work Venue: Peckham Oasis Gallery Open call deadline: 15 Jan 27 Show dates: 11 – 14 Feb 27 Following their debut exhibition in Hackney last September, ANIMA/ prowls again. Exploring the lengthways body of the creatural, ANIMA/ creates pop-up artistic nests for fluid and shifting forms to inhabit. Participating artists will benefit from: Exhibiting in a vibrant London gallery space Professional photography of their work installed (free for use on websites, portfolios, etc.) Installation and technical support Opportunities for an interview and spotlight on the Instagram and TikTok accounts An optional opportunity to sell work ANIMA/ is a project by painter and curator Maia Shelley Rakovic, a current student in painting at the RCA. Make a submission Contact the curator Who is eligible for this opportunity? We accept proposals from artists of all mediums – if you have an idea, we're happy to hear it. When is the deadline? 15th January 2027 How many works can I submit? Please submit one work. When is install? Install will be the day of the 11th February. Please make sure you are available, or can make arrangements for your work to be dropped off. When do I need to collect my work? Sunday 14th February, afternoon. How much does it cost? Applying is totally free. If accepted, we ask a £60 participation fee to cover venue expenses. Is there a private view / opening? Yes, evening of the 11th February. What publicity will be provided as part of the opportunity? The event will be promoted through our social media accounts, with nearly 700 followers on Instagram over two accounts, and promotional graphics will be shared with participating artists for use on their own social media accounts. Do I need to be present? No (but we'd love to see you there) You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Artists Around Wetherby 2027 Open Studios Open Call Calling all Yorkshire based Artists: Artists Around Wetherby 2027 Open Studios: 15th; 16th... Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | CERBERUS (in three-part harmony) | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. CERBERUS (in three-part harmony) Deadline: 15/01/2027 City: London | Country: United Kingdom | Maia Shelley Report this? Description Opportunity FAQs Make a submission Contact curator A group show exploring three heads of the self. The second in the ANIMA/ exhibition series, CERBERUS seeks artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Not chaos, multiple. This choir of artists seeks to address three heads of the self. The cerberus holds multiple truths at once, sees through three pairs of eyes. Everything is repeated, in sequence, in pattern, in logic. The moon she howls to is threefold, thrice as beautiful, thrice as distant. For the second in the ANIMA/ exhibition series, we seek artworks which challenge and queer singularity: in point of view, in objective truth, or in categories of self. How can plurality be expressed not as chaos or contradiction, but as a relationality – held in delicate and simultaneous and beautiful balance? Mediums: We welcome paintings, sculptures, textiles, moving image, installations, and proposals for other forms of work Venue: Peckham Oasis Gallery Open call deadline: 15 Jan 27 Show dates: 11 – 14 Feb 27 Following their debut exhibition in Hackney last September, ANIMA/ prowls again. Exploring the lengthways body of the creatural, ANIMA/ creates pop-up artistic nests for fluid and shifting forms to inhabit. Participating artists will benefit from: Exhibiting in a vibrant London gallery space Professional photography of their work installed (free for use on websites, portfolios, etc.) Installation and technical support Opportunities for an interview and spotlight on the Instagram and TikTok accounts An optional opportunity to sell work ANIMA/ is a project by painter and curator Maia Shelley Rakovic, a current student in painting at the RCA. Make a submission Contact the curator Who is eligible for this opportunity? We accept proposals from artists of all mediums – if you have an idea, we're happy to hear it. When is the deadline? 15th January 2027 How many works can I submit? Please submit one work. When is install? Install will be the day of the 11th February. Please make sure you are available, or can make arrangements for your work to be dropped off. When do I need to collect my work? Sunday 14th February, afternoon. How much does it cost? Applying is totally free. If accepted, we ask a £60 participation fee to cover venue expenses. Is there a private view / opening? Yes, evening of the 11th February. What publicity will be provided as part of the opportunity? The event will be promoted through our social media accounts, with nearly 700 followers on Instagram over two accounts, and promotional graphics will be shared with participating artists for use on their own social media accounts. Do I need to be present? No (but we'd love to see you there) You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Free Virtual Exhibition Opportunity for University Students Exhibily invites university students studying painting, fine arts, photography, graphic design,... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -105495,7 +105583,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-15-149102964e",
@@ -105645,7 +105735,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "title": "Наброски с Кирой Волковой",
@@ -105727,6 +105819,34 @@
       "editor_overrides": {
         "status": "rejected"
       }
+    },
+    {
+      "id": "spb-2027-01-16-93bf6d865e",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-16",
+      "time": "",
+      "title": "Какой окажется программа этого месяца?",
+      "venue": "Дом Радио",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "программа"
+      ],
+      "description": "Чем заняться в январе в Доме Радио: рассказывает программный директор Евгений Маленчев Январь — особенное время. С одной стороны, создавая праздничную паузу, он дает возможность уделить внимание тому, что накапливалось предыдущий год: фильмам, музыке, книгам. С другой — заставляет двигаться дальше. Кажется, именно таким он будет и в Доме Радио: месяцем продолжения начатых историй и начала новых. На какие события обратить внимание? Новый фильм Бруно Дюмона «Красные скалы» . Первой его лентой, которую я увидел много лет назад, оказалась “Человечность”. Это было сильное впечатление: от бескомпром",
+      "url": "https://dom.radio/events/kontsert-khora-musicaeterna-russkaya-dukhovnaya-muzyka-xx-2027-01-16/",
+      "source": "Дом Радио — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2026-12-31",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-16-d609eeef80",
@@ -108042,7 +108162,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-19",
-      "audience_text": "Opportunity details | DiversaMente Art Prize Winter Edition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. DiversaMente Art Prize Winter Edition Deadline: 22/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator DiversaMente Art Prize – Winter Edition is an international prize for contemporary artists from around the world. Submission is free, with a €30 participation fee payable only by selected artists, who will benefit from publication in the official catalogue and on our websites. A Certificate of Merit and social media promotion reaching over 15,000 followers worldwide. The winner will also receive dedicated recognition and a six-month virtual solo exhibition on Arte virtual Gallery. DiversaMente Art Prize – Winter Edition welcomes contemporary artists of all nationalities. Applications are free of charge. DiversaMente Arte APS will assess all submissions, and a participation fee of €30 will be required only from selected artists. Each selected artist will receive: Inclusion of the artwork in the official DiversaMente Art Prize – Winter Edition catalogue. Publication on our websites including artwork specifications and artist references. Certificate of Merit. Promotion of both the artist and the artwork across the DiversaMente Arte social media network, reaching more than 15,000 followers worldwide. The official Italian-English bilingual catalogue will feature every selected artwork and will be published online as an interactive flipbook, available to browse, download and print independently. All materials related to the Prize will also be published on our website where they will remain accessible for one year. The video will remain permanently available on the DiversaMente Arte YouTube channel. In addition to these benefits, the winner will receive: A critical analysis dedicated to the winning artwork. A virtual solo exhibition lasting six months on Arte Virtual Gallery, featuring a maximum of 30 artworks. A dedicated exhibition video permanently available on the DiversaMente Arte YouTube channel. Additional promotion across the DiversaMente Arte social media network. Application deadline: 22 January 2027. Winner announcement: 24 January 2027. Exhibition: 26 January to 27 February 2027. The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. The winner will receive individual notification by email, followed by an announcement on our social media channels. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? Contemporary artists of all nationalities. When is the deadline? 22 January 2027. How many works can I submit? One artwork per artist. How much does it cost? Applications are free of charge. Selected artists pay a €30 participation fee. Are there payments to artists? No What are the exhibition opening hours? The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. What publicity will be provided as part of the opportunity? Artists and their selected artworks will be promoted across the DiversaMente Arte network, reaching over 15,000 followers worldwide. The DiversaMente Arte website receives 5,000+ average monthly visits, and the Aliamensarte website receives 3,000+ monthly visits. All materials will remain accessible on aliamensarte for one year, while the video will remain permanently available on YouTube. Do I need to be present? No. The entire initiative takes place online. How do you decide on proposals? DiversaMente Arte APS assesses submissions throughout the application period. What happens if my proposal is chosen? Selected artists will be invited to pay the €30 participation fee and will receive publication in the official catalogue and on our websites, a Certificate of Merit and social media promotion. What kind of proposals are you looking for? Contemporary artworks representing any artistic language. What are the selection criteria? The artistic quality of the submitted work and the strength of the artist’s visual research. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Artists Around Wetherby 2027 Open Studios Open Call Calling all Yorkshire based Artists: Artists Around Wetherby 2027 Open Studios: 15th; 16th... Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | DiversaMente Art Prize Winter Edition | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. DiversaMente Art Prize Winter Edition Deadline: 22/01/2027 Simona Rossi Report this? Description Opportunity FAQs Make a submission Contact curator DiversaMente Art Prize – Winter Edition is an international prize for contemporary artists from around the world. Submission is free, with a €30 participation fee payable only by selected artists, who will benefit from publication in the official catalogue and on our websites. A Certificate of Merit and social media promotion reaching over 15,000 followers worldwide. The winner will also receive dedicated recognition and a six-month virtual solo exhibition on Arte virtual Gallery. DiversaMente Art Prize – Winter Edition welcomes contemporary artists of all nationalities. Applications are free of charge. DiversaMente Arte APS will assess all submissions, and a participation fee of €30 will be required only from selected artists. Each selected artist will receive: Inclusion of the artwork in the official DiversaMente Art Prize – Winter Edition catalogue. Publication on our websites including artwork specifications and artist references. Certificate of Merit. Promotion of both the artist and the artwork across the DiversaMente Arte social media network, reaching more than 15,000 followers worldwide. The official Italian-English bilingual catalogue will feature every selected artwork and will be published online as an interactive flipbook, available to browse, download and print independently. All materials related to the Prize will also be published on our website where they will remain accessible for one year. The video will remain permanently available on the DiversaMente Arte YouTube channel. In addition to these benefits, the winner will receive: A critical analysis dedicated to the winning artwork. A virtual solo exhibition lasting six months on Arte Virtual Gallery, featuring a maximum of 30 artworks. A dedicated exhibition video permanently available on the DiversaMente Arte YouTube channel. Additional promotion across the DiversaMente Arte social media network. Application deadline: 22 January 2027. Winner announcement: 24 January 2027. Exhibition: 26 January to 27 February 2027. The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. The winner will receive individual notification by email, followed by an announcement on our social media channels. About the curator: DiversaMente Arte is an independent cultural and curatorial organisation founded and directed by Dr Simona Rossi, psychologist, art historian, curator and cultural heritage manager. DiversaMente Arte has established experience in organising physical and virtual exhibitions, artist promotion, cultural projects, awards and editorial initiatives, with previous exhibitions hosted through specialised digital exhibition platforms including Kunstmatrix and Arte Galleria. DiversaMente Arte Simona Rossi Make a submission Contact the curator Who is eligible for this opportunity? Contemporary artists of all nationalities. When is the deadline? 22 January 2027. How many works can I submit? One artwork per artist. How much does it cost? Applications are free of charge. Selected artists pay a €30 participation fee. Are there payments to artists? No What are the exhibition opening hours? The exhibition will be entirely online and accessible 24 hours a day from 26 January to 27 February 2027. What publicity will be provided as part of the opportunity? Artists and their selected artworks will be promoted across the DiversaMente Arte network, reaching over 15,000 followers worldwide. The DiversaMente Arte website receives 5,000+ average monthly visits, and the Aliamensarte website receives 3,000+ monthly visits. All materials will remain accessible on aliamensarte for one year, while the video will remain permanently available on YouTube. Do I need to be present? No. The entire initiative takes place online. How do you decide on proposals? DiversaMente Arte APS assesses submissions throughout the application period. What happens if my proposal is chosen? Selected artists will be invited to pay the €30 participation fee and will receive publication in the official catalogue and on our websites, a Certificate of Merit and social media promotion. What kind of proposals are you looking for? Contemporary artworks representing any artistic language. What are the selection criteria? The artistic quality of the submitted work and the strength of the artist’s visual research. You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Free Virtual Exhibition Opportunity for University Students Exhibily invites university students studying painting, fine arts, photography, graphic design,... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -109293,7 +109413,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-27",
-      "audience_text": "Opportunity details | Ancient Stones exhibition - Open call | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Ancient Stones exhibition - Open call Deadline: 27/01/2027 City: Sheffield | Region: South Yorkshire | Country: United Kingdom | Fronteer Art Report this? Description Opportunity FAQs Make a submission Contact curator Fronteer Gallery are looking for artwork about ancient stones and monuments, or the wider landscape, to be part of our exhibition which will be called “Lithic”. Fronteer Gallery are looking for small artworks about stones to be part of our exhibition. It could be about ancient standing stones or monuments, stones and rocks, or a modern stone construction. You may also be inspired by the wider landscape or ancient landscapes shaped by those who went before. However you interpret the theme, we would love to see your artwork. Artists from across from across the UK are welcome to submit work. Work can be in any medium, except audio or video works. Wall mounted work can be any size or shape, but should take up no more 30cm x 30cm of wall space, including any frames and mounts if applicable. Work can be framed or unframed. Work without hanging attachments should be suitable to be hung using Command Strips. We welcome 3-D and sculptural work which should fit on a 30x30cm plinth, and should not exceed 35(height) x 35 x 35cm. Artists are invited to submit up to 3 pieces of work for the exhibition. Please complete a separate form for each submission. You may provide a very short description of no more than 100 words which will not be displayed alongside the work. UK based artists from all backgrounds are invited to submit. It is free to apply with only successful artists paying a fee of £25 fee for each piece of work selected. Work can be offered for sale during the exhibition, and there is a commission charge of 10%. In return for your fee, you will get a private view evening with free drinks which you are welcome to bring friends and family along to, invigilation throughout, and promotion of the exhibition online through social media posts. Please note, the gallery is upstairs and there is no disabled access. DATES The exhibition will run from 23rd February - 11th March 2027. There will be an opening event on Saturday 20th February 4-6pm The submission deadline is 27th January 2027. Successful artists will be contacted by 29th January 2027. Successful artists are welcome to send their work by post. Work sent by post should reach us by 11th February 2027 at the latest. Artists are also welcome to deliver work in person to the gallery during gallery opening hours between 2nd - 11th February. If you have any issues with these dates please contact us before applying as we may be able to help. Successful artists should pay their hanging fee by 11th February 2027. Work can be collected from the gallery between 23rd March - 3rd April during gallery opening hours. If you would like your work returning to you by post please be aware that we charge a fee which includes a £4 handling fee and the cost of Tracked 48 (no signature required) postage. Larger parcels can be returned through Parcelforce and will be sent Express 48. Couriers cannot collect your work from the gallery and we do not print postage labels. All work must be complete at the time of submission. Any work which varies from the original piece or size submitted may be rejected. We will not accept a canvas print as a substitute for an original artwork. If you wish to submit any form of print, it will be your responsibility to print it off and prepare it for exhibition before delivering it to us. Please note, we no longer provide letters of recommendation or participation for artists exhibiting with us. Please contact us if you have any questions. Thank you and good luck! The Fronteer Team ABOUT FRONTEER Fronteer are a husband and wife artist led initiative who created exhibition opportunities for artists. In 2020 we opened our gallery, moving in 2022 to our current location in Orchard Square, Sheffield city centre. The gallery has 2 exhibition spaces. We receive hundreds of visitors during an exhibition and would typically expect over 300 visitors during a 3 week exhibition. Our private view events can attract up to 100+ visitors. We have 2 Instagram accounts to share images of artists' work and news about the gallery. @fronteer_art has around 5000 followers and @fronteer gallery has over 6000 followers. Instagram is our main social media platform but we also share posts on Facebook, YouTube and Threads. Make a submission Contact the curator Who is eligible for this opportunity? Any UK based artists When is the deadline? 27/1/27 How many works can I submit? Up to 3 When is the delivery date? 11/2/27 Is there a private view / opening? 20/2/27 4-6pm Does the location have disabled access? No You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Artists Around Wetherby 2027 Open Studios Open Call Calling all Yorkshire based Artists: Artists Around Wetherby 2027 Open Studios: 15th; 16th... Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Ancient Stones exhibition - Open call | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Ancient Stones exhibition - Open call Deadline: 27/01/2027 City: Sheffield | Region: South Yorkshire | Country: United Kingdom | Fronteer Art Report this? Description Opportunity FAQs Make a submission Contact curator Fronteer Gallery are looking for artwork about ancient stones and monuments, or the wider landscape, to be part of our exhibition which will be called “Lithic”. Fronteer Gallery are looking for small artworks about stones to be part of our exhibition. It could be about ancient standing stones or monuments, stones and rocks, or a modern stone construction. You may also be inspired by the wider landscape or ancient landscapes shaped by those who went before. However you interpret the theme, we would love to see your artwork. Artists from across from across the UK are welcome to submit work. Work can be in any medium, except audio or video works. Wall mounted work can be any size or shape, but should take up no more 30cm x 30cm of wall space, including any frames and mounts if applicable. Work can be framed or unframed. Work without hanging attachments should be suitable to be hung using Command Strips. We welcome 3-D and sculptural work which should fit on a 30x30cm plinth, and should not exceed 35(height) x 35 x 35cm. Artists are invited to submit up to 3 pieces of work for the exhibition. Please complete a separate form for each submission. You may provide a very short description of no more than 100 words which will not be displayed alongside the work. UK based artists from all backgrounds are invited to submit. It is free to apply with only successful artists paying a fee of £25 fee for each piece of work selected. Work can be offered for sale during the exhibition, and there is a commission charge of 10%. In return for your fee, you will get a private view evening with free drinks which you are welcome to bring friends and family along to, invigilation throughout, and promotion of the exhibition online through social media posts. Please note, the gallery is upstairs and there is no disabled access. DATES The exhibition will run from 23rd February - 11th March 2027. There will be an opening event on Saturday 20th February 4-6pm The submission deadline is 27th January 2027. Successful artists will be contacted by 29th January 2027. Successful artists are welcome to send their work by post. Work sent by post should reach us by 11th February 2027 at the latest. Artists are also welcome to deliver work in person to the gallery during gallery opening hours between 2nd - 11th February. If you have any issues with these dates please contact us before applying as we may be able to help. Successful artists should pay their hanging fee by 11th February 2027. Work can be collected from the gallery between 23rd March - 3rd April during gallery opening hours. If you would like your work returning to you by post please be aware that we charge a fee which includes a £4 handling fee and the cost of Tracked 48 (no signature required) postage. Larger parcels can be returned through Parcelforce and will be sent Express 48. Couriers cannot collect your work from the gallery and we do not print postage labels. All work must be complete at the time of submission. Any work which varies from the original piece or size submitted may be rejected. We will not accept a canvas print as a substitute for an original artwork. If you wish to submit any form of print, it will be your responsibility to print it off and prepare it for exhibition before delivering it to us. Please note, we no longer provide letters of recommendation or participation for artists exhibiting with us. Please contact us if you have any questions. Thank you and good luck! The Fronteer Team ABOUT FRONTEER Fronteer are a husband and wife artist led initiative who created exhibition opportunities for artists. In 2020 we opened our gallery, moving in 2022 to our current location in Orchard Square, Sheffield city centre. The gallery has 2 exhibition spaces. We receive hundreds of visitors during an exhibition and would typically expect over 300 visitors during a 3 week exhibition. Our private view events can attract up to 100+ visitors. We have 2 Instagram accounts to share images of artists' work and news about the gallery. @fronteer_art has around 5000 followers and @fronteer gallery has over 6000 followers. Instagram is our main social media platform but we also share posts on Facebook, YouTube and Threads. Make a submission Contact the curator Who is eligible for this opportunity? Any UK based artists When is the deadline? 27/1/27 How many works can I submit? Up to 3 When is the delivery date? 11/2/27 Is there a private view / opening? 20/2/27 4-6pm Does the location have disabled access? No You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Free Virtual Exhibition Opportunity for University Students Exhibily invites university students studying painting, fine arts, photography, graphic design,... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -109324,7 +109444,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-27",
-      "audience_text": "Opportunity details | Cosmos exhibition - Open call | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Cosmos exhibition - Open call Deadline: 27/01/2027 City: Sheffield | Region: South Yorkshire | Country: United Kingdom | Fronteer Art Report this? Description Opportunity FAQs Make a submission Contact curator Fronteer Gallery are looking for artwork about stars, planets, and the universe, for our exhibition Cosmos. Fronteer are looking for artwork to be part of our Cosmos exhibition. This could be artwork about the universe, stars, and the planets. It could also be inspired by cosmology, astral alignments, astrology, or ancient beliefs. However you interpret the theme, we'd love to see what you have made. Artists from across the UK are welcome to submit one piece of work each. Work can be in any medium, except audio or video works. Wall mounted work can be any size or shape, but should take up no more than 70x70cm of wall space. Sculptural work should fit on a 30x30cm plinth, and should not exceed 50cm height x 30cm x 30cm. You may provide a short description of no more than 100 words which will be displayed alongside the work. Please note, the gallery is upstairs and there is no disabled access. DATES The exhibition will run from 23rd February - 11th March 2027. There will be a private view event on Saturday 20th February 4-6pm. Artists from all backgrounds are invited to submit one piece of work each. It is free to apply with only successful artists paying a fee of £40 In return for your fee, you will get an event evening with free drinks which you are welcome to bring friends and family along to, invigilation throughout, and promotion of the exhibition online through social media posts. The submission deadline is 27th January 2027. Successful artists will be contacted after the submission deadline, by 29th January 2027. Successful artists are welcome to send their work by post. Work sent by post should reach us by 11th February 2027 at the latest. Artists are also welcome to deliver work in person to the gallery during gallery opening hours between 2nd - 11th January. If you have any issues with these dates please contact us before applying and we may be able to help. Successful artists should pay their fee by 11th February 2027 at the latest. Work can be offered for sale during the exhibition, and there is a commission charge of 10%. Please contact us if you have any questions. HOW TO SUBMIT Wall Mounted work Artists are invited to submit one piece of work each. Work can be any size or shape but should take up no more than 70x70cm of wall space. Please give us the completed size of your work including any frames or mounts. All work should be ready to hang and can be framed or unframed, with suitable hanging attachments in place. You may submit up to 3 images of your piece of work. One image to show the whole piece and a further two images to show details if required. Please be clear about how your work hangs. Please note, although there is an upper limit size restriction, we only have a limited capacity to accept larger works, and smaller works are much more likely to be successful. Sculpture and 3-D 3-D and sculptural work that does not hang on the wall should be no bigger than 50cm Height x 30cm width x 30cm depth. All work should arrive ready to display. Please be clear about how your work stands or is displayed. COLLECTING WORK Work can be collected from the gallery between 23rd March - 3rd April during gallery opening hours. If you would like your work returning to you by post please be aware that we charge a fee which includes a £4 handling fee and the cost of Tracked 48 (no signature required) postage. Larger parcels can be returned through Parcelforce and will be sent Express 48. Couriers cannot collect your work from the gallery and we do not print postage labels. All work must be complete at the time of submission. Any work which varies from the original piece or size submitted may be rejected. We will not accept a canvas print as a substitute for an original artwork. If you wish to submit any form of print, it will be your responsibility to print it off and prepare it for exhibition before delivering it to us. Please note, we do not provide letters of recommendation or participation for artists exhibiting with us. Thank you and good luck! The Fronteer Team ABOUT FRONTEER Fronteer are a husband and wife artist led initiative who create exhibition opportunities for artists. In 2020 we opened our gallery, moving in 2022 to our current location in Orchard Square, Sheffield city centre. The gallery has 2 exhibition spaces. We receive hundreds of visitors during an exhibition and would typically expect over 300 visitors during a 3 week exhibition. Our private view events can attract up to 100+ visitors. We have 2 Instagram accounts to share images of artists' work and news about the gallery. @fronteer_art has around 5000 followers and @fronteer gallery has over 6000 followers. Instagram is our main social media platform but we also share posts on Facebook, YouTube and Threads. Make a submission Contact the curator When is the deadline? 27/1/27 How many works can I submit? 1 When is the delivery date? 11/2/27 Is there a private view / opening? 20/2/27 4-6pm Does the location have disabled access? No You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Artists Around Wetherby 2027 Open Studios Open Call Calling all Yorkshire based Artists: Artists Around Wetherby 2027 Open Studios: 15th; 16th... Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Cosmos exhibition - Open call | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Cosmos exhibition - Open call Deadline: 27/01/2027 City: Sheffield | Region: South Yorkshire | Country: United Kingdom | Fronteer Art Report this? Description Opportunity FAQs Make a submission Contact curator Fronteer Gallery are looking for artwork about stars, planets, and the universe, for our exhibition Cosmos. Fronteer are looking for artwork to be part of our Cosmos exhibition. This could be artwork about the universe, stars, and the planets. It could also be inspired by cosmology, astral alignments, astrology, or ancient beliefs. However you interpret the theme, we'd love to see what you have made. Artists from across the UK are welcome to submit one piece of work each. Work can be in any medium, except audio or video works. Wall mounted work can be any size or shape, but should take up no more than 70x70cm of wall space. Sculptural work should fit on a 30x30cm plinth, and should not exceed 50cm height x 30cm x 30cm. You may provide a short description of no more than 100 words which will be displayed alongside the work. Please note, the gallery is upstairs and there is no disabled access. DATES The exhibition will run from 23rd February - 11th March 2027. There will be a private view event on Saturday 20th February 4-6pm. Artists from all backgrounds are invited to submit one piece of work each. It is free to apply with only successful artists paying a fee of £40 In return for your fee, you will get an event evening with free drinks which you are welcome to bring friends and family along to, invigilation throughout, and promotion of the exhibition online through social media posts. The submission deadline is 27th January 2027. Successful artists will be contacted after the submission deadline, by 29th January 2027. Successful artists are welcome to send their work by post. Work sent by post should reach us by 11th February 2027 at the latest. Artists are also welcome to deliver work in person to the gallery during gallery opening hours between 2nd - 11th January. If you have any issues with these dates please contact us before applying and we may be able to help. Successful artists should pay their fee by 11th February 2027 at the latest. Work can be offered for sale during the exhibition, and there is a commission charge of 10%. Please contact us if you have any questions. HOW TO SUBMIT Wall Mounted work Artists are invited to submit one piece of work each. Work can be any size or shape but should take up no more than 70x70cm of wall space. Please give us the completed size of your work including any frames or mounts. All work should be ready to hang and can be framed or unframed, with suitable hanging attachments in place. You may submit up to 3 images of your piece of work. One image to show the whole piece and a further two images to show details if required. Please be clear about how your work hangs. Please note, although there is an upper limit size restriction, we only have a limited capacity to accept larger works, and smaller works are much more likely to be successful. Sculpture and 3-D 3-D and sculptural work that does not hang on the wall should be no bigger than 50cm Height x 30cm width x 30cm depth. All work should arrive ready to display. Please be clear about how your work stands or is displayed. COLLECTING WORK Work can be collected from the gallery between 23rd March - 3rd April during gallery opening hours. If you would like your work returning to you by post please be aware that we charge a fee which includes a £4 handling fee and the cost of Tracked 48 (no signature required) postage. Larger parcels can be returned through Parcelforce and will be sent Express 48. Couriers cannot collect your work from the gallery and we do not print postage labels. All work must be complete at the time of submission. Any work which varies from the original piece or size submitted may be rejected. We will not accept a canvas print as a substitute for an original artwork. If you wish to submit any form of print, it will be your responsibility to print it off and prepare it for exhibition before delivering it to us. Please note, we do not provide letters of recommendation or participation for artists exhibiting with us. Thank you and good luck! The Fronteer Team ABOUT FRONTEER Fronteer are a husband and wife artist led initiative who create exhibition opportunities for artists. In 2020 we opened our gallery, moving in 2022 to our current location in Orchard Square, Sheffield city centre. The gallery has 2 exhibition spaces. We receive hundreds of visitors during an exhibition and would typically expect over 300 visitors during a 3 week exhibition. Our private view events can attract up to 100+ visitors. We have 2 Instagram accounts to share images of artists' work and news about the gallery. @fronteer_art has around 5000 followers and @fronteer gallery has over 6000 followers. Instagram is our main social media platform but we also share posts on Facebook, YouTube and Threads. Make a submission Contact the curator When is the deadline? 27/1/27 How many works can I submit? 1 When is the delivery date? 11/2/27 Is there a private view / opening? 20/2/27 4-6pm Does the location have disabled access? No You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Free Virtual Exhibition Opportunity for University Students Exhibily invites university students studying painting, fine arts, photography, graphic design,... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -111284,6 +111404,44 @@
       "reviewed_at": "2026-12-23"
     },
     {
+      "title": "Графика ХХ века в Третьяковской галерее — цикл лекций",
+      "status": "check",
+      "date": "2027-02-04",
+      "time": "19:00",
+      "venue": "Новая Третьяковка, Малый зал",
+      "city": "moscow",
+      "kind": "event",
+      "categories": [
+        "лекция",
+        "графика",
+        "книжная иллюстрация"
+      ],
+      "description": "4 февраля — история иллюстрирования «Калевалы», 18 февраля — графика «Бубнового валета», 4 марта — рисунки Ивана Кудряшова, 18 марта — русские рисовальщики 1920–1930-х, 1 апреля — графики ВХУТЕМАСа. Все встречи по четвергам в 19:00.",
+      "url": "https://www.tretyakovgallery.ru/edu/o/grafika-khkh-veka-v-tretyakovskoy-galeree-2027/",
+      "source": "Государственная Третьяковская галерея",
+      "address": "Крымский Вал, 10",
+      "price_type": "paid",
+      "price_text": "2 750 ₽ за абонемент. Цена разового билета не подтверждена.",
+      "registration": null,
+      "availability": "unknown",
+      "availability_checked_at": "2026-12-31",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-31",
+      "reviewed_at": "",
+      "price": 2750,
+      "checked_at": "2026-12-31",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-0ccfa8dd1cbf496e",
+      "availability_evidence": "Открыты официальный анонс, раздел билетов музея и карточка разового билета. Наличие мест на первую лекцию не подтверждено.",
+      "ticket_required": true
+    },
+    {
       "id": "manual-weekly-talks-dp-bakst",
       "status": "rejected",
       "kind": "event",
@@ -112511,7 +112669,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-14-9552b3fa9e",
@@ -112537,7 +112697,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-02-14-586abd2c92",
@@ -112565,7 +112727,9 @@
       "availability_evidence": "",
       "ticket_required": false,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "international-2027-02-15-66c2b1eed6",
@@ -112732,7 +112896,7 @@
       "checked_at": "",
       "review_reason": "primary_source_required",
       "discovered_at": "2026-12-27",
-      "audience_text": "Opportunity details | Choporti Arthouse Residency 2027 - Open call for artists | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Choporti Arthouse Residency 2027 - Open call for artists Deadline: 17/02/2027 Country: Georgia | Joanna Chatwin Report this? Description Opportunity FAQs Make a submission Contact curator Choporti Arthouse is an art residency in the Georgian countryside, less than an hour's drive from the Tbilisi capital and art hub. We are a modest art residency in the Georgian countryside. We have no outside funding, and although we appreciate and respect all art spaces, we believe that access to art spaces and art residencies shouldn't cost hundreds and thousands of dollars - we want the Arthouse to be an open space. We take residents of many different mediums over the Spring and Summer period, for a duration of 3-6 weeks, with a symbolic weekly fee of 50€. If you are a collaborating couple staying in the same room and sharing art space, the weekly fee together is 80€. An art resident has their own bedroom and art space (attached or separate and shared), and access to kitchen and bathroom spaces and all cooking needs. Each resident is free to create, to rest, to own their space and their art as they see fit. We choose the art residents based on the form responses, portfolio and availablity. Once chosen, we organise artist residents by date into small overlapping pairs or groups, so each artist has peace as well as the opportunity to interact, co-create or spend time with other artist residents as each prefers. Arthouse rules, Arthouse rocks We ask for basic community acknowledgments, common sense respect, and for a level of cleanliness, especially in the common areas and to leave used spaces clean. Outside of the common meals, each art resident is responsible for their own cooking, shopping and food, although occasional meals can be prepared if ordered in advance for a small fee (see in application form, or Q&A). Arthouse events There will be a simple weekly 'family' meal, a biweekly sharing teatime and a weekly Georgian cinema night. Outside the Arthouse, we also share an art Google Calendar of various interesting exhibitions, shows, festivals, workshops, film showings, cultural events and so on from our arsenal of knowledge and organisations that might otherwise be hard to find. and- Events by the Arthouse We are beginning trying to connect the art residency to the larger village and art space through workshops, shows, public presentation or creation of works and ask art residents to participate in one such project - or instead - to create something in collaboration with an open art studio school in Tbilisi - or to lead a workshop / begin a collaboration with another resident artist or Georgian artist; it can also be something new and interesting of your own, the possibilities are quite open. Flags of Past residents 🇸🇪🇨🇦🇺🇸🇲🇺🇳🇿🇩🇪🇨🇭🇨🇴🇦🇺🇸🇦🇮🇹🇵🇱🇧🇷🇮🇷🏴󠁧󠁢󠁥󠁮󠁧󠁿 Make a submission Contact the curator Who is eligible for this opportunity? Artists of most mediums who can work in a studio in the countryside. Up-and-coming artists as well as established, it's the art that matters. When is the deadline? 17th of February 2027 How much does it cost? Submissions are free. Once accepted, the residency cost is a symbolic 50€ per week per artist - for two collaborating artists who stay in the same room or a couple, 80€ per week together. There is also a rare option for a collaborator trio, or an artist couple with child in the self-contained mansarde studio, for which the fee would be a weekly 100€. Are there payments to artists? No, just space for creativity and rest provided. Is there a private view / opening? There is a requirement for organising a workshop, presenting a work, starting a local collaboration, of lightly dripping into the art canvas around the Arthouse in some way, but the possibilities are very open. Does the location have disabled access? No, unfortunately there are stairs and open grass in the garden. How do you decide on proposals? Based on the quality of your answers and the portfolio submitted + availability in the Arthouse. What happens if my proposal is chosen? Then you will be welcome for the chosen/available duration of weeks to work on your artistic project, and breathe more creative life. Are meals provided? We will have one weekly 'family' dinner, and there is the option for resident to have a prepared lunch 5 days a week for a fee of 120gel/week to focus more intensely on their artwork, agreed with us before the start of the residency. There will also be the possibility of ordering the occasional dinner if agreed upon in advance (a few days ahead). Outside of these meals, each participant is responsible for their own cooking and shopping. There are many small shops in the village for basics, and it's also possible to do more specific grocery hauls in Tbilisi supermarkets, ethnic stores and produce bazaar. If you have specific dietary requirements, we can also help you order things such as tofu, supplements, etc. We make and sell certain things throughout the year or daily (ex. plant-based milks, wild pestos, ferments, jams, herbal teas, nut butters) that you are also free to purchase for a modest price. Residents are also responsible for their own minor basic cleaning (keeping common spaces clean and leaving used spaces nice). You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Artists Around Wetherby 2027 Open Studios Open Call Calling all Yorkshire based Artists: Artists Around Wetherby 2027 Open Studios: 15th; 16th... Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
+      "audience_text": "Opportunity details | Choporti Arthouse Residency 2027 - Open call for artists | CuratorSpace Toggle navigation Home About us Subscribe Opportunities Events Curators Artists Need help? Log in Register From 24th December 2026 until 3rd January 2027 there will be reduced service. We might take longer to respond to emails and any open calls may not be moderated or approved until we return in the new year. Choporti Arthouse Residency 2027 - Open call for artists Deadline: 17/02/2027 Country: Georgia | Joanna Chatwin Report this? Description Opportunity FAQs Make a submission Contact curator Choporti Arthouse is an art residency in the Georgian countryside, less than an hour's drive from the Tbilisi capital and art hub. We are a modest art residency in the Georgian countryside. We have no outside funding, and although we appreciate and respect all art spaces, we believe that access to art spaces and art residencies shouldn't cost hundreds and thousands of dollars - we want the Arthouse to be an open space. We take residents of many different mediums over the Spring and Summer period, for a duration of 3-6 weeks, with a symbolic weekly fee of 50€. If you are a collaborating couple staying in the same room and sharing art space, the weekly fee together is 80€. An art resident has their own bedroom and art space (attached or separate and shared), and access to kitchen and bathroom spaces and all cooking needs. Each resident is free to create, to rest, to own their space and their art as they see fit. We choose the art residents based on the form responses, portfolio and availablity. Once chosen, we organise artist residents by date into small overlapping pairs or groups, so each artist has peace as well as the opportunity to interact, co-create or spend time with other artist residents as each prefers. Arthouse rules, Arthouse rocks We ask for basic community acknowledgments, common sense respect, and for a level of cleanliness, especially in the common areas and to leave used spaces clean. Outside of the common meals, each art resident is responsible for their own cooking, shopping and food, although occasional meals can be prepared if ordered in advance for a small fee (see in application form, or Q&A). Arthouse events There will be a simple weekly 'family' meal, a biweekly sharing teatime and a weekly Georgian cinema night. Outside the Arthouse, we also share an art Google Calendar of various interesting exhibitions, shows, festivals, workshops, film showings, cultural events and so on from our arsenal of knowledge and organisations that might otherwise be hard to find. and- Events by the Arthouse We are beginning trying to connect the art residency to the larger village and art space through workshops, shows, public presentation or creation of works and ask art residents to participate in one such project - or instead - to create something in collaboration with an open art studio school in Tbilisi - or to lead a workshop / begin a collaboration with another resident artist or Georgian artist; it can also be something new and interesting of your own, the possibilities are quite open. Flags of Past residents 🇸🇪🇨🇦🇺🇸🇲🇺🇳🇿🇩🇪🇨🇭🇨🇴🇦🇺🇸🇦🇮🇹🇵🇱🇧🇷🇮🇷🏴󠁧󠁢󠁥󠁮󠁧󠁿 Make a submission Contact the curator Who is eligible for this opportunity? Artists of most mediums who can work in a studio in the countryside. Up-and-coming artists as well as established, it's the art that matters. When is the deadline? 17th of February 2027 How much does it cost? Submissions are free. Once accepted, the residency cost is a symbolic 50€ per week per artist - for two collaborating artists who stay in the same room or a couple, 80€ per week together. There is also a rare option for a collaborator trio, or an artist couple with child in the self-contained mansarde studio, for which the fee would be a weekly 100€. Are there payments to artists? No, just space for creativity and rest provided. Is there a private view / opening? There is a requirement for organising a workshop, presenting a work, starting a local collaboration, of lightly dripping into the art canvas around the Arthouse in some way, but the possibilities are very open. Does the location have disabled access? No, unfortunately there are stairs and open grass in the garden. How do you decide on proposals? Based on the quality of your answers and the portfolio submitted + availability in the Arthouse. What happens if my proposal is chosen? Then you will be welcome for the chosen/available duration of weeks to work on your artistic project, and breathe more creative life. Are meals provided? We will have one weekly 'family' dinner, and there is the option for resident to have a prepared lunch 5 days a week for a fee of 120gel/week to focus more intensely on their artwork, agreed with us before the start of the residency. There will also be the possibility of ordering the occasional dinner if agreed upon in advance (a few days ahead). Outside of these meals, each participant is responsible for their own cooking and shopping. There are many small shops in the village for basics, and it's also possible to do more specific grocery hauls in Tbilisi supermarkets, ethnic stores and produce bazaar. If you have specific dietary requirements, we can also help you order things such as tofu, supplements, etc. We make and sell certain things throughout the year or daily (ex. plant-based milks, wild pestos, ferments, jams, herbal teas, nut butters) that you are also free to purchase for a modest price. Residents are also responsible for their own minor basic cleaning (keeping common spaces clean and leaving used spaces nice). You must have an account to make a submission using CuratorSpace. It's free and only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You'll need to log in to make a submission to this opportunity. Login You must have an account to send a message to the curator of this opportunity. Registering only takes a few moments. Once registered you'll be able to keep track of all of your submissions and get updates on upcoming opportunities. Register Already have an account? You must log in to send this curator a message. Login Subscribe to our newsletter Get the latest CuratorSpace news, updates about new opportunities, upcoming deadlines, and art-related promotions. Name * Email * Check this box to indicate you have read and agree to our terms and conditions and privacy policy and are happy for us to send you our newsletter Please click in the box below * Advertisement Other opportunities Open Call for Writers: SECOND SIGHT Contemporary Art Reviews SECOND SIGHT, an independent contemporary art review platform by Molend Art, invites submissions... Call for curators or curator/artists to create a site-specific show Garage Gallery E17 is now its fifth year of hosting imaginative, intimate and engaging... Free Virtual Exhibition Opportunity for University Students Exhibily invites university students studying painting, fine arts, photography, graphic design,... More opportunities © 2026 by CuratorSpace Terms and conditions | Privacy policy",
       "price_type": "unknown",
       "availability_evidence": "",
       "ticket_required": false,
@@ -113333,6 +113497,44 @@
       "editor_note": "",
       "reviewed_at": "2026-12-19",
       "end_date": "2027-06-20"
+    },
+    {
+      "title": "Notte di Fiaba 2027 — международный конкурс иллюстрации «Дон Кихот»",
+      "status": "check",
+      "date": "2027-03-19",
+      "time": "23:59 по времени Италии (20 марта, 01:59 МСК)",
+      "venue": "Онлайн",
+      "city": "international",
+      "kind": "open_call",
+      "categories": [
+        "open-call",
+        "книжная иллюстрация",
+        "иллюстрация"
+      ],
+      "description": "Международный отбор иллюстраторов без ограничений по гражданству или месту жительства. По предложенному тексту нужно подготовить полную раскадровку и две законченные иллюстрации. Победитель получит заказ на иллюстрирование книги для Giunti.",
+      "url": "https://www.nottedifiaba.it/en/edizioni-concorso-illustrazione/edizione-2027",
+      "source": "Associazione Manifestazioni Rivane APS / Notte di Fiaba",
+      "address": "",
+      "price_type": "free",
+      "price_text": "Бесплатная подача",
+      "registration": true,
+      "availability": "available",
+      "availability_checked_at": "2026-12-31",
+      "review_reason": "ai_discovery",
+      "editor_note": "Дополнительный поиск ChatGPT; первоисточник проверен, требуется редакторское решение",
+      "discovered_at": "2026-12-31",
+      "reviewed_at": "",
+      "price": 0,
+      "checked_at": "2026-12-31",
+      "social_priority": null,
+      "social_title": "",
+      "social_description": "",
+      "telegram_include": false,
+      "instagram_include": false,
+      "instagram_image": "",
+      "id": "manual-weekly-ai-fa4e583bbca8251f",
+      "availability_evidence": "Первоисточник организатора сообщает об открытом приёме заявок. Ссылка на анкету дана внутри положения.",
+      "ticket_required": false
     },
     {
       "id": "russia-2027-03-23-98254b43fc",

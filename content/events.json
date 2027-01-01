@@ -730,7 +730,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-06-06",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -1540,7 +1540,7 @@
       "discovered_at": "2026-12-20",
       "start_date": "2026-09-02",
       "end_date": "2027-01-11",
-      "price_type": "paid",
+      "price_type": "free",
       "availability_evidence": "",
       "ticket_required": true,
       "availability": "unknown",
@@ -39408,7 +39408,7 @@
       "reviewed_at": "2026-10-17",
       "availability": "unknown",
       "availability_checked_at": "",
-      "registration": false,
+      "registration": null,
       "price": null,
       "price_text": "",
       "price_type": "paid",
@@ -39434,7 +39434,7 @@
         "status": "approved",
         "telegram_include": false,
         "instagram_include": false,
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -42086,7 +42086,7 @@
       "address": "1-й Голутвинский переулок, 16, стр. 1",
       "price": 850,
       "price_text": "850 ₽; льготный — 650 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -42113,7 +42113,7 @@
       "time_evidence": "24 октября 2026 14:00",
       "time_verified_at": "2026-10-25T08:31:42.482554+00:00",
       "editor_overrides": {
-        "registration": false
+        "registration": null
       }
     },
     {
@@ -50537,7 +50537,7 @@
       "address": "Лаврушинский переулок, 12",
       "price": 650,
       "price_text": "650 ₽; онлайн — 700 ₽",
-      "registration": false,
+      "registration": null,
       "categories": [
         "лекция"
       ],
@@ -50554,7 +50554,7 @@
         "telegram_include": false,
         "instagram_include": false,
         "status": "approved",
-        "registration": false
+        "registration": null
       },
       "telegram_include": false,
       "instagram_include": false,
@@ -52824,14 +52824,16 @@
       "price": 0,
       "price_text": "",
       "registration": false,
-      "categories": [],
+      "categories": [
+        "выставка"
+      ],
       "description": "На метро Музей AZ находится между станциями метро «Маяковская» и «Белорусская» (кольцевая). Мы рекомендуем идти в Музей от станции «Маяковская». Вам нужен Выход №1 на 1-я Тверская-Ямская улица, 2-я Тверская-Ямская улица.",
       "url": "https://museum-az.com/event/territoriya-svobody-nonkonformisty-v-taruse/",
       "source": "Музей AZ — выставки и события",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-10-20",
-      "price_type": "paid",
+      "price_type": "free",
       "availability": "unknown",
       "availability_checked_at": "2026-10-25",
       "editor_overrides": {
@@ -56417,7 +56419,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -58332,7 +58334,7 @@
       "address": "",
       "price_type": "free",
       "price_text": "бесплатно по регистрации",
-      "registration": false,
+      "registration": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "review_reason": "",
@@ -98318,62 +98320,6 @@
       "ticket_required": false
     },
     {
-      "id": "spb-2027-01-01-5995f84169",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2027-01-01",
-      "time": "",
-      "title": "Государственный Эрмитаж",
-      "venue": "Государственный Эрмитаж",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://hermitagemuseum.org/what-s-on/afisha_mincult/?lng=ru",
-      "source": "Государственный Эрмитаж — выставки и события",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2027-01-01",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "spb-2027-01-01-93bcaa4e4c",
-      "status": "new",
-      "kind": "event",
-      "city": "spb",
-      "date": "2027-01-01",
-      "time": "",
-      "title": "Дети",
-      "venue": "Новая Голландия",
-      "address": "",
-      "price": null,
-      "price_text": "",
-      "registration": null,
-      "categories": [],
-      "description": "",
-      "url": "https://www.newhollandsp.ru/events/children/",
-      "source": "Новая Голландия — Сообщество и образование",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-29",
-      "price_type": "unknown",
-      "availability_evidence": "",
-      "ticket_required": false,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
       "id": "moscow-2027-01-01-09c6320607",
       "status": "check",
       "kind": "exhibition",
@@ -98455,66 +98401,6 @@
       },
       "availability_evidence": "",
       "ticket_required": false
-    },
-    {
-      "id": "moscow-2027-01-01-c40e7952b7",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2027-01-01",
-      "time": "10:00",
-      "title": "Воркшопы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "воркшоп"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/workshops/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-31",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
-    },
-    {
-      "id": "moscow-2027-01-01-fefbfbd35d",
-      "status": "new",
-      "kind": "event",
-      "city": "moscow",
-      "date": "2027-01-01",
-      "time": "10:00",
-      "title": "Курсы",
-      "venue": "ЦСИ Винзавод",
-      "address": "",
-      "price": 0,
-      "price_text": "Бесплатно",
-      "registration": null,
-      "categories": [
-        "лекция"
-      ],
-      "description": "",
-      "url": "https://www.winzavod.ru/calendar/course/",
-      "source": "ЦСИ Винзавод",
-      "checked_at": "",
-      "review_reason": "",
-      "discovered_at": "2026-12-31",
-      "price_type": "free",
-      "availability_evidence": "",
-      "ticket_required": true,
-      "availability": "unknown",
-      "availability_checked_at": "",
-      "editor_note": "",
-      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-01-54842eb494",
@@ -98757,6 +98643,62 @@
       "ticket_required": true,
       "availability": "sold_out",
       "availability_checked_at": "2027-01-01"
+    },
+    {
+      "id": "moscow-2027-01-02-c40e7952b7",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "title": "Воркшопы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "воркшоп"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/workshops/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2027-01-01",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
+      "id": "moscow-2027-01-02-fefbfbd35d",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "title": "Курсы",
+      "venue": "ЦСИ Винзавод",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "лекция"
+      ],
+      "description": "",
+      "url": "https://www.winzavod.ru/calendar/course/",
+      "source": "ЦСИ Винзавод",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2027-01-01",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "moscow-2027-01-02-e36a8aafac-1430",
@@ -101773,7 +101715,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-06-90c0efe092",
@@ -101987,7 +101931,7 @@
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -101996,7 +101940,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-07-a8b5a77232",
@@ -102022,9 +101968,11 @@
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
-      "availability_checked_at": ""
+      "availability_checked_at": "",
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "manual-weekly-talks-misp-rozh",
@@ -104346,13 +104294,13 @@
       ],
       "description": "",
       "url": "https://mispxx-xxi.ru/about/afisha/22798/",
-      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "source": "МИСП — тематические лекции",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -104361,7 +104309,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-10-b4b0db8293",
@@ -105554,13 +105504,13 @@
       ],
       "description": "",
       "url": "https://mispxx-xxi.ru/about/afisha/22815/",
-      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "source": "МИСП — тематические лекции",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -105569,7 +105519,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-12-ceca5c9467",
@@ -106202,6 +106154,35 @@
       "reviewed_at": ""
     },
     {
+      "id": "spb-2027-01-13-a72cb3d2ce",
+      "status": "new",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "title": "«Просветительская среда». Лекционный цикл к выставке «Сцена действия» 25 сентября 2026 — 14 февраля 2027",
+      "venue": "Манеж",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "лекция"
+      ],
+      "description": "Дорогие друзья, представляем вам программу «Просветительская среда» — специальный цикл лекций, подготовленный к выставке «Сцена действия». По средам вечером встречаемся с вами в аванзале Манежа и погружаемся в историю отечественного театра.",
+      "url": "https://manege.spb.ru/events/vystavochnyj-proekt-sczena-dejstviya-lekcyy/",
+      "source": "Манеж — события",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2027-01-01",
+      "start_date": "2026-09-25",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "spb-2027-01-13-68a2f2ec8f",
       "status": "new",
       "kind": "event",
@@ -106225,7 +106206,7 @@
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -106234,7 +106215,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-13-586abd2c92",
@@ -106853,7 +106836,7 @@
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -106862,7 +106845,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-14-98f4534d25",
@@ -106958,13 +106943,13 @@
       ],
       "description": "",
       "url": "https://mispxx-xxi.ru/about/afisha/22877/",
-      "source": "Музей искусства Санкт-Петербурга XX–XXI веков — события",
+      "source": "МИСП — тематические лекции",
       "checked_at": "",
       "review_reason": "",
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -106973,7 +106958,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-14-ceca5c9467",
@@ -110079,7 +110066,7 @@
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -110088,7 +110075,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "spb-2027-01-17-88cf53cf32",
@@ -110114,7 +110103,7 @@
       "discovered_at": "2026-12-31",
       "price_type": "paid",
       "availability_evidence": "",
-      "ticket_required": false,
+      "ticket_required": true,
       "availability": "unknown",
       "availability_checked_at": "",
       "editor_overrides": {
@@ -110123,7 +110112,9 @@
         "instagram_include": false
       },
       "telegram_include": false,
-      "instagram_include": false
+      "instagram_include": false,
+      "editor_note": "",
+      "reviewed_at": ""
     },
     {
       "id": "moscow-2027-01-17-b4b0db8293",
@@ -113354,6 +113345,34 @@
       "availability_checked_at": "",
       "editor_note": "",
       "reviewed_at": ""
+    },
+    {
+      "id": "spb-2027-01-24-80231f8a56",
+      "status": "check",
+      "kind": "event",
+      "city": "spb",
+      "date": "2027-01-24",
+      "time": "11:00",
+      "title": "Увидеть, как прошлое встречается с настоящим, на выставке «Невидимое — вечно» (16+)",
+      "venue": "Библиотека Маяковского",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": null,
+      "categories": [
+        "встреча"
+      ],
+      "description": "Чем заняться в Маяковке в новогодние праздники? Собрали небольшую программу: Посмотреть стендовую выставку об истории театра «Современник» Узнать, как из полулегального коллектива вчерашних студентов вырос один из самых популярных театров страны, как эпоха оттепели повлияла на его репертуар и почему «Современник» изменил отечественную сцену. • Двор библиотеки, наб. р. Фонтанки, 44–46 Рассмотреть работы Александра Земцова, в которых старинные деревянные панели, фрагменты книг, газет и артефактов XVIII–XIX веков соединяются в художественный диалог эпох. Смальтовая мозаика, обрывки псалмов и моли",
+      "url": "https://pl.spb.ru/events/detail.php?ELEMENT_ID=eaf8fba906cd98034c5d58eff966f535",
+      "source": "Библиотека Маяковского — официальный Telegram",
+      "checked_at": "",
+      "review_reason": "curated_telegram_source",
+      "discovered_at": "2027-01-01",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
     },
     {
       "id": "spb-2027-01-24-951df77f10",
@@ -117800,7 +117819,7 @@
       "kind": "event",
       "city": "spb",
       "date": "2027-02-07",
-      "time": "03:01",
+      "time": "06:01",
       "title": "События и выставки",
       "venue": "РОСФОТО",
       "address": "",
@@ -118821,6 +118840,34 @@
       "reviewed_at": ""
     },
     {
+      "id": "moscow-2027-02-16-562e21f30b",
+      "status": "new",
+      "kind": "event",
+      "city": "moscow",
+      "date": "2027-02-16",
+      "time": "19:00",
+      "title": "Клуб корейского языка",
+      "venue": "Библиотека им. Н. А. Некрасова",
+      "address": "",
+      "price": 0,
+      "price_text": "Бесплатно",
+      "registration": true,
+      "categories": [
+        "встреча"
+      ],
+      "description": "На встречах клуба будем знакомиться с новыми словами и грамматическими конструкциями, а затем сразу применять их в речи. А ещё учиться правильному произношению и изучать живой корейский язык, который носители используют каждый день. На занятиях всегда можно получить обратную связь от преподавателя, разобрать ошибки и закрепить материал на конкретных примерах.",
+      "url": "https://nekrasovka.ru/afisha/16-02-2027/9348",
+      "source": "Библиотека им. Н. А. Некрасова",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2027-01-01",
+      "price_type": "free",
+      "availability_evidence": "",
+      "ticket_required": false,
+      "availability": "unknown",
+      "availability_checked_at": ""
+    },
+    {
       "id": "international-2027-02-17-932213c75b",
       "status": "check",
       "kind": "open_call",
@@ -119558,6 +119605,36 @@
       },
       "telegram_include": false,
       "instagram_include": false
+    },
+    {
+      "id": "spb-2027-04-02-187100ed01",
+      "status": "new",
+      "kind": "exhibition",
+      "city": "spb",
+      "date": "2027-04-02",
+      "time": "",
+      "title": "Тома Канто Отражения",
+      "venue": "Музей современного искусства Эрарта",
+      "address": "",
+      "price": null,
+      "price_text": "",
+      "registration": null,
+      "categories": [
+        "выставка"
+      ],
+      "description": "Дополнительная информация о выставке появится совсем скоро — следите за обновлениями на сайте erarta.com и в социальных сетях музея.",
+      "url": "https://www.erarta.com/ru/calendar/exhibitions/detail/291226/",
+      "source": "Музей современного искусства Эрарта — выставки",
+      "checked_at": "",
+      "review_reason": "",
+      "discovered_at": "2027-01-01",
+      "start_date": "2027-04-02",
+      "end_date": "2027-08-01",
+      "price_type": "unknown",
+      "availability_evidence": "",
+      "ticket_required": true,
+      "availability": "unknown",
+      "availability_checked_at": ""
     }
   ]
 }
